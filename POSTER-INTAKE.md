@@ -248,3 +248,29 @@ None is marked `reuse: granted`, so none appears on an Instagram card.
 `web/assets/posters/archive/` and its record marked `archived: true` with the
 reason — the room's own December calendar shows Dec 1 closed for a private
 event, and the Not Ripe Bananas series dates are Dec 8, 15, 22 and 29.
+
+## 2026-11-28 - six January flyers, and what each one actually is
+
+Each file was opened and read by eye before it was attached. None prints a calendar
+date, so none is labelled a dated event flyer:
+
+- `tom-ds-big-new-york-show-caveat-2027-01-02.png` - 2000x1000, 1,548,263 bytes. Tom D
+  at the waterfront beside the title and "FIRST SATURDAYS OF THE MONTH". Undated official
+  show artwork.
+- `un-topical-comedy-caveat-2027-01-02.png` - 1920x1080, 845,317 bytes. The title and
+  the cast names. Undated official show artwork.
+- `ocean-hates-you-caveat-2027-01-09.jpg` - 1280x720, 153,570 bytes. The title beside a
+  dolphin. Undated official show artwork.
+- `eliana-kwartler-caveat-2027-01-09.jpg` - 2000x1126, 95,110 bytes. The title and
+  "A Solo Show by Eliana Kwartler". Undated official show artwork. The room's own file
+  is a 4800x2700 png at 19.9 MB; it was resized to jpeg and the record carries a
+  `format_note` saying so.
+- `cold-plunge-kurt-braunohler-union-hall-2027-01-06.jpg` - 940x470, 148,546 bytes. The
+  room's monthly card, "THE FIRST WEDNESDAY OF EVERY MONTH". Undated official show
+  artwork. Byte-identical to the December 2 run's flyer, because it is the same monthly
+  card; the record says so.
+- `gavin-matts-failure-union-hall-2027-01-06.jpg` - 940x705, 55,572 bytes. A photo of
+  Gavin Matts with no text in the image. A performer photo from the event page, which
+  is how the December 9 pick is labelled too.
+
+None is marked `reuse: granted`, so none goes on an Instagram card.

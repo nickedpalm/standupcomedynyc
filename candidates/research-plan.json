@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-27T11:50:03.163Z",
- "performers_considered": 25,
+ "generated_at": "2026-11-28T11:03:09.689Z",
+ "performers_considered": 23,
  "shortlist": [
   {
    "name": "Demetri Martin",
@@ -8,7 +8,7 @@
   },
   {
    "name": "Alyce Chan",
-   "priority": 105
+   "priority": 120
   },
   {
    "name": "Gavin Matts",
@@ -20,11 +20,7 @@
   },
   {
    "name": "Ania Magliano",
-   "priority": 59
-  },
-  {
-   "name": "Black Cat Fridays",
-   "priority": 35
+   "priority": 40
   },
   {
    "name": "Devon Walker",
@@ -35,8 +31,12 @@
    "priority": 35
   },
   {
-   "name": "Friday Favs",
-   "priority": 30
+   "name": "Ismael Loutfi",
+   "priority": 35
+  },
+  {
+   "name": "Nick Mestad",
+   "priority": 35
   },
   {
    "name": "Immigrant Jam",
@@ -45,15 +45,15 @@
  ],
  "run": [
   {
-   "name": "Friday Favs",
-   "priority": 30,
+   "name": "Nick Mestad",
+   "priority": 35,
    "next": {
-    "id": "friday-favs-wscc-2026-11-27",
-    "date": "2026-11-27",
-    "venue": "West Side Comedy Club",
-    "days": 0,
+    "id": "nick-mestad-union-hall-2026-12-01",
+    "date": "2026-12-01",
+    "venue": "Union Hall",
+    "days": 3,
     "featured": false,
-    "poster": false,
+    "poster": true,
     "demand": null
    },
    "cheap_signals": [],
@@ -63,22 +63,12 @@
  "reuse": [
   {
    "name": "Ania Magliano",
-   "priority": 59,
+   "priority": 40,
    "cached": {
     "at": "2026-11-22T11:38:53.674Z",
-    "age_days": 5,
+    "age_days": 6,
     "fresh": true,
     "note": "Reddit has two threads in 30 days (135 upvotes total) and the loudest is an SNL UK Rose d'Or nomination thread, not the Bell House dates, so the Dec 2 and Dec 3 Peach Fuzz sets rest on the Bell House's own calendar."
-   }
-  },
-  {
-   "name": "Black Cat Fridays",
-   "priority": 35,
-   "cached": {
-    "at": "2026-11-24T12:06:12.859Z",
-    "age_days": 3,
-    "fresh": true,
-    "note": "Nothing on the show in 30 days: Reddit returned HTTP 404 and every Hacker News hit was a false positive on the words black, cat or Friday, so the Black Friday bill rests on the producer's own Eventbrite listing."
    }
   },
   {
@@ -86,7 +76,7 @@
    "priority": 35,
    "cached": {
     "at": "2026-11-22T11:38:53.708Z",
-    "age_days": 5,
+    "age_days": 6,
     "fresh": true,
     "note": "Nothing in 30 days: Reddit returned zero posts and Hacker News nothing for the name, so his Nov 28 Union Hall late show rests on the room's own listing and the ticket page."
    }
@@ -96,9 +86,19 @@
    "priority": 35,
    "cached": {
     "at": "2026-11-24T11:36:48.505Z",
-    "age_days": 3,
+    "age_days": 4,
     "fresh": true,
     "note": "Nothing in 30 days: Reddit came back HTTP 404 and Hacker News found no mentions, so his Union Hall Nov 30 showcase rests on the room's own calendar."
+   }
+  },
+  {
+   "name": "Ismael Loutfi",
+   "priority": 35,
+   "cached": {
+    "at": "2026-11-24T11:36:48.477Z",
+    "age_days": 4,
+    "fresh": true,
+    "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News had zero hits for the name, so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page."
    }
   },
   {
@@ -106,7 +106,7 @@
    "priority": 30,
    "cached": {
     "at": "2026-11-24T12:06:12.898Z",
-    "age_days": 3,
+    "age_days": 4,
     "fresh": true,
     "note": "Nothing on the series in 30 days: Reddit came back HTTP 404 and Hacker News found no mentions, so the Caveat dates rest on the room's own show pages and its ticket listing."
    }
@@ -120,7 +120,7 @@
   },
   {
    "name": "Alyce Chan",
-   "priority": 105,
+   "priority": 120,
    "reason": "already sold out; research cannot change the call"
   },
   {
@@ -134,21 +134,6 @@
    "reason": "already sold out; research cannot change the call"
   },
   {
-   "name": "Jessica Kirson",
-   "priority": 25,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Ismael Loutfi",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Nick Mestad",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
    "name": "Gina Brillon",
    "priority": 20,
    "reason": "outside the top 10 by cheap ranking"
@@ -159,8 +144,13 @@
    "reason": "outside the top 10 by cheap ranking"
   },
   {
+   "name": "Jessica Kirson",
+   "priority": 10,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
    "name": "Ryan Davis",
-   "priority": 16,
+   "priority": 5,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
@@ -209,9 +199,9 @@
    "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 216000,
- "estimate_basis": "9000 tokens per last30days run, 24 runs avoided out of 25",
+ "estimated_tokens_saved": 198000,
+ "estimate_basis": "9000 tokens per last30days run, 22 runs avoided out of 23",
  "no_recent_data": [
-  "Friday Favs"
+  "Nick Mestad"
  ]
 }

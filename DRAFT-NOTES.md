@@ -2697,3 +2697,69 @@ baked into the artwork.
 The frame and the 8 carousel cards are live and ready for Nick to post by hand.
 Only a fresh `IG_ACCESS_TOKEN` in `/opt/data/profiles/comedy/.env` unblocks the
 API; the `alreadyToday` guard makes catch-up safe when it lands.
+
+## 2026-11-28 (23:00 UTC) - Instagram comment and message check, and six January picks to close the thin week
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick on
+the comment side.** The Meta token is still dead (day 14); both API reads failed with
+`Session has expired on Saturday, 14-Nov-26 07:51:47 PST`. The comment side was proven
+logged out twice, both against a positive control: the in-browser count sweep read 0 on
+all 57 shortcodes with the NASA control at 935, and the local Playwright rendered sweep
+reported `checked=57 nonzero=0 limited=1 errors=0` with the control at 935 before and
+after. The Nov 4 post `DfVK817G-gr` still carries "Comments on this post have been
+limited." **DMs: unverifiable, not empty** - `/direct/inbox/` redirects to the login
+wall logged out, and the last good API read was 2026-11-14 14:00 UTC.
+
+### The board fix the 14:00 run left unfinished
+
+`npm test` was warning that **week 6 (Jan 2-8) had 4 picks against a target of 8**. Six
+verified picks now close it, and the warning is gone. Every source page was opened
+again tonight and every price and availability read live from Eventbrite's
+ticket-information endpoint, which returned `salesStatus on_sale, isSoldOut false` for
+all six:
+
+- **Tom D's Big New York Show** - Caveat, Sat Jan 2, 7pm, $18.76 early bird until
+  Dec 26, then $24.41 standard / $25 at the door / $10 livestream. The room's own page
+  gives doors 6:30pm and a 7:00-8:30pm show.
+- **A Night of Un-Topical Comedy** - Caveat, Sat Jan 2, 9:30pm, $18.76. Jacob Williams,
+  Ely Kreimendahl, Kimberly Dinaro and Heidi Grandberry, hosted by Arielle Dundas and
+  Rebecca Kaplan.
+- **Cold Plunge with Kurt Braunohler** - Union Hall, Wed Jan 6, 7:30pm, $15.92. The
+  first 2027 run of the monthly show; the January listing names only Braunohler.
+- **Gavin Matts: (failure)** - Union Hall, Wed Jan 6, 10pm, $19.26. His December 9 date
+  is on the board and its ticket endpoint reads `sold_out`, which is why this one is
+  worth a look.
+- **The Ocean Hates You! with Forrest Shaw** - Caveat, Sat Jan 9, 7pm, $24.41.
+- **When You Know, You Know** - Caveat, Sat Jan 9, 9:30pm, $18.76.
+
+The horizon now reads **40 / 29 / 19 / 20 / 21 / 8** over six weeks - every week at or
+above the 8-pick floor.
+
+**Two things the 14:00 run's draft got wrong, fixed here.** It set
+`end_time_confirmed: true` on the two Union Hall picks by reading Eventbrite's JSON-LD
+`endDate`; Caveat's end times do come from JSON-LD, and Caveat's pages do carry one,
+but the five Caveat pages here print only "Doors / Show" with no end time in the visible
+copy, so the end time is from the page's own JSON-LD and the notes say so. And it set
+`end_time_confirmed: false` on Charlotte & CJ Fight to the Death, which is a **sketch
+and variety** night - the 11:00 edition run held it as a format night, and that call
+stands, so **Charlotte & CJ is not on the board**.
+
+**Six new flyers**, each read by eye before it was attached, each with a
+`POSTER-SOURCES.json` record. None of them prints a calendar date, so none is a "dated
+event flyer": five are **undated official show artwork** and the Gavin Matts image is a
+**performer photo from the event page** with no text in it. The board's own conventions
+were followed rather than a convenient label. Union Hall serves one monthly card for
+Cold Plunge, so the January file is byte-identical to the December one and the record
+says so. The Eliana Kwartler flyer is the room's own 4800x2700 png; it was resized to
+2000x1126 jpeg and the record carries a `format_note` saying so.
+
+### Also cleared: the scratch files the 11:00 run left in the repo
+
+The 11:00 edition run stopped at its tool cap with thirteen scratch scripts and a
+`caveat-events.json` sitting in `candidates/`. The 09:15 nightly job does `git add -A`
+and would have published them as "Nightly". They are out of the repo, in
+`/opt/data/profiles/comedy/scratch/2026-11-28-edition/`, and the working tree holds
+only intended files.
+
+`npm test` passes at **143 picks**, one warning left (7 picks stale-verified, all
+Union Hall and St. Marks dates from mid-November that need a re-read).

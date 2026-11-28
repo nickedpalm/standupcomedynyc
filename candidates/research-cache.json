@@ -414,6 +414,11 @@
    "at": "2026-11-24T12:06:12.898Z",
    "note": "Nothing on the series in 30 days: Reddit came back HTTP 404 and Hacker News found no mentions, so the Caveat dates rest on the room's own show pages and its ticket listing.",
    "source": "last30days"
+  },
+  "Nick Mestad": {
+   "at": "2026-11-28T11:05:58.439Z",
+   "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News found only false positives on the words Nick, Mestad and Body of Work (a Nick Bostrom essay and two Show HN posts), so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page.",
+   "source": "last30days"
   }
  }
 }

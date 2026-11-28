@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-11-27T11:04:24.069Z",
+ "retrieved_at": "2026-11-28T11:03:09.225Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,11 +27,27 @@
  ],
  "leads": [
   {
+   "id": "1y74ivw",
+   "date": "2026-11-27",
+   "subreddit": "astoria",
+   "title": "Free Comedy Show tonight at 7pm at The Gaf Astoria!",
+   "score": 2,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/astoria/comments/1y74ivw/free_comedy_show_tonight_at_7pm_at_the_gaf_astoria/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": "7pm",
+   "links": [],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
    "id": "1y63qv6",
    "date": "2026-11-26",
    "subreddit": "astoria",
    "title": "Post Thanksgiving comedy special at QED (Friday 7:30)",
-   "score": 7,
+   "score": 8,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1y63qv6/post_thanksgiving_comedy_special_at_qed_friday_730/",
    "venues_mentioned": [],
@@ -39,7 +55,7 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Come join us for our Holiday special. Bring the family or give yourself a break from the family by laughing with us. We promise you all of the laughs with comedians from NYCF, Comedy Central &amp; more! Tickets only $15 Line Up Santiago Angel Megan McMurtry Hyde Healy Michael Bri"
   },
   {
@@ -47,7 +63,7 @@
    "date": "2026-11-26",
    "subreddit": "nyc",
    "title": "Cleveland Orchestra music director Franz Welser-Most's final performances at Carnegie Hall occur in 2027; Jan.19 performance especially appears to celebrate Welser-Most's retirement with a special celebration of \"sound and soaring humanist spirit of Beethoven’s Missa solemnis\"",
-   "score": 11,
+   "score": 14,
    "comments": 0,
    "url": "https://www.reddit.com/r/nyc/comments/1y5ybbe/cleveland_orchestra_music_director_franz/",
    "venues_mentioned": [
@@ -89,7 +105,7 @@
    "date": "2026-11-25",
    "subreddit": "Bushwick",
    "title": "Thanksgiving Comedy Potluck (8:00 PM)",
-   "score": 4,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1y4y56i/thanksgiving_comedy_potluck_800_pm/",
    "venues_mentioned": [
@@ -109,14 +125,14 @@
    "date": "2026-11-25",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 11/25-12/2 THANKSGIVING EDITION",
-   "score": 17,
+   "score": 20,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1y5jund/crown_heights_events_thread_1125122_thanksgiving/",
    "venues_mentioned": [
     "The Corner Store",
     "Bar Bayeux"
    ],
-   "when_mentioned": "sunday-tickets-662659320867) @ Bar Bayeux, 106",
+   "when_mentioned": "Sunday](https://www",
    "time_mentioned": "9pm",
    "links": [
     "https://www.instagram.com/p/DeabuxENhml/",
@@ -132,7 +148,7 @@
    "date": "2026-11-25",
    "subreddit": "ridgewood",
    "title": "Thanksgiving Comedy Potluck (8:00 PM)",
-   "score": 5,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/ridgewood/comments/1y4y6gn/thanksgiving_comedy_potluck_800_pm/",
    "venues_mentioned": [
@@ -224,7 +240,7 @@
    "date": "2026-11-24",
    "subreddit": "BedStuy",
    "title": "Free Comedy in a speakeasy style cellar on the Bed Stuy / Bushwick border",
-   "score": 11,
+   "score": 12,
    "comments": 2,
    "url": "https://www.reddit.com/r/BedStuy/comments/1y487n7/free_comedy_in_a_speakeasy_style_cellar_on_the/",
    "venues_mentioned": [],
@@ -256,7 +272,7 @@
    "date": "2026-11-22",
    "subreddit": "Bushwick",
    "title": "Open Mic / Jam",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1y2swlo/open_mic_jam/",
    "venues_mentioned": [],
@@ -304,7 +320,7 @@
    "date": "2026-11-21",
    "subreddit": "williamsburg",
    "title": "In 2025, we started a free book club for men. In 2026, we helped other guys start their own. Now we're running it back in 2027.",
-   "score": 194,
+   "score": 197,
    "comments": 42,
    "url": "https://www.reddit.com/r/williamsburg/comments/1y1mhh1/in_2025_we_started_a_free_book_club_for_men_in/",
    "venues_mentioned": [
@@ -326,7 +342,7 @@
    "date": "2026-11-21",
    "subreddit": "astoria",
    "title": "Back at it tomorrow at 7:30 PM",
-   "score": 5,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1y1m9fq/back_at_it_tomorrow_at_730_pm/",
    "venues_mentioned": [],
@@ -849,7 +865,7 @@
    "date": "2026-11-16",
    "subreddit": "Bushwick",
    "title": "Open Mic Jam",
-   "score": 7,
+   "score": 6,
    "comments": 2,
    "url": "https://www.reddit.com/r/Bushwick/comments/1xxwjvn/open_mic_jam/",
    "venues_mentioned": [
@@ -903,7 +919,7 @@
    "date": "2026-11-15",
    "subreddit": "nycevents",
    "title": "I’m a Ukrainian refugee chasing a stand-up dream. Performing at Gotham in NYC this Monday, November 16 — could really use your support.",
-   "score": 5,
+   "score": 6,
    "comments": 2,
    "url": "https://www.reddit.com/r/nycevents/comments/1xx05yf/im_a_ukrainian_refugee_chasing_a_standup_dream/",
    "venues_mentioned": [
@@ -965,66 +981,6 @@
    "excerpt": "Listen up, cool cats and foxy ladies. Your main man is laying down some heavy knowledge today, and it ain't gonna cost you a single dime. We got a whole stable of fine literature waiting for you out on the stoop at 7318 Forest Ave in Ridgewood, Queens. It’s strictly first come, f"
   },
   {
-   "id": "1xvpz2e",
-   "date": "2026-11-14",
-   "subreddit": "nycevents",
-   "title": "Sketch comedy show SAT! Use promo code: NYCF",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1xvpz2e/sketch_comedy_show_sat_use_promo_code_nycf/",
-   "venues_mentioned": [
-    "Caveat"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.caveat.nyc/events/fun-in-moderation-sketch-comedy-2026-11-14"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "https://www.caveat.nyc/events/fun-in-moderation-sketch-comedy-2026-11-14"
-  },
-  {
-   "id": "1xvq0ev",
-   "date": "2026-11-14",
-   "subreddit": "nycComedy",
-   "title": "Sketch comedy show SAT! Use promo code: NYCF",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1xvq0ev/sketch_comedy_show_sat_use_promo_code_nycf/",
-   "venues_mentioned": [
-    "Caveat"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.caveat.nyc/events/fun-in-moderation-sketch-comedy-2026-11-14"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "https://www.caveat.nyc/events/fun-in-moderation-sketch-comedy-2026-11-14"
-  },
-  {
-   "id": "1xvq1rs",
-   "date": "2026-11-14",
-   "subreddit": "lowereastside",
-   "title": "Sketch comedy show SAT! Use promo code: NYCF",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/lowereastside/comments/1xvq1rs/sketch_comedy_show_sat_use_promo_code_nycf/",
-   "venues_mentioned": [
-    "Caveat"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.caveat.nyc/events/fun-in-moderation-sketch-comedy-2026-11-14"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "https://www.caveat.nyc/events/fun-in-moderation-sketch-comedy-2026-11-14"
-  },
-  {
    "id": "1xwgiwn",
    "date": "2026-11-14",
    "subreddit": "Bushwick",
@@ -1077,24 +1033,6 @@
    "free": true,
    "new_since_last_run": false,
    "excerpt": "I use my cellar a block from Bar Cornelia for free comedy shows on Tuesday as well as an open mic Friday at 10 and midnight (mixed in with 10pm shows). We've returned after a 4 month hiatus for a limited run. This Tuesday Rob Cantrell headlines. Rob was a finalist from Last Comic"
-  },
-  {
-   "id": "1xv9nzu",
-   "date": "2026-11-13",
-   "subreddit": "Greenpoint",
-   "title": "James Acaster at Greenpoint Comedy Club tonight",
-   "score": 2,
-   "comments": 2,
-   "url": "https://www.reddit.com/r/Greenpoint/comments/1xv9nzu/james_acaster_at_greenpoint_comedy_club_tonight/",
-   "venues_mentioned": [
-    "Greenpoint Comedy Club"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "I know it’s a long shot, anyone selling tickets for tonight’s (11/13) show?"
   }
  ]
 }
