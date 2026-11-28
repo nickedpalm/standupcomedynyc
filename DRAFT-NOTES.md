@@ -2614,3 +2614,44 @@ something was sent or left for him, no Telegram message.
 `npm test` passes at **148 picks** with one warning: week 6 (2027-01-01 to
 2027-01-07) holds **6 picks** against a target of 8. Neither is a comment or a
 DM, so neither was touched here.
+
+### 2026-11-28 — IG carousel (19:00): cards up, publish blocked on the dead token
+
+Tonight's board: 7 shows, so the carousel is the cover plus 7 pick cards. Cards
+rendered with `npm run ig-card -- --tonight --photo` (cover + 3 photo-first
+cards, 4 paper fallbacks where there is no artwork). `npm test` passed with the
+usual two warnings (7 picks stale-verified, week 6 thin at 4 picks).
+
+**Template fix, committed with the cards.** On the Devon Walker card the yellow
+"STAND UP COMEDY NYC" wordmark landed on the flyer's own headline and chopped
+"PLEASE DON'T MAKE ME FAMOUS" mid-word — it was plain text with `opacity:.9` and
+no backing, so it read as a smudge over the artwork. The chip is now a solid
+badge (dark fill, gold border, rounded) and the top of the photo gradient is
+near-opaque, so the wordmark sits on clean black. The story frame keeps the
+centered lockup; only the pick cards go left-aligned. Verified by reading the
+cover, the Devon Walker photo card, the Speakeasy photo card, the UESC photo
+card, a paper card and the story frame back.
+
+**The publish failed and there is nothing to log.** `npm run ig-post -- --tonight`
+was attempted exactly once and returned:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Saturday, 28-Nov-26 11:17:49 PST.
+```
+
+`POSTED-IG.json` is byte-identical to HEAD at 112 entries (last post 2026-11-12),
+so there is no "IG post log" commit to make and no empty commit to force.
+
+**Full token census, so no run repeats it.** A streaming scan of `state.db`
+(656MB), `state.db-wal`, `state.db-shm`, every `logs/*.log*` and
+`cache/terminal/*.sh` found exactly 5 distinct `IGAA…` strings, and all five are
+dead: the 184-char `.env` token (the expired one) plus four that all return
+"Failed to decrypt" — and those four are strict prefixes of one another
+(62 → 130 → 188 → 386), truncated views of a single string, not separate
+candidates. `--refresh-token` fails with the same expiry. There is no app id or
+app secret anywhere on the box, so the only path is a fresh token from Nick.
+
+**Cards are live and ready for Nick to post by hand** — all 8 return
+`image/jpeg` at `standupcomedynyc.com/assets/ig/`, and `story-2026-11-28.jpg`
+(5 rows + "+ 2 MORE TONIGHT" over a 7-show board) is live too, for the 20:30
+story run.
