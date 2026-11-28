@@ -2655,3 +2655,45 @@ app secret anywhere on the box, so the only path is a fresh token from Nick.
 `image/jpeg` at `standupcomedynyc.com/assets/ig/`, and `story-2026-11-28.jpg`
 (5 rows + "+ 2 MORE TONIGHT" over a 7-show board) is live too, for the 20:30
 story run.
+
+### 2026-11-28 — IG story (20:30): frame live, publish blocked on the dead token
+
+Tonight's board: **7 shows with tickets left** (none sold out), so the frame is
+not empty and there was no "no picks" stop. `npm run ig-card -- --story`
+rendered `web/assets/ig/story-2026-11-28.jpg`; the re-render is byte-identical
+to the blob the 19:00 carousel job already committed and pushed (same
+`4d56ec7fbeff694db97e79b363320eff17d3a961`), so the worktree was clean and
+there was no second "IG story for tonight" commit to make — the frame was
+already on `origin/main`.
+
+`npm test` passed: `check: ok (137 picks, sitemap 8 pages, 24 scripts)`, build
+succeeded. Two known warnings (7 upcoming picks stale-verified, week 6 thin at
+4 picks).
+
+After the 90-second wait,
+`https://standupcomedynyc.com/assets/ig/story-2026-11-28.jpg` returns **200
+`image/jpeg`, 316,146 bytes**, byte-identical to the local render
+(`bb2ce5cce328044949f1cbedd3fe6954`).
+
+**The publish failed on the same dead token (day 14), attempted once, not
+retried:**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Saturday, 28-Nov-26 12:34:39 PST.
+```
+
+`POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there is no "IG post log" commit to make and no empty commit
+to force.
+
+**The frame, read back:** "TONIGHT / SATURDAY, NOVEMBER 28", five named rows
+(Glorelys 6:45, AAPI Comedy Night 7pm, Naansense 7pm, Eastville Saturday
+Showcase 8pm, Stand-Up Comedy NYC 8pm) plus "**+ 2 MORE TONIGHT**" over the
+7-show board, the pill "FULL BOARD + TICKETS ·
+STANDUPCOMEDYNYC.COM/LINKS", credit "Artwork: Upper East Side Comedy Club /
+show organizer". No garbled text, no literal backslash-u escapes, no count
+baked into the artwork.
+
+The frame and the 8 carousel cards are live and ready for Nick to post by hand.
+Only a fresh `IG_ACCESS_TOKEN` in `/opt/data/profiles/comedy/.env` unblocks the
+API; the `alreadyToday` guard makes catch-up safe when it lands.
