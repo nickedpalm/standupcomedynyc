@@ -104,9 +104,10 @@ body:before{content:'';position:absolute;inset:0;background:radial-gradient(elli
 .art img{max-height:100%;max-width:100%;object-fit:contain}
 /* photo-first template (Time Out / Don't Tell pattern) */
 .photo{position:absolute;inset:0;background-size:cover;background-position:center 30%}
-.photo:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#000000a6 0%,#00000040 16%,#0000 30%,#0000 40%,#00000099 62%,#000000f0 78%,#000000fa 100%)}
+.photo:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#000000f7 0%,#000000f7 11%,#000000e0 13%,#000000b3 17%,#0000004d 24%,#0000 34%,#0000 40%,#00000099 62%,#000000f0 78%,#000000fa 100%)}
 .pw{position:relative;height:100%;display:flex;flex-direction:column;padding:48px 56px 56px;color:#fff}
-.lock{align-self:center;font:700 26px/1 Oswald;letter-spacing:.18em;text-transform:uppercase;color:#f6c343;text-shadow:0 2px 6px #000c;opacity:.9}
+.lock{align-self:center;font:700 26px/1 Oswald;letter-spacing:.18em;text-transform:uppercase;color:#f6c343;text-shadow:0 2px 6px #000c;background:#0d0906;border:2px solid #f6c343;border-radius:30px;padding:9px 24px 11px}
+.pw .lock{align-self:flex-start}
 .lock span{color:#fff}
 .hl{margin-top:auto;font:700 var(--hs,84px)/1.32 Oswald;text-transform:uppercase;letter-spacing:.005em}
 .hl i{font-style:normal;background:#b3261e;color:#fff;padding:4px 20px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
