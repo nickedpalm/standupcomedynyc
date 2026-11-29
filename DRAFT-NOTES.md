@@ -2808,3 +2808,51 @@ cut-off text. The carousel's first line is "Sunday night. 7 good bets."
 
 The 8 cards are live and ready for Nick to post by hand. The `alreadyToday`
 guard in ig-post.js makes a catch-up post safe once the token lands.
+
+### 2026-11-29 — IG story (20:30): frame live, publish blocked on the dead token (day 15)
+
+Tonight's board: **7 shows with tickets left** (none sold out), so there was no
+"no picks" stop. `npm run ig-card -- --story` rendered
+`web/assets/ig/story-2026-11-29.jpg` (334,575 bytes, sha256
+`9cf04af8a4d11eee64db5b8e59b2c025e116730d6e471833dfb8557a223b4cfa`).
+
+**The 19:00 carousel job had not rendered or published the story.** Its session
+DB shows the carousel publish (`ig-post -- --tonight`) attempted and failed on
+the same expiry, plus `--dry-run` calls, and no
+`ig-post -- --tonight --story` anywhere -- so this run owed the story publish
+and rendered the frame itself. The story frame is a separate post from the
+carousel; a story going up does not block the carousel.
+
+`npm test` passed: `check: ok (140 picks, sitemap 8 pages, 24 scripts)`, build
+succeeded. One warning (7 upcoming picks stale-verified over 14 days, all
+Union Hall and St. Marks mid-December dates that need a re-read).
+
+The frame was committed and pushed as "IG story for tonight" (`ba44968`), and
+after the 90-second wait
+`https://standupcomedynyc.com/assets/ig/story-2026-11-29.jpg` returns **200
+`image/jpeg`, 334,575 bytes**.
+
+**The publish failed on the same dead token (day 15), attempted once, not
+retried:**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Sunday, 29-Nov-26 12:34:48 PST.
+```
+
+`POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there is no "IG post log" commit to make and no empty commit
+to force. There is still no app id or app secret on the box, so only a fresh
+`IG_ACCESS_TOKEN` in `/opt/data/profiles/comedy/.env` unblocks the API.
+
+**The frame, read back:** "TONIGHT / SUNDAY, NOVEMBER 29" over Gianmarco
+Soresi's face, with five named rows (The Canadian Thanksgiving Comedy Show
+6:30, Comedy Idol Finale 7pm, Angelo Colina (En Español) 7pm, The Silver Lining
+with Gianmarco Soresi 7:30, Sunday Night Comedy 7:30) plus "**+ 2 MORE
+TONIGHT**" over the 7-show board, the pill "FULL BOARD + TICKETS ·
+STANDUPCOMEDYNYC.COM/LINKS", credit "Artwork: The Bell House / Live Nation".
+Every row's time, title and venue line is legible; no overlap and nothing cut
+off. The story's own count is **5 of tonight's 7 shows** -- the caption and the
+cover count `selectTonight()` and say 7.
+
+The frame is live and ready for Nick to post by hand. The `alreadyToday` guard
+in ig-post.js makes a catch-up post safe once the token lands.
