@@ -2856,3 +2856,55 @@ cover count `selectTonight()` and say 7.
 
 The frame is live and ready for Nick to post by hand. The `alreadyToday` guard
 in ig-post.js makes a catch-up post safe once the token lands.
+
+## 2026-11-29 (23:00 UTC) - Instagram comment and message check: 0 comments, 0 replies
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead (day 15); both API reads failed
+with `Session has expired on Saturday, 14-Nov-26 07:51:47 PST`, so the comment side
+was proven logged out twice, each run against a positive control:
+
+- The in-browser count sweep (handle-prefixed `fetch('/standupcomedynyc/p/<code>/')`,
+  meta description `N likes, N comments`) read **0 comments on all 57 shortcodes**.
+  The NASA control post `DfahZrMjAqq` read **939** in the same page context, so the
+  detector works; a zero is a zero and not a broken extractor.
+- The local Playwright rendered sweep read every post's DOM and returned
+  `checked=57 nonzero=0 limited=1 errors=0`, with the NASA control at **939** and
+  **12 extracted rows** before and after the sweep. All 57 posts rendered
+  "No comments yet." and **0** rows.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** -- confirmed in the rendered DOM and in the sweep. That is a different
+fact from an empty thread, so it is reported as a limitation, not a plain zero. The
+post itself renders both the limitation line and "No comments yet."
+
+**Grid diff: complete and clean.** Every logged shortcode is live and dated as
+logged -- the 57 og:description dates were read out of the sweep output and compared
+against `POSTED-IG.json`, **0 date mismatches**. `/standupcomedynyc/embed/` reports
+**57 posts**, matching the 57 carousel entries in the log, and the "More posts from
+standupcomedynyc" rail on the newest permalink shows the newest post as
+**November 12**, with nothing newer on the account. The feed is still **17 days
+dark** (last post 2026-11-12).
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out, and there is no public DM endpoint. The last good API read was
+**2026-11-14 14:00 UTC** (0 conversations, 0 waiting on us). Nothing has been
+readable since, so no thread was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) -- no replies were sent, so there is no "IG
+replies" commit to make, and per the rule that Nick only hears from this job when
+something was sent or left for him, no Telegram message.
+
+`npm test` passes at **140 picks** with one warning: 7 upcoming picks last verified
+over 14 days ago (the Union Hall and St. Marks mid-December dates). Neither is a
+comment or a DM, so neither was touched here.
+
+### One small improvement: the dead token now says what to do
+
+Both IG scripts used to fail with a bare `Error validating access token: Session has
+expired...`, which reads like a tooling bug and, worse, like "no comments" if someone
+skims it. `ig-comments.js` and `ig-messages.js` now catch the expiry and print the
+fallback instead: the comment side points at the logged-out permalink sweep and warns
+that a zero there needs a positive control; the message side says the inbox is
+**unverifiable, not empty**, because there is no logged-out DM surface at all. The
+plain error is still printed for anything that is not a token expiry.
