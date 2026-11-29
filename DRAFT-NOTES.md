@@ -2763,3 +2763,48 @@ only intended files.
 
 `npm test` passes at **143 picks**, one warning left (7 picks stale-verified, all
 Union Hall and St. Marks dates from mid-November that need a re-read).
+
+### 2026-11-29 — IG carousel (19:00): cards live, publish still blocked on the dead token (day 15)
+
+Tonight's board: **7 shows with tickets left**, so there was no "no picks" stop.
+`npm run ig-card -- --tonight --photo` rendered the cover plus 7 pick cards
+(`tonight-2026-11-29.jpg` and one card per show). `npm test` passed with the
+usual two warnings (7 picks stale-verified over 14 days; week 6 back to 8 picks).
+
+**The 11:00 edition's stranded picks were landed first.** That run stopped at its
+tool cap with four verified picks still uncommitted in the tree — Whiplash
+(Union Hall, Fri Dec 4, 7:30pm, $15.92), Gorge Night with Jake Cornell
+(Club Cumming, Wed Dec 9, 7:30pm, $15 door / $17.85 ticket), Eastville's
+"Freshly Squeezed" (Sun Jan 3, 7pm) and "Mira, I'm Just Sayin'" (Sun Jan 3,
+4:30pm, prices null) — plus their four flyers and POSTER-SOURCES records. They
+went up as their own commit (`8bf0ea2`, "Picks: Whiplash at Union Hall, Gorge
+Night at Club Cumming, two Eastville January shows") before the cards, so the
+cards and the board agree. The cards commit is `282c8ed` ("IG cards for tonight").
+
+**After the 90-second wait all 8 card URLs return 200 `image/jpeg`** from
+`standupcomedynyc.com/assets/ig/`, byte sizes matching the local renders
+(232,702 / 238,151 / 211,389 / 219,789 / 218,568 / 218,361 / 241,330 /
+216,749).
+
+**The publish failed on the same dead token (day 15), attempted once, not
+retried:**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Sunday, 29-Nov-26 11:07:13 PST.
+```
+
+`POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there is no "IG post log" commit to make and no empty commit
+to force. `--refresh-token` fails with the same expiry, and there is still no
+app id or app secret anywhere on the box, so only a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env` unblocks the API.
+
+**The cover, read back:** "SUN, NOV 29 / 7 SHOWS WORTH YOUR SUNDAY" over
+Gianmarco Soresi's face, with the stack naming The Canadian Thanksgiving
+Comedy Show 6:30, Comedy Idol Finale 7pm, Angelo Colina (En Español) 7pm, The
+Silver Lining with Gianmarco Soresi 7:30, Sunday Night Comedy 7:30, and
+"+2 MORE", credit "Artwork: The Bell House / Live Nation". No overlapping or
+cut-off text. The carousel's first line is "Sunday night. 7 good bets."
+
+The 8 cards are live and ready for Nick to post by hand. The `alreadyToday`
+guard in ig-post.js makes a catch-up post safe once the token lands.
