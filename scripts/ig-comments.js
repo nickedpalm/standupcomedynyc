@@ -30,6 +30,14 @@ async function api(pathname, params = {}, method = 'GET') {
   return data;
 }
 const readLog = () => { try { return JSON.parse(fs.readFileSync(logFile, 'utf8')); } catch { return []; } };
+// A dead Meta token makes --list and --send fail with a bare "session has expired".
+// Say plainly that the fallback is the logged-out sweep, so nobody reads the error as "no comments".
+const hint = (e) => {
+  const m = String(e.message || '');
+  if (/session has expired|invalid (oauth )?access token|OAuthAccessTokenException/i.test(m))
+    return 'ig-comments: the Meta token is expired, so the API cannot list comments. Fall back to the logged-out permalink sweep (skills/standupcomedynyc-site/instagram-comment-check); a zero there needs a positive control before it is believed.';
+  return 'ig-comments: ' + m;
+};
 
 (async () => {
   if (args.reply || args._[0]) {
@@ -78,4 +86,4 @@ const readLog = () => { try { return JSON.parse(fs.readFileSync(logFile, 'utf8')
   if (args.json) { console.log(JSON.stringify({ checked_posts: recent.length, comments: out.length, open }, null, 1)); return; }
   console.log(`ig-comments: ${recent.length} post(s) in the last ${days} day(s), ${out.length} comment(s), ${open.length} unanswered`);
   for (const c of open) console.log(`- [${c.comment_id}] @${c.username} on "${c.post}" (${c.at.slice(0, 16)}): ${c.text}`);
-})().catch((e) => { console.error('ig-comments:', e.message); process.exit(1); });
+})().catch((e) => { console.error(hint(e)); process.exit(1); });

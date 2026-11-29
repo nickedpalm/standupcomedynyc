@@ -32,6 +32,15 @@ async function api(pathname, params = {}, method = 'GET') {
   return data;
 }
 const readLog = () => { try { return JSON.parse(fs.readFileSync(logFile, 'utf8')); } catch { return []; } };
+// A dead Meta token makes --list and --send fail with a bare "session has expired".
+// The DM inbox has no logged-out surface at all, so say so rather than letting the
+// bare error read as "the inbox is empty".
+const hint = (e) => {
+  const m = String(e.message || '');
+  if (/session has expired|invalid (oauth )?access token|OAuthAccessTokenException/i.test(m))
+    return 'ig-messages: the Meta token is expired, so the DM inbox cannot be read. There is no logged-out DM surface (/direct/inbox/ redirects to the login wall), so the inbox is unverifiable, not empty. Only a fresh IG_ACCESS_TOKEN unblocks it.';
+  return 'ig-messages: ' + m;
+};
 
 async function inbox(days) {
   const since = Date.now() - days * 864e5;
@@ -84,4 +93,4 @@ async function inbox(days) {
   if (args.json) { console.log(JSON.stringify({ conversations: all.length, open }, null, 1)); return; }
   console.log(`ig-messages: ${all.length} conversation(s) in the last ${days} day(s), ${open.length} waiting on us`);
   for (const c of open) { console.log(`- @${c.username || c.user_id} (user ${c.user_id}, ${c.within_24h ? 'reply window open' : 'reply window closed'}):`); c.thread.slice(-4).forEach((l) => console.log(`    ${l}`)); }
-})().catch((e) => { console.error('ig-messages:', e.message); process.exit(1); });
+})().catch((e) => { console.error(hint(e)); process.exit(1); });
