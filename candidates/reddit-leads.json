@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-11-28T11:03:09.225Z",
+ "retrieved_at": "2026-11-29T11:01:31.127Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,6 +27,40 @@
  ],
  "leads": [
   {
+   "id": "1y7sy37",
+   "date": "2026-11-28",
+   "subreddit": "nycevents",
+   "title": "NYC COMEDY tonight",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1y7sy37/nyc_comedy_tonight/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1y7vkem",
+   "date": "2026-11-28",
+   "subreddit": "Brooklyn",
+   "title": "Looking to go out tonight?",
+   "score": 0,
+   "comments": 4,
+   "url": "https://www.reddit.com/r/Brooklyn/comments/1y7vkem/looking_to_go_out_tonight/",
+   "venues_mentioned": [
+    "Flop House Comedy"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "3 shows at Flop House Comedy Club. (Williamsburg) Caitlin Peluffo from FunnyAF is dropping in on the 8"
+  },
+  {
    "id": "1y74ivw",
    "date": "2026-11-27",
    "subreddit": "astoria",
@@ -39,7 +73,7 @@
    "time_mentioned": "7pm",
    "links": [],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -47,7 +81,7 @@
    "date": "2026-11-26",
    "subreddit": "astoria",
    "title": "Post Thanksgiving comedy special at QED (Friday 7:30)",
-   "score": 8,
+   "score": 7,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1y63qv6/post_thanksgiving_comedy_special_at_qed_friday_730/",
    "venues_mentioned": [],
@@ -63,7 +97,7 @@
    "date": "2026-11-26",
    "subreddit": "nyc",
    "title": "Cleveland Orchestra music director Franz Welser-Most's final performances at Carnegie Hall occur in 2027; Jan.19 performance especially appears to celebrate Welser-Most's retirement with a special celebration of \"sound and soaring humanist spirit of Beethoven’s Missa solemnis\"",
-   "score": 14,
+   "score": 15,
    "comments": 0,
    "url": "https://www.reddit.com/r/nyc/comments/1y5ybbe/cleveland_orchestra_music_director_franz/",
    "venues_mentioned": [
@@ -105,7 +139,7 @@
    "date": "2026-11-25",
    "subreddit": "Bushwick",
    "title": "Thanksgiving Comedy Potluck (8:00 PM)",
-   "score": 2,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1y4y56i/thanksgiving_comedy_potluck_800_pm/",
    "venues_mentioned": [
@@ -125,7 +159,7 @@
    "date": "2026-11-25",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 11/25-12/2 THANKSGIVING EDITION",
-   "score": 20,
+   "score": 24,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1y5jund/crown_heights_events_thread_1125122_thanksgiving/",
    "venues_mentioned": [
@@ -148,7 +182,7 @@
    "date": "2026-11-25",
    "subreddit": "ridgewood",
    "title": "Thanksgiving Comedy Potluck (8:00 PM)",
-   "score": 3,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/ridgewood/comments/1y4y6gn/thanksgiving_comedy_potluck_800_pm/",
    "venues_mentioned": [
@@ -240,7 +274,7 @@
    "date": "2026-11-24",
    "subreddit": "BedStuy",
    "title": "Free Comedy in a speakeasy style cellar on the Bed Stuy / Bushwick border",
-   "score": 12,
+   "score": 11,
    "comments": 2,
    "url": "https://www.reddit.com/r/BedStuy/comments/1y487n7/free_comedy_in_a_speakeasy_style_cellar_on_the/",
    "venues_mentioned": [],
@@ -272,7 +306,7 @@
    "date": "2026-11-22",
    "subreddit": "Bushwick",
    "title": "Open Mic / Jam",
-   "score": 4,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1y2swlo/open_mic_jam/",
    "venues_mentioned": [],
@@ -320,7 +354,7 @@
    "date": "2026-11-21",
    "subreddit": "williamsburg",
    "title": "In 2025, we started a free book club for men. In 2026, we helped other guys start their own. Now we're running it back in 2027.",
-   "score": 197,
+   "score": 200,
    "comments": 42,
    "url": "https://www.reddit.com/r/williamsburg/comments/1y1mhh1/in_2025_we_started_a_free_book_club_for_men_in/",
    "venues_mentioned": [
@@ -508,7 +542,7 @@
    "date": "2026-11-18",
    "subreddit": "astoria",
    "title": "TaTa Sherise Headlines Popcorn Comedy at Oliver’s Astoria Tomorrow Night (Nov 19 @ 7:30pm)!",
-   "score": 4,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1xzl0p6/tata_sherise_headlines_popcorn_comedy_at_olivers/",
    "venues_mentioned": [],
@@ -526,7 +560,7 @@
    "date": "2026-11-18",
    "subreddit": "parkslope",
    "title": "Comedy Show this Saturday at Union Hall",
-   "score": 5,
+   "score": 6,
    "comments": 1,
    "url": "https://www.reddit.com/r/parkslope/comments/1xzn7p2/comedy_show_this_saturday_at_union_hall/",
    "venues_mentioned": [
@@ -919,7 +953,7 @@
    "date": "2026-11-15",
    "subreddit": "nycevents",
    "title": "I’m a Ukrainian refugee chasing a stand-up dream. Performing at Gotham in NYC this Monday, November 16 — could really use your support.",
-   "score": 6,
+   "score": 7,
    "comments": 2,
    "url": "https://www.reddit.com/r/nycevents/comments/1xx05yf/im_a_ukrainian_refugee_chasing_a_standup_dream/",
    "venues_mentioned": [
@@ -933,43 +967,11 @@
    "excerpt": "Hey NYC. My name is Oleg Redko. I’m a Ukrainian refugee living in Toronto, trying to build a new life and a career in stand-up comedy. This Monday, November 16, I’m performing at Gotham Comedy Club in New York. It’s a big opportunity for me, and I need people to come out and supp"
   },
   {
-   "id": "1xwj8ty",
-   "date": "2026-11-15",
-   "subreddit": "nycevents",
-   "title": "We're back Nov 19 with an all new, fantastic lineup of comics (comedian bios at ticket link). Our last three shows sold out and we've got 4 tickets left for this one, so grab a seat and come have fun. East Village - $15",
-   "score": 1,
-   "comments": 1,
-   "url": "https://www.reddit.com/r/nycevents/comments/1xwj8ty/were_back_nov_19_with_an_all_new_fantastic_lineup/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1xwixdq",
-   "date": "2026-11-15",
-   "subreddit": "nycevents",
-   "title": "I’m a Ukrainian refugee chasing a stand-up dream. Performing at Gotham in NYC this Monday, November 16 — could really use your support.",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1xwixdq/im_a_ukrainian_refugee_chasing_a_standup_dream/",
-   "venues_mentioned": [],
-   "when_mentioned": "Monday, November 16 — could really use your su",
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
    "id": "1xx2yx6",
    "date": "2026-11-15",
    "subreddit": "ridgewood",
    "title": "Solid Reads, No Bread Required: Free Knowledge on the Stoop, Ya Dig?",
-   "score": 16,
+   "score": 17,
    "comments": 0,
    "url": "https://www.reddit.com/r/ridgewood/comments/1xx2yx6/solid_reads_no_bread_required_free_knowledge_on/",
    "venues_mentioned": [],
@@ -979,60 +981,6 @@
    "free": true,
    "new_since_last_run": false,
    "excerpt": "Listen up, cool cats and foxy ladies. Your main man is laying down some heavy knowledge today, and it ain't gonna cost you a single dime. We got a whole stable of fine literature waiting for you out on the stoop at 7318 Forest Ave in Ridgewood, Queens. It’s strictly first come, f"
-  },
-  {
-   "id": "1xwgiwn",
-   "date": "2026-11-14",
-   "subreddit": "Bushwick",
-   "title": "The Tuesday 7pm Show at Bibblebash Off the Halsey J Returns 11/17",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1xwgiwn/the_tuesday_7pm_show_at_bibblebash_off_the_halsey/",
-   "venues_mentioned": [
-    "Bibblebash"
-   ],
-   "when_mentioned": "Tuesday 7pm Show at Bibblebash Off the Halsey J",
-   "time_mentioned": "7pm",
-   "links": [
-    "https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "I use my cellar in the quiet part of Bushwick for free comedy shows on Tuesday as well as an open mic Friday at 10 and midnight. After a 4 month hiatus for personal reasons, we return with a fantastic lineup. Free beer while supplies last or purchase whatever at the deli across t"
-  },
-  {
-   "id": "1xw7tbp",
-   "date": "2026-11-14",
-   "subreddit": "astoria",
-   "title": "I have a few free tickets for this comedy show at QED tonight, DM if interested",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/astoria/comments/1xw7tbp/i_have_a_few_free_tickets_for_this_comedy_show_at/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1xwgk13",
-   "date": "2026-11-14",
-   "subreddit": "BedStuy",
-   "title": "The Tuesday 7pm Show at Bibblebash Off the Halsey J Returns 11/17",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/BedStuy/comments/1xwgk13/the_tuesday_7pm_show_at_bibblebash_off_the_halsey/",
-   "venues_mentioned": [
-    "Bibblebash"
-   ],
-   "when_mentioned": "Tuesday 7pm Show at Bibblebash Off the Halsey J",
-   "time_mentioned": "7pm",
-   "links": [],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "I use my cellar a block from Bar Cornelia for free comedy shows on Tuesday as well as an open mic Friday at 10 and midnight (mixed in with 10pm shows). We've returned after a 4 month hiatus for a limited run. This Tuesday Rob Cantrell headlines. Rob was a finalist from Last Comic"
   }
  ]
 }
