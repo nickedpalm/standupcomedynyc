@@ -2908,3 +2908,100 @@ fallback instead: the comment side points at the logged-out permalink sweep and 
 that a zero there needs a positive control; the message side says the inbox is
 **unverifiable, not empty**, because there is no logged-out DM surface at all. The
 plain error is still printed for anything that is not a token expiry.
+
+## 2026-11-30 (14:00 UTC) — Instagram comment check, and the stranded 11:00 edition recovered
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead (day 16), so both API reads failed
+with the same error and the comment side was proven logged out twice, each run against
+a positive control:
+
+- The in-browser count sweep (handle-prefixed `fetch('/standupcomedynyc/p/<code>/')`,
+  meta description `N likes, N comments`) read **0 comments on all 57 shortcodes**.
+  The NASA control post `DfahZrMjAqq` read **940** in the same page context.
+- The local Playwright rendered sweep read every post's DOM and returned
+  `checked=57 nonzero=0 limited=1 errors=0`, with the NASA control at **940** and
+  **12 extracted rows** before and after the sweep.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed in the rendered DOM and in the sweep. That is a different fact
+from an empty thread, so it is reported as a limitation, not a plain zero.
+
+**Grid diff: complete and clean.** All 57 logged shortcodes are live and dated as
+logged — **0 date mismatches** against `POSTED-IG.json`. `/standupcomedynyc/embed/`
+reports **57 posts**, matching the 57 carousel entries in the log, and the "More posts
+from standupcomedynyc" rail on the newest permalink shows the newest post as
+**November 12**, with nothing newer on the account. The feed is still **18 days dark**
+(last post 2026-11-12).
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out, and there is no public DM endpoint. The last good API read was
+**2026-11-14 14:00 UTC** (0 conversations, 0 waiting on us). Nothing has been readable
+since, so no thread was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
+replies" commit to make.
+
+### The 11:00 edition was stranded in the working tree, and it is landed here
+
+Today's 11:00 edition run hit its tool cap and left **10 verified picks, 3 poster
+files, a new venue and a new club** in the tree with nothing committed. Left alone,
+tomorrow's 09:15 nightly job does `git add -A` and would have published the whole
+thing under "Nightly: rotate expired picks". Recovered and landed here instead, after
+re-verifying every source by hand.
+
+**Ten picks landed, each re-verified against its own page on 2026-11-30:**
+
+| Date | Show | Room | Time | Price |
+|---|---|---|---|---|
+| Fri Dec 4 | Black Cat Fridays | Black Cat LES | 9pm, doors 8:30 | Free RSVP, $0-$17.85 tiers |
+| Sat Dec 5 | Comedy Mob Showcase | High Line Comedy Club | 5pm | $24.79 |
+| Sat Dec 5 | Ash Diggs, Dan Yang & Alex Murdoch | Union Hall | 7:30pm, doors 7 | $15.92 |
+| Sat Dec 5 | After Hours at Flop House | Flop House Comedy | 11pm | $12.51 |
+| Wed Dec 9 | Ivan Richter | Punching Bag Comedy | 7pm | $7.16 early / $12.49 |
+| Thu Dec 10 | Stand-Up Comedy NYC | Upper East Side Comedy Club | 8pm, doors 7:30 | $12 / $17.52 / $22.83 |
+| Sat Dec 12 | BrownPoint Comedy NYC | Alke Cafe | 7:30pm, doors 7 | $17.85 |
+| Mon Jan 4 | 8PM Comedy Show | The Grisly Pear | 8pm | $12.37 |
+| Thu Jan 7 | Hobocop | The Grisly Pear | 8pm | $23.24 |
+| Fri Jan 8 | 6PM Comedy Show | The Grisly Pear | 6pm | $12.37 |
+
+**Four errors found in the stranded work and corrected before it shipped:**
+
+- **Black Cat Fridays pointed at the wrong listing.** The `source_url` was the
+  producer's **December 18** listing and the `ticket_url` was a **2023** event. The
+  Dec 4 show lives on the producer's multi-date parent listing, whose own page says
+  "Our next show is FRIDAY - DECEMBER 4th, 2026 - 9 PM" with the named lineup (Kate
+  Willett, Salma Zaky, Olivia Stadler, Shelby Latterman, Alex Pavone). Both URLs now
+  point at that page.
+- **BrownPoint started at 7:30pm, not 8pm.** The listing says "Saturday, December 12,
+  7:30 PM - 9:30 PM" with doors at 7 PM; the JSON-LD gives
+  `startDate 2026-12-12T19:30:00-05:00`. The start, the end and the time label are
+  corrected, and `end_time_confirmed` is now true.
+- **The Upper East Side price label was wrong.** It read "$12 super early bird · $15
+  early bird · $20 online · $25 at the door"; the listing's own text says "Early Bird
+  $15 -> $20 Regular at the door" and the ticket-information endpoint lists three
+  tiers, $12.00 / $17.52 / $22.83. The label now reads "$12 early bird · $17.52 mid
+  tier · $22.83 top tier".
+- **The Punching Bag open mic is not free.** It was listed as "Free"; the room's own
+  Instagram post says "-$5 for 5 mins". The cost, the signup window (8pm, closing
+  8:30 sharp) and the source (the room's post, not an unreadable Facebook page) are
+  corrected. The room's bio also names a **Sunday 8pm mic**, which is now on the
+  board.
+
+**Also landed:** High Line Comedy Club (446 W 14th St, Meatpacking District) as a
+venue and a club, with its Eventbrite organizer registered so the lead feed covers
+the room; the Punching Bag's Eventbrite organizer repointed (the one recorded on
+Sep 14 now 404s) and its Wednesday showcase and Super Bonus Mic added; the Alke Cafe
+producer's organizer registered.
+
+**The improvement: `heat.js` no longer counts one show listed twice as a second
+show.** A room that posts a fresh Eventbrite listing for the same weekly show every
+week leaves the previous week's id in the feed — same date, same time, same room,
+same lineup, same image, different id. The Upper East Side does this every week, and
+the December 10 Thursday pick was tagged **"going fast"** on a second show that does
+not exist. The signal now compares start times, so a real second show still counts
+(the Bell House Christmas double-bill and Comic Strip's two-show night both keep
+their tags) and a duplicate listing does not. Going-fast tags fell from 6 to 4.
+
+`npm test` passes at **143 picks**, week coverage **41 / 30 / 22 / 17 / 19 / 12**, no
+bare nights in the six weeks.

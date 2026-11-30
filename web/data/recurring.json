@@ -642,5 +642,24 @@
   "source_label": "The room’s own show page",
   "verified_at": "2026-11-25",
   "verification_note": "The show page on the room’s own site states \"Every Monday join us for Mondays in the Club with Lance Horne and Hunter Canning. 9:30 pm show. No cover… ever!\" The room is at 505 East 6th Street, New York NY 10009, per the same page and its contact page."
+ },
+ {
+  "id": "punching-bag-wednesday-showcase",
+  "tier": "recurring",
+  "title": "Punching Bag Comedy",
+  "cadence": "Every Wednesday",
+  "weekday": 3,
+  "time_label": "7pm",
+  "venue": "Punching Bag Comedy",
+  "address": "62 Court St, Brooklyn",
+  "neighborhood": "Downtown Brooklyn",
+  "price_label": "$7.16 early ticket · $12.49 regular",
+  "price_amount": 7.16,
+  "format": "Stand-up",
+  "description": "An hour of Brooklyn comics at 7pm in the back of O’Keefe’s bar on Court Street, with Damon Millard hosting and no refunds.",
+  "source_url": "https://www.eventbrite.com/o/18649365089",
+  "source_label": "Producer’s Eventbrite organizer page",
+  "verified_at": "2026-11-30",
+  "verification_note": "The producer's Eventbrite organizer page lists the Wednesday series at O'Keefe's Bar & Grill, 62 Court Street, with the winter showcase on Dec 2, Stand-up Comedy Deluxe on Dec 16, 23 and 30, and Ivan Richter headlining Dec 9. All are 7pm, one hour, and the ticket range on the pages is $7.16 to $12.49."
  }
 ]

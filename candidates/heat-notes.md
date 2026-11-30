@@ -563,3 +563,29 @@ Generated from `npm run heat` + `npm run research-plan` (last30days for the name
 ## Demand tags read today
 - **Sold out:** Pizzazz with Gary Gulman (Union Hall, Nov 25), Demetri Martin: Standup Comedy for Christmas (The Bell House, Dec 4 and Dec 5), ISMO: Live! (Brooklyn Improv, Dec 4), Alyce Chan (New York Comedy Club Upper West Side, Dec 8), Gavin Matts: (failure) (Union Hall, Dec 9), Ralph Barbosa (The Bell House, Dec 14).
 - **Going fast:** Demetri Martin (a second show the same night at the same room) and Ania Magliano's two Peach Fuzz sets at heat 37 on Wikipedia traffic (1,727 views a day) and three Reddit threads.
+
+# Heat notes — 2026-11-30
+
+Generated from `npm run heat` + `npm run research-plan` (last30days for the two names under `run`; reuse cached notes for the four under `reuse`).
+
+## Rankings
+- 22 performers ranked from static data
+- Run 2, reuse 4 cached, skip 16
+- ~180,000 tokens saved from the research-plan
+
+## Run notes
+- **Ania Magliano** (The Bell House, Dec 2 and Dec 3): nothing new in 30 days — Reddit's keyless search returned zero threads and Hacker News found only false-positive name matches, so her two Peach Fuzz sets rest on the Bell House's own calendar and the ticket pages.
+- **Gina Brillon** (Brooklyn Improv, Dec 2): no recent data at all — Reddit came back HTTP 404 and Hacker News returned zero stories for the name, so her set rests on the show page alone.
+
+## Reuse notes (already cached under 7d)
+- **Ismael Loutfi** (Union Hall, Dec 1) — cached 6d ago.
+- **Charlie Bardey** (Union Hall, Nov 30) — cached 6d ago.
+- **Nick Mestad** (Union Hall, Dec 1) — cached 2d ago.
+- **Immigrant Jam** (Caveat, Dec 4 and Jan 1) — cached 6d ago.
+
+## Ranked on schedule alone (no recent data)
+- **Gina Brillon** — no recent data existed, so the plan ranked her on schedule alone. Ania Magliano ran on schedule too, but heat.js already had Wikipedia and Reddit traffic for her two Bell House dates, so the run only confirmed there was nothing newer.
+
+## Demand tags read today
+- **Sold out:** Demetri Martin: Standup Comedy for Christmas (The Bell House, Dec 4 and Dec 5), ISMO: Live! (Brooklyn Improv, Dec 4), Alyce Chan (New York Comedy Club Upper West Side, Dec 8), Gavin Matts: (failure) (Union Hall, Dec 9), Ralph Barbosa (The Bell House, Dec 14).
+- **Going fast:** Demetri Martin (a second show the same night at the same room), Ania Magliano's two Peach Fuzz sets at heat 39 (Wikipedia 1,361 views a day, three Reddit posts in 30 days), Jeff Scheen Special Taping (Littlefield, Dec 1) and the Upper East Side Comedy Club's Dec 4 show (both on the second-show signal).

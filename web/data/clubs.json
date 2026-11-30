@@ -558,5 +558,25 @@
   "source_label": "The club’s own About page and its show pages",
   "verified_at": "2026-11-26",
   "verification_note": "The club’s own About page says it was founded in 2025 by George Diaz, is owned and operated by comedians, runs every show BYOB with no drink minimum, and puts weekend shows at $15. Its show pages give the $5 Monday-to-Thursday weeknight price, the $15 Friday and Saturday price with free pizza from Tony’s Pizza, the $10 Sunday hosted show, doors at 7:45pm for the 8pm shows and 6:45pm for the 7pm shows, and the rule that arriving more than fifteen minutes late may mean losing your seat. The club publishes no age policy, so that line says to check the listing rather than guessing."
+ },
+ {
+  "id": "high-line-comedy-club",
+  "tier": "club",
+  "name": "High Line Comedy Club",
+  "rooms": "One showroom inside Puttery NYC, with mini-golf on site before and after the show",
+  "address": "446 W 14th St, Manhattan",
+  "neighborhood": "Meatpacking District",
+  "price_label": "$22.11 for the weekend shows; $24.79 for the Saturday early showcase",
+  "price_low": 22.11,
+  "price_high": 24.79,
+  "minimum": "$10 purchase minimum in the showroom, food or drink",
+  "age": "21+",
+  "reservations": "Online through Eventbrite. Doors close 15 minutes after the show starts, walk-ins are prioritized and entry is not guaranteed if you arrive late.",
+  "character": "A comedy room attached to a mini-golf course, so the night can run from the 5pm showcase to the last set and then a round downstairs.",
+  "calendar_url": "https://highlinecomedyclub.com/",
+  "source_url": "https://highlinecomedyclub.com/contact",
+  "source_label": "Contact page",
+  "verified_at": "2026-11-30",
+  "verification_note": "Address and the 21+ rule from the room's own contact page. The $10 purchase minimum, the 15-minute door close and the walk-in priority are on the Eventbrite show pages; the $22.11 and $24.79 prices come from those same listings."
  }
 ]

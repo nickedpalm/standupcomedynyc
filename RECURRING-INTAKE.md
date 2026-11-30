@@ -1068,3 +1068,40 @@ show the room actually lists. Friday Favs, which the room does list at 8pm on
 Nov 27, was missing and is now on. The club's own ticket pages are the
 evidence here, not the calendar: a show page can exist for a date the month
 calendar does not show, and vice versa.
+
+## 2026-11-30 — High Line Comedy Club, Punching Bag Comedy and the two Alke Cafe series
+
+**High Line Comedy Club** (446 W 14th St, Manhattan, Meatpacking District, 21+) is
+a showroom inside Puttery NYC with mini-golf on site. Its own contact page gives the
+address and the 21+ rule; the Eventbrite show pages give the $10 purchase minimum in
+the showroom, the 15-minute door close and the walk-in priority. Its regular weekend
+shows are "Comedy Show + Mini-Golf!" at 7pm and 9pm on Friday and Saturday, from
+$22.11; the Comedy Mob Showcase on Saturday December 5 at 5pm is $24.79. Registered
+as a venue and a club, with its Eventbrite organizer page added so the lead feed
+covers the room.
+
+**Punching Bag Comedy** (62 Court St, Brooklyn, Downtown Brooklyn) runs out of
+O'Keefe's bar on Court Street, produced by Damon Millard. The Eventbrite organizer
+page recorded on September 14 (`eventbrite.com/o/punching-bag-comedy-86226024073`)
+now returns 404, so it is repointed to the producer's working page
+(`eventbrite.com/o/18649365089`), which carries the Wednesday series: the winter
+showcase on December 2 and Stand-up Comedy Deluxe on December 16, 23 and 30, all at
+7pm, one hour, $7.16 early to $12.49 regular. The December 9 date is Ivan Richter's
+headline debut. The Wednesday showcase and the weekly 7pm room are now on the
+recurring board.
+
+**Punching Bag's mics.** The room's own Instagram bio reads "Stand-up
+@okeefesbrooklynnyc Show: Weds at 7. Mics: Suns 8, Wed 8:30 - in person signups."
+The Wednesday Super Bonus Mic runs at 8:30pm in the same back room half an hour
+after the paid show; the room's own post says "-$5 for 5 mins" and that signups start
+at 8 and close at 8:30 sharp. The Sunday 8pm mic is now on the open-mic board. Both
+listings cost $5 for five minutes and the Sunday cost is not stated on the room's
+bio, so that line says so rather than guessing.
+
+**Alke Cafe** (1838 Adam Clayton Powell Jr Blvd, Harlem) runs two series from the
+same producer, Chris Brown: the Saturday 8pm Harlem Comedy Night and a Monday night
+"Chris Brown & Friends" show, both on Eventbrite. The producer's organizer page
+(`eventbrite.com/o/11112515883`) is now registered so the lead feed covers the room.
+BrownPoint Comedy NYC on Saturday December 12 is the producer's own showcase
+(Ash Mehta and Herlandt Lino, with Subhah Agarwal, James Mwaura and Kunal C Arora),
+7:30pm, $17.85, two drink minimum.

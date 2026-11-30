@@ -275,7 +275,21 @@ async function wikipedia(name) {
     const myId = await eventbriteEventId(p.ticket_url || p.source_url);
     const pickIds = new Map();
     for (const q of picks) pickIds.set(q.id, await eventbriteEventId(q.ticket_url || q.source_url));
-    const sameDay = [...picks.filter((q) => q.id !== p.id && q.venue === p.venue && q.date === p.date && norm(q.title) === key), ...leads.filter((l) => l.venue === p.venue && l.date === p.date && norm(l.title) === key && ebId(l.url) !== myId && ![...pickIds.values()].includes(ebId(l.url)))];
+    // A room that posts a fresh Eventbrite listing for the same weekly show every week leaves
+    // the previous week's id in the feed: same date, same time, same room, same lineup, same
+    // image, different id. That is one performance listed twice, not a second show, and counting
+    // it as one put a false "going fast" tag on the Upper East Side Thursday pick (Dec 10).
+    // A real second show sits in a different slot: it starts at a different time.
+    const slot = (s) => String(s || '').slice(0, 19); // YYYY-MM-DDTHH:MM:SS, local room time
+    const sameSlot = (l) => l.venue === p.venue && l.date === p.date && norm(l.title) === key;
+    const distinctShow = (l) => {
+      const ls = slot(l.starts_at), ps = slot(p.starts_at);
+      if (ls && ps) return ls !== ps;
+      const d = String(l.description || '').trim(), pd = String(p.description || '').trim();
+      if (d && pd && d !== pd) return true;
+      return false;
+    };
+    const sameDay = [...picks.filter((q) => q.id !== p.id && sameSlot(q) && distinctShow(q)), ...leads.filter((l) => sameSlot(l) && distinctShow(l) && ebId(l.url) !== myId && ![...pickIds.values()].includes(ebId(l.url)))];
     if (sameDay.length) { score += 25; reasons.push('a second show the same night at the same room'); }
     // Every performer the title actually names, so "Steve Martin Presents with Andrew Dismukes
     // and Michael Good" is scored on Dismukes and Good, not on the brand in front.

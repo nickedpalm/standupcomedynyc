@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T11:26:45.662Z",
- "performers_considered": 22,
+ "generated_at": "2026-11-30T14:14:54.224Z",
+ "performers_considered": 18,
  "shortlist": [
   {
    "name": "Demetri Martin",
@@ -20,14 +20,14 @@
   },
   {
    "name": "Ania Magliano",
-   "priority": 55
-  },
-  {
-   "name": "Charlie Bardey",
-   "priority": 35
+   "priority": 74
   },
   {
    "name": "Ismael Loutfi",
+   "priority": 50
+  },
+  {
+   "name": "Charlie Bardey",
    "priority": 35
   },
   {
@@ -39,36 +39,70 @@
    "priority": 35
   },
   {
-   "name": "Immigrant Jam",
-   "priority": 30
+   "name": "Jessica Kirson",
+   "priority": 25
   }
  ],
- "run": [
-  {
-   "name": "Gina Brillon",
-   "priority": 35,
-   "next": {
-    "id": "gina-brillon-brooklyn-improv-2026-12-02",
-    "date": "2026-12-02",
-    "venue": "Brooklyn Improv",
-    "days": 3,
-    "featured": false,
-    "poster": true,
-    "demand": null
-   },
-   "cheap_signals": [],
-   "reason": "show within 3 days and not yet decided"
-  }
- ],
+ "run": [],
  "reuse": [
   {
-   "name": "Ania Magliano",
-   "priority": 55,
+   "name": "Demetri Martin",
+   "priority": 120,
    "cached": {
-    "at": "2026-11-22T11:38:53.674Z",
-    "age_days": 7,
+    "at": "2026-11-30T13:25:51.907Z",
+    "age_days": 0,
     "fresh": true,
-    "note": "Reddit has two threads in 30 days (135 upvotes total) and the loudest is an SNL UK Rose d'Or nomination thread, not the Bell House dates, so the Dec 2 and Dec 3 Peach Fuzz sets rest on the Bell House's own calendar."
+    "note": "Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Christmas dates (Dec 4 and Dec 5 sold out, Dec 5 9:30 PM on sale) rest on the room's own calendar; a Beacon NYCF date for Wandering Mind Tour is still marked DATE TBA."
+   }
+  },
+  {
+   "name": "Alyce Chan",
+   "priority": 120,
+   "cached": {
+    "at": "2026-11-30T13:25:51.944Z",
+    "age_days": 0,
+    "fresh": true,
+    "note": "Reddit rate-limited (HTTP 429) and Hacker News returned only name-collision hits, so her sold-out Upper West Side Dec 8 date rests on the club's own event page, which offers a waitlist."
+   }
+  },
+  {
+   "name": "Gavin Matts",
+   "priority": 120,
+   "cached": {
+    "at": "2026-11-30T13:25:51.987Z",
+    "age_days": 0,
+    "fresh": true,
+    "note": "Reddit rate-limited and Hacker News found only false positives for the name, so his Union Hall (failure) run rests on the venue's own listing: Dec 9 sold out, Jan 6 and Jan 28 open at 9.26."
+   }
+  },
+  {
+   "name": "Ralph Barbosa",
+   "priority": 105,
+   "cached": {
+    "at": "2026-11-30T13:25:52.029Z",
+    "age_days": 0,
+    "fresh": true,
+    "note": "Reddit returned HTTP 404 and Hacker News found one false positive, so his Bell House run rests on the room's own calendar: Dec 13 9:00 PM on sale, Dec 14 sold out at both 7:30 and 10:00 PM."
+   }
+  },
+  {
+   "name": "Ania Magliano",
+   "priority": 74,
+   "cached": {
+    "at": "2026-11-30T11:43:47.681Z",
+    "age_days": 0.1,
+    "fresh": true,
+    "note": "Nothing new in 30 days: Reddit's keyless search returned zero threads and Hacker News found only false-positive name matches, so her Bell House Peach Fuzz dates rest on the room's own calendar and the ticket pages."
+   }
+  },
+  {
+   "name": "Ismael Loutfi",
+   "priority": 50,
+   "cached": {
+    "at": "2026-11-24T11:36:48.477Z",
+    "age_days": 6.1,
+    "fresh": true,
+    "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News had zero hits for the name, so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page."
    }
   },
   {
@@ -76,19 +110,9 @@
    "priority": 35,
    "cached": {
     "at": "2026-11-24T11:36:48.505Z",
-    "age_days": 5,
+    "age_days": 6.1,
     "fresh": true,
     "note": "Nothing in 30 days: Reddit came back HTTP 404 and Hacker News found no mentions, so his Union Hall Nov 30 showcase rests on the room's own calendar."
-   }
-  },
-  {
-   "name": "Ismael Loutfi",
-   "priority": 35,
-   "cached": {
-    "at": "2026-11-24T11:36:48.477Z",
-    "age_days": 5,
-    "fresh": true,
-    "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News had zero hits for the name, so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page."
    }
   },
   {
@@ -96,56 +120,36 @@
    "priority": 35,
    "cached": {
     "at": "2026-11-28T11:05:58.439Z",
-    "age_days": 1,
+    "age_days": 2.1,
     "fresh": true,
     "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News found only false positives on the words Nick, Mestad and Body of Work (a Nick Bostrom essay and two Show HN posts), so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page."
    }
   },
   {
-   "name": "Immigrant Jam",
-   "priority": 30,
+   "name": "Gina Brillon",
+   "priority": 35,
    "cached": {
-    "at": "2026-11-24T12:06:12.898Z",
-    "age_days": 5,
+    "at": "2026-11-30T11:43:47.715Z",
+    "age_days": 0.1,
     "fresh": true,
-    "note": "Nothing on the series in 30 days: Reddit came back HTTP 404 and Hacker News found no mentions, so the Caveat dates rest on the room's own show pages and its ticket listing."
+    "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News returned zero stories for the name, so her Brooklyn Improv Dec 2 set rests on the show page alone."
    }
   }
  ],
  "skip": [
   {
-   "name": "Demetri Martin",
-   "priority": 120,
-   "reason": "already sold out; research cannot change the call"
+   "name": "Jessica Kirson",
+   "priority": 25,
+   "reason": "next show in 43 days, outside the 10-day window"
   },
   {
-   "name": "Alyce Chan",
-   "priority": 120,
-   "reason": "already sold out; research cannot change the call"
-  },
-  {
-   "name": "Gavin Matts",
-   "priority": 120,
-   "reason": "already sold out; research cannot change the call"
-  },
-  {
-   "name": "Ralph Barbosa",
-   "priority": 105,
-   "reason": "already sold out; research cannot change the call"
-  },
-  {
-   "name": "Gone Fishing",
+   "name": "Nerd Nite",
    "priority": 20,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
-   "name": "Jessica Kirson",
-   "priority": 10,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
    "name": "Ryan Davis",
-   "priority": 5,
+   "priority": 16,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
@@ -159,22 +163,7 @@
    "reason": "outside the top 10 by cheap ranking"
   },
   {
-   "name": "Best Year Ever",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
    "name": "Yurie Collins",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Nerd Nite",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Standup",
    "priority": 5,
    "reason": "outside the top 10 by cheap ranking"
   },
@@ -194,9 +183,7 @@
    "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 189000,
- "estimate_basis": "9000 tokens per last30days run, 21 runs avoided out of 22",
- "no_recent_data": [
-  "Gina Brillon"
- ]
+ "estimated_tokens_saved": 162000,
+ "estimate_basis": "9000 tokens per last30days run, 18 runs avoided out of 18",
+ "no_recent_data": []
 }

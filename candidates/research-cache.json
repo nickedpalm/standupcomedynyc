@@ -191,8 +191,8 @@
    "source": "last30days"
   },
   "Ania Magliano": {
-   "at": "2026-11-22T11:38:53.674Z",
-   "note": "Reddit has two threads in 30 days (135 upvotes total) and the loudest is an SNL UK Rose d'Or nomination thread, not the Bell House dates, so the Dec 2 and Dec 3 Peach Fuzz sets rest on the Bell House's own calendar.",
+   "at": "2026-11-30T11:43:47.681Z",
+   "note": "Nothing new in 30 days: Reddit's keyless search returned zero threads and Hacker News found only false-positive name matches, so her Bell House Peach Fuzz dates rest on the room's own calendar and the ticket pages.",
    "source": "last30days"
   },
   "Marc Maron": {
@@ -321,8 +321,8 @@
    "source": "last30days"
   },
   "NYC comedy": {
-   "at": "2026-11-16T13:38:58.287Z",
-   "note": "Hacker News returned 9 stories and not one is about comedy (surveillance-pricing vote, Jane Street fire alarm, NYT subscriber earnings, a parking-ticket quiz). Reddit was rate-limited (HTTP 429) on the last30days run and re-read through the repo's read-only OAuth path: the live signal was the One in 35 bar-tab show at Whiskey Cellar (four seats left for Nov 19), the Free Show at Rose's R&R Bar, the Bushwick Bibblebash Tuesday show, and a Ukrainian comic's Gotham set tonight.",
+   "at": "2026-11-30T13:25:52.062Z",
+   "note": "Hacker News returned nine stories and not one is about comedy (Mamdani's Amazon fee fight, the surveillance-pricing ban, a Jane Street datacenter smoke alarm); Reddit was rate-limited on the run, so the Reddit sweep was re-run through the repo's own read-only OAuth path.",
    "source": "last30days"
   },
   "Jess Hilarious": {
@@ -371,8 +371,8 @@
    "source": "last30days"
   },
   "Demetri Martin": {
-   "at": "2026-11-16T13:38:58.255Z",
-   "note": "Nothing in 30 days: Reddit rate-limited (HTTP 429) on the last30days run, zero on Hacker News, and the repo's read-only OAuth re-check found no posts. His Dec 4 and Dec 5 Bell House Christmas shows are sold out.",
+   "at": "2026-11-30T13:25:51.907Z",
+   "note": "Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Christmas dates (Dec 4 and Dec 5 sold out, Dec 5 9:30 PM on sale) rest on the room's own calendar; a Beacon NYCF date for Wandering Mind Tour is still marked DATE TBA.",
    "source": "last30days"
   },
   "Opey Olagbaju": {
@@ -418,6 +418,26 @@
   "Nick Mestad": {
    "at": "2026-11-28T11:05:58.439Z",
    "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News found only false positives on the words Nick, Mestad and Body of Work (a Nick Bostrom essay and two Show HN posts), so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page.",
+   "source": "last30days"
+  },
+  "Gina Brillon": {
+   "at": "2026-11-30T11:43:47.715Z",
+   "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News returned zero stories for the name, so her Brooklyn Improv Dec 2 set rests on the show page alone.",
+   "source": "last30days"
+  },
+  "Alyce Chan": {
+   "at": "2026-11-30T13:25:51.944Z",
+   "note": "Reddit rate-limited (HTTP 429) and Hacker News returned only name-collision hits, so her sold-out Upper West Side Dec 8 date rests on the club's own event page, which offers a waitlist.",
+   "source": "last30days"
+  },
+  "Gavin Matts": {
+   "at": "2026-11-30T13:25:51.987Z",
+   "note": "Reddit rate-limited and Hacker News found only false positives for the name, so his Union Hall (failure) run rests on the venue's own listing: Dec 9 sold out, Jan 6 and Jan 28 open at 9.26.",
+   "source": "last30days"
+  },
+  "Ralph Barbosa": {
+   "at": "2026-11-30T13:25:52.029Z",
+   "note": "Reddit returned HTTP 404 and Hacker News found one false positive, so his Bell House run rests on the room's own calendar: Dec 13 9:00 PM on sale, Dec 14 sold out at both 7:30 and 10:00 PM.",
    "source": "last30days"
   }
  }

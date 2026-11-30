@@ -310,10 +310,13 @@
   "address": "62 Court St, Brooklyn",
   "neighborhood": "Downtown Brooklyn",
   "borough": "Brooklyn",
-  "calendar_url": "https://www.eventbrite.com/o/punching-bag-comedy-86226024073",
+  "calendar_url": "https://www.eventbrite.com/o/18649365089",
   "source_label": "Eventbrite organizer page",
-  "access_note": "Run out of O'Keefe's bar in Downtown Brooklyn; weekly Wednesday show, listings on Eventbrite",
-  "verified_at": "2026-09-14"
+  "access_note": "A weekly Wednesday stand-up showcase run out of O'Keefe's bar in Downtown Brooklyn by the producer Damon Millard, plus a Super Bonus Mic open mic at 8:30pm the same night. Tickets $7.16 to $12.49, one hour, no refunds on the showcase listings.",
+  "verified_at": "2026-11-30",
+  "eventbrite_organizer": "https://www.eventbrite.com/o/18649365089",
+  "website": "https://www.facebook.com/punchingbagcomedy/",
+  "note": "Repointed 2026-11-30: the Eventbrite organizer page recorded on Sep 14 (eventbrite.com/o/punching-bag-comedy-86226024073) now returns 404. The producer Damon Millard's own organizer page (eventbrite.com/o/18649365089) carries the Wednesday series, and the room posts on its own Facebook page."
  },
  {
   "name": "Brooklyn Improv",
@@ -1594,8 +1597,9 @@
   "calendar_url": "https://comedyatalke.com/",
   "source_label": "Alke Cafe venue site + comedyatalke producer page",
   "access_note": "South Harlem bar and kitchen one block from Central Park; weekly Saturday 8pm stand-up produced by Chris Brown, ticketed on Eventbrite",
-  "verified_at": "2026-09-22",
-  "note": "Registered from Reddit leads (r/nycComedy 2026-09-22). Address from alkecafe.co footer ('1838 Adam Clayton Powell Jr. Blvd, New York, NY 10026'). Producer site comedyatalke.com confirms every Saturday 8pm stand-up."
+  "verified_at": "2026-11-30",
+  "note": "Registered from Reddit leads (r/nycComedy 2026-09-22). Address from alkecafe.co footer ('1838 Adam Clayton Powell Jr. Blvd, New York, NY 10026'). Producer site comedyatalke.com confirms every Saturday 8pm stand-up. Updated 2026-11-30: the producer Chris Brown runs a Monday night series as well as the Saturday one, and the organizer page (eventbrite.com/o/11112515883) is registered so the lead feed covers the room.",
+  "eventbrite_organizer": "https://www.eventbrite.com/o/11112515883"
  },
  {
   "name": "UCB New York Theatre",
@@ -1823,5 +1827,18 @@
   "eventbrite_organizer": "https://www.eventbrite.com/o/33126418015",
   "verified_at": "2026-11-25",
   "note": "Registered from a Reddit lead (r/nycComedy, Nov 24 2026) naming the Canadian Thanksgiving Comedy Show; the show was confirmed on the room’s own schedule page. Neighborhood East Village from the address the room publishes."
+ },
+ {
+  "name": "High Line Comedy Club",
+  "address": "446 W 14th St, Manhattan",
+  "neighborhood": "Meatpacking District",
+  "borough": "Manhattan",
+  "website": "https://highlinecomedyclub.com/",
+  "calendar_url": "https://highlinecomedyclub.com/",
+  "source_label": "The room's own site and contact page, plus its Eventbrite organizer page",
+  "access_note": "A showroom inside Puttery NYC, one block from the High Line at 14th Street. Stand-up runs Fri and Sat at 7pm and 9pm, and the mini-golf is on site before and after the show.",
+  "eventbrite_organizer": "https://www.eventbrite.com/o/high-line-comedy-club-91898788783",
+  "verified_at": "2026-11-30",
+  "note": "Address and 21+ from the room's own contact page: \"Inside Puttery NYC, 446 W 14th Street, New York, NY 10014 ... Shows every weekend. Guests must be 21+.\" The $10 item minimum and the 15-minute door close come from the Eventbrite show pages."
  }
 ]
