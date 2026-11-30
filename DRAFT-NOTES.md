@@ -3005,3 +3005,67 @@ their tags) and a duplicate listing does not. Going-fast tags fell from 6 to 4.
 
 `npm test` passes at **143 picks**, week coverage **41 / 30 / 22 / 17 / 19 / 12**, no
 bare nights in the six weeks.
+
+### 2026-11-30 — IG carousel (19:00): six cards live, publish blocked on the dead token (day 16)
+
+**The 14:00 run's edition work was still stranded in the tree** when this run
+started (19 modified files, 3 untracked posters, 1 new notes file), so it was
+landed first as its own commit (`61ae35a`, "Recover the stranded 11:00 edition:
+ten verified picks, a new room, and the heat fix"). Landing it before rendering
+keeps the carousel from advertising shows the board does not list, and stops the
+09:15 nightly's `git add -A` from sweeping it in under "Nightly: rotate expired
+picks". The live site now serves **143 picks** and the four newly verified ids
+are present in production.
+
+**Tonight's board: 6 picks, 5 in the carousel.** Charlie Bardey's "The Promise of
+the Hearth - Part II" at Union Hall is tagged **sold out**, so it stays on the
+board with its tag and leaves the Tonight set on its own -- `tonight-set.js` did
+that, it was not removed by hand. The carousel is the cover plus 5 pick cards,
+6 images.
+
+`npm run ig-card -- --tonight --photo` rendered:
+
+| Card | Template |
+|---|---|
+| `tonight-2026-11-30.jpg` | photo cover, Littlefield artwork, credit in the caption |
+| `friendsgiving-tiffany-caban-littlefield-2026-11-30.jpg` | photo, official flyer |
+| `stamptown-bell-house-2026-11-30.jpg` | photo, official flyer |
+| `tommy-armstrong-union-hall-2026-11-30.jpg` | photo, official flyer |
+| `brooklyn-power-hour-eastville-2026-11-30.jpg` | paper fallback, no artwork |
+| `peter-stewart-nick-tilleli-comic-strip-2026-11-30.jpg` | paper fallback, no artwork |
+
+Both fallbacks are picks with `poster: null` and no venue photo, so they take
+the paper card by design. **Every card was read back with `vision_analyze`**
+before publishing: no overlapping, cut-off or clipped text, the cover's stack
+lists all five shows with their times, the credit lines are present on the
+three artwork cards, and no artwork carries a baked-in count or date that
+contradicts the overlay.
+
+`npm test` passed at **143 picks**. The cards were committed as `2470250`
+("IG cards for tonight") and pushed. **After the 90-second wait all 6 card URLs
+return 200 `image/jpeg`** from `standupcomedynyc.com/assets/ig/`, byte sizes
+matching the local renders exactly (237,922 / 223,319 / 209,676 / 211,137 /
+223,178 / 214,853) and the three that timed out mid-transfer on the first pass
+came back byte-identical on a retry.
+
+**The publish failed on the same dead token (day 16), attempted once, not
+retried:**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Monday, 30-Nov-26 11:07:29 PST.
+```
+
+A read-only probe of `GET /v23.0/me?fields=id,username` returns the same
+`code 190` before the publish was attempted, so the failure was known and the
+publish was still attempted once, as the runbook requires.
+
+`POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there is no "IG post log" commit to make and no empty commit
+to force. The account's feed is **18 days dark**.
+
+**The cover, read back:** "MON, NOV 30 / 5 SHOWS WORTH YOUR MONDAY" over the
+Littlefield Friendsgiving flyer, with the stack naming Brooklyn Power Hour 7:30,
+Friendsgiving 7:30, The Peter Stewart Show 8pm, Stamptown 8pm and Tommy
+Armstrong 10pm, credit "Artwork: Littlefield (via the Eventbrite listing)".
+The carousel's first line is "Monday night. 5 good bets." The cover's count (5)
+and the caption's count (5) agree, which is the thing to check.
