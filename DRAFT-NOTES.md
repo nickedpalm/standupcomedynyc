@@ -3112,3 +3112,62 @@ title and venue line is legible; nothing overlaps and nothing is cut off.
 the five rows on the frame are the five picks on the board with tickets left.
 The frame is live and ready for Nick to post by hand; the `alreadyToday` guard
 in ig-post.js makes a catch-up post safe once a fresh `IG_ACCESS_TOKEN` lands.
+
+## 2026-11-30 (23:00 UTC) — Instagram comment and message check: 0 comments, 0 replies
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead (day 16), so both API reads
+failed and the comment side was proven logged out twice, each run against a
+positive control:
+
+- The in-browser count sweep (handle-prefixed `fetch('/standupcomedynyc/p/<code>/')`,
+  meta description `N likes, N comments`) read **0 comments on all 57 shortcodes**.
+  The NASA control post `DfahZrMjAqq` read **939** before the sweep and **939**
+  after it, in the same page context, so the detector works — a zero here is a
+  real zero, not a broken extractor.
+- The local Playwright rendered sweep read every post's DOM and returned
+  `checked=57 nonzero=0 limited=1 errors=0`, with the NASA control at **939**
+  and **12 extracted rows** before and after. All 57 posts rendered
+  "No comments yet." and **0** rows.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed in the rendered DOM and in the sweep. That is a different
+fact from an empty thread, so it is reported as a limitation, not a plain zero.
+The post itself renders both the limitation line and "No comments yet."
+
+**Grid diff: complete and clean.** Every logged shortcode is live and dated as
+logged — **0 date mismatches** across 57 permalinks, with the codes and dates
+read straight out of `POSTED-IG.json` into a map and compared against the live
+`og:description` dates. `/standupcomedynyc/embed/` reports **57 posts**, matching
+the 57 carousel entries in the log, and the "More posts from standupcomedynyc"
+rail on the newest permalink shows the newest post as **November 12** with
+nothing newer on the account. The feed is still **18 days dark** (last post
+2026-11-12).
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out, and there is no public DM endpoint. The token was
+confirmed dead at the API level, not just at the script level: both
+`GET /v23.0/me` and `GET /v23.0/<ig_user_id>/conversations` return
+`OAuthException` code **190**, "Session has expired on Saturday, 14-Nov-26
+07:51:47 PST". The last good API read was **2026-11-14 14:00 UTC** (0
+conversations, 0 waiting on us). Nothing has been readable since, so no thread
+was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
+replies" commit to make, and per the rule that Nick only hears from this job
+when something was sent or left for him, no Telegram message.
+
+`npm test` passes at **143 picks** (`check: ok (143 picks, sitemap 8 pages, 24
+scripts)`), build succeeded.
+
+### One small improvement: the runbook's "do not hand-type" warning now covers the count sweep too
+
+The skill warned that hand-typing shortcode/date pairs into a sweep causes false
+"date mismatch" results. It did not warn about the count sweep, and it should
+have: on this run I typed the shortcode list from memory into the in-page
+`fetch()` batch and got `DfQBF1fGz9J` instead of the real `DfQBF1fGz9L`. The bad
+code came back as a 200 with a ~540 KB shell and no `og:description`, which the
+skill already documents as "bad shortcode, not a post with zero comments" — so
+the error was caught, but only because that rule was already there. The warning
+now says to extract the codes from `POSTED-IG.json` into a file and have the
+sweep consume that file, for the count sweep as well as the date sweep.
