@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:21:49.954Z",
+ "generated_at": "2026-11-30T09:27:38.438Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -14,15 +14,15 @@
    "performer": "Demetri Martin",
    "wikipedia": {
     "title": "Demetri Martin",
-    "views_30d": 12565,
-    "views_prior_30d": 15403,
+    "views_30d": 12643,
+    "views_prior_30d": 15488,
     "change": -18
    },
    "reddit": null,
    "reasons": [
     "sold out on the ticket page",
     "3 listings this month",
-    "Wikipedia: 419 views a day"
+    "Wikipedia: 421 views a day"
    ]
   },
   {
@@ -53,8 +53,8 @@
    "performer": "Demetri Martin",
    "wikipedia": {
     "title": "Demetri Martin",
-    "views_30d": 12565,
-    "views_prior_30d": 15403,
+    "views_30d": 12643,
+    "views_prior_30d": 15488,
     "change": -18
    },
    "reddit": null,
@@ -62,7 +62,7 @@
     "sold out on the ticket page",
     "a second show the same night at the same room",
     "3 listings this month",
-    "Wikipedia: 419 views a day"
+    "Wikipedia: 421 views a day"
    ]
   },
   {
@@ -109,9 +109,9 @@
    "performer": "Ralph Barbosa",
    "wikipedia": {
     "title": "Ralph Barbosa",
-    "views_30d": 3239,
-    "views_prior_30d": 5607,
-    "change": -42
+    "views_30d": 3189,
+    "views_prior_30d": 5548,
+    "change": -43
    },
    "reddit": null,
    "reasons": [
@@ -130,15 +130,15 @@
    "performer": "Demetri Martin",
    "wikipedia": {
     "title": "Demetri Martin",
-    "views_30d": 12565,
-    "views_prior_30d": 15403,
+    "views_30d": 12643,
+    "views_prior_30d": 15488,
     "change": -18
    },
    "reddit": null,
    "reasons": [
     "a second show the same night at the same room",
     "3 listings this month",
-    "Wikipedia: 419 views a day"
+    "Wikipedia: 421 views a day"
    ]
   },
   {
@@ -221,13 +221,13 @@
    "performer": "Ania Magliano",
    "wikipedia": {
     "title": "Ania Magliano",
-    "views_30d": 41886,
-    "views_prior_30d": 84439,
-    "change": -50
+    "views_30d": 40837,
+    "views_prior_30d": 84717,
+    "change": -52
    },
    "reddit": null,
    "reasons": [
-    "Wikipedia: 1396 views a day"
+    "Wikipedia: 1361 views a day"
    ]
   },
   {
@@ -242,13 +242,35 @@
    "performer": "Ania Magliano",
    "wikipedia": {
     "title": "Ania Magliano",
-    "views_30d": 41886,
-    "views_prior_30d": 84439,
-    "change": -50
+    "views_30d": 40837,
+    "views_prior_30d": 84717,
+    "change": -52
    },
    "reddit": null,
    "reasons": [
-    "Wikipedia: 1396 views a day"
+    "Wikipedia: 1361 views a day"
+   ]
+  },
+  {
+   "id": "ismael-loutfi-heavenly-baba-union-hall-2026-12-01",
+   "title": "Ismael Loutfi: Heavenly Baba",
+   "venue": "Union Hall",
+   "date": "2026-12-01",
+   "heat": 15,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Ismael Loutfi",
+   "wikipedia": {
+    "title": "Ismael Loutfi",
+    "views_30d": 132,
+    "views_prior_30d": 88,
+    "change": 50
+   },
+   "reddit": null,
+   "reasons": [
+    "tickets available",
+    "Wikipedia views up 50% over the prior month"
    ]
   },
   {
@@ -361,116 +383,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 13565,
-    "views_prior_30d": 14177,
-    "change": -4
+    "views_30d": 13086,
+    "views_prior_30d": 14575,
+    "change": -10
    },
    "reddit": null,
    "reasons": [
-    "Wikipedia: 452 views a day"
+    "Wikipedia: 436 views a day"
    ]
-  },
-  {
-   "id": "canadian-thanksgiving-club-cumming-2026-11-29",
-   "title": "The Canadian Thanksgiving Comedy Show",
-   "venue": "Club Cumming",
-   "date": "2026-11-29",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "comedy-idol-finale-wscc-2026-11-29",
-   "title": "Comedy Idol Finale",
-   "venue": "West Side Comedy Club",
-   "date": "2026-11-29",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "angelo-colina-brooklyn-improv-2026-11-29",
-   "title": "Angelo Colina (En Español)",
-   "venue": "Brooklyn Improv",
-   "date": "2026-11-29",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "silver-lining-gianmarco-soresi-bell-house-2026-11-29",
-   "title": "The Silver Lining with Gianmarco Soresi",
-   "venue": "The Bell House",
-   "date": "2026-11-29",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "sunday-night-comedy-eastville-2026-11-29",
-   "title": "Sunday Night Comedy",
-   "venue": "Eastville Comedy Club",
-   "date": "2026-11-29",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "gone-fishing-union-hall-2026-11-29",
-   "title": "Gone Fishing with Wally Baram and Vikrant Sunderlal",
-   "venue": "Union Hall",
-   "date": "2026-11-29",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "highly-suspicious-nycc-2026-11-29",
-   "title": "Highly Suspicious w/ Aaron Putnam, Kerryn Feehan, Zach Liss",
-   "venue": "New York Comedy Club (Upper West Side)",
-   "date": "2026-11-29",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "brooklyn-power-hour-eastville-2026-11-30",
@@ -579,27 +499,6 @@
    "reasons": []
   },
   {
-   "id": "ismael-loutfi-heavenly-baba-union-hall-2026-12-01",
-   "title": "Ismael Loutfi: Heavenly Baba",
-   "venue": "Union Hall",
-   "date": "2026-12-01",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Ismael Loutfi",
-   "wikipedia": {
-    "title": "Ismael Loutfi",
-    "views_30d": 128,
-    "views_prior_30d": 90,
-    "change": 42
-   },
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
    "id": "i-hate-capitalism-friends-and-lovers-2026-12-01",
    "title": "I Hate Capitalism: Comedy Special Taping",
    "venue": "Friends and Lovers",
@@ -691,9 +590,9 @@
    "performer": "Gina Brillon",
    "wikipedia": {
     "title": "Gina Brillon",
-    "views_30d": 1070,
-    "views_prior_30d": 1204,
-    "change": -11
+    "views_30d": 1093,
+    "views_prior_30d": 1193,
+    "change": -8
    },
    "reddit": null,
    "reasons": []
@@ -2071,6 +1970,66 @@
    "title": "Peter & Friends Comedy Show",
    "venue": "St. Marks Comedy Club",
    "date": "2027-02-06",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "whiplash-union-hall-2026-12-04",
+   "title": "Whiplash",
+   "venue": "Union Hall",
+   "date": "2026-12-04",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "gorge-night-jake-cornell-club-cumming-2026-12-09",
+   "title": "Gorge Night with Jake Cornell",
+   "venue": "Club Cumming",
+   "date": "2026-12-09",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "freshly-squeezed-eastville-2027-01-03",
+   "title": "Freshly Squeezed Hosted by Zahid Dewji & Myke Dede",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-01-03",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "mira-im-just-sayin-eastville-2027-01-03",
+   "title": "Mira, I'm Just Sayin'",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-01-03",
    "heat": 0,
    "demand": null,
    "availability": null,

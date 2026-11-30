@@ -1724,7 +1724,7 @@
  },
  {
   "event_id": "highly-suspicious-nycc-2026-11-29",
-  "src": "/assets/posters/highly-suspicious-nycc-2026-11-29.jpg",
+  "src": "/assets/posters/archive/highly-suspicious-nycc-2026-11-29.jpg",
   "width": 1040,
   "height": 660,
   "source_url": "https://newyorkcomedyclub.com/events/highly-suspicious-w-aaron-putnam-kerryn-feehan-zach-liss-11-29-26-09-00-pm",
@@ -1735,7 +1735,8 @@
   "retrieved_at": "2026-11-20",
   "reuse_status": "Official promotional artwork from the club's own event page; no separate reuse license identified. Site display with credit only.",
   "bytes": 97282,
-  "sha256": "2b7c490801c060a275d1d48a8a6f441630cbd3e5f8ceac683e801bae758e217b"
+  "sha256": "2b7c490801c060a275d1d48a8a6f441630cbd3e5f8ceac683e801bae758e217b",
+  "archived": true
  },
  {
   "event_id": "hillbilly-allegedly-caveat-2026-11-02",
@@ -3744,7 +3745,7 @@
  },
  {
   "event_id": "silver-lining-gianmarco-soresi-bell-house-2026-11-29",
-  "src": "/assets/posters/silver-lining-gianmarco-soresi-bell-house-2026-11-29.jpg",
+  "src": "/assets/posters/archive/silver-lining-gianmarco-soresi-bell-house-2026-11-29.jpg",
   "width": 2048,
   "height": 1152,
   "source_url": "https://www.livenation.com/event/17GZv0G62Mw0IUC/the-silver-lining-with-gianmarco-soresi",
@@ -3755,7 +3756,8 @@
   "retrieved_at": "2026-10-19",
   "bytes": 205898,
   "sha256": "dcfcdf2692e6ee3c4ee2a5e0a04bfebabfc875e7f5ca917fd456884461801699",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only.",
+  "archived": true
  },
  {
   "event_id": "silver-lining-gianmarco-soresi-bell-house-2026-12-08",
@@ -4457,7 +4459,7 @@
  },
  {
   "event_id": "gone-fishing-union-hall-2026-11-29",
-  "src": "/assets/posters/gone-fishing-union-hall-2026-11-29.jpg",
+  "src": "/assets/posters/archive/gone-fishing-union-hall-2026-11-29.jpg",
   "width": 1080,
   "height": 539,
   "source_url": "https://www.eventbrite.com/e/gone-fishing-with-wally-baram-and-vikrant-sunderlal-tickets-2004793441150",
@@ -4468,7 +4470,8 @@
   "retrieved_at": "2026-11-23",
   "bytes": 74586,
   "sha256": "e834066be38b794d165bb13d7c3bed0977670f4917b27520a4dde4f82a56c6bd",
-  "reuse_status": "Official promotional artwork from the show's public listing; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork from the show's public listing; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "charlie-bardey-union-hall-2026-11-30",
@@ -4704,7 +4707,7 @@
  },
  {
   "event_id": "canadian-thanksgiving-club-cumming-2026-11-29",
-  "src": "/assets/posters/canadian-thanksgiving-club-cumming-2026-11-29.jpg",
+  "src": "/assets/posters/archive/canadian-thanksgiving-club-cumming-2026-11-29.jpg",
   "width": 1080,
   "height": 1350,
   "source_url": "https://clubcummingnyc.com/schedule/2026/11/29/the-canadian-thanksgiving-comedy-show",
@@ -4715,7 +4718,8 @@
   "retrieved_at": "2026-11-25",
   "bytes": 258477,
   "sha256": "857c47f0a7b65f0256842885d5b5eb2abcd1aeda5b5993674daa7a305671e2ed",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "loose-lips-club-cumming-2026-12-02",

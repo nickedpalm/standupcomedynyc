@@ -1,4 +1,4 @@
-# Content calendar — generated 2026-11-29
+# Content calendar — generated 2026-11-30
 
 Six weeks ahead from the board. Regenerated on every build; edit the data, not this file.
 
@@ -13,15 +13,8 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 22; run 1, reuse 5, skip 16; ~189,000 tokens saved. No recent data: Gina Brillon.
 
-## Week 1: Nov 29 to Dec 5 — 41 picks — 8 without artwork · 41 Eventbrite leads not yet reviewed
+## Week 1: Nov 30 to Dec 6 — 37 picks — 5 without artwork · 38 Eventbrite leads not yet reviewed
 
-- Sun Nov 29 6:30pm · doors 6pm — **The Canadian Thanksgiving Comedy Show** at Club Cumming
-- Sun Nov 29 7pm — **Comedy Idol Finale** at West Side Comedy Club · NO ARTWORK
-- Sun Nov 29 7pm — **Angelo Colina (En Español)** at Brooklyn Improv · NO ARTWORK
-- Sun Nov 29 7:30pm — **The Silver Lining with Gianmarco Soresi** at The Bell House
-- Sun Nov 29 7:30pm — **Sunday Night Comedy** at Eastville Comedy Club · NO ARTWORK
-- Sun Nov 29 7:30pm — **Gone Fishing with Wally Baram and Vikrant Sunderlal** at Union Hall
-- Sun Nov 29 9pm — **Highly Suspicious w/ Aaron Putnam, Kerryn Feehan, Zach Liss** at New York Comedy Club (Upper West Side)
 - Mon Nov 30 7:30pm — **Brooklyn Power Hour (Now on a New Night!)** at Eastville Comedy Club · NO ARTWORK
 - Mon Nov 30 7:30pm · doors 6:30pm — **A Friendsgiving Comedy Fundraiser featuring Tiffany Cabán** at Littlefield
 - Mon Nov 30 7:30pm — **Charlie Bardey Presents THE PROMISE OF THE HEARTH - Part II: The Eave** at Union Hall
@@ -56,22 +49,22 @@ Ranked 22; run 1, reuse 5, skip 16; ~189,000 tokens saved. No recent data: Gina 
 - Sat Dec 5 8:30pm · doors 8pm — **Speakeasy Saturday Night** at St. Marks Comedy Club
 - Sat Dec 5 9:30pm · doors 9pm — **Demetri Martin: Standup Comedy for Christmas** at The Bell House · going fast · heat 45
 - Sat Dec 5 10:30pm · doors 10pm — **Ruperto Vanderpool, Nick Griffin, Vanessa Hollingshead, Joe Matarese and more** at Comic Strip Live · NO ARTWORK · going fast · heat 25
+- Sun Dec 6 7:30pm — **Daniela Inés Calvo Comedy Show** at St. Marks Comedy Club
+- Sun Dec 6 7:30pm · doors 7pm — **Jenny & Alex Try New Jokes** at Union Hall
+- Sun Dec 6 8pm · doors 7:30pm — **DF Sweedler, Elyse DeLucci, Alli Breen, Nick Tilleli, Thash Mose, & more!** at Comic Strip Live
 
   Leads to review:
-  - Sun Nov 29 2:30pm — Impossible New York Stories at Caveat · from $24.41 · has artwork
-  - Sun Nov 29 5pm — The Brontë Sisterz' CRAPPY HOLIDAYS at Caveat · from $18.76 · has artwork
-  - Sun Nov 29 8pm — Tom Van Horn, Daniel Tirado, Carla Oakerson, Eagle Witt, Jason Choi, more! at Comic Strip Live · from $25.71 · has artwork
-  - Sun Nov 29 8pm — Good Comics at Flop House Comedy · from $17.85 · has artwork
   - Mon Nov 30 7pm — Camp Virgo at Caveat · from $18.76 · has artwork
   - Tue Dec 1 7pm — Good Work Live! at Caveat · from $24.41 · has artwork
   - Tue Dec 1 7pm — Brain Rot Sip & Act at Flop House Comedy · from $33.85
   - Tue Dec 1 8pm — Tobin Miller, Jason Choi, Nick Tilleli, Vanessa Hollingshead, & more! at Comic Strip Live · from $25.71 · has artwork
+  - Tue Dec 1 9:30pm — Sagematch at Caveat · from $18.76 · has artwork
+  - Tue Dec 1 9:30pm — Jeff Scheen Special Taping Featuring Jeff Arcuri at Littlefield · from $29.5 · has artwork
+  - Wed Dec 2 7pm — Next Slide Please at Caveat · from $18.76 · has artwork
+  - Wed Dec 2 8pm — REAL-ASIAN-SHIPS: The Dating Show For Asian Americans at Littlefield · from $18.71 · has artwork
 
-## Week 2: Dec 6 to Dec 12 — 26 picks — 12 without artwork · 12 Eventbrite leads not yet reviewed
+## Week 2: Dec 7 to Dec 13 — 27 picks — 13 without artwork · 12 Eventbrite leads not yet reviewed
 
-- Sun Dec 6 7:30pm — **Daniela Inés Calvo Comedy Show** at St. Marks Comedy Club
-- Sun Dec 6 7:30pm · doors 7pm — **Jenny & Alex Try New Jokes** at Union Hall
-- Sun Dec 6 8pm · doors 7:30pm — **DF Sweedler, Elyse DeLucci, Alli Breen, Nick Tilleli, Thash Mose, & more!** at Comic Strip Live
 - Mon Dec 7 8pm · doors 7pm — **R&B Karaoke and Comedy** at Comedy In Harlem · NO ARTWORK
 - Mon Dec 7 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Tue Dec 8 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · SOLD OUT · heat 100
@@ -95,9 +88,12 @@ Ranked 22; run 1, reuse 5, skip 16; ~189,000 tokens saved. No recent data: Gina 
 - Sat Dec 12 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 12 7:30pm — **Emily Wilson & Friends** at The Bell House
 - Sat Dec 12 8:30pm · doors 8pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
+- Sun Dec 13 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Sun Dec 13 6pm · doors 5pm — **Clint Coley** at The Bell House
+- Sun Dec 13 7pm — **Mike Feeney: Without A Parachute (Unscripted Stand-Up & Crowd Work)** at New York Comedy Club (Midtown)
+- Sun Dec 13 7:30pm — **John Oliver & Seth Meyers** at Beacon Theatre
 
   Leads to review:
-  - Sun Dec 6 8pm — About Last Night: Dating Disaster Stories NYC! at Littlefield · from $24.36 · has artwork
   - Mon Dec 7 8pm — While You Were Screening: A Night of Short Films and Standup at Littlefield · from $18.71 · has artwork
   - Mon Dec 7 8pm — Brian Scott McFadden! at Comic Strip Live · from $25.71 · has artwork
   - Tue Dec 8 8pm — Mike Burton, Subhah Agarwal, Elyse DeLucci, Paul Mecurio, Brian McFadden+! at Comic Strip Live · from $25.71 · has artwork
@@ -105,13 +101,10 @@ Ranked 22; run 1, reuse 5, skip 16; ~189,000 tokens saved. No recent data: Gina 
   - Wed Dec 9 7:30pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
   - Wed Dec 9 8pm — Mortified NYC Live Show at Littlefield · from $14.86 · has artwork
   - Wed Dec 9 8pm — Kicked in the PaulZach! at Comic Strip Live · from $25.71 · has artwork
+  - Thu Dec 10 7:30pm — The Revue  (An All Femme Variety Benefit Show) at Club Cumming · from $23.18 · has artwork
 
-## Week 3: Dec 13 to Dec 19 — 21 picks — 12 without artwork · 6 Eventbrite leads not yet reviewed
+## Week 3: Dec 14 to Dec 20 — 22 picks — 15 without artwork · 5 Eventbrite leads not yet reviewed
 
-- Sun Dec 13 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Sun Dec 13 6pm · doors 5pm — **Clint Coley** at The Bell House
-- Sun Dec 13 7pm — **Mike Feeney: Without A Parachute (Unscripted Stand-Up & Crowd Work)** at New York Comedy Club (Midtown)
-- Sun Dec 13 7:30pm — **John Oliver & Seth Meyers** at Beacon Theatre
 - Mon Dec 14 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Mon Dec 14 10pm · doors 9:30pm — **Ralph Barbosa** at The Bell House · SOLD OUT · heat 100
 - Tue Dec 15 7:30pm — **Double Edged: Paula J. Leon and Mario Pisano** at New York Comedy Club (Upper West Side) · NO ARTWORK
@@ -129,22 +122,21 @@ Ranked 22; run 1, reuse 5, skip 16; ~189,000 tokens saved. No recent data: Gina 
 - Sat Dec 19 7:30pm · doors 7pm — **Martin Urbano** at Union Hall · NO ARTWORK
 - Sat Dec 19 8pm — **Stand-Up Comedy NYC | Top Comedians on the Upper East Side** at Upper East Side Comedy Club · NO ARTWORK
 - Sat Dec 19 8:30pm · doors 8pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
+- Sun Dec 20 4pm — **Laughing Buddha Comedy** at New York Comedy Club (Upper West Side)
+- Sun Dec 20 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Sun Dec 20 7pm · doors 6pm — **Carmen & Fiends** at The Bell House · NO ARTWORK
+- Sun Dec 20 7pm · doors 6:15pm — **Mixtape Comedy Show** at Gotham Comedy Club · NO ARTWORK
+- Sun Dec 20 7:30pm · doors 7pm — **Sunday Funday** at St. Marks Comedy Club · NO ARTWORK
 
   Leads to review:
-  - Sun Dec 13 8pm — Dinner for One Presents: PRESENTS! at Littlefield · from $18.71 · has artwork
   - Mon Dec 14 7pm — Attention Deficit Disorder Cabaret at Club Cumming · from $23.18 · has artwork
   - Tue Dec 15 8pm — Once More, With Feeling: Live! 25th Anniversary Show at Littlefield · from $11.79 · has artwork
   - Wed Dec 16 7pm — Barefooting Through The Snow with Tom Hearn at Club Cumming · from $17.85 · has artwork
   - Wed Dec 16 8pm — The Christmas Song Parody Competition at Littlefield · from $11.79 · has artwork
   - Wed Dec 16 9pm — Barefooting Through The Snow with Tom Hearn (Late Show) at Club Cumming · from $17.85 · has artwork
 
-## Week 4: Dec 20 to Dec 26 — 19 picks — 12 without artwork
+## Week 4: Dec 21 to Dec 27 — 17 picks — 11 without artwork
 
-- Sun Dec 20 4pm — **Laughing Buddha Comedy** at New York Comedy Club (Upper West Side)
-- Sun Dec 20 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Sun Dec 20 7pm · doors 6pm — **Carmen & Fiends** at The Bell House · NO ARTWORK
-- Sun Dec 20 7pm · doors 6:15pm — **Mixtape Comedy Show** at Gotham Comedy Club · NO ARTWORK
-- Sun Dec 20 7:30pm · doors 7pm — **Sunday Funday** at St. Marks Comedy Club · NO ARTWORK
 - Mon Dec 21 8pm · doors 7pm — **R&B Karaoke and Comedy Hosted by Monifah and Jamie Roberts** at Comedy In Harlem · NO ARTWORK
 - Mon Dec 21 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Tue Dec 22 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
@@ -159,12 +151,12 @@ Ranked 22; run 1, reuse 5, skip 16; ~189,000 tokens saved. No recent data: Gina 
 - Sat Dec 26 8pm — **8PM Primetime Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Sat Dec 26 8pm · doors 7:30pm — **Stand-Up Comedy NYC | Top Comedians on the Upper East Side** at Upper East Side Comedy Club
 - Sat Dec 26 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club
-
-## Week 5: Dec 27 to Jan 2 — 20 picks — 9 without artwork
-
 - Sun Dec 27 7:30pm · doors 7pm — **Tony Dabas (Tony D Comedy Tour)** at St. Marks Comedy Club · NO ARTWORK
 - Sun Dec 27 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Sun Dec 27 9:30pm · doors 9pm — **Sunday Late Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+
+## Week 5: Dec 28 to Jan 3 — 19 picks — 6 without artwork
+
 - Mon Dec 28 7:30pm · doors 7pm — **Famous Last Words** at Union Hall
 - Tue Dec 29 7:30pm · doors 7pm — **PRETTY MAJOR Hosted by Jay Jurden** at Union Hall
 - Tue Dec 29 8pm — **Not Ripe Bananas** at West Side Comedy Club
@@ -182,11 +174,11 @@ Ranked 22; run 1, reuse 5, skip 16; ~189,000 tokens saved. No recent data: Gina 
 - Sat Jan 2 7pm · doors 6:30pm — **Tom D's Big New York Show** at Caveat
 - Sat Jan 2 8pm · doors 7pm — **TJ turns 38!** at Littlefield
 - Sat Jan 2 9:30pm · doors 9pm — **A Night of Un-Topical Comedy** at Caveat
-
-## Week 6: Jan 3 to Jan 9 — 10 picks — 2 without artwork
-
 - Sun Jan 3 4:30pm · doors 4pm — **Mira, I'm Just Sayin'** at Eastville Comedy Club
 - Sun Jan 3 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Myke Dede** at Eastville Comedy Club
+
+## Week 6: Jan 4 to Jan 10 — 9 picks — 3 without artwork
+
 - Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
 - Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Wed Jan 6 7pm — **Yurie Collins: People Different** at New York Comedy Club (Upper West Side)
@@ -195,4 +187,5 @@ Ranked 22; run 1, reuse 5, skip 16; ~189,000 tokens saved. No recent data: Gina 
 - Sat Jan 9 7pm · doors 6:30pm — **The Ocean Hates You! with Forrest Shaw** at Caveat
 - Sat Jan 9 9:30pm — **Secret Comedy Show - Long Island City (BYOB)** at Cozy Art Land
 - Sat Jan 9 9:30pm · doors 9pm — **When You Know, You Know: A Solo Show by Eliana Kwartler** at Caveat
+- Sun Jan 10 6:30pm — **Comedia Criolla (En Español)** at New York Comedy Club (Upper West Side) · NO ARTWORK
 
