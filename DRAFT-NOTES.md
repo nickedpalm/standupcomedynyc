@@ -3069,3 +3069,46 @@ Friendsgiving 7:30, The Peter Stewart Show 8pm, Stamptown 8pm and Tommy
 Armstrong 10pm, credit "Artwork: Littlefield (via the Eventbrite listing)".
 The carousel's first line is "Monday night. 5 good bets." The cover's count (5)
 and the caption's count (5) agree, which is the thing to check.
+
+### 2026-11-30 — IG story (20:30): frame live, publish blocked on the dead token (day 16)
+
+Tonight's board: **6 picks, 5 with tickets left** (Charlie Bardey's "The Promise
+of the Hearth - Part II" at Union Hall is tagged sold out and stays off the
+story), so there was no "no picks" stop. `npm run ig-card -- --story` rendered
+`web/assets/ig/story-2026-11-30.jpg` (323,427 bytes, sha256
+`c6c42aef02a1ab385387c728433ad3da65a103f0535db7ba5d2304b65b496990`).
+
+`npm test` passed: `check: ok (143 picks, sitemap 8 pages, 24 scripts)`, build
+succeeded.
+
+The frame was committed and pushed as "IG story for tonight" (`cf86cdc`), and
+after the 90-second wait
+`https://standupcomedynyc.com/assets/ig/story-2026-11-30.jpg` returns **200
+`image/jpeg`, 323,427 bytes** on three consecutive fetches, sha256
+byte-identical to the local render.
+
+**The publish failed on the same dead token (day 16), attempted once, not
+retried:**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Monday, 30-Nov-26 12:34:04 PST.
+```
+
+`POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there is no "IG post log" commit to make and no empty commit
+to force. The account's feed is **18 days dark**.
+
+**The frame, read back:** "TONIGHT / MONDAY, NOVEMBER 30" over the Stamptown
+crowd photo, with five named rows -- Brooklyn Power Hour 7:30 (Eastville
+Comedy Club, Boerum Hill), A Friendsgiving Comedy Fundraiser featuring Tiffany
+Cabán 7:30 (Littlefield, Gowanus), The Peter Stewart Show! With Nick Tilleli!
+8pm (Comic Strip Live, Upper East Side), Stamptown 8pm (The Bell House,
+Gowanus), Tommy Armstrong's last show before he goes on tour 10pm (Union Hall,
+Park Slope) -- then the pill "FULL BOARD + TICKETS · STANDUPCOMEDYNYC.COM/LINKS"
+and the credit "Artwork: Stamptown Digital / Live Nation". Every row's time,
+title and venue line is legible; nothing overlaps and nothing is cut off.
+
+**The story's count is 5**, matching `selectTonight()` for tonight exactly --
+the five rows on the frame are the five picks on the board with tickets left.
+The frame is live and ready for Nick to post by hand; the `alreadyToday` guard
+in ig-post.js makes a catch-up post safe once a fresh `IG_ACCESS_TOKEN` lands.
