@@ -3362,3 +3362,59 @@ force**. The feed is **19 days dark**; the newest live post is still
 **Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
 `/opt/data/profiles/comedy/.env`.** Nothing else on this box can fix it — there
 is no app id, no app secret, and no second token.
+
+## 2026-12-01 (20:30 UTC) — IG story for tonight: frame rendered and published, publish blocked on the expired token
+
+**The frame is live on the site. The story did NOT go up on Instagram.** The
+Meta token is still dead — 20th consecutive day. The publish was attempted
+exactly once and not retried.
+
+**Frame:** `web/assets/ig/story-2026-12-01.jpg` (1080x1920, 280 KB), rendered
+with `npm run ig-card -- --story`. Background is the Littlefield / Eventbrite
+artwork (a performer's face on the right, dark stage on the left), and the
+overlay sits on clean black — no flyer type is chopped and nothing is
+illegible. Read back with vision before publishing.
+
+**Contents:** the gold `TONIGHT` badge, "TUESDAY, DECEMBER 1", then **5 rows**
+plus `+ 1 MORE TONIGHT` — the sixth pick on tonight's board (Nick Mestad,
+Union Hall, 7:30pm) does not fit, so the frame says so rather than cutting
+the list short silently. The five shown:
+
+| Time | Show | Room |
+|---|---|---|
+| 7pm | Jeff Scheen Special Taping featuring Jeff Arcuri | Littlefield · Gowanus · going fast |
+| 7:30 | A True York Comedy Experience | St. Marks Comedy Club · East Village |
+| 7:30 | Ismael Loutfi: Heavenly Baba | Union Hall · Park Slope |
+| 7:30 | I Hate Capitalism: Comedy Special Taping | Friends and Lovers · Crown Heights |
+| 7:30 | The Facebook — A Comedy Show Whose Name Was Available | Talea Beer Co. · Cobble Hill |
+
+Closing line: "FULL BOARD + TICKETS · STANDUPCOMEDYNYC.COM/LINKS", artwork
+credit "Littlefield / Eventbrite" at the foot.
+
+**`npm test` passes** at **150 picks** (`check: ok (150 picks, sitemap 8 pages,
+24 scripts)`), build succeeded.
+
+**Committed and pushed** (`f4038a7`, "IG story for tonight"). After 90
+seconds, `https://standupcomedynyc.com/assets/ig/story-2026-12-01.jpg`
+returns **200 `image/jpeg`**, byte-identical to the local render (280457
+bytes).
+
+**The publish failed, exactly once:**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Tuesday, 01-Dec-26 12:33:13 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
+returns **HTTP 400**, `OAuthException` code **190**, "Invalid OAuth access
+token - Cannot parse access token". The token in `.env` is still the same
+184-char string — no new token has landed.
+
+`POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there was **no "IG post log" commit and no empty commit to
+force**. The feed is **20 days dark**; the newest live post is still
+`Dfp8nl3gMT6`.
+
+**Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env`.** Nothing else on this box can fix it — there
+is no app id, no app secret, and no second token.
