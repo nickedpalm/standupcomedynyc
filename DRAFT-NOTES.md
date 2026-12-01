@@ -3407,8 +3407,12 @@ ig-post: /28335663372757999/media: Error validating access token: Session has ex
 
 Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
 returns **HTTP 400**, `OAuthException` code **190**, "Invalid OAuth access
-token - Cannot parse access token". The token in `.env` is still the same
-184-char string — no new token has landed.
+token - Cannot parse access token". That message is the Facebook Graph
+endpoint refusing an *Instagram* token, not the expiry itself — the same
+token against `graph.instagram.com/me` returns the authoritative "Session has
+expired on Saturday, 14-Nov-26 07:51:47 PST". The token in `.env` is still
+the same 184-char string, parsed the same way by node and by bash — no new
+token has landed.
 
 `POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
 2026-11-12), so there was **no "IG post log" commit and no empty commit to
