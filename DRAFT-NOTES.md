@@ -3377,7 +3377,7 @@ illegible. Read back with vision before publishing.
 
 **Contents:** the gold `TONIGHT` badge, "TUESDAY, DECEMBER 1", then **5 rows**
 plus `+ 1 MORE TONIGHT` — the sixth pick on tonight's board (Nick Mestad,
-Union Hall, 7:30pm) does not fit, so the frame says so rather than cutting
+Union Hall, 10pm) does not fit, so the frame says so rather than cutting
 the list short silently. The five shown:
 
 | Time | Show | Room |
