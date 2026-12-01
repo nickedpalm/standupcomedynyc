@@ -3285,3 +3285,80 @@ file on disk.
 scripts)`), build succeeded. Six scratch scripts from the 11:00 run were moved
 out of the repo to
 `/opt/data/profiles/comedy/scratch/2026-12-01-edition/`.
+
+## 2026-12-01 (19:00 UTC) — IG carousel for tonight: 7 cards rendered and published, publish blocked on the expired token
+
+**Cards rendered, pushed and confirmed live. The publish failed on the token, so
+the carousel did NOT go up.** This is the 19th consecutive day the Meta token has
+been dead. The publish was attempted exactly once and not retried.
+
+**What landed first: the stranded 11:00 edition.** The tree was dirty when the
+19:00 run started — 10 modified files, 12 untracked poster files, and a
+`.tmp-fix5.js` scratch script in the repo root. That was the 11:00 edition's
+work, verified and written but never committed, and the 09:15 nightly does
+`git add -A`, so it would have gone out tomorrow morning under "Nightly: rotate
+expired picks" with the scratch file attached. It was landed first as its own
+commit (`ee66d9b`, "Recover the stranded 11:00 edition: 13 verified picks, 12
+posters, and the poster-kind fix"). The scratch script was moved out of the repo
+to `/opt/data/profiles/comedy/scratch/2026-12-01-edition/`.
+
+**One real bug fixed while landing it.** The 14:00 run corrected the POSTER-SOURCES
+records after looking at every new image, but never wrote the picks.json side, so
+the board still called a stage photo a "dated event flyer". Eleven picks were
+wrong: `poster.kind` said "dated event flyer" on images that are performer photos
+or undated festival artwork. Every one of the twelve was re-opened and confirmed
+with vision before the fix:
+
+| Pick | The image really is |
+|---|---|
+| Punching Bag (Dec 2) | a stage photo of a comic with the mic, no text at all |
+| Brian Scott McFadden (Dec 7) | a performer photo, no text |
+| The Dirty 30! (Jan 9) | a performer photo, no text |
+| Joey Avery (Jan 7) | a bare headshot, no text |
+| FUNNY PEOPLE (Dec 11) | a performer photo, no text |
+| Friday Night Comedy (Dec 11) | a performer photo, no text |
+| Top Comedians UESC (Dec 12) | a performer photo, no text |
+| 50 First Jokes ×2, John F. O'Donnell | festival logo, no calendar date |
+| Chelsea Peretti (Jan 11) | show artwork, no calendar date |
+| Steve Martin Presents (Dec 6) | **a real dated flyer** ("Dec. 6 @ 5pm") — the only one |
+
+`poster.kind` and `poster.alt` on the picks now match the verified records, and
+the alt text is what the site shows as the image alt, so the board no longer
+tells a screen reader that a headshot is a flyer.
+
+**One correction to the correction.** A blanket sync also overwrote the John
+Oliver & Seth Meyers Beacon pick's alt text, which was the more accurate of the
+two — the image does print "In Residency 2023 - 2026". That alt was restored.
+
+`npm test` passes at **150 picks** (`check: ok (150 picks, sitemap 8 pages, 24
+scripts)`).
+
+**Cards:** cover + 6 picks, all photo-first — every pick on tonight's board has
+its own artwork, so no paper fallback was needed. Read back with vision: the
+wordmark chip sits on clean black and chops no flyer text on any card (this
+failed on the Devon Walker card on 2026-11-28). The cover says "6 SHOWS WORTH
+YOUR TUESDAY" and the caption's first line says "6 good bets" — the two counts
+agree. The caption was proof-read with `--dry-run` before the publish attempt.
+
+**Cards committed and pushed** (`0b8bb10`, "IG cards for tonight"). After 90
+seconds, all 7 URLs return **200 `image/jpeg`**, byte-identical to the local
+renders.
+
+**The publish failed, exactly once:**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Tuesday, 01-Dec-26 11:06:22 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
+returns **HTTP 401**, `OAuthException` code **190**, the same expiry. The token
+in `.env` is still the same 184-char string — no new token has landed.
+
+`POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there was **no "IG post log" commit and no empty commit to
+force**. The feed is **19 days dark**; the newest live post is still
+`Dfp8nl3gMT6`.
+
+**Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env`.** Nothing else on this box can fix it — there
+is no app id, no app secret, and no second token.
