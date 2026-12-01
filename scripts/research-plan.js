@@ -39,7 +39,7 @@ const isPerson = (s) => Boolean(s) && s.length <= 40 && !NOT_A_NAME.test(s) && !
 // performers sends a research run after a show rather than a comic, so a
 // two-word title that is also on the known-show list is dropped, and a title
 // with a plural or collective noun is dropped as a brand.
-const SHOW_TITLES = /\b(peer revue|sunday funday|tone|homies|workout|revue|spectacular|showcase|experience|funday|trial|contest|finale|crowd work|good god|good work|good comics|camp virgo|dear kiko|mortified|clocked off|somewhat shakespeare|shafi and friends|famous last words|not ripe bananas|pizzazz|deadass|kismet comedy|comic idol|laughing buddha|thespirits|the launch|family therapy|steam room etiquette|wednesday favs|mondays in the club|late night laughs|date night|true york|args and grievances|arguments and grievances|black cat fridays|best year ever|get work|nerd night|prime time|the facebook|after hours|brain rot|yellow hour|silver lining|i hate capitalism|real-asian-ships|once more with feeling|christmas song parody|barefooting through the snow|arguments and grievances|immigrant jam|down bad|true york comedy experience|a true york)\b/i;
+const SHOW_TITLES = /\b(peer revue|sunday funday|tone|homies|workout|revue|spectacular|showcase|experience|funday|trial|contest|finale|crowd work|good god|good work|good comics|camp virgo|dear kiko|mortified|clocked off|somewhat shakespeare|shafi and friends|famous last words|not ripe bananas|pizzazz|deadass|kismet comedy|comic idol|laughing buddha|thespirits|the launch|family therapy|steam room etiquette|wednesday favs|mondays in the club|late night laughs|date night|true york|args and grievances|arguments and grievances|black cat fridays|best year ever|get work|nerd night|nerd nite|prime time|the facebook|after hours|brain rot|yellow hour|silver lining|i hate capitalism|real-asian-ships|once more with feeling|christmas song parody|barefooting through the snow|arguments and grievances|immigrant jam|down bad|true york comedy experience|a true york|grove comedy|mixtape comedy show|speakeasy saturday night|major fix|about last night|dating disaster stories|rouge salon|rogues and rebels|bombshell comedy|while you were screening|short films and standup|ingenue hour)\b/i;
 const COLLECTIVE = /\b(friends named|and friends|named casey|the homies|the dudes|guys|ladies|crew|squad|collective)\b/i;
 const isPersonTitle = (s) => isPerson(s) && !SHOW_TITLES.test(s) && !COLLECTIVE.test(s);
 // Split a credit list on commas and conjunctions: "Francis Ellis, Caitlin Peluffo, Peyton Ruddy, & More!"
@@ -54,13 +54,17 @@ const performers = (title) => {
   // A colon can introduce the people on a brand-named show
   // ("Double Edged: Caroline Hanes and Salma Zaky"). Only take it when the remainder
   // is an explicit list of names -- "Peach Fuzz" after "Ania Magliano:" is the show.
+  // A whole title that is already on the known-show list is never a name list, even
+  // when it has a colon: "Rouge Salon: Rogues and Rebels" is one show, and taking
+  // the half after the colon ranked "Rogues" and "Rebels" as performers.
   const listed = t.match(/^.+?:\s*(.+)$/);
-  if (listed && /\s(?:and|&|,)\s/i.test(listed[1])) {
+  if (listed && !SHOW_TITLES.test(t) && /\s(?:and|&|,)\s/i.test(listed[1])) {
     const people = splitNames(listed[1]);
     if (people.length) return people;
   }
   const m = t.match(/^([A-Z][a-z]+(?: [A-Z][a-zA-Z'’.-]+){1,2})(?::| Live| Presents| Headlines|$)/);
-  return m && isPersonTitle(m[1]) ? [m[1]] : [];
+  // "Liam Dalton Live" is the comic; "Live" is a billing word, not a surname.
+  return m && isPersonTitle(m[1]) ? [m[1].replace(/\s+Live$/, '')] : [];
 };
 
 const picks = readJson(path.join(root, 'web', 'data', 'picks.json'), []).filter((p) => Date.parse(p.ends_at) > Date.now());

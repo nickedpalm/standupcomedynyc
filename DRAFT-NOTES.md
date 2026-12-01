@@ -3171,3 +3171,117 @@ skill already documents as "bad shortcode, not a post with zero comments" — so
 the error was caught, but only because that rule was already there. The warning
 now says to extract the codes from `POSTED-IG.json` into a file and have the
 sweep consume that file, for the count sweep as well as the date sweep.
+
+## 2026-12-01 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead (day 18), so both API reads
+failed and the comment side was proven logged out twice, each run against a
+positive control:
+
+- The in-browser count sweep (handle-prefixed `fetch('/standupcomedynyc/p/<code>/')`,
+  meta description `N likes, N comments`) read **0 comments on all 57 shortcodes**.
+  The NASA control post `DfahZrMjAqq` read **941** before the sweep and **941**
+  after it, in the same page context, so the detector works — a zero here is a
+  real zero, not a broken extractor.
+- The local Playwright rendered sweep read every post's DOM and returned
+  `checked=57 nonzero=0 limited=1 errors=0`, with the NASA control at **941**
+  and **12 extracted rows** before and after. All 57 posts rendered
+  "No comments yet." and **0** rows.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed in the rendered DOM and in the sweep. That is a different
+fact from an empty thread, so it is reported as a limitation, not a plain zero.
+
+**Grid diff: clean.** The profile page renders the newest 12 posts and the
+newest live one is `Dfp8nl3gMT6`, dated November 12 — the same post as the last
+entry in `POSTED-IG.json`, so nothing newer went up and nothing is missing. The
+feed is still **19 days dark** (last post 2026-11-12).
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out, and there is no public DM endpoint. The token was
+confirmed dead at the API level, not just at the script level: `GET /v23.0/me`
+returns `OAuthException` code **190**, "Session has expired on Saturday, 14-Nov-26
+07:51:47 PST". The last good API read was **2026-11-14 14:00 UTC** (0
+conversations, 0 waiting on us). Nothing has been readable since, so no thread
+was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
+replies" commit to make, and per the rule that Nick only hears from this job
+when something was sent or left for him, no Telegram message about the comment
+side.
+
+### Also landed: the 11:00 edition, which died at its tool cap unpublished
+
+Today's 11:00 edition job verified thirteen picks and wrote them, but never
+committed and left six scratch scripts in the repo root. The 09:15 nightly does
+`git add -A`, so tomorrow morning would have published the whole thing under
+"Nightly: rotate expired picks, refresh demand tags", scratch files included.
+Every source was re-opened and re-verified here before it went out.
+
+**Thirteen new picks**, all verified against the room's own page or the live
+listing, all still `on_sale` on Eventbrite's ticket endpoint today:
+
+| Date | Show | Room | Time | Price |
+|---|---|---|---|---|
+| Wed Dec 2 | PUNCHING BAG -Winter Showcase 1 | Punching Bag (O'Keefe's) | 7–8pm | $7.16 (2 for 1) |
+| Sun Dec 6 | Steve Martin Presents | Union Hall | doors 4:30, show 5–6:30pm | $15.92 |
+| Mon Dec 7 | Brian Scott McFadden | Comic Strip Live | doors 7:30, show 8pm | $25.71 + 2-item min |
+| Fri Dec 11 | FUNNY PEOPLE Live | Upper East Side Comedy Club | doors 7:30, show 8pm | $12 · $17.52 · $22.83 |
+| Fri Dec 11 | Friday Night Comedy (late) | Upper East Side Comedy Club | doors 9:30, show 10pm | $10 · $14.32 · $17.52 |
+| Sat Dec 12 | Top Comedians on the Upper East Side | Upper East Side Comedy Club | doors 7:30, show 8pm | $17.52 · $22.83 |
+| Tue Dec 29 | Peru Flores: Handle With Care | Littlefield | doors 7, show 8–10pm | $18.71 |
+| Thu Jan 7 | Joey Avery | Sesh Comedy | 7:30pm | $20–30, BYOB $7 |
+| Fri Jan 8 | 50 First Jokes #1 | The Bell House | 8pm | not published |
+| Sat Jan 9 | John F. O'Donnell special taping | The Bell House | 7pm | not published |
+| Sat Jan 9 | THE DIRTY 30! | The Bell House | 10pm | not published |
+| Sun Jan 10 | 50 First Jokes #2 | The Bell House | 7pm | not published |
+| Mon Jan 11 | Back To Work (in progress) | The Bell House | 7:30pm | not published |
+
+**Four errors in the stranded work, corrected before shipping:**
+
+1. **Brian Scott McFadden blurb** said the bill "runs seven comics deep before the
+   second set". The room's own page names **six** comics (Tobin Miller, Jason
+   Choi, Nick Tilleli, Vanessa Hollingshead, McFadden, JJ Ramirez) and the Strip
+   runs a second set only on Friday and Saturday — a Monday is a single 8pm
+   show. Rewritten to what the page says.
+2. **Eight Upper East Side picks carried the room's advertised price ladder**
+   ($12 super early bird · $15 early bird · $20 regular) instead of the prices
+   the listing actually sells. Eventbrite's ticket classes for this room are
+   all-in (`useAllInPrice: true`) and they are $12 / $17.52 / $22.83 for the
+   8pm shows and $10 / $14.32 / $17.52 for the 10pm shows — the room's $15 and
+   $20 tiers are not what a buyer is charged. The Nov 30 edition had already
+   found this and corrected the Dec 10 pick alone; the other eight were left
+   with the wrong ladder. All eight now carry the live tiers, and each
+   verification note says where the numbers come from.
+   Two of them have moved on top of that: **Dec 4 FUNNY PEOPLE** is down to the
+   $22.83 tier (the $12 and $15 tiers are gone) and **Dec 12 Top Comedians** is
+   down to $17.52 and $22.83 (the $12 tier is gone).
+3. **Nine of the twelve new posters were labelled "dated event flyer" when the
+   image is not a dated flyer.** Every new image was opened and looked at. Three
+   are the room's or the listing's photo of a performer on stage with no text at
+   all (Punching Bag, McFadden, THE DIRTY 30!), one is a bare headshot (Joey
+   Avery), and one carries the show title but no calendar date (Chelsea
+   Peretti). Three more carry the 50 First Jokes festival logo but no date.
+   All nine now say what the image actually is — "performer photo from the
+   listing" or "undated official show artwork" — with the alt text and the
+   `original_image_url` corrected on both the pick and the POSTER-SOURCES
+   record. Only the Union Hall Steve Martin Presents flyer really does print a
+   date ("Dec. 6 @ 5pm") and keeps the "dated event flyer" label.
+4. **research-plan.js ranked two show titles as performers.** The lead "Rouge
+   Salon: Rogues and Rebels" was split on its colon before the known-show list
+   was consulted, so "Rogues" and "Rebels" came back as people to research. A
+   title already on the known-show list is now never split on a colon. The
+   shortlist went from 22 names to 20, and every one of the 20 is a person.
+
+**Not added:** nothing was pulled in from the leads. The thirteen picks are the
+ones the 11:00 run had already verified.
+
+All 34 poster files for the new and recently-corrected picks are present with
+sha256 matching their POSTER-SOURCES records, and every one of them is a real
+file on disk.
+
+`npm test` passes at **150 picks** (`check: ok (150 picks, sitemap 8 pages, 24
+scripts)`), build succeeded. Six scratch scripts from the 11:00 run were moved
+out of the repo to
+`/opt/data/profiles/comedy/scratch/2026-12-01-edition/`.

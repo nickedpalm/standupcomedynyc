@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-30T14:14:54.224Z",
- "performers_considered": 18,
+ "generated_at": "2026-12-01T14:27:08.962Z",
+ "performers_considered": 20,
  "shortlist": [
   {
    "name": "Demetri Martin",
-   "priority": 120
+   "priority": 135
   },
   {
    "name": "Alyce Chan",
@@ -20,14 +20,10 @@
   },
   {
    "name": "Ania Magliano",
-   "priority": 74
+   "priority": 55
   },
   {
    "name": "Ismael Loutfi",
-   "priority": 50
-  },
-  {
-   "name": "Charlie Bardey",
    "priority": 35
   },
   {
@@ -39,18 +35,68 @@
    "priority": 35
   },
   {
-   "name": "Jessica Kirson",
-   "priority": 25
+   "name": "Andrew Dismukes",
+   "priority": 20
+  },
+  {
+   "name": "Michael Good",
+   "priority": 20
   }
  ],
- "run": [],
+ "run": [
+  {
+   "name": "Ismael Loutfi",
+   "priority": 35,
+   "next": {
+    "id": "ismael-loutfi-heavenly-baba-union-hall-2026-12-01",
+    "date": "2026-12-01",
+    "venue": "Union Hall",
+    "days": 0,
+    "featured": false,
+    "poster": true,
+    "demand": null
+   },
+   "cheap_signals": [],
+   "reason": "show within 3 days and not yet decided"
+  },
+  {
+   "name": "Andrew Dismukes",
+   "priority": 20,
+   "next": {
+    "id": "steve-martin-presents-union-hall-2026-12-06",
+    "date": "2026-12-06",
+    "venue": "Union Hall",
+    "days": 5,
+    "featured": false,
+    "poster": true,
+    "demand": null
+   },
+   "cheap_signals": [],
+   "reason": "in the decision window and not yet decided"
+  },
+  {
+   "name": "Michael Good",
+   "priority": 20,
+   "next": {
+    "id": "steve-martin-presents-union-hall-2026-12-06",
+    "date": "2026-12-06",
+    "venue": "Union Hall",
+    "days": 5,
+    "featured": false,
+    "poster": true,
+    "demand": null
+   },
+   "cheap_signals": [],
+   "reason": "in the decision window and not yet decided"
+  }
+ ],
  "reuse": [
   {
    "name": "Demetri Martin",
-   "priority": 120,
+   "priority": 135,
    "cached": {
     "at": "2026-11-30T13:25:51.907Z",
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "note": "Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Christmas dates (Dec 4 and Dec 5 sold out, Dec 5 9:30 PM on sale) rest on the room's own calendar; a Beacon NYCF date for Wandering Mind Tour is still marked DATE TBA."
    }
@@ -60,7 +106,7 @@
    "priority": 120,
    "cached": {
     "at": "2026-11-30T13:25:51.944Z",
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "note": "Reddit rate-limited (HTTP 429) and Hacker News returned only name-collision hits, so her sold-out Upper West Side Dec 8 date rests on the club's own event page, which offers a waitlist."
    }
@@ -70,7 +116,7 @@
    "priority": 120,
    "cached": {
     "at": "2026-11-30T13:25:51.987Z",
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "note": "Reddit rate-limited and Hacker News found only false positives for the name, so his Union Hall (failure) run rests on the venue's own listing: Dec 9 sold out, Jan 6 and Jan 28 open at 9.26."
    }
@@ -80,39 +126,19 @@
    "priority": 105,
    "cached": {
     "at": "2026-11-30T13:25:52.029Z",
-    "age_days": 0,
+    "age_days": 1,
     "fresh": true,
     "note": "Reddit returned HTTP 404 and Hacker News found one false positive, so his Bell House run rests on the room's own calendar: Dec 13 9:00 PM on sale, Dec 14 sold out at both 7:30 and 10:00 PM."
    }
   },
   {
    "name": "Ania Magliano",
-   "priority": 74,
+   "priority": 55,
    "cached": {
     "at": "2026-11-30T11:43:47.681Z",
-    "age_days": 0.1,
+    "age_days": 1.1,
     "fresh": true,
     "note": "Nothing new in 30 days: Reddit's keyless search returned zero threads and Hacker News found only false-positive name matches, so her Bell House Peach Fuzz dates rest on the room's own calendar and the ticket pages."
-   }
-  },
-  {
-   "name": "Ismael Loutfi",
-   "priority": 50,
-   "cached": {
-    "at": "2026-11-24T11:36:48.477Z",
-    "age_days": 6.1,
-    "fresh": true,
-    "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News had zero hits for the name, so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page."
-   }
-  },
-  {
-   "name": "Charlie Bardey",
-   "priority": 35,
-   "cached": {
-    "at": "2026-11-24T11:36:48.505Z",
-    "age_days": 6.1,
-    "fresh": true,
-    "note": "Nothing in 30 days: Reddit came back HTTP 404 and Hacker News found no mentions, so his Union Hall Nov 30 showcase rests on the room's own calendar."
    }
   },
   {
@@ -120,7 +146,7 @@
    "priority": 35,
    "cached": {
     "at": "2026-11-28T11:05:58.439Z",
-    "age_days": 2.1,
+    "age_days": 3.1,
     "fresh": true,
     "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News found only false positives on the words Nick, Mestad and Body of Work (a Nick Bostrom essay and two Show HN posts), so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page."
    }
@@ -130,7 +156,7 @@
    "priority": 35,
    "cached": {
     "at": "2026-11-30T11:43:47.715Z",
-    "age_days": 0.1,
+    "age_days": 1.1,
     "fresh": true,
     "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News returned zero stories for the name, so her Brooklyn Improv Dec 2 set rests on the show page alone."
    }
@@ -138,18 +164,18 @@
  ],
  "skip": [
   {
-   "name": "Jessica Kirson",
-   "priority": 25,
-   "reason": "next show in 43 days, outside the 10-day window"
-  },
-  {
-   "name": "Nerd Nite",
+   "name": "Brian Scott McFadden",
    "priority": 20,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
    "name": "Ryan Davis",
-   "priority": 16,
+   "priority": 20,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Jessica Kirson",
+   "priority": 10,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
@@ -164,6 +190,11 @@
   },
   {
    "name": "Yurie Collins",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Joey Avery",
    "priority": 5,
    "reason": "outside the top 10 by cheap ranking"
   },
@@ -183,7 +214,11 @@
    "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 162000,
- "estimate_basis": "9000 tokens per last30days run, 18 runs avoided out of 18",
- "no_recent_data": []
+ "estimated_tokens_saved": 153000,
+ "estimate_basis": "9000 tokens per last30days run, 17 runs avoided out of 20",
+ "no_recent_data": [
+  "Ismael Loutfi",
+  "Andrew Dismukes",
+  "Michael Good"
+ ]
 }

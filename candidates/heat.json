@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:29:56.921Z",
+ "generated_at": "2026-12-01T14:31:08.430Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -14,15 +14,22 @@
    "performer": "Demetri Martin",
    "wikipedia": {
     "title": "Demetri Martin",
-    "views_30d": 12212,
+    "views_30d": 12741,
     "views_prior_30d": 15530,
-    "change": -21
+    "change": -18
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Demetri Martin",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page",
     "3 listings this month",
-    "Wikipedia: 407 views a day"
+    "Wikipedia: 425 views a day"
    ]
   },
   {
@@ -53,16 +60,23 @@
    "performer": "Demetri Martin",
    "wikipedia": {
     "title": "Demetri Martin",
-    "views_30d": 12212,
+    "views_30d": 12741,
     "views_prior_30d": 15530,
-    "change": -21
+    "change": -18
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Demetri Martin",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page",
     "a second show the same night at the same room",
     "3 listings this month",
-    "Wikipedia: 407 views a day"
+    "Wikipedia: 425 views a day"
    ]
   },
   {
@@ -76,7 +90,14 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Alyce Chan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -92,7 +113,14 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -109,11 +137,18 @@
    "performer": "Ralph Barbosa",
    "wikipedia": {
     "title": "Ralph Barbosa",
-    "views_30d": 3051,
+    "views_30d": 3162,
     "views_prior_30d": 5496,
-    "change": -44
+    "change": -42
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Ralph Barbosa",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -130,15 +165,96 @@
    "performer": "Demetri Martin",
    "wikipedia": {
     "title": "Demetri Martin",
-    "views_30d": 12212,
+    "views_30d": 12741,
     "views_prior_30d": 15530,
-    "change": -21
+    "change": -18
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Demetri Martin",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "a second show the same night at the same room",
     "3 listings this month",
-    "Wikipedia: 407 views a day"
+    "Wikipedia: 425 views a day"
+   ]
+  },
+  {
+   "id": "ania-magliano-peach-fuzz-bell-house-2026-12-02",
+   "title": "Ania Magliano: Peach Fuzz",
+   "venue": "The Bell House",
+   "date": "2026-12-02",
+   "heat": 39,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Ania Magliano",
+   "wikipedia": {
+    "title": "Ania Magliano",
+    "views_30d": 40657,
+    "views_prior_30d": 85055,
+    "change": -52
+   },
+   "reddit": {
+    "phrase": "Ania Magliano",
+    "posts_30d": 3,
+    "upvotes": 221,
+    "comments": 14,
+    "subreddits": [
+     "livefromlondon",
+     "LiveFromNewYork"
+    ],
+    "top": {
+     "title": "Saturday Night Live UK is nominated for Comedy Entertainment at Rose D’or Awards 2026 with the event hosted by Ania Magliano.",
+     "subreddit": "livefromlondon",
+     "score": 129,
+     "url": "https://www.reddit.com/r/livefromlondon/comments/1xsk9yb/saturday_night_live_uk_is_nominated_for_comedy/"
+    }
+   },
+   "reasons": [
+    "Wikipedia: 1355 views a day",
+    "Reddit: 3 posts in 30 days, 221 upvotes (top: r/livefromlondon)"
+   ]
+  },
+  {
+   "id": "ania-magliano-peach-fuzz-bell-house-2026-12-03",
+   "title": "Ania Magliano: Peach Fuzz",
+   "venue": "The Bell House",
+   "date": "2026-12-03",
+   "heat": 39,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Ania Magliano",
+   "wikipedia": {
+    "title": "Ania Magliano",
+    "views_30d": 40657,
+    "views_prior_30d": 85055,
+    "change": -52
+   },
+   "reddit": {
+    "phrase": "Ania Magliano",
+    "posts_30d": 3,
+    "upvotes": 221,
+    "comments": 14,
+    "subreddits": [
+     "livefromlondon",
+     "LiveFromNewYork"
+    ],
+    "top": {
+     "title": "Saturday Night Live UK is nominated for Comedy Entertainment at Rose D’or Awards 2026 with the event hosted by Ania Magliano.",
+     "subreddit": "livefromlondon",
+     "score": 127,
+     "url": "https://www.reddit.com/r/livefromlondon/comments/1xsk9yb/saturday_night_live_uk_is_nominated_for_comedy/"
+    }
+   },
+   "reasons": [
+    "Wikipedia: 1355 views a day",
+    "Reddit: 3 posts in 30 days, 221 upvotes (top: r/livefromlondon)"
    ]
   },
   {
@@ -193,45 +309,131 @@
    ]
   },
   {
-   "id": "ania-magliano-peach-fuzz-bell-house-2026-12-02",
-   "title": "Ania Magliano: Peach Fuzz",
+   "id": "john-f-odonnell-special-taping-bell-house-2027-01-09",
+   "title": "50FJ FEST: John F. O'Donnell Special Taping",
    "venue": "The Bell House",
-   "date": "2026-12-02",
-   "heat": 20,
-   "demand": null,
+   "date": "2027-01-09",
+   "heat": 25,
+   "demand": "going_fast",
    "availability": null,
-   "second_show": false,
-   "performer": "Ania Magliano",
-   "wikipedia": {
-    "title": "Ania Magliano",
-    "views_30d": 38838,
-    "views_prior_30d": 85055,
-    "change": -54
-   },
+   "second_show": true,
+   "performer": null,
+   "wikipedia": null,
    "reddit": null,
    "reasons": [
-    "Wikipedia: 1295 views a day"
+    "a second show the same night at the same room"
    ]
   },
   {
-   "id": "ania-magliano-peach-fuzz-bell-house-2026-12-03",
-   "title": "Ania Magliano: Peach Fuzz",
+   "id": "the-dirty-30-bell-house-2027-01-09",
+   "title": "50FJ FEST: THE DIRTY 30!",
    "venue": "The Bell House",
-   "date": "2026-12-03",
+   "date": "2027-01-09",
+   "heat": 25,
+   "demand": "going_fast",
+   "availability": null,
+   "second_show": true,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "a second show the same night at the same room"
+   ]
+  },
+  {
+   "id": "steve-martin-presents-union-hall-2026-12-06",
+   "title": "Steve Martin Presents with Andrew Dismukes and Michael Good",
+   "venue": "Union Hall",
+   "date": "2026-12-06",
    "heat": 20,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Andrew Dismukes",
+   "wikipedia": {
+    "title": "Andrew Dismukes",
+    "views_30d": 39750,
+    "views_prior_30d": 27146,
+    "change": 46
+   },
+   "reddit": {
+    "phrase": "Andrew Dismukes",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "tickets available",
+    "Wikipedia: 1325 views a day"
+   ]
+  },
+  {
+   "id": "jessica-kirson-nycc-2027-01-12",
+   "title": "Jessica Kirson Live in New York",
+   "venue": "New York Comedy Club (Midtown)",
+   "date": "2027-01-12",
+   "heat": 15,
    "demand": null,
    "availability": null,
    "second_show": false,
-   "performer": "Ania Magliano",
+   "performer": "Jessica Kirson",
    "wikipedia": {
-    "title": "Ania Magliano",
-    "views_30d": 38838,
-    "views_prior_30d": 85055,
-    "change": -54
+    "title": "Jessica Kirson",
+    "views_30d": 12993,
+    "views_prior_30d": 14466,
+    "change": -10
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Jessica Kirson",
+    "posts_30d": 1,
+    "upvotes": 2,
+    "comments": 0,
+    "subreddits": [
+     "longislandliveevents"
+    ],
+    "top": {
+     "title": "Stand-Up this Weekend - Zarna Garg, Jessica Kirson, Yannis Pappas, Joey Kola and more are all coming to Long Island!",
+     "subreddit": "longislandliveevents",
+     "score": 2,
+     "url": "https://www.reddit.com/r/longislandliveevents/comments/1xn692k/standup_this_weekend_zarna_garg_jessica_kirson/"
+    }
+   },
    "reasons": [
-    "Wikipedia: 1295 views a day"
+    "Wikipedia: 433 views a day",
+    "Reddit: 1 post in 30 days, 2 upvotes (top: r/longislandliveevents)"
+   ]
+  },
+  {
+   "id": "ryan-davis-brooklyn-improv-2026-12-11",
+   "title": "Ryan Davis",
+   "venue": "Brooklyn Improv",
+   "date": "2026-12-11",
+   "heat": 11,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Ryan Davis",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Ryan Davis",
+    "posts_30d": 2,
+    "upvotes": 54,
+    "comments": 24,
+    "subreddits": [
+     "PodcastSnarks",
+     "Killtony"
+    ],
+    "top": {
+     "title": "Ryan Davis says white comics need to get better at comedy because too many of them lean on Black jokes as their main material",
+     "subreddit": "PodcastSnarks",
+     "score": 54,
+     "url": "https://www.reddit.com/r/PodcastSnarks/comments/1xvdzlj/ryan_davis_says_white_comics_need_to_get_better/"
+    }
+   },
+   "reasons": [
+    "Reddit: 2 posts in 30 days, 54 upvotes (top: r/PodcastSnarks)"
    ]
   },
   {
@@ -245,7 +447,14 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Immigrant Jam",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available",
     "3 listings this month"
@@ -262,7 +471,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -278,7 +494,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -294,7 +517,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -310,7 +540,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -326,31 +563,17 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Immigrant Jam",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available",
     "3 listings this month"
-   ]
-  },
-  {
-   "id": "jessica-kirson-nycc-2027-01-12",
-   "title": "Jessica Kirson Live in New York",
-   "venue": "New York Comedy Club (Midtown)",
-   "date": "2027-01-12",
-   "heat": 10,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Jessica Kirson",
-   "wikipedia": {
-    "title": "Jessica Kirson",
-    "views_30d": 12574,
-    "views_prior_30d": 14466,
-    "change": -13
-   },
-   "reddit": null,
-   "reasons": [
-    "Wikipedia: 419 views a day"
    ]
   },
   {
@@ -379,11 +602,18 @@
    "performer": "Ismael Loutfi",
    "wikipedia": {
     "title": "Ismael Loutfi",
-    "views_30d": 129,
+    "views_30d": 133,
     "views_prior_30d": 90,
-    "change": 43
+    "change": 48
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Ismael Loutfi",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -431,7 +661,14 @@
    "second_show": false,
    "performer": "Nick Mestad",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Nick Mestad",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -440,6 +677,22 @@
    "id": "loose-lips-club-cumming-2026-12-02",
    "title": "Loose Lips Comedy Show",
    "venue": "Club Cumming",
+   "date": "2026-12-02",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "punching-bag-winter-showcase-2026-12-02",
+   "title": "PUNCHING BAG -Winter Showcase 1",
+   "venue": "Punching Bag Comedy",
    "date": "2026-12-02",
    "heat": 0,
    "demand": null,
@@ -480,11 +733,18 @@
    "performer": "Gina Brillon",
    "wikipedia": {
     "title": "Gina Brillon",
-    "views_30d": 1072,
+    "views_30d": 1104,
     "views_prior_30d": 1165,
-    "change": -8
+    "change": -5
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gina Brillon",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -604,7 +864,14 @@
    "second_show": false,
    "performer": "Black Cat Fridays",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Black Cat Fridays",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -760,6 +1027,29 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "brian-scott-mcfadden-comic-strip-2026-12-07",
+   "title": "Brian Scott McFadden",
+   "venue": "Comic Strip Live",
+   "date": "2026-12-07",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Brian Scott McFadden",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Brian Scott McFadden",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "a-true-york-st-marks-2026-12-07",
@@ -980,20 +1270,6 @@
    "reasons": []
   },
   {
-   "id": "ryan-davis-brooklyn-improv-2026-12-11",
-   "title": "Ryan Davis",
-   "venue": "Brooklyn Improv",
-   "date": "2026-12-11",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Ryan Davis",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
    "id": "grove-comedy-grove-34-2026-12-11",
    "title": "Grove Comedy",
    "venue": "Grove 34",
@@ -1008,6 +1284,22 @@
    "reasons": []
   },
   {
+   "id": "funny-people-uesc-2026-12-11",
+   "title": "FUNNY PEOPLE Live | Stand-Up Comedy on the Upper East Side",
+   "venue": "Upper East Side Comedy Club",
+   "date": "2026-12-11",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "friday-night-laughs-st-marks-2026-12-11",
    "title": "Friday Night Laughs Comedy Show",
    "venue": "St. Marks Comedy Club",
@@ -1020,6 +1312,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "late-night-stand-up-uesc-2026-12-11",
+   "title": "Friday Night Comedy | Late Night Stand-Up on the Upper East Side",
+   "venue": "Upper East Side Comedy Club",
+   "date": "2026-12-11",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "a-true-york-st-marks-2026-12-12",
@@ -1053,6 +1361,22 @@
    "id": "brownpoint-comedy-alke-cafe-2026-12-12",
    "title": "BrownPoint Comedy NYC",
    "venue": "Alke Cafe",
+   "date": "2026-12-12",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "stand-up-comedy-nyc-top-comedians-uesc-2026-12-12",
+   "title": "Stand-Up Comedy NYC | Top Comedians on the Upper East Side",
+   "venue": "Upper East Side Comedy Club",
    "date": "2026-12-12",
    "heat": 0,
    "demand": null,
@@ -1104,7 +1428,14 @@
    "second_show": false,
    "performer": "Clint Coley",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Clint Coley",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1118,7 +1449,14 @@
    "second_show": false,
    "performer": "Mike Feeney",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Mike Feeney",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1160,7 +1498,14 @@
    "second_show": false,
    "performer": "Double Edged",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Double Edged",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1318,7 +1663,14 @@
    "second_show": false,
    "performer": "Martin Urbano",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Martin Urbano",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1420,7 +1772,14 @@
    "second_show": false,
    "performer": "Sunday Funday",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Sunday Funday",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1664,7 +2023,14 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Famous Last Words",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1673,6 +2039,22 @@
    "id": "pretty-major-union-hall-2026-12-29",
    "title": "PRETTY MAJOR Hosted by Jay Jurden",
    "venue": "Union Hall",
+   "date": "2026-12-29",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "peru-flores-handle-with-care-littlefield-2026-12-29",
+   "title": "PERU FLORES: HANDLE WITH CARE",
+   "venue": "Littlefield",
    "date": "2026-12-29",
    "heat": 0,
    "demand": null,
@@ -1724,7 +2106,14 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Wednesday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1768,7 +2157,14 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Best Year Ever",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1960,7 +2356,14 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Yurie Collins",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1990,10 +2393,38 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
+  },
+  {
+   "id": "joey-avery-sesh-2027-01-07",
+   "title": "Joey Avery",
+   "venue": "Sesh Comedy",
+   "date": "2027-01-07",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Joey Avery",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Joey Avery",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": []
   },
   {
    "id": "hobocop-grisly-pear-2027-01-07",
@@ -2013,6 +2444,20 @@
    "id": "6pm-comedy-show-grisly-pear-2027-01-08",
    "title": "6PM Comedy Show at The Grisly Pear Greenwich Village",
    "venue": "The Grisly Pear",
+   "date": "2027-01-08",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "50-first-jokes-bell-house-2027-01-08",
+   "title": "50 First Jokes Fest: 20th Annual \"50 First Jokes\" #1",
+   "venue": "The Bell House",
    "date": "2027-01-08",
    "heat": 0,
    "demand": null,
@@ -2076,6 +2521,34 @@
    "title": "Comedia Criolla (En Español)",
    "venue": "New York Comedy Club (Upper West Side)",
    "date": "2027-01-10",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "50-first-jokes-bell-house-2027-01-10",
+   "title": "50 First Jokes Fest: 20th Annual \"50 First Jokes\" #2",
+   "venue": "The Bell House",
+   "date": "2027-01-10",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "chelsea-peretti-back-to-work-bell-house-2027-01-11",
+   "title": "BACK TO WORK (IN PROGRESS) Chelsea Peretti Live",
+   "venue": "The Bell House",
+   "date": "2027-01-11",
    "heat": 0,
    "demand": null,
    "availability": null,
