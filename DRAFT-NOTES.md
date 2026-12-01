@@ -3366,8 +3366,8 @@ is no app id, no app secret, and no second token.
 ## 2026-12-01 (20:30 UTC) — IG story for tonight: frame rendered and published, publish blocked on the expired token
 
 **The frame is live on the site. The story did NOT go up on Instagram.** The
-Meta token is still dead — 20th consecutive day. The publish was attempted
-exactly once and not retried.
+Meta token is still dead — day 18 since the expiry, and the 20th run in a row
+to fail on it. The publish was attempted exactly once and not retried.
 
 **Frame:** `web/assets/ig/story-2026-12-01.jpg` (1080x1920, 280 KB), rendered
 with `npm run ig-card -- --story`. Background is the Littlefield / Eventbrite
@@ -3412,7 +3412,7 @@ token - Cannot parse access token". The token in `.env` is still the same
 
 `POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
 2026-11-12), so there was **no "IG post log" commit and no empty commit to
-force**. The feed is **20 days dark**; the newest live post is still
+force**. The feed is **19 days dark**; the newest live post is still
 `Dfp8nl3gMT6`.
 
 **Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
