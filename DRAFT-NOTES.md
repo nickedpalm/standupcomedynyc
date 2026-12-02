@@ -3616,3 +3616,41 @@ and THE DIRTY 30!.
 
 `npm test` passes at **153 picks**, build succeeded. All 43 poster files are
 present and their sha256 and byte counts match their records.
+
+## 2026-12-02 — IG cards for tonight: two blurbs corrected before publishing
+
+The 19:00 carousel run found two problems in tonight's blurbs that
+`npm test` cannot see, and fixed both before rendering.
+
+**1. The Ania Magliano blurb was factually wrong.** It read "the same week
+she finishes a Taskmaster series run — a sharp, fast hour from a comic who
+turned a CBS gig into the best joke machine on television." Two errors: her
+Taskmaster run (series 20, Channel 4) **aired from 11 September to 13
+November 2025** — it was over a year before this show, not the same week —
+and she is on **SNL UK** (Sky One, since March 2026, and a Weekend Update
+anchor), not CBS. The blurb now reads: "Ania Magliano opens Peach Fuzz at
+the Bell House, an hour from the SNL UK Weekend Update anchor and Taskmaster
+runner-up who has done Edinburgh twice." Sources: Wikipedia's Ania Magliano
+article (series 20 placement, second place behind Maisie Adam) and the
+Taskmaster episode list.
+
+**2. Two card deks truncated into fragments.** The card dek caps a blurb at
+180 characters and the caption at 240, so a blurb between the two reads
+whole in the caption and cut off on the card. Loose Lips ("...Abe Shapiro.")
+and Ania ("...a sharp.") both landed in that band and both cut at a comma,
+leaving a fragment. Both were rewritten to fit the card cap whole:
+
+- Loose Lips: "Oversharing is the format here, hosted by Fallon Boles and
+  Vass Kazee, with Sean Patton, Abe Shapiro and Marito Lopez on the bill, and
+  a seven o'clock start." (157 chars)
+- Ania Magliano: as above (150 chars)
+
+The Loose Lips lineup and the 7pm start were re-checked against the room's
+own show page (clubcummingnyc.com), which lists hosts Fallon Boles and Vass
+Kazee with Marito Lopez, MC Nanda, Sean Patton, Abe Shapiro, Jamie Linn
+Watson and Sureni Weerasekera, 6:30pm doors, 7pm show, $15 GA.
+
+**The render was read back with vision before publishing.** All six cards
+(cover + 5 picks) were opened: the cover's baked-in "5 SHOWS WORTH YOUR
+WEDNESDAY" agrees with the caption's "5 good bets", no artwork carries a
+conflicting count or date, and every dek now ends as a complete sentence.
