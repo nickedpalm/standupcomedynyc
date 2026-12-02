@@ -267,6 +267,37 @@
   "verification_note": "The Landline Eventbrite listing gives Thursday December 3, doors 8pm, show 8:30pm to 10pm, free with a reserved spot entering you in a drawing for a free drink, and a food pop-up usually running. Myka Fox, Max Fine, Kelly Collette, Matt Goldich, Gabbie Watts and Darragh White are on the bill. The end time is on the listing, so end_time_confirmed is true."
  },
  {
+  "id": "brownie-points-flop-house-2026-12-03",
+  "title": "Brownie Points Comedy Show",
+  "date": "2026-12-03",
+  "starts_at": "2026-12-03T21:30:00-05:00",
+  "ends_at": "2026-12-03T23:00:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "9:30pm · doors 9pm",
+  "venue": "Flop House Comedy",
+  "neighborhood": "Williamsburg",
+  "price_amount": 23.18,
+  "price_label": "$23.18",
+  "ticket_url": "https://www.eventbrite.com/e/brownie-points-comedy-show-tickets-2005711029682",
+  "source_url": "https://www.eventbrite.com/e/brownie-points-comedy-show-tickets-2005711029682",
+  "verified_at": "2026-12-02",
+  "description": "A Brooklyn showcase built around comics of color, and every ticket comes with a brownie, which is the cheapest way I know to end a Thursday with something going on in Williamsburg.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/brownie-points-flop-house-2026-12-03.jpg",
+   "width": 940,
+   "height": 470,
+   "source_url": "https://www.eventbrite.com/e/brownie-points-comedy-show-tickets-2005711029682",
+   "credit": "Artwork: Flop House Comedy / show organizer",
+   "alt": "Brownie Points Comedy Show artwork with a brownie covered in candy and the host Demetrius Fields in the corner.",
+   "kind": "undated official show artwork"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The Eventbrite page gives 9pm doors, 9:30pm show, 1 hour 30 minutes, no refunds, general admission only, and says every ticket comes with a free brownie. The flyer says \"Stand Up Comedy With Comedians Of Color\" and names host Demetrius Fields. All-in price from the ticket-information endpoint: $23.18."
+ },
+ {
   "id": "demetri-martin-bell-house-2026-12-04",
   "title": "Demetri Martin: Standup Comedy for Christmas",
   "date": "2026-12-04",
@@ -496,6 +527,37 @@
   "demand": null,
   "demand_checked": "2026-12-02",
   "verification_note": "The producer's own listing page states: \"Our next show is FRIDAY - DECEMBER 4th, 2026 - 9 PM Featuring this stellar lineup: Kate Willett, Salma Zaky, Olivia Stadler, Shelby Latterman, Alex Pavone\", at Black Cat LES, 172 Rivington St, with doors and the playlist at 8:30pm, and it says \"RSVP early - it's been sold out all year!\" The ticket tiers run from $0 to $17.85, so the entry is free. The Eventbrite ticket-information endpoint for this event reads salesStatus on_sale, isSoldOut false, minimum price $0 and maximum $17.85, with 12 sold."
+ },
+ {
+  "id": "isa-medina-and-friends-union-hall-2026-12-04",
+  "title": "Isa Medina and Friends",
+  "date": "2026-12-04",
+  "starts_at": "2026-12-04T22:00:00-05:00",
+  "ends_at": "2026-12-04T23:30:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "10pm · doors 9:30pm",
+  "venue": "Union Hall",
+  "neighborhood": "Park Slope",
+  "price_amount": 19.26,
+  "price_label": "$19.26",
+  "ticket_url": "https://www.eventbrite.com/e/isa-medina-and-friends-tickets-2005293089612",
+  "source_url": "https://www.eventbrite.com/e/isa-medina-and-friends-tickets-2005293089612",
+  "verified_at": "2026-12-02",
+  "description": "A late Friday hour with Isa Medina and friends, where the point is the crowd work: Sydnee Washington, Gus Heagerty and Corey B are the names on the bill, and the room goes long on the town.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/isa-medina-and-friends-union-hall-2026-12-04.jpg",
+   "width": 940,
+   "height": 529,
+   "source_url": "https://www.eventbrite.com/e/isa-medina-and-friends-tickets-2005293089612",
+   "credit": "Artwork: Union Hall / show organizer",
+   "alt": "Isa Medina and Friends flyer for Friday December 4 at Union Hall, with Gus Heagerty, Sydnee Washington and Corey B named on the bill.",
+   "kind": "dated event flyer"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The Eventbrite page gives 9:30pm doors, 10pm show, 1 hour 30 minutes, 21+, no refunds, and names Isa Medina with Gus Heagerty, Sydnee Washington and Corey B, and calls it a night of stand up and crowd work. All-in price from the ticket-information endpoint: $19.26."
  },
  {
   "id": "high-line-comedy-club-2026-12-05",
@@ -909,6 +971,37 @@
   "demand_checked": "2026-12-02"
  },
  {
+  "id": "frankensteins-baby-union-hall-2026-12-07",
+  "title": "Frankenstein's Baby",
+  "date": "2026-12-07",
+  "starts_at": "2026-12-07T19:30:00-05:00",
+  "ends_at": "2026-12-07T21:00:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "7:30pm · doors 7pm",
+  "venue": "Union Hall",
+  "neighborhood": "Park Slope",
+  "price_amount": 15.92,
+  "price_label": "$15.92 advance",
+  "ticket_url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2005096386267",
+  "source_url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2005096386267",
+  "verified_at": "2026-12-02",
+  "description": "The people behind Butterboy put a rotating host in the chair and hand the mic to the guests, and on this one it is Jake Cornell, Tata Sherise and Matthew Broussard working out what lands.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/frankensteins-baby-union-hall-2026-12-07.jpg",
+   "width": 940,
+   "height": 470,
+   "source_url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2005096386267",
+   "credit": "Artwork: Union Hall / show organizer",
+   "alt": "Frankenstein's Baby poster with the names Josh Gondelman, Joyelle Nicole Johnson, Alison Leiby and Tyrone Thornhill, and the line \"Every first and third Monday of the month.\"",
+   "kind": "undated official show artwork"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The Eventbrite page gives 7pm doors, 7:30pm show, 1 hour 30 minutes, 21+, no refunds, and names the rotating hosts Josh Gondelman, Joyelle Nicole Johnson, Alison Leiby and Tyrone Thornhill, music from Donwill, and the special guests Jake Cornell, Tata Sherise and Matthew Broussard. All-in price from the ticket-information endpoint: $15.92 advance."
+ },
+ {
   "id": "rb-karaoke-comedy-comedy-in-harlem-2026-12-07",
   "title": "R&B Karaoke and Comedy",
   "date": "2026-12-07",
@@ -922,13 +1015,14 @@
   "price_label": "$12.50 all-in",
   "ticket_url": "https://www.comedyinharlem.com/shows/385195",
   "source_url": "https://www.comedyinharlem.com/shows/385195",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "Monifah and Jamie Roberts host an R&B karaoke night with comedy between the songs, steps from the A, B, C and D at 145th Street, and a $12.50 all-in ticket for the whole night.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the club's own show page today: the R&B Karaoke and Comedy run is listed Mondays from December 7 to December 28, doors 7pm, show 8pm, 21+, and the all-in price is $12.50."
  },
  {
   "id": "brian-scott-mcfadden-comic-strip-2026-12-07",
@@ -1026,7 +1120,7 @@
   "price_label": "See ticket page for price",
   "ticket_url": "https://www.ticketmaster.com/the-silver-lining-with-gianmarco-soresi-brooklyn-new-york-12-08-2026/event/30006509E41C50E6",
   "source_url": "https://www.livenation.com/event/1AYZkfaGkd06AdJ/the-silver-lining-with-gianmarco-soresi",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "Soresi's Silver Lining takes a Tuesday Bell House date nine days after the Sunday one - doors 6:30pm, show 7:30pm, and the billing has him sharing the bill with a cast of special guest comedians.",
   "featured": false,
   "tier": "special",
@@ -1041,7 +1135,8 @@
    "alt": "Gianmarco Soresi at The Bell House - promotional artwork.",
    "kind": "undated official show artwork"
   },
-  "id": "silver-lining-gianmarco-soresi-bell-house-2026-12-08"
+  "id": "silver-lining-gianmarco-soresi-bell-house-2026-12-08",
+  "verification_note": "Re-read the Live Nation page today: The Silver Lining with Gianmarco Soresi at The Bell House, Tuesday December 8 at 7:30pm. The page still sells through Ticketmaster and does not print a price."
  },
  {
   "id": "not-ripe-bananas-wscc-2026-12-08",
@@ -1118,13 +1213,14 @@
   "price_label": "$10",
   "ticket_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2026-12-08-93cb0c4a",
   "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2026-12-08-93cb0c4a",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "Ten dollars, a gong, and a Tuesday night in the St. Marks back room where the audience decides how long anyone gets.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the club's own show page today: The Gong Show hosted by Robert Punchur, doors 9pm, show 9:30pm, $8 ticket plus $2 service, two-drink minimum, 18+. The page prints the same 9:30pm to 11pm window the board carries."
  },
  {
   "id": "ivan-richter-punching-bag-2026-12-09",
@@ -1162,13 +1258,14 @@
   "price_label": "$17",
   "ticket_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2026-12-09-6affa7af",
   "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2026-12-09-6affa7af",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "The early Wednesday show in the brick room, the one that runs before the late band and finishes while there is still a street to walk home down.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the club's own show page today: Down Bad Comedy Show, Wednesday December 9 at 7:30pm, tickets from $15. The page's price field reads $17.00, which is the all-in number the board carries."
  },
  {
   "id": "gorge-night-jake-cornell-club-cumming-2026-12-09",
@@ -1346,6 +1443,37 @@
   "verification_note": "The club's own show page gives Thursday December 10 at 7pm for The Party Clown Party and prints the end time, 8:30pm, so end_time_confirmed is true. The page states a two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without."
  },
  {
+  "id": "bodega-chat-live-union-hall-2026-12-10",
+  "title": "Bodega Chat Live",
+  "date": "2026-12-10",
+  "starts_at": "2026-12-10T19:30:00-05:00",
+  "ends_at": "2026-12-10T21:00:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "7:30pm · doors 7pm",
+  "venue": "Union Hall",
+  "neighborhood": "Park Slope",
+  "price_amount": 15.92,
+  "price_label": "$15.92",
+  "ticket_url": "https://www.eventbrite.com/e/bodega-chat-live-tickets-2004793849371",
+  "source_url": "https://www.eventbrite.com/e/bodega-chat-live-tickets-2004793849371",
+  "verified_at": "2026-12-02",
+  "description": "Michelladonna reads the chat out loud while the comics answer, so the room and the phone end up in the same joke; Anania, Holmes, Carolina Montesquieu and Roberto Soto are on the bill.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/bodega-chat-live-union-hall-2026-12-10.jpg",
+   "width": 940,
+   "height": 470,
+   "source_url": "https://www.eventbrite.com/e/bodega-chat-live-tickets-2004793849371",
+   "credit": "Artwork: Union Hall / show organizer",
+   "alt": "Bodega Chat Live flyer for Thursday December 10 at Union Hall, with Michelladonna, Anania, Holmes, Carolina Montesquieu and Roberto Soto named on the bill.",
+   "kind": "dated event flyer"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The Eventbrite page gives 7pm doors, 7:30pm show, 1 hour 30 minutes, 21+, no refunds, and names Michelladonna with Anania, Holmes, Carolina Montesquieu and Roberto Soto. All-in price from the ticket-information endpoint: $15.92."
+ },
+ {
   "id": "stand-up-comedy-nyc-uesc-2026-12-10",
   "title": "Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show",
   "date": "2026-12-10",
@@ -1426,13 +1554,14 @@
   "price_label": "$15 incl. fees ($13 + $2 service)",
   "ticket_url": "https://www.stmarkscomedy.com/shows/the-comedy-olympics-2026-12-11-3180413a",
   "source_url": "https://www.stmarkscomedy.com/shows/the-comedy-olympics-2026-12-11-3180413a",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "Five comics, ten minutes each, and the audience picks the gold, silver and bronze before the medalists go on again in the podium show two weeks later.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the club's own show page today: The Comedy Olympics, Friday December 11 at 6:30pm, $13 ticket plus $2 service, two-drink minimum, 18+. The page's price field reads $15.00, matching the board."
  },
  {
   "id": "ryan-davis-brooklyn-improv-2026-12-11",
@@ -1467,6 +1596,37 @@
   "verification_note": "The venue’s own event page confirms Ryan Davis plays the Main Room four times on Friday December 11, at 7pm and 9:30pm, with the ticket at $33.36 general admission and $52.77 for reserved VIP seating. The ticket page adds a two-item minimum in the showroom, general-admission seating first-come and 21+."
  },
  {
+  "id": "boyz-in-the-woods-friends-and-lovers-2026-12-11",
+  "title": "Boyz In The Woods Comedy",
+  "date": "2026-12-11",
+  "starts_at": "2026-12-11T19:00:00-05:00",
+  "ends_at": "2026-12-11T21:30:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "7pm",
+  "venue": "Friends and Lovers",
+  "neighborhood": "Crown Heights",
+  "price_amount": 14.64,
+  "price_label": "$14.64",
+  "ticket_url": "https://www.eventbrite.com/e/boyz-in-the-woods-comedy-tickets-2005730098718",
+  "source_url": "https://www.eventbrite.com/e/boyz-in-the-woods-comedy-tickets-2005730098718",
+  "verified_at": "2026-12-02",
+  "description": "Tawanda Gona, Jeff Wright and Joshua Stokes run this one every second Friday in the Crown Heights dance bar, and the room keeps the door open long enough for the crowd to talk.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/boyz-in-the-woods-friends-and-lovers-2026-12-11.jpg",
+   "width": 940,
+   "height": 470,
+   "source_url": "https://www.eventbrite.com/e/boyz-in-the-woods-comedy-tickets-2005730098718",
+   "credit": "Artwork: Friends and Lovers / show organizer",
+   "alt": "Boyz In The Woods Comedy artwork in red block letters over a photograph of the room, with the hosts Tawanda Gona, Jeff Wright and Josh Stokes named at the top.",
+   "kind": "undated official show artwork"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The Eventbrite page gives Friday December 11, 7pm to 9:30pm, 2 hours 30 minutes, in person, refunds up to 7 days before, and says the hosts Tawanda Gona, Jeff Wright and Joshua Stokes are back to bring Boyz in the Woods, a live comedy showcase every second Friday. All-in price from the ticket-information endpoint: $14.64."
+ },
+ {
   "id": "grove-comedy-grove-34-2026-12-11",
   "title": "Grove Comedy",
   "date": "2026-12-11",
@@ -1476,17 +1636,18 @@
   "time_label": "7:30pm",
   "venue": "Grove 34",
   "neighborhood": "Astoria",
-  "price_amount": null,
-  "price_label": "See show page for price",
+  "price_amount": 16.33,
+  "price_label": "$16.33 incl. sales tax",
   "ticket_url": "https://grove34.com/shows/grove-comedy-11dec",
   "source_url": "https://grove34.com/shows/grove-comedy-11dec",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "Grove 34's Friday showcase in Astoria, a curated mix of names you know and comics about to be, and the one room on this list that takes your own bottle for a $25 corking fee.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the room's own show page today: Grove Comedy, Friday December 11 at 7:30pm, general admission $16.33 including sales tax, doors 15 minutes before. The board carried no price; this one now does."
  },
  {
   "id": "funny-people-uesc-2026-12-11",
@@ -1533,13 +1694,14 @@
   "price_label": "$23.50",
   "ticket_url": "https://www.stmarkscomedy.com/shows/friday-night-laughs-comedy-show-2026-12-11-24f4e3e2",
   "source_url": "https://www.stmarkscomedy.com/shows/friday-night-laughs-comedy-show-2026-12-11-24f4e3e2",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "The Friday night show at St. Marks, the one the room builds its week around, on the same bill as the 6:30 if you want the long version of a Friday in the East Village.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the club's own show page today: Friday Night Laughs Comedy Show, doors 8pm, show 8:30pm to 10pm, $21.50 ticket plus $2 service, two-drink minimum, 18+. Lineup on the page: Shivani Dave, Alexis Carabano, Danny Carabano, Macy Kwok."
  },
  {
   "id": "late-night-stand-up-uesc-2026-12-11",
@@ -1700,13 +1862,14 @@
   "price_label": "$23.50",
   "ticket_url": "https://www.stmarkscomedy.com/shows/speakeasy-saturday-night-2026-12-12-bae698d0",
   "source_url": "https://www.stmarkscomedy.com/shows/speakeasy-saturday-night-2026-12-12-bae698d0",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "The Saturday 8:30 in the East Village speakeasy, the room at its full and loudest on the weekend, with a late show behind it if the first one goes well.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the club's own show page today: Speakeasy Saturday Night, doors 8pm, show 8:30pm to 10pm, $21.50 ticket plus $2 service, two-drink minimum, 18+."
  },
  {
   "id": "down-bad-comedy-show-st-marks-2026-12-13",
@@ -2092,6 +2255,37 @@
   "verification_note": "The Landline Eventbrite listing gives Thursday December 17, doors 8pm, show 8:30pm to 10pm, free with a reserved spot entering you in a drawing for a free drink. Chris Barnes, Sam Evans, Salma Zaky, Hannah Jones, Erik Bergstrom and Vernon Payne are on the bill. The end time is on the listing, so end_time_confirmed is true."
  },
  {
+  "id": "dont-tell-mama-dec-18-2026",
+  "title": "Comedy Night at Don't Tell Mama",
+  "date": "2026-12-18",
+  "starts_at": "2026-12-18T19:00:00-05:00",
+  "ends_at": "2026-12-18T21:00:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "7pm · doors 6:15pm",
+  "venue": "Don't Tell Mama",
+  "neighborhood": "Times Square",
+  "price_amount": 28.52,
+  "price_label": "$28.52",
+  "ticket_url": "https://www.eventbrite.com/e/comedy-night-at-dont-tell-mama-tickets-2005488016644",
+  "source_url": "https://www.eventbrite.com/e/comedy-night-at-dont-tell-mama-tickets-2005488016644",
+  "verified_at": "2026-12-02",
+  "description": "The Friday night room on Restaurant Row, with Tom Eschelman, Anthony LeDonne and Miss Lissa on the bill and a headliner still to be named; the bar is cash only, so bring a twenty.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/dont-tell-mama-dec-18-2026.jpg",
+   "width": 940,
+   "height": 470,
+   "source_url": "https://www.eventbrite.com/e/comedy-night-at-dont-tell-mama-tickets-2005488016644",
+   "credit": "Artwork: Killer Comedy Productions / Don't Tell Mama",
+   "alt": "Killer Comedy Night artwork for Don't Tell Mama, with the logo for the Friday comedy night and no date printed.",
+   "kind": "undated official show artwork"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The Eventbrite page gives 7pm show, 6:15pm doors, 2 hours, 18+, a $25 ticket plus a $20 two-drink minimum, and says the room is cash only for food and drink. The room's own show page for the same date says $25 presale, $30 at the door, seating at 6:30pm, no late entries, and a showroom that is not wheelchair accessible. All-in price from the ticket-information endpoint: $28.52."
+ },
+ {
   "id": "friday-night-laughs-st-marks-2026-12-18",
   "title": "Friday Night Laughs Comedy Show",
   "date": "2026-12-18",
@@ -2366,6 +2560,37 @@
   "demand_checked": "2026-12-02"
  },
  {
+  "id": "good-eggs-nycc-uws-2026-12-21",
+  "title": "Good Eggs Presented by Mark Normand, Gary Vider, Matt Ruby",
+  "date": "2026-12-21",
+  "starts_at": "2026-12-21T19:30:00-05:00",
+  "ends_at": "2026-12-21T21:30:00-05:00",
+  "end_time_confirmed": false,
+  "time_label": "7:30pm",
+  "venue": "New York Comedy Club (Upper West Side)",
+  "neighborhood": "Upper West Side",
+  "price_amount": 30.85,
+  "price_label": "$30.85 GA incl. fees ($25 + $5.85)",
+  "ticket_url": "https://newyorkcomedyclub.com/events/good-eggs-presented-by-mark-normand-gary-vider-matt-ruby-2026-12-21193000",
+  "source_url": "https://newyorkcomedyclub.com/events/good-eggs-presented-by-mark-normand-gary-vider-matt-ruby-2026-12-21193000",
+  "verified_at": "2026-12-02",
+  "description": "The Monday night at the Upper West Side room where Normand, Vider and Ruby host their own show and often go up themselves, in a week the room has the holiday shows running around it.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/good-eggs-dec21.jpg",
+   "width": 978,
+   "height": 660,
+   "source_url": "https://newyorkcomedyclub.com/events/good-eggs-presented-by-mark-normand-gary-vider-matt-ruby-2026-12-21193000",
+   "credit": "Artwork: New York Comedy Club",
+   "alt": "Good Eggs artwork in cream and orange letters on black, with no date printed.",
+   "kind": "undated official show artwork"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The club's own event page gives Monday December 21, 7:30 PM, at the Upper West Side location, and prints $30.85 general admission ($25 + $5.85 fee), $41.72 premium seating and $117.82 premium for three, with a $20-item minimum per person in the showroom, ages 16+, NY tax and 18% gratuity extra, and all sales final. The page describes the show as presented by Mark Normand, Gary Vider and Matt Ruby, who often perform in the lineup, and quotes Time Out NY calling it one of the best weekly shows in the city. The page prints no end time, so ends_at is an estimate."
+ },
+ {
   "id": "rb-karaoke-comedy-comedy-in-harlem-2026-12-21",
   "title": "R&B Karaoke and Comedy Hosted by Monifah and Jamie Roberts",
   "date": "2026-12-21",
@@ -2463,6 +2688,37 @@
   "demand_checked": "2026-12-02"
  },
  {
+  "id": "nice-try-nycc-east-village-2026-12-22",
+  "title": "Nice Try",
+  "date": "2026-12-22",
+  "starts_at": "2026-12-22T20:00:00-05:00",
+  "ends_at": "2026-12-22T22:00:00-05:00",
+  "end_time_confirmed": false,
+  "time_label": "8pm",
+  "venue": "New York Comedy Club (East Village)",
+  "neighborhood": "East Village",
+  "price_amount": 30.85,
+  "price_label": "$30.85 GA incl. fees ($25 + $5.85)",
+  "ticket_url": "https://newyorkcomedyclub.com/events/nice-try-2026-12-22200000",
+  "source_url": "https://newyorkcomedyclub.com/events/nice-try-2026-12-22200000",
+  "verified_at": "2026-12-02",
+  "description": "Kosta's weekly room where comics try a bit out on the audience for the first time, so the crowd hears the joke before anyone else does.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/nice-try-dec22.jpg",
+   "width": 1223,
+   "height": 660,
+   "source_url": "https://newyorkcomedyclub.com/events/nice-try-2026-12-22200000",
+   "credit": "Artwork: New York Comedy Club",
+   "alt": "Michael Kosta smiling and holding a card that reads NICE TRY, the photo on the listing for the December 22 show at New York Comedy Club.",
+   "kind": "performer photo from the event page"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The club's own event page gives Tuesday December 22, 8:00 PM, at the East Village location, and prints $30.85 general admission ($25 + $5.85 fee), $41.72 premium seating and a $13.45 college discount with a valid ID, with a $20-item minimum per person in the showroom, ages 16+, NY tax and 18% gratuity extra, and all sales final. The page describes Nice Try as the brainchild of Michael Kosta, where professional comics try out new material in front of a live audience for the first time ever. The page prints no end time, so ends_at is an estimate."
+ },
+ {
   "id": "pizzazz-gary-gulman-union-hall-2026-12-23",
   "title": "Pizzazz with Gary Gulman",
   "date": "2026-12-23",
@@ -2476,7 +2732,7 @@
   "price_label": "$19.26 ($15 + $4.26 fee)",
   "ticket_url": "https://www.eventbrite.com/e/pizzazz-with-gary-gulman-tickets-2004157228220",
   "source_url": "https://www.eventbrite.com/e/pizzazz-with-gary-gulman-tickets-2004157228220",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "Gulman works out an extended set of new material and brings a few favorite comics up with him, the week before Christmas.",
   "tier": "special",
   "featured": false,
@@ -2490,7 +2746,8 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the Eventbrite page today: Pizzazz with Gary Gulman, Wednesday December 23, 7pm doors, 7:30pm show, 1 hour 30 minutes, 21+, no refunds. All-in price from Eventbrite's ticket-information endpoint: $19.26."
  },
  {
   "id": "8pm-comedy-show-grisly-pear-2026-12-23",
@@ -2804,7 +3061,7 @@
   "price_label": "$13.61 advance ($10 + $3.61 fee); $19.26 at the door",
   "ticket_url": "https://www.eventbrite.com/e/famous-last-words-tickets-2004016740016",
   "source_url": "https://www.eventbrite.com/e/famous-last-words-tickets-2004016740016",
-  "verified_at": "2026-11-17",
+  "verified_at": "2026-12-02",
   "description": "Michael Longfellow's monthly jam session with Neel Ghosh, Katrina Davis and Zubi Ahmed, and a new special guest every month — the Monday after Christmas.",
   "tier": "special",
   "featured": false,
@@ -2818,7 +3075,8 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-02"
+  "demand_checked": "2026-12-02",
+  "verification_note": "Re-read the Eventbrite page today: Famous Last Words, Monday December 28, 7:30pm to 9pm, still live. The listing carries no ticket tiers, so the price stays as the board has it."
  },
  {
   "id": "pretty-major-union-hall-2026-12-29",
@@ -3876,6 +4134,37 @@
   "featured": false,
   "demand": null,
   "demand_checked": "2026-12-02"
+ },
+ {
+  "id": "stand-up-on-the-spot-nycc-east-village-2027-01-12",
+  "title": "Stand-Up On The Spot",
+  "date": "2027-01-12",
+  "starts_at": "2027-01-12T22:30:00-05:00",
+  "ends_at": "2027-01-13T00:30:00-05:00",
+  "end_time_confirmed": false,
+  "time_label": "10:30pm",
+  "venue": "New York Comedy Club (East Village)",
+  "neighborhood": "East Village",
+  "price_amount": 34.13,
+  "price_label": "$34.13 GA incl. fees ($25 + $9.13)",
+  "ticket_url": "https://newyorkcomedyclub.com/events/stand-up-on-the-spot-w-jeremiah-watkins-2027-01-12223000",
+  "source_url": "https://newyorkcomedyclub.com/events/stand-up-on-the-spot-w-jeremiah-watkins-2027-01-12223000",
+  "verified_at": "2026-12-02",
+  "description": "The 10:30 slot on a Tuesday, where the comics write on the spot from audience suggestions instead of bringing material, with Jeremiah Watkins on the bill.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/on-the-spot-jan12.png",
+   "width": 660,
+   "height": 660,
+   "source_url": "https://newyorkcomedyclub.com/events/stand-up-on-the-spot-w-jeremiah-watkins-2027-01-12223000",
+   "credit": "Artwork: New York Comedy Club",
+   "alt": "Stand-Up On The Spot artwork with the show logo, with no date printed.",
+   "kind": "undated official show artwork"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-02",
+  "verification_note": "The club's own event page gives Tuesday January 12, 2027, 10:30 PM, at the East Village location, and prints $34.13 general admission ($25 + $9.13 fee) and $45 premium seating, with a $20-item minimum per person in the showroom, ages 16+, NY tax and 18% gratuity extra, and all sales final. The page names Jeremiah Watkins as the featured comic and says the show was recently named by GQ Magazine as one of the five funniest nights in America. The poster for the show says no prepared material and that the comics create stand-up on the spot off audience suggestions. The page prints no end time, so ends_at is an estimate."
  },
  {
   "id": "peter-and-friends-st-marks-2027-02-06",

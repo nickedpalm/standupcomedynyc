@@ -589,3 +589,34 @@ Generated from `npm run heat` + `npm run research-plan` (last30days for the two 
 ## Demand tags read today
 - **Sold out:** Demetri Martin: Standup Comedy for Christmas (The Bell House, Dec 4 and Dec 5), ISMO: Live! (Brooklyn Improv, Dec 4), Alyce Chan (New York Comedy Club Upper West Side, Dec 8), Gavin Matts: (failure) (Union Hall, Dec 9), Ralph Barbosa (The Bell House, Dec 14).
 - **Going fast:** Demetri Martin (a second show the same night at the same room), Ania Magliano's two Peach Fuzz sets at heat 39 (Wikipedia 1,361 views a day, three Reddit posts in 30 days), Jeff Scheen Special Taping (Littlefield, Dec 1) and the Upper East Side Comedy Club's Dec 4 show (both on the second-show signal).
+
+# Heat notes — 2026-12-02
+
+Generated from `npm run heat` + `npm run research-plan` (last30days for the four names under `run`; reuse cached notes for the ten under `reuse`).
+
+## Rankings
+- 20 performers ranked from static data
+- Run 4, reuse 10 cached, skip 10
+- ~180,000 tokens saved from the research-plan
+
+## Run notes
+- **Andrew Dismukes** (Union Hall, Dec 6): almost nothing recent — Reddit's keyless search returned zero threads and Hacker News found one story that is not about the comedian (an AI encryption item with a similar name). His Union Hall Sunday slot stands on the room's own calendar and the show's bill, not on buzz.
+- **Michael Good** (Union Hall, Dec 6): no recent data at all — Reddit came back HTTP 429 and Hacker News' twelve hits were all other Michael Goods, led by Michael Caine's death and two Michael Nielsen pieces. The Sunday show rests on the room's own calendar and the Steve Martin Presents billing.
+- **Brian Scott McFadden** (Comic Strip Live, Dec 7): nothing usable — Reddit was rate-limited (HTTP 429) and Hacker News' three stories were Brian May and HubSpot's Brian Halligan. The Monday rests on the club's own event page, which names him as the headliner.
+- **Ryan Davis** (Brooklyn Improv, Dec 12): no data at all — Reddit was rate-limited (HTTP 429) and Hacker News found zero stories for the name. His Friday set rests on the show page alone.
+
+## Reuse notes (already cached under 7d)
+- **Demetri Martin** (The Bell House, Dec 4 and Dec 5): Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Christmas dates rest on the room's own calendar; a Beacon NYCF date for the Wandering Mind Tour is still marked DATE TBA.
+- **Alyce Chan** (NYCC Upper West Side, Dec 8): Reddit rate-limited (HTTP 429) and Hacker News returned only name-collision hits, so her sold-out date rests on the club's own event page, which offers a waitlist.
+- **Gavin Matts** (Union Hall, Dec 9): Reddit rate-limited and Hacker News found only false positives for the name, so his Union Hall (failure) run rests on the venue's own listing: Dec 9 sold out, Jan 6 and Jan 28 open at 9.26.
+- **Ralph Barbosa** (The Bell House, Dec 13 and Dec 14): Reddit returned HTTP 404 and Hacker News found one false positive, so his Bell House run rests on the room's own calendar: Dec 13 9:00 PM on sale, Dec 14 sold out at both 7:30 and 10:00 PM.
+- **Ania Magliano** (The Bell House, Dec 2 and Dec 3): nothing new in 30 days — Reddit's keyless search returned zero threads and Hacker News found only false-positive name matches, so her two Peach Fuzz sets rest on the Bell House's own calendar and the ticket pages.
+- **Gina Brillon** (Brooklyn Improv, Dec 2): no recent data at all — Reddit returned HTTP 404 and Hacker News found zero stories for the name, so her set rests on the show page alone.
+
+## Ranked on schedule alone (no recent data)
+- **Brian Scott McFadden** and **Ryan Davis** (above). Both ranked on schedule alone: McFadden had no usable recent data and Davis had none at all, so neither show rests on buzz.
+- Two titles that are not performers were also ranking and are now filtered out of the plan: "Mental Health", the second half of the Caveat title "Comedians Interview Experts: Mental Health with Jon Rudnitsky and Dr. Isaiah Pickens", and "Epic B", a DJ on the QUENCH music night at Friends and Lovers.
+
+## Demand tags read today
+- **Sold out:** Demetri Martin: Standup Comedy for Christmas (The Bell House, Dec 4 and Dec 5), ISMO: Live! (Brooklyn Improv, Dec 4), Alyce Chan (New York Comedy Club Upper West Side, Dec 8), Gavin Matts: (failure) (Union Hall, Dec 9), Ralph Barbosa (The Bell House, Dec 14), Gavin Matts: (failure) (Union Hall, Jan 6).
+- **Going fast:** the second Demetri Martin show and the second Ruperto Vanderpool show at the Comic Strip (same night, same room), John F. O'Donnell's special taping and THE DIRTY 30! at The Bell House.

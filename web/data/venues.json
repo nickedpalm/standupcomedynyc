@@ -1840,5 +1840,30 @@
   "eventbrite_organizer": "https://www.eventbrite.com/o/high-line-comedy-club-91898788783",
   "verified_at": "2026-11-30",
   "note": "Address and 21+ from the room's own contact page: \"Inside Puttery NYC, 446 W 14th Street, New York, NY 10014 ... Shows every weekend. Guests must be 21+.\" The $10 item minimum and the 15-minute door close come from the Eventbrite show pages."
+ },
+ {
+  "name": "Alphaville",
+  "address": "140 Wilson Ave, Brooklyn",
+  "neighborhood": "Bushwick",
+  "borough": "Brooklyn",
+  "website": "https://www.alphavillebk.com/",
+  "calendar_url": "https://www.alphavillebk.com/",
+  "source_label": "The room's own site and its DICE listings",
+  "access_note": "Bushwick bar and restaurant at 140 Wilson Ave, zip 11237. The room lists its own upcoming events and links out to DICE for tickets, including a free Tuesday stand-up showcase and a Monday open mic.",
+  "verified_at": "2026-12-02",
+  "note": "Added from a Reddit lead (r/Bushwick, Dec 1 2026) and confirmed on the room's own site, which lists the address and the comedy nights, and on the room's DICE listings."
+ },
+ {
+  "name": "Don't Tell Mama",
+  "address": "343 W 46th St, Manhattan",
+  "neighborhood": "Times Square",
+  "borough": "Manhattan",
+  "website": "https://donttellmamanyc.com/",
+  "calendar_url": "https://shows.donttellmamanyc.com/shows/",
+  "source_label": "The room's own site and its show calendar",
+  "access_note": "Cabaret and comedy venue on Restaurant Row in the Theater District, four rooms under one roof. The room posts its own calendar of shows with prices and minimums, and the Killer Comedy night sells on Eventbrite.",
+  "eventbrite_organizer": "https://www.eventbrite.com/o/84564213653",
+  "verified_at": "2026-12-02",
+  "note": "Added from an Eventbrite lead. The room's own site gives the address (343 W 46th St, 10036) and calls it Restaurant Row in the Theater District; the registry keeps the Times Square label the neighborhood filter already uses for the 46th Street block."
  }
 ]

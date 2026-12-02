@@ -246,13 +246,13 @@
    "source": "last30days"
   },
   "Andrew Dismukes": {
-   "at": "2026-10-28T12:19:03.974Z",
-   "note": "Three Reddit threads in 30 days, none about the Union Hall date: a 405-upvote r/LiveFromNewYork post praising his Sam I Am on SNL (Oct 12) and a 764-upvote clip of him improvising with Carl Tart at The Ultimate Improv Show; Hacker News returned two Andrew Ng AI stories and an Andrew Kelley video. The buzz is real but about his TV and improv work, not the show, so the pick stands on the Union Hall page.",
+   "at": "2026-12-02T12:40:04.158Z",
+   "note": "Almost nothing recent: Reddit's keyless search returned zero threads and Hacker News found one story that is not about the comedian (an AI encryption item with a similar name). His Union Hall Sunday slot stands on the room's own calendar and the show's bill, not on buzz.",
    "source": "last30days"
   },
   "Michael Good": {
-   "at": "2026-10-28T12:20:56.031Z",
-   "note": "Nothing about the comic: Reddit returned ten threads and 42,000 upvotes about Michael Bay, Michael Jordan, Michael Jackson and Michael Penix, and Hacker News an economics Nobel, with no mention of the comedian, Steve Martin Presents or the Union Hall date. The pick stands on the event page and the room's own lineup.",
+   "at": "2026-12-02T12:40:04.186Z",
+   "note": "No recent data at all: Reddit came back HTTP 429 and Hacker News' twelve hits were all other Michael Goods, led by Michael Caine's death and two Michael Nielsen pieces. The Union Hall Sunday show rests on the room's own calendar and the Steve Martin Presents billing.",
    "source": "last30days"
   },
   "Kevin McDonald": {
@@ -438,6 +438,16 @@
   "Ralph Barbosa": {
    "at": "2026-11-30T13:25:52.029Z",
    "note": "Reddit returned HTTP 404 and Hacker News found one false positive, so his Bell House run rests on the room's own calendar: Dec 13 9:00 PM on sale, Dec 14 sold out at both 7:30 and 10:00 PM.",
+   "source": "last30days"
+  },
+  "Brian Scott McFadden": {
+   "at": "2026-12-02T12:40:04.216Z",
+   "note": "Nothing usable: Reddit was rate-limited (HTTP 429) and Hacker News' three stories were Brian May and HubSpot's Brian Halligan. The Comic Strip Live Monday rests on the club's own event page, which names him as the headliner.",
+   "source": "last30days"
+  },
+  "Ryan Davis": {
+   "at": "2026-12-02T12:40:04.261Z",
+   "note": "No data at all: Reddit was rate-limited (HTTP 429) and Hacker News found zero stories for the name. His Brooklyn Improv Friday set rests on the show page alone.",
    "source": "last30days"
   }
  }

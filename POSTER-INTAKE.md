@@ -274,3 +274,44 @@ date, so none is labelled a dated event flyer:
   is how the December 9 pick is labelled too.
 
 None is marked `reuse: granted`, so none goes on an Instagram card.
+
+## 2026-12-02 - nine flyers for the 11:00 edition, and what each one actually is
+
+Every file was opened and read by eye before it was attached. Three of the five
+Eventbrite and Union Hall flyers print **no calendar date**, so they are not
+labelled a dated event flyer:
+
+- `frankensteins-baby-union-hall-2026-12-07.jpg` - 940x470, 61,072 bytes. The
+  monthly series card, "EVERY FIRST AND THIRD MONDAY OF THE MONTH", with the
+  rotating hosts Josh Gondelman, Joyelle Nicole Johnson, Alison Leiby and Tyrone
+  Thornhill named. **Undated official show artwork.** The stranded edition had
+  labelled it a dated event flyer, which it is not.
+- `brownie-points-flop-house-2026-12-03.jpg` - 940x470, 62,017 bytes. Title art
+  with a brownie covered in candy and the host Demetrius Fields in the corner.
+  **Undated official show artwork**, not a dated flyer.
+- `boyz-in-the-woods-friends-and-lovers-2026-12-11.jpg` - 940x470, 45,977 bytes.
+  Series art in red block letters over a photograph of the room, with the hosts
+  Tawanda Gona, Jeff Wright and Josh Stokes named at the top. **Undated official
+  show artwork**, not a dated flyer.
+- `isa-medina-and-friends-union-hall-2026-12-04.jpg` - 940x529, 76,805 bytes.
+  Prints **"Friday Dec 4th"** with Gus Heagerty, Sydnee Washington and Corey B
+  on the bill. **Dated event flyer.**
+- `bodega-chat-live-union-hall-2026-12-10.jpg` - 940x470, 42,524 bytes. Prints
+  **"12/10"** with Michelladonna, Anania, Holmes, Carolina Montesquieu and
+  Roberto Soto. **Dated event flyer.**
+- `dont-tell-mama-dec-18-2026.jpg` - 940x470, 59,989 bytes. The Killer Comedy
+  Productions logo card on a brick wall, with a microphone and no date and no
+  show title. **Undated official show artwork.**
+- `good-eggs-dec21.jpg` - 978x660, 34,429 bytes. The words GOOD EGGS in cream
+  and orange on black. **Undated official show artwork.**
+- `nice-try-dec22.jpg` - 1223x660, 123,408 bytes. A photo of Michael Kosta
+  smiling and holding a card that reads NICE TRY. **Performer photo from the
+  event page** — the stranded edition had labelled it show artwork, which it is
+  not.
+- `on-the-spot-jan12.png` - 660x660, 449,784 bytes. Jeremiah Watkins cut out
+  over a wall of STAND-UP ON THE SPOT speech bubbles, with "NO PREPARED
+  MATERIAL / COMICS CREATE STAND-UP ON THE SPOT OFF YOUR SUGGESTIONS" across
+  the bottom. **Undated official show artwork**, and the text on it is the
+  reason the blurb now describes the format instead of the room.
+
+None is marked `reuse: granted`, so none goes on an Instagram card.

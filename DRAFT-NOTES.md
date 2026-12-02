@@ -3471,3 +3471,148 @@ scripts)`), build succeeded.
 
 **Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
 `/opt/data/profiles/comedy/.env`.**
+
+## 2026-12-02 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent.** Nothing was
+left for Nick on the comment side.
+**DMs: unverifiable, not empty.** Nothing sent, nothing passed on.
+
+The Meta token is still dead — day 18. `npm run ig-comments -- --list` and
+`npm run ig-messages -- --list` both report the expiry, and the API confirms it
+directly: `GET /v23.0/me` returns `OAuthException` code **190**, "Session has
+expired on Saturday, 14-Nov-26 07:51:47 PST". The current time in that error is
+02-Dec-26 06:01 PST.
+
+### The comment side proven logged out twice, each against a positive control
+
+- **In-browser count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json`: **0 comments on every post**, every response carrying a real
+  `og:description` (a null meta match would mean a bad shortcode, not a zero).
+  The NASA control post `DfahZrMjAqq` read **942** at the end of the sweep.
+- **Local Playwright rendered sweep:** `checked=57 nonzero=0 limited=1
+  errors=0`, with the NASA control at **942 comments and 12 extracted rows**
+  before and after the sweep. All 57 posts rendered "No comments yet." and 0
+  rows.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed in the rendered DOM. That is a different fact from an
+empty thread, so it is reported as a limitation, not a plain zero.
+
+**Grid diff:** `/standupcomedynyc/embed/` reports **57 posts**, matching the 57
+carousel entries in the log. The newest live post is still `Dfp8nl3gMT6`
+(Nov 12). The feed is **20 days dark**.
+
+`IG-REPLIES.json` is unchanged (`[]`) → **no "IG replies" commit and no
+Telegram for the comment side**, since nothing was sent and nothing was left
+for Nick.
+
+**Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env`.** It is the only thing blocking the 19:00
+carousel, the 20:30 story, and the DM inbox.
+
+---
+
+## 2026-12-02 (14:00 UTC) — Recovered the stranded 11:00 edition, and fixed six errors in it
+
+The 11:00 edition job verified its picks, wrote them, ran the feeds, the
+research and the heat, and then **hit its tool-call cap before it wrote a single
+dated note or committed anything**. It left **9 new picks, 9 new poster files,
+2 new venues, 1 new club, 2 new open mics, 10 re-verified picks and the
+`research-plan.js` fix** sitting in the working tree.
+
+The 09:15 nightly does `git add -A`, so all of it would have gone out tomorrow
+morning under the message "Nightly: rotate expired picks, refresh demand tags" —
+an editorial change published as a nightly rotation, with no note explaining
+what shipped. This run re-opened every source, corrected what was wrong, wrote
+the notes and committed it as an edition.
+
+**`candidates/tmp/` is gitignored**, so the scratch scripts and downloads that
+job left behind could not have reached the repo. They were still cleaned out.
+
+### What shipped
+
+**9 new picks, all tier `special`, every source page opened today:**
+
+| Date | Show | Room | Time | Price |
+|---|---|---|---|---|
+| Thu Dec 3 | Brownie Points Comedy Show | Flop House, Williamsburg | 9:30pm | $23.18 |
+| Fri Dec 4 | Isa Medina and Friends | Union Hall, Park Slope | 10pm | $19.26 |
+| Mon Dec 7 | Frankenstein's Baby | Union Hall, Park Slope | 7:30pm | $15.92 |
+| Thu Dec 10 | Bodega Chat Live | Union Hall, Park Slope | 7:30pm | $15.92 |
+| Fri Dec 11 | Boyz In The Woods Comedy | Friends and Lovers, Crown Heights | 7pm | $14.64 |
+| Fri Dec 18 | Comedy Night at Don't Tell Mama | Don't Tell Mama, Times Square | 7pm | $28.52 |
+| Mon Dec 21 | Good Eggs (Normand, Vider, Ruby) | NYCC Upper West Side | 7:30pm | $30.85 |
+| Tue Dec 22 | Nice Try | NYCC East Village | 8pm | $30.85 |
+| Tue Jan 12 | Stand-Up On The Spot | NYCC East Village | 10:30pm | $34.13 |
+
+All six Eventbrite prices were re-read live from the ticket-information
+endpoint while writing this note: every one is `on_sale`, `isSoldOut false`, and
+the price matches the board to the cent ($23.18 / $19.26 / $15.92 / $15.92 /
+$14.64 / $28.52).
+
+**Also:** two new venues (**Alphaville**, 140 Wilson Ave, Bushwick, and
+**Don't Tell Mama**, 343 W 46th St, Times Square); two new Alphaville mics; Don't
+Tell Mama added to `clubs.json` with its own policy page; **10 stale picks
+re-verified and re-stamped to 2026-12-02**, including Grove 34's price, which
+was previously null and is now $16.33 including sales tax.
+
+**Nine posters**, each read by eye and classified honestly. See POSTER-INTAKE.
+
+### Six errors found and fixed before shipping
+
+1. **Three posters were labelled "dated event flyer" but print no calendar
+   date.** Frankenstein's Baby is the monthly series card ("EVERY FIRST AND
+   THIRD MONDAY OF THE MONTH"), Brownie Points is title art with the host's
+   photo, and Boyz In The Woods is series art with the hosts' names. All three
+   are now "undated official show artwork", with the alt text rewritten to
+   describe what the image actually shows. Isa Medina ("Friday Dec 4th") and
+   Bodega Chat ("12/10") do print dates and stay dated event flyers.
+
+2. **The Nice Try image is a photo of Michael Kosta holding a NICE TRY sign**,
+   not show artwork. It is now labelled "performer photo from the event page".
+
+3. **The Don't Tell Mama club record carried a price range the room does not
+   print.** It said $15–$35. The room's own calendar prints covers of $10, $15,
+   $20, $21 and $25, and the Friday comedy night is $25 presale / $30 at the
+   door. The range is now $10–$30, and the $20 two-drink minimum is stated
+   correctly, including that food does not count toward it.
+
+4. **The Good Eggs blurb claimed the seats go early.** Nothing on the room's
+   page supports that. It now sells the show on its own facts: the hosts' own
+   Monday, with Normand, Vider and Ruby often performing in the lineup.
+
+5. **Wild Card Comedy was filed as an open mic.** It is not one — the lineup is
+   chosen in advance and the audience does not sign up. It has been moved to
+   `recurring.json` as a weekly Tuesday showcase. Yard Sale Comedy *is* a
+   bucket mic and stays in `open-mics.json`.
+
+6. **Two show titles still ranked as performers** in `research-plan.js` and
+   `heat.js`: "Mental Health" (from the Caveat title "Comedians Interview
+   Experts: Mental Health with Jon Rudnitsky and Dr. Isaiah Pickens") and
+   "Epic B" (a DJ on the QUENCH music lead at Friends and Lovers). Both are
+   now filtered, so the plan ranks **20 performers, all real people**, and no
+   research run is sent after a show or a music night.
+
+**The Stand-Up On The Spot blurb was also corrected.** The poster says "NO
+PREPARED MATERIAL — COMICS CREATE STAND-UP ON THE SPOT OFF YOUR SUGGESTIONS",
+so the blurb now says the format is that, instead of claiming the room's
+"late-night comics" and repeating the same adjective twice.
+
+### Research and heat
+
+`npm run research-plan` ranked 23 names; **4 runs** were made (Andrew
+Dismukes, Michael Good, Brian Scott McFadden, Ryan Davis), 10 cached notes were
+reused and 13 skipped, ~207,000 tokens saved. Reddit was rate-limited (HTTP
+429) on three of the four runs and every note records that. McFadden and Davis
+ranked on schedule alone, with no recent data either way.
+
+`npm run heat` scored 153 picks: **7 sold out, 5 going fast**. Sold out:
+Demetri Martin (Bell House, Dec 4 and Dec 5), ISMO: Live! (Brooklyn Improv,
+Dec 4), Alyce Chan (NYCC Upper West Side, Dec 8), Gavin Matts: (failure) (Union
+Hall, Dec 9 and Jan 6), Ralph Barbosa (Bell House, Dec 14). Going fast: the
+second Demetri Martin and Ruperto Vanderpool sets, John F. O'Donnell's taping
+and THE DIRTY 30!.
+
+`npm test` passes at **153 picks**, build succeeded. All 43 poster files are
+present and their sha256 and byte counts match their records.

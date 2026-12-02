@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:27:08.962Z",
+ "generated_at": "2026-12-02T15:48:03.625Z",
  "performers_considered": 20,
  "shortlist": [
   {
@@ -20,83 +20,37 @@
   },
   {
    "name": "Ania Magliano",
-   "priority": 55
+   "priority": 74
   },
   {
-   "name": "Ismael Loutfi",
-   "priority": 35
+   "name": "Andrew Dismukes",
+   "priority": 40
   },
   {
-   "name": "Nick Mestad",
-   "priority": 35
+   "name": "Michael Good",
+   "priority": 40
   },
   {
    "name": "Gina Brillon",
    "priority": 35
   },
   {
-   "name": "Andrew Dismukes",
-   "priority": 20
+   "name": "Ryan Davis",
+   "priority": 31
   },
   {
-   "name": "Michael Good",
+   "name": "Brian Scott McFadden",
    "priority": 20
   }
  ],
- "run": [
-  {
-   "name": "Ismael Loutfi",
-   "priority": 35,
-   "next": {
-    "id": "ismael-loutfi-heavenly-baba-union-hall-2026-12-01",
-    "date": "2026-12-01",
-    "venue": "Union Hall",
-    "days": 0,
-    "featured": false,
-    "poster": true,
-    "demand": null
-   },
-   "cheap_signals": [],
-   "reason": "show within 3 days and not yet decided"
-  },
-  {
-   "name": "Andrew Dismukes",
-   "priority": 20,
-   "next": {
-    "id": "steve-martin-presents-union-hall-2026-12-06",
-    "date": "2026-12-06",
-    "venue": "Union Hall",
-    "days": 5,
-    "featured": false,
-    "poster": true,
-    "demand": null
-   },
-   "cheap_signals": [],
-   "reason": "in the decision window and not yet decided"
-  },
-  {
-   "name": "Michael Good",
-   "priority": 20,
-   "next": {
-    "id": "steve-martin-presents-union-hall-2026-12-06",
-    "date": "2026-12-06",
-    "venue": "Union Hall",
-    "days": 5,
-    "featured": false,
-    "poster": true,
-    "demand": null
-   },
-   "cheap_signals": [],
-   "reason": "in the decision window and not yet decided"
-  }
- ],
+ "run": [],
  "reuse": [
   {
    "name": "Demetri Martin",
    "priority": 135,
    "cached": {
     "at": "2026-11-30T13:25:51.907Z",
-    "age_days": 1,
+    "age_days": 2.1,
     "fresh": true,
     "note": "Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Christmas dates (Dec 4 and Dec 5 sold out, Dec 5 9:30 PM on sale) rest on the room's own calendar; a Beacon NYCF date for Wandering Mind Tour is still marked DATE TBA."
    }
@@ -106,7 +60,7 @@
    "priority": 120,
    "cached": {
     "at": "2026-11-30T13:25:51.944Z",
-    "age_days": 1,
+    "age_days": 2.1,
     "fresh": true,
     "note": "Reddit rate-limited (HTTP 429) and Hacker News returned only name-collision hits, so her sold-out Upper West Side Dec 8 date rests on the club's own event page, which offers a waitlist."
    }
@@ -116,7 +70,7 @@
    "priority": 120,
    "cached": {
     "at": "2026-11-30T13:25:51.987Z",
-    "age_days": 1,
+    "age_days": 2.1,
     "fresh": true,
     "note": "Reddit rate-limited and Hacker News found only false positives for the name, so his Union Hall (failure) run rests on the venue's own listing: Dec 9 sold out, Jan 6 and Jan 28 open at 9.26."
    }
@@ -126,29 +80,39 @@
    "priority": 105,
    "cached": {
     "at": "2026-11-30T13:25:52.029Z",
-    "age_days": 1,
+    "age_days": 2.1,
     "fresh": true,
     "note": "Reddit returned HTTP 404 and Hacker News found one false positive, so his Bell House run rests on the room's own calendar: Dec 13 9:00 PM on sale, Dec 14 sold out at both 7:30 and 10:00 PM."
    }
   },
   {
    "name": "Ania Magliano",
-   "priority": 55,
+   "priority": 74,
    "cached": {
     "at": "2026-11-30T11:43:47.681Z",
-    "age_days": 1.1,
+    "age_days": 2.2,
     "fresh": true,
     "note": "Nothing new in 30 days: Reddit's keyless search returned zero threads and Hacker News found only false-positive name matches, so her Bell House Peach Fuzz dates rest on the room's own calendar and the ticket pages."
    }
   },
   {
-   "name": "Nick Mestad",
-   "priority": 35,
+   "name": "Andrew Dismukes",
+   "priority": 40,
    "cached": {
-    "at": "2026-11-28T11:05:58.439Z",
-    "age_days": 3.1,
+    "at": "2026-12-02T12:40:04.158Z",
+    "age_days": 0.1,
     "fresh": true,
-    "note": "Nothing in 30 days: Reddit returned HTTP 404 and Hacker News found only false positives on the words Nick, Mestad and Body of Work (a Nick Bostrom essay and two Show HN posts), so his Union Hall Dec 1 set rests on the room's own calendar and the ticket page."
+    "note": "Almost nothing recent: Reddit's keyless search returned zero threads and Hacker News found one story that is not about the comedian (an AI encryption item with a similar name). His Union Hall Sunday slot stands on the room's own calendar and the show's bill, not on buzz."
+   }
+  },
+  {
+   "name": "Michael Good",
+   "priority": 40,
+   "cached": {
+    "at": "2026-12-02T12:40:04.186Z",
+    "age_days": 0.1,
+    "fresh": true,
+    "note": "No recent data at all: Reddit came back HTTP 429 and Hacker News' twelve hits were all other Michael Goods, led by Michael Caine's death and two Michael Nielsen pieces. The Union Hall Sunday show rests on the room's own calendar and the Steve Martin Presents billing."
    }
   },
   {
@@ -156,26 +120,36 @@
    "priority": 35,
    "cached": {
     "at": "2026-11-30T11:43:47.715Z",
-    "age_days": 1.1,
+    "age_days": 2.2,
     "fresh": true,
     "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News returned zero stories for the name, so her Brooklyn Improv Dec 2 set rests on the show page alone."
+   }
+  },
+  {
+   "name": "Ryan Davis",
+   "priority": 31,
+   "cached": {
+    "at": "2026-12-02T12:40:04.261Z",
+    "age_days": 0.1,
+    "fresh": true,
+    "note": "No data at all: Reddit was rate-limited (HTTP 429) and Hacker News found zero stories for the name. His Brooklyn Improv Friday set rests on the show page alone."
+   }
+  },
+  {
+   "name": "Brian Scott McFadden",
+   "priority": 20,
+   "cached": {
+    "at": "2026-12-02T12:40:04.216Z",
+    "age_days": 0.1,
+    "fresh": true,
+    "note": "Nothing usable: Reddit was rate-limited (HTTP 429) and Hacker News' three stories were Brian May and HubSpot's Brian Halligan. The Comic Strip Live Monday rests on the club's own event page, which names him as the headliner."
    }
   }
  ],
  "skip": [
   {
-   "name": "Brian Scott McFadden",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Ryan Davis",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
    "name": "Jessica Kirson",
-   "priority": 10,
+   "priority": 15,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
@@ -199,6 +173,16 @@
    "reason": "outside the top 10 by cheap ranking"
   },
   {
+   "name": "Jon Rudnitsky",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Dr. Isaiah Pickens",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
    "name": "Paula J. Leon",
    "priority": 0,
    "reason": "outside the top 10 by cheap ranking"
@@ -214,11 +198,7 @@
    "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 153000,
- "estimate_basis": "9000 tokens per last30days run, 17 runs avoided out of 20",
- "no_recent_data": [
-  "Ismael Loutfi",
-  "Andrew Dismukes",
-  "Michael Good"
- ]
+ "estimated_tokens_saved": 180000,
+ "estimate_basis": "9000 tokens per last30days run, 20 runs avoided out of 20",
+ "no_recent_data": []
 }

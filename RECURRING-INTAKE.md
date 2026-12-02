@@ -1105,3 +1105,27 @@ same producer, Chris Brown: the Saturday 8pm Harlem Comedy Night and a Monday ni
 BrownPoint Comedy NYC on Saturday December 12 is the producer's own showcase
 (Ash Mehta and Herlandt Lino, with Subhah Agarwal, James Mwaura and Kunal C Arora),
 7:30pm, $17.85, two drink minimum.
+
+**Alphaville** (140 Wilson Ave, Brooklyn, Bushwick) is a bar and restaurant
+that books a weekly comedy night, confirmed on the room's own site and its DICE
+listings. Two series are now on the board. **Wild Card Comedy** is a free
+Tuesday showcase at 8:30pm, doors 8:30pm, 21+, with a surprise lineup and
+special guest pop-ins, hosted by Zahid Dewji (Tonight Show, Don't Tell Comedy)
+and Napoleon Emil (Comedy Central, HBO). It was first filed as an open mic and
+that was wrong: the lineup is chosen in advance and the audience does not sign
+up, so it is a **recurring** record, not an open-mic one. **Yard Sale Comedy
+Open Mic** is the Monday bucket mic at 6:30pm, sign-up in person at 6:30pm, mic
+starts 6:45pm, free, 21+, hosted by Serah Bennett, Micaela Fagan, Becca Marcus
+and Sam Speedy. The room's own site links both listings among its upcoming
+events, and the room lists a third comedy night, Pure Chaos, on Tuesday
+evenings at 6:30pm, which is a paid-to-perform mic and is not on the board.
+
+**Don't Tell Mama** (343 W 46th St, Manhattan, Times Square) is a Restaurant Row
+institution running since 1982, four rooms under one roof: a piano bar, a
+restaurant and two cabaret showrooms. It is now a registered venue and a club
+entry with its own policy page, and its Eventbrite organizer page is recorded
+so the lead feed covers the room. The room is mostly cabaret and music; its
+comedy is the Friday Killer Comedy Night at 7pm, $25 presale and $30 at the
+door, with a $20 two-drink minimum that food does not count toward, 18+, first
+come first served seating, no late entries, a cash-only bar for food and drink,
+and a showroom that is not wheelchair accessible.

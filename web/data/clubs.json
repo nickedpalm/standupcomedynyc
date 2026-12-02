@@ -578,5 +578,25 @@
   "source_label": "Contact page",
   "verified_at": "2026-11-30",
   "verification_note": "Address and the 21+ rule from the room's own contact page. The $10 purchase minimum, the 15-minute door close and the walk-in priority are on the Eventbrite show pages; the $22.11 and $24.79 prices come from those same listings."
+ },
+ {
+  "id": "dont-tell-mama",
+  "tier": "club",
+  "name": "Don't Tell Mama",
+  "rooms": "Two cabaret showrooms plus a piano bar and a restaurant, all under one roof on Restaurant Row",
+  "address": "343 W 46th St, Manhattan",
+  "neighborhood": "Times Square",
+  "price_label": "$10–$30 cover depending on the show, plus a $20 two-drink minimum",
+  "price_low": 10,
+  "price_high": 30,
+  "minimum": "$20 food and beverage minimum per person in the showroom, and it must include two drinks; food does not count toward it.",
+  "age": "18 and up on the Friday comedy night",
+  "reservations": "Seating is first come, first served and is only guaranteed if you buy through Eventbrite. The Friday comedy night asks you to be seated by 6:30pm for a 7pm show and does not admit late arrivals. The room is cash only for food and drink.",
+  "character": "A Restaurant Row institution running since 1982, mostly cabaret and music, with a Friday stand-up night that is the cheapest way into a Theater District room.",
+  "calendar_url": "https://shows.donttellmamanyc.com/shows/",
+  "source_url": "https://shows.donttellmamanyc.com/show/killer-comedy-night-at-dont-tell-mama-dec-4/",
+  "source_label": "The room's own show page",
+  "verified_at": "2026-12-02",
+  "verification_note": "The room's own show page for the Friday comedy night carries the $25 presale ticket, the $30 door price, the $20 two-drink minimum, the 6:30pm seating and 7pm showtime, the no-late-entries rule, the 18+ requirement, the cash-only bar and the note that the showroom is not wheelchair accessible. The price range comes from the room's own calendar, where covers run from $10 to $30."
  }
 ]

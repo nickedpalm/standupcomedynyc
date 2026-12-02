@@ -661,5 +661,24 @@
   "source_label": "Producer’s Eventbrite organizer page",
   "verified_at": "2026-11-30",
   "verification_note": "The producer's Eventbrite organizer page lists the Wednesday series at O'Keefe's Bar & Grill, 62 Court Street, with the winter showcase on Dec 2, Stand-up Comedy Deluxe on Dec 16, 23 and 30, and Ivan Richter headlining Dec 9. All are 7pm, one hour, and the ticket range on the pages is $7.16 to $12.49."
+ },
+ {
+  "id": "wild-card-comedy-alphaville-tuesday",
+  "tier": "recurring",
+  "title": "Wild Card Comedy",
+  "cadence": "Every Tuesday",
+  "weekday": 2,
+  "time_label": "8:30pm",
+  "venue": "Alphaville",
+  "address": "140 Wilson Ave, Brooklyn",
+  "neighborhood": "Bushwick",
+  "price_label": "Free",
+  "price_amount": 0,
+  "format": "Stand-up",
+  "description": "A free Tuesday showcase in a Bushwick bar with a surprise lineup and pop-in guests, hosted by Zahid Dewji and Napoleon Emil.",
+  "source_url": "https://link.dice.fm/w284d4abc4b8?pid=be8f0021",
+  "source_label": "The room's own DICE listing",
+  "verified_at": "2026-12-02",
+  "verification_note": "The room's own site lists this series among its upcoming events, and the DICE page for Dec 8 reads \"Wild Card Comedy Free Every Tuesday\", doors 8:30pm, free, 21+, at Alphaville, 140 Wilson Ave. The DoNYC listing for the same series gives the hosts as Zahid Dewji (Tonight Show, Don't Tell Comedy) and Napoleon Emil (Comedy Central, HBO) and describes a stand-up showcase with special guest pop-ins. The lineup is chosen in advance, so this is a recurring showcase and not an open mic."
  }
 ]
