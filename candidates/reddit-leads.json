@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-02T11:03:15.012Z",
+ "retrieved_at": "2026-12-03T11:03:08.545Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,6 +27,229 @@
  ],
  "leads": [
   {
+   "id": "1ybifjh",
+   "date": "2026-12-03",
+   "subreddit": "nycevents",
+   "title": "Brooklyn comedy show!!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ybifjh/brooklyn_comedy_show/",
+   "venues_mentioned": [
+    "Union Hall"
+   ],
+   "when_mentioned": "Sunday plans? Jenny Hagel from Late Night with",
+   "time_mentioned": null,
+   "links": [
+    "https://www.eventbrite.com/e/jenny-alex-try-new-jokes-tickets-2003625757577"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "need chill Sunday plans? Jenny Hagel from Late Night with Seth Meyers, plus a ton of other comedians **(Alex Kumin, Sydnee Washington, Emil Wakim (SNL), Zach Zimmerman, Charles McBee,** and **Isabel Hagen)** are performing and it'll be a hoooot Union Hall, tickets on Eventbrite, "
+  },
+  {
+   "id": "1ybf8zj",
+   "date": "2026-12-03",
+   "subreddit": "nycevents",
+   "title": "A Comedy show at Grove 34 Sponsored by 7th Street Burger",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ybf8zj/a_comedy_show_at_grove_34_sponsored_by_7th_street/",
+   "venues_mentioned": [
+    "Grove 34"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": "9:30 PM",
+   "links": [
+    "https://www.eventbrite.com/e/special-night-of-comedy-at-grove-34-tickets-2003866846681"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi everyone, I'm producing a comedy show along with 7th Street Burger, at Grove 34 with a bunch of my favorite comedians in NYC. Everyone attending will get a free 7th Street Burger burger card. Tickets are only $15, and all the money goes to paying hard-working comedians and to "
+  },
+  {
+   "id": "1ybieh4",
+   "date": "2026-12-03",
+   "subreddit": "nycComedy",
+   "title": "bk comedy show!!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1ybieh4/bk_comedy_show/",
+   "venues_mentioned": [],
+   "when_mentioned": "Sunday plans? Jenny Hagel from Late Night with",
+   "time_mentioned": null,
+   "links": [
+    "https://www.eventbrite.com/e/jenny-alex-try-new-jokes-tickets-2003625757577"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Need chill Sunday plans? Jenny Hagel from Late Night with Seth Meyers, plus a ton of other comedians **(Alex Kumin, Sydnee Washington, Emil Wakim, Zach Zimmerman, Charles McBee,** and **Isabel Hagen)** are performing and it'll be a hoooot \\- tickets on Eventbrite, but they're onl"
+  },
+  {
+   "id": "1ybf4tq",
+   "date": "2026-12-03",
+   "subreddit": "longislandcity",
+   "title": "A Comedy show at Grove 34 Sponsored by 7th Street Burger",
+   "score": 0,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/longislandcity/comments/1ybf4tq/a_comedy_show_at_grove_34_sponsored_by_7th_street/",
+   "venues_mentioned": [
+    "Grove 34"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": "9:30 PM",
+   "links": [
+    "https://www.eventbrite.com/e/special-night-of-comedy-at-grove-34-tickets-2003866846681"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi everyone, I'm producing a comedy show along with 7th Street Burger, at Grove 34 with a bunch of my favorite comedians in NYC. Everyone attending will get a **free 7th Street Burger burger card.** Tickets are only $15, and all the money goes to paying hard-working comedians and"
+  },
+  {
+   "id": "1yb5wd0",
+   "date": "2026-12-02",
+   "subreddit": "nycevents",
+   "title": "The 2 Man (live dating comedy show), Mon Dec 7, 9pm, Broadway Comedy Club (W 53rd), $30",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yb5wd0/the_2_man_live_dating_comedy_show_mon_dec_7_9pm/",
+   "venues_mentioned": [
+    "Broadway Comedy Club"
+   ],
+   "when_mentioned": "Monday night out, and a good excuse to drag a ",
+   "time_mentioned": "9pm",
+   "links": [
+    "https://partiful.com/e/Ver4EV3IA5or8cihhMJ6"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Hey, I'm one of the producers of The 2 Man. It's a live dating comedy pilot: two single friends meet another pair of single friends onstage, and the audience gets in on the conversation. You can come with a friend, a date or totally solo. It should be a fun Monday night out, and "
+  },
+  {
+   "id": "1yb3r5u",
+   "date": "2026-12-02",
+   "subreddit": "nycevents",
+   "title": "Punching Bag Comedy",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yb3r5u/punching_bag_comedy/",
+   "venues_mentioned": [
+    "Punching Bag Comedy"
+   ],
+   "when_mentioned": "Wednesday Dec 2, 7pm at O'Keefe's Bar &amp; Grill",
+   "time_mentioned": "7pm",
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Punching Bag Comedy — Winter Showcase 1. Tonight, Wednesday Dec 2, 7pm at O'Keefe's Bar &amp; Grill, 62 Court St, Brooklyn. Oladele Gaba · Seth Rubin · Zack DeRaedt · Liam Wolf · Nick Marmor. Small room, giant lineups — and it fills up fast. Tickets: punchingbag.eventbrite.com"
+  },
+  {
+   "id": "1yb3gjs",
+   "date": "2026-12-02",
+   "subreddit": "nycevents",
+   "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
+   "score": 3,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yb3gjs/i_am_hostingproducing_our_last_standup_comedy/",
+   "venues_mentioned": [],
+   "when_mentioned": "Wednesday",
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1ybeu5o",
+   "date": "2026-12-02",
+   "subreddit": "astoria",
+   "title": "A Pop-up Stand-Up Comedy Show with Free Burgers at Grove 34",
+   "score": 5,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/astoria/comments/1ybeu5o/a_popup_standup_comedy_show_with_free_burgers_at/",
+   "venues_mentioned": [
+    "Grove 34"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": "9:30 PM",
+   "links": [
+    "https://www.eventbrite.com/e/special-night-of-comedy-at-grove-34-tickets-2003866846681"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi everyone, I'm producing a comedy show along with 7th Street Burger, at Grove 34 with a bunch of my favorite comedians in NYC. Everyone attending will get a **free 7th Street Burger burger card.** Tickets are only $15, and all the money goes to paying hard-working comedians and"
+  },
+  {
+   "id": "1yb3vye",
+   "date": "2026-12-02",
+   "subreddit": "Brooklyn",
+   "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
+   "score": 3,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/Brooklyn/comments/1yb3vye/i_am_hostingproducing_our_last_standup_comedy/",
+   "venues_mentioned": [],
+   "when_mentioned": "Wednesday",
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1ybdble",
+   "date": "2026-12-02",
+   "subreddit": "crownheights",
+   "title": "Crown Heights Events Thread 12/2-12/9",
+   "score": 7,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/crownheights/comments/1ybdble/crown_heights_events_thread_122129/",
+   "venues_mentioned": [
+    "The Corner Store",
+    "Bar Bayeux"
+   ],
+   "when_mentioned": "sunday-tickets-662659320867) @ Bar Bayeux, 106",
+   "time_mentioned": "8pm",
+   "links": [
+    "https://www.streetlab.org/event/street-lab-at-brower-park-crown-heights-brooklyn-2/",
+    "https://www.instagram.com/p/DgJV0Gih5QB/",
+    "https://www.instagram.com/p/DeabuxENhml/"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Happy December and happy Hanukkah! As always, comment your suggestions and they'll be added to the roster! *Wed 12/2* * [Street Lab](https://www.streetlab.org/event/street-lab-at-brower-park-crown-heights-brooklyn-2/) @ Brower Park * 6-8pm - [Into to Knitting Class](https://www.i"
+  },
+  {
+   "id": "1yb3a98",
+   "date": "2026-12-02",
+   "subreddit": "crownheights",
+   "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
+   "score": 5,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/crownheights/comments/1yb3a98/i_am_hostingproducing_our_last_standup_comedy/",
+   "venues_mentioned": [],
+   "when_mentioned": "Wednesday",
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1yb3f3z",
+   "date": "2026-12-02",
+   "subreddit": "BedStuy",
+   "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
+   "score": 2,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/BedStuy/comments/1yb3f3z/i_am_hostingproducing_our_last_standup_comedy/",
+   "venues_mentioned": [],
+   "when_mentioned": "Wednesday",
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
    "id": "1yahf5a",
    "date": "2026-12-01",
    "subreddit": "nycevents",
@@ -43,7 +266,7 @@
     "https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg [**Sissy Fist Productions** ](https://www.instagram.com/sissythatfist/)**presents** ***Nostalgia’s “Let’s Watch a Movie”***—a campy collision"
   },
   {
@@ -59,7 +282,7 @@
    "time_mentioned": "9 PM",
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -97,7 +320,7 @@
     "https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg [**Sissy Fist Productions** ](https://www.instagram.com/sissythatfist/)**presents** ***Nostalgia’s “Let’s Watch a Movie”***—a campy collision"
   },
   {
@@ -105,7 +328,7 @@
    "date": "2026-12-01",
    "subreddit": "williamsburg",
    "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 0,
+   "score": 1,
    "comments": 0,
    "url": "https://www.reddit.com/r/williamsburg/comments/1yahgaa/nostalgias_lets_watch_a_movie_presents_black/",
    "venues_mentioned": [],
@@ -117,7 +340,7 @@
     "https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg [**Sissy Fist Productions** ](https://www.instagram.com/sissythatfist/)**presents** ***Nostalgia’s “Let’s Watch a Movie”***—a campy collision"
   },
   {
@@ -125,17 +348,19 @@
    "date": "2026-12-01",
    "subreddit": "Bushwick",
    "title": "wild card comedy at alphaville is free every tuesday, 8:30",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ya8b2y/wild_card_comedy_at_alphaville_is_free_every/",
-   "venues_mentioned": [],
+   "venues_mentioned": [
+    "Alphaville"
+   ],
    "when_mentioned": "tuesday, 8:30 standup showcase with drop-in gue",
    "time_mentioned": null,
    "links": [
     "https://dice.fm/event/6b0cf6098bcb220001be69b9"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "standup showcase with drop-in guests, 140 wilson ave. dice lists it as free, doors at 8:30. decent way to make a tuesday not feel like a tuesday. [https://dice.fm/event/6b0cf6098bcb220001be69b9](https://dice.fm/event/6b0cf6098bcb220001be69b9)"
   },
   {
@@ -143,7 +368,7 @@
    "date": "2026-12-01",
    "subreddit": "Brooklyn",
    "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yahp99/nostalgias_lets_watch_a_movie_presents_black/",
    "venues_mentioned": [],
@@ -155,7 +380,7 @@
     "https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg [**Sissy Fist Productions** ](https://www.instagram.com/sissythatfist/)**presents** ***Nostalgia’s “Let’s Watch a Movie”***—a campy collision"
   },
   {
@@ -163,7 +388,7 @@
    "date": "2026-12-01",
    "subreddit": "parkslope",
    "title": "Free comedy show at Wild East Brewing 12/3",
-   "score": 1,
+   "score": 2,
    "comments": 1,
    "url": "https://www.reddit.com/r/parkslope/comments/1y9pfwp/free_comedy_show_at_wild_east_brewing_123/",
    "venues_mentioned": [],
@@ -181,7 +406,7 @@
    "date": "2026-12-01",
    "subreddit": "crownheights",
    "title": "Crown Heights Comedy Night this Friday! Come see what at least several people have been talking about!",
-   "score": 2,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yaeipp/crown_heights_comedy_night_this_friday_come_see/",
    "venues_mentioned": [],
@@ -191,7 +416,7 @@
     "https://partiful.com/e/L1jIBVNbh4RLdHZqc9ZM"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Last month was a ton of fun, so let's keep the party going! This is a totally free show with good people, fine chairs, and a cooler of (usually) Modelos. Hope to see some folks there! Feel free to RSVP: [https://partiful.com/e/L1jIBVNbh4RLdHZqc9ZM](https://partiful.com/e/L1jIBVNb"
   },
   {
@@ -217,7 +442,7 @@
    "date": "2026-11-30",
    "subreddit": "nycevents",
    "title": "Things to do in NYC this week (Nov 30-Dec 3)",
-   "score": 3,
+   "score": 6,
    "comments": 2,
    "url": "https://www.reddit.com/r/nycevents/comments/1y8wmpb/things_to_do_in_nyc_this_week_nov_30dec_3/",
    "venues_mentioned": [
@@ -275,8 +500,8 @@
    "date": "2026-11-30",
    "subreddit": "astoria",
    "title": "Things to Do in Astoria This Week (Mon 11/30 – Sun 12/6), from KOMOS",
-   "score": 5,
-   "comments": 1,
+   "score": 6,
+   "comments": 2,
    "url": "https://www.reddit.com/r/astoria/comments/1y9bivv/things_to_do_in_astoria_this_week_mon_1130_sun/",
    "venues_mentioned": [
     "Grove 34"
@@ -410,7 +635,7 @@
    "date": "2026-11-26",
    "subreddit": "astoria",
    "title": "Post Thanksgiving comedy special at QED (Friday 7:30)",
-   "score": 6,
+   "score": 7,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1y63qv6/post_thanksgiving_comedy_special_at_qed_friday_730/",
    "venues_mentioned": [],
@@ -426,7 +651,7 @@
    "date": "2026-11-26",
    "subreddit": "nyc",
    "title": "Cleveland Orchestra music director Franz Welser-Most's final performances at Carnegie Hall occur in 2027; Jan.19 performance especially appears to celebrate Welser-Most's retirement with a special celebration of \"sound and soaring humanist spirit of Beethoven’s Missa solemnis\"",
-   "score": 17,
+   "score": 18,
    "comments": 0,
    "url": "https://www.reddit.com/r/nyc/comments/1y5ybbe/cleveland_orchestra_music_director_franz/",
    "venues_mentioned": [
@@ -488,7 +713,7 @@
    "date": "2026-11-25",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 11/25-12/2 THANKSGIVING EDITION",
-   "score": 26,
+   "score": 24,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1y5jund/crown_heights_events_thread_1125122_thanksgiving/",
    "venues_mentioned": [
@@ -603,7 +828,7 @@
    "date": "2026-11-24",
    "subreddit": "BedStuy",
    "title": "Free Comedy in a speakeasy style cellar on the Bed Stuy / Bushwick border",
-   "score": 10,
+   "score": 11,
    "comments": 6,
    "url": "https://www.reddit.com/r/BedStuy/comments/1y487n7/free_comedy_in_a_speakeasy_style_cellar_on_the/",
    "venues_mentioned": [],
@@ -635,7 +860,7 @@
    "date": "2026-11-22",
    "subreddit": "Bushwick",
    "title": "Open Mic / Jam",
-   "score": 4,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1y2swlo/open_mic_jam/",
    "venues_mentioned": [],
@@ -683,7 +908,7 @@
    "date": "2026-11-21",
    "subreddit": "williamsburg",
    "title": "In 2025, we started a free book club for men. In 2026, we helped other guys start their own. Now we're running it back in 2027.",
-   "score": 199,
+   "score": 196,
    "comments": 43,
    "url": "https://www.reddit.com/r/williamsburg/comments/1y1mhh1/in_2025_we_started_a_free_book_club_for_men_in/",
    "venues_mentioned": [
@@ -705,7 +930,7 @@
    "date": "2026-11-21",
    "subreddit": "astoria",
    "title": "Back at it tomorrow at 7:30 PM",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1y1m9fq/back_at_it_tomorrow_at_730_pm/",
    "venues_mentioned": [],
@@ -793,155 +1018,6 @@
    "free": true,
    "new_since_last_run": false,
    "excerpt": "Hi NYC! Here are my picks for **this weekend, Friday Nov 20 through Sunday Nov 22**, broken down by day and borough. The holiday season officially kicks off this weekend, and there's a lot going on: Philip Glass at BAM, three nights of LCD Soundsystem, John Oliver and Seth Meyers"
-  },
-  {
-   "id": "1xzv3gf",
-   "date": "2026-11-19",
-   "subreddit": "astoria",
-   "title": "Friday the 27th a day after Thanksgiving comedy special at QED Astoria",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/astoria/comments/1xzv3gf/friday_the_27th_a_day_after_thanksgiving_comedy/",
-   "venues_mentioned": [
-    "QED Astoria"
-   ],
-   "when_mentioned": "Friday the 27th a day after Thanksgiving comed",
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Hey All Come join us for our day after Thanksgiving special. Bring the family or give yourself a break from the family by laughing with us. We promise you all of the laughs with comedians from NYCF, Comedy Central &amp; more! Tickets only $15 Line Up Santiago Angel Megan McMurtry"
-  },
-  {
-   "id": "1y04mge",
-   "date": "2026-11-19",
-   "subreddit": "Brooklyn",
-   "title": "We're doing standup inside NYC's largest salt cave on Flatbush this Saturday",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Brooklyn/comments/1y04mge/were_doing_standup_inside_nycs_largest_salt_cave/",
-   "venues_mentioned": [
-    "The Mvmnt Studio"
-   ],
-   "when_mentioned": "Saturday Hey Brooklyn",
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Hey Brooklyn. We're the folks that brought you the Flatbush Comedy Festival, and we just started Salt Cave Comedy. It's a standup show inside the salt cave at The Mvmnt Studio, 510 Flatbush Ave. Our motto is \"laughter is recovery,\" which is either very wellness or very Brooklyn. "
-  },
-  {
-   "id": "1xzn79b",
-   "date": "2026-11-18",
-   "subreddit": "nycevents",
-   "title": "Comedy show featuring some of the best comedians in NYC!",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1xzn79b/comedy_show_featuring_some_of_the_best_comedians/",
-   "venues_mentioned": [],
-   "when_mentioned": "Saturday Sauce is a live comedy show in Brooklyn",
-   "time_mentioned": null,
-   "links": [
-    "https://www.eventbrite.com/e/meat-cats-comedy-presents-saturday-sauce-tickets-2002220043047"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "With comics seen on Comedy Central, HBO, Netflix, Hulu and more. Saturday Sauce is a live comedy show in Brooklyn, NY. Come through! [https://www.eventbrite.com/e/meat-cats-comedy-presents-saturday-sauce-tickets-2002220043047](https://www.eventbrite.com/e/meat-cats-comedy-present"
-  },
-  {
-   "id": "1xzku9q",
-   "date": "2026-11-18",
-   "subreddit": "nycevents",
-   "title": "TaTa Sherise Headlines Popcorn Comedy at Oliver’s Astoria Tomorrow Night (Nov 19 @ 7:30pm)!",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1xzku9q/tata_sherise_headlines_popcorn_comedy_at_olivers/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": "7:30pm",
-   "links": [
-    "https://www.eventbrite.com/e/popcorn-comedy-with-tata-sherise-tickets-2004412545882"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "We’d love to see you there! Code POPCORN for $5 off! https://www.eventbrite.com/e/popcorn-comedy-with-tata-sherise-tickets-2004412545882"
-  },
-  {
-   "id": "1xzl0p6",
-   "date": "2026-11-18",
-   "subreddit": "astoria",
-   "title": "TaTa Sherise Headlines Popcorn Comedy at Oliver’s Astoria Tomorrow Night (Nov 19 @ 7:30pm)!",
-   "score": 5,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/astoria/comments/1xzl0p6/tata_sherise_headlines_popcorn_comedy_at_olivers/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": "7:30pm",
-   "links": [
-    "https://www.eventbrite.com/e/popcorn-comedy-with-tata-sherise-tickets-2004412545882"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "We’d love to see you there if you’re looking for plans! You can use code POPCORN for 5 bucks off! https://www.eventbrite.com/e/popcorn-comedy-with-tata-sherise-tickets-2004412545882"
-  },
-  {
-   "id": "1xzn7p2",
-   "date": "2026-11-18",
-   "subreddit": "parkslope",
-   "title": "Comedy Show this Saturday at Union Hall",
-   "score": 5,
-   "comments": 1,
-   "url": "https://www.reddit.com/r/parkslope/comments/1xzn7p2/comedy_show_this_saturday_at_union_hall/",
-   "venues_mentioned": [
-    "Union Hall"
-   ],
-   "when_mentioned": "Saturday at Union Hall If anyone is looking for ",
-   "time_mentioned": "10pm",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "If anyone is looking for something to do this weekend, there's a great show at Union Hall this Saturday at 10pm called 'Saturday Sauce!' Lineup is sick: James Mwaura, Chloe Radcliffe, Joe Palana, PK Mackey, Max Higgins, Clare Donaher, Britt Migs, Irina Chelidze "
-  },
-  {
-   "id": "1xzo078",
-   "date": "2026-11-18",
-   "subreddit": "crownheights",
-   "title": "Crown Heights November Events Thread 11/18-11/25",
-   "score": 16,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/crownheights/comments/1xzo078/crown_heights_november_events_thread_11181125/",
-   "venues_mentioned": [
-    "The Corner Store",
-    "Bar Bayeux"
-   ],
-   "when_mentioned": "sunday-tickets-662659320867) @ Bar Bayeux, 106",
-   "time_mentioned": "8pm",
-   "links": [
-    "https://www.instagram.com/p/DfXORC8EQTs/",
-    "https://brooklyn.org/event/cinema-with-a-cause-becoming-thurgood/",
-    "https://www.instagram.com/p/DeabuxENhml/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hoping this nice (if chilly) weather holds. Here's what's happening in our neck of the woods this week. As always, comment your suggestions and they'll be added to the roster! *Wed 11/18* * 6-8pm - [CHTU Crown Heights Tenant Circle](https://www.instagram.com/p/DfXORC8EQTs/) @ Ano"
-  },
-  {
-   "id": "1xzkze0",
-   "date": "2026-11-18",
-   "subreddit": "longislandcity",
-   "title": "TaTa Sherise Headlines Popcorn Comedy at Oliver’s Astoria Tomorrow Night (Nov 19 @ 7:30pm)!",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/longislandcity/comments/1xzkze0/tata_sherise_headlines_popcorn_comedy_at_olivers/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": "7:30pm",
-   "links": [
-    "https://www.eventbrite.com/e/popcorn-comedy-with-tata-sherise-tickets-2004412545882"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "We’d love to see you there if you’re looking for plans! You can use code POPCORN for 5 bucks off! https://www.eventbrite.com/e/popcorn-comedy-with-tata-sherise-tickets-2004412545882"
   }
  ]
 }

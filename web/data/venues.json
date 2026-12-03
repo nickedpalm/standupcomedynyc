@@ -1865,5 +1865,18 @@
   "eventbrite_organizer": "https://www.eventbrite.com/o/84564213653",
   "verified_at": "2026-12-02",
   "note": "Added from an Eventbrite lead. The room's own site gives the address (343 W 46th St, 10036) and calls it Restaurant Row in the Theater District; the registry keeps the Times Square label the neighborhood filter already uses for the 46th Street block."
+ },
+ {
+  "name": "Salon on Kingston",
+  "address": "105 Kingston Ave, Brooklyn",
+  "neighborhood": "Crown Heights",
+  "borough": "Brooklyn",
+  "website": "https://www.instagram.com/salononkingston/",
+  "calendar_url": "https://www.eventbrite.com/o/comedy-on-kingston-79316897773",
+  "source_label": "The Comedy On Kingston organizer page (room address and monthly show)",
+  "access_note": "A not-for-profit art, music and dialogue space in Crown Heights that still keeps the dry cleaner sign out front; the monthly Comedy On Kingston showcase is the room's comedy night. The room has no calendar of its own, so the producer's Eventbrite organizer page is the listing.",
+  "verified_at": "2026-12-03",
+  "note": "Registered from a Reddit lead (r/nycevents, r/crownheights, r/Brooklyn, r/BedStuy, Dec 2 2026) naming a stand-up showcase at The Salon; the date, time and address were confirmed on the producer's Eventbrite page. Neighborhood Crown Heights from the address. The room's own domain (salononkingston.com) does not resolve, so the registry points at its Instagram, which is live.",
+  "eventbrite_organizer": "https://www.eventbrite.com/o/comedy-on-kingston-79316897773"
  }
 ]

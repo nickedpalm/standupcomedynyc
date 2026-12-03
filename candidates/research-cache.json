@@ -449,6 +449,11 @@
    "at": "2026-12-02T12:40:04.261Z",
    "note": "No data at all: Reddit was rate-limited (HTTP 429) and Hacker News found zero stories for the name. His Brooklyn Improv Friday set rests on the show page alone.",
    "source": "last30days"
+  },
+  "Clint Coley": {
+   "at": "2026-12-03T11:31:54.476Z",
+   "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Dec 13 6pm set rests on the room's own calendar, which lists the hour and the ticket page.",
+   "source": "last30days"
   }
  }
 }

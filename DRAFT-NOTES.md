@@ -3707,3 +3707,179 @@ scripts)`), build succeeded.
 `/opt/data/profiles/comedy/.env`.** It is the only thing blocking the 19:00
 carousel, the 20:30 story and the DM inbox — today's carousel and story both
 failed to publish for that reason.
+
+## 2026-12-03 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead (day 19), so both API reads
+failed and the comment side was proven logged out twice, each run against a
+positive control:
+
+- The in-browser count sweep (handle-prefixed `fetch('/standupcomedynyc/p/<code>/')`,
+  meta description `N likes, N comments`) read **0 comments on all 57 shortcodes**,
+  every one with a real `og:description` (a null meta match would mean a bad
+  shortcode, not a zero). The NASA control post `DfahZrMjAqq` read **943** before
+  the sweep and **943** after it, in the same page context, so the detector works.
+- The local Playwright rendered sweep read every post's DOM and returned
+  `checked=57 nonzero=0 limited=1 errors=0`, with the NASA control at **943
+  comments and 12 extracted rows** before and after. All 57 posts rendered
+  "No comments yet." and **0** rows.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed in the rendered DOM. That is a different fact from an
+empty thread, so it is reported as a limitation, not a plain zero.
+
+**Grid diff: complete and clean.** Every logged shortcode is live and dated as
+logged — **0 date mismatches** across 57 permalinks, with the codes and dates
+read straight out of `POSTED-IG.json` into a map and compared against the live
+`og:description` dates. `/standupcomedynyc/embed/` reports **57 posts**, matching
+the 57 carousel entries in the log, and the "More posts from standupcomedynyc"
+rail on the newest permalink shows the newest post as **November 12** with
+nothing newer on the account. The feed is **21 days dark** (last post
+2026-11-12); the profile grid itself still redirects to the login wall logged
+out, so the embed-page count plus the rail is what carries the diff.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out, and there is no public DM endpoint. The token was
+confirmed dead at the API level, not just at the script level: `GET
+/v23.0/28335663372757999/conversations`, `GET /v23.0/<ig_user_id>/media` and
+`GET /v23.0/me` all return `OAuthException` code **190**, "Session has expired on
+Saturday, 14-Nov-26 07:51:47 PST" (the `/media` and `/conversations` calls
+carry the exact expiry stamp and the current time). The last good API read was
+**2026-11-14 14:00 UTC** (0 conversations, 0 waiting on us). Nothing has been
+readable since, so no thread was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
+replies" commit to make, and per the rule that Nick only hears from this job when
+something was sent or left for him, no Telegram message.
+
+## Also recovered: the 11:00 edition, stranded for the third day
+
+The 11:00 job verified its 12 picks, pulled 9 flyers and registered a new room,
+then **hit its tool cap before writing a single note or committing**. It has now
+happened three days running (Dec 1, Dec 2, Dec 3). The 09:15 nightly does
+`git add -A`, so all of it would publish tomorrow morning under the mislabeled
+message *"Nightly: rotate expired picks, refresh demand tags"* — an editorial
+change shipped as a nightly rotation, with no note and no review. (`candidates/tmp/`
+is gitignored, so no scratch files could leak.)
+
+I re-opened every source and **found and fixed six errors** before shipping it:
+
+1. **Don't Tell Mama (Dec 4) was $3.52 light.** The Eventbrite ticket-information
+   endpoint returns `minimum = maximum = 2852` ($28.52) and the listing's own
+   price block reads **$28.52**; the "$25" that was on the board is the pre-fee
+   face price. The Dec 18 date on the same series was already $28.52. Now $28.52
+   plus the $20 two-drink minimum, matching the room's own page.
+2. **The 2 Man's blurb invented an audience vote.** The room says it is "a live
+   dating game show where two best-friend guys meet two best-friend girls, and
+   the friendships are tested as hard as the chemistry"; Partiful says the
+   audience is "in on the conversation". Neither gives the audience a vote.
+   Rewritten to what both pages say. Its **$20 drink minimum** was also Don't
+   Tell Mama's, not this room's — Broadway Comedy Club publishes a two-drink
+   minimum with no amount, so the label now says exactly that. No page prints a
+   running time, so `end_time_confirmed` is now false.
+3. **Peer Revue's blurb had the series order backwards.** The series page lists
+   **Dec 9 before Jan 13**, so the January date does not "open the room's
+   monthly run". The format is also several experts and several comics, not one
+   expert. Both fixed.
+4. **Comedy On Kingston said the dry cleaner sign was a relic** ("still has the
+   sign of the dry cleaner it used to be"). The producer's own FAQ still asks
+   "all I see is a dry cleaner? Am I in the right place?" and answers "Salon on
+   Kingston is a music venue in Crown Heights **within an old dry cleaner
+   building**". The sign is up now. Rewritten to what the page says.
+5. **PhD&D said the guest expert "shows up to argue with the adventurers."** The
+   page lists a **guest expert: TBA** and says nothing about arguing; it does
+   name Carlos Maza as dungeon master. Rewritten.
+6. **Do It Live said the talk show runs "a candid hour."** No page prints a
+   running time. Changed to "candid conversation".
+
+Two poster records were also wrong. The **PRETTY MAJOR Dec 8** flyer is a
+photograph of a comic in a cap holding a microphone — the same image Union Hall
+uses for every date of the series, with **no show title printed** — but it was
+recorded as "official show artwork" with the alt "PRETTY MAJOR at Union Hall —
+official show artwork". The Dec 29 record for the identical image was already
+labelled "performer photo from the event page", so Dec 8 now matches it, in
+`POSTER-SOURCES.json` and on the pick's own poster block. The **Caveat PhD&D**
+banner is undated (the "12.19" in the source filename is the Dec 19 date it was
+cut for, and nothing is printed on the image), which the record already said
+correctly.
+
+**Salon on Kingston's own domain does not resolve** (`salononkingston.com` and
+`www.salononkingston.com` both fail DNS, and the page itself is unreachable),
+so the registry was pointing readers at a dead link on the neighborhood page. It
+now points at the room's live Instagram, with a note saying why.
+
+`scripts/heat.js` also ranked two **show titles** as performers — "Peer Revue"
+and, from "Do It Live with Chika", the name "Do It" — and then went looking for
+a Wikipedia page and a Reddit thread under a phrase that belongs to no comic.
+Both now score zero heat. `research-plan.js` already filtered them; the two
+lists had drifted apart. `revue` and `do it` are now in `heat.js`'s
+`NOT_A_NAME`, matching `research-plan.js`.
+
+**12 new picks, all tier `special`:** Do It Live with Chika (Caveat, Jan 7,
+$18.76) · The Earth is Flat (Caveat, Jan 8, $22.35) · Arguments and Grievances
+(Caveat, Jan 8, $18.76) · PhD&D (Caveat, Jan 10, $13.61) · The Jewish Dating
+Game! (Caveat, Jan 12, $24.41) · Peer Revue (Caveat, Jan 13, $18.76) · Improv
+Night (Grove 34, Jan 10, $16.33) · The 2 Man: Pilot Episode (Broadway Comedy
+Club, Dec 7, $30) · Comedy On Kingston (Salon on Kingston, Dec 9, $15) · Tomorrow
+is Tonight (Caveat, Dec 7, $18.76) · Comedy Night at Don't Tell Mama! (Dec 4,
+$28.52) · PRETTY MAJOR Hosted by Jay Jurden (Union Hall, Dec 8, $15.92).
+
+Every one of the 12 ticket links was re-checked and returns **200**, and the
+Caveat, Don't Tell Mama, Union Hall, Grove 34 and Broadway Comedy Club pages
+were each re-read for time, price, doors and lineup. **Salon on Kingston**
+(105 Kingston Ave, Crown Heights, Brooklyn) was registered with its real address
+and neighborhood and an `eventbrite_organizer`, so the feed now covers the room.
+
+`npm test` passes at **160 picks**. The six-week board reads 48/29/24/18/19/21,
+all at or above the target of 8, and every night of the next seven days has
+something on it.
+
+
+## 2026-12-03 (20:30 UTC) — IG story for tonight: frame live, publish blocked on the expired token (day 19)
+
+**The frame is live on the site. The story did NOT go up on Instagram.** There
+were picks with tickets left tonight, so the "no picks" stop did not apply:
+`npm run ig-card -- --story` rendered
+`web/assets/ig/story-2026-12-03.jpg` (1080x1920, 354,822 bytes), with
+**5 shows** on it.
+
+**Frame:** committed and pushed as "IG story for tonight" (`210757f`). After 90
+seconds, `https://standupcomedynyc.com/assets/ig/story-2026-12-03.jpg` returns
+**200** with `content-type: image/jpeg` and `content-length: 354822`, which
+matches the local file byte for byte.
+
+**Publish: failed.** `npm run ig-post -- --tonight --story` returned:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has
+expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Thursday,
+03-Dec-26 12:36:12 PST.
+```
+
+The token was confirmed dead at the API level first, not just at the script
+level: `GET /v23.0/me`, `GET /v23.0/28335663372757999/media` and
+`GET /v23.0/28335663372757999/conversations` all return `OAuthException` code
+**190**, "Session has expired on Saturday, 14-Nov-26 07:51:47 PST" (each
+carries the expiry stamp and the current time). This is the same expiry as
+every run since **2026-11-14** — day 19. The publish was **not retried**.
+
+`POSTED-IG.json` is unchanged (112 entries, last one the 2026-11-12 carousel):
+the story never went up, so there is no entry to log and no "IG post log"
+commit to make. The account's last published item is still 2026-11-12 — the
+feed has now been **21 days dark**.
+
+The story's own count is **5**, matching `selectTonight()` for tonight exactly:
+Ania Magliano: Peach Fuzz (Bell House, 7:30) · Steam Room Etiquette Stand-Up
+(Sesh Comedy, 8pm) · Date Night Comedy Show x2 (St. Marks, 8:30) · Landline
+Comedy at Wild East Brewing (Wild East, 8:30) · Brownie Points Comedy Show
+(Flop House, 9:30). Both the carousel cover and the story frame render clean —
+no literal `\u2014` / `\n` escapes, no clipped or overlapping text.
+
+**The 19:00 carousel did not publish either**, for the same reason. Tonight's
+six frames (cover + 5 pick cards) are rendered and committed but have not gone
+up on Instagram.
+
+**Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env`.** It is the only thing blocking the 19:00
+carousel, the 20:30 story and the DM inbox.
