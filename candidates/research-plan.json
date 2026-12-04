@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T14:21:35.155Z",
- "performers_considered": 19,
+ "generated_at": "2026-12-04T11:30:11.059Z",
+ "performers_considered": 20,
  "shortlist": [
   {
    "name": "Demetri Martin",
@@ -16,11 +16,7 @@
   },
   {
    "name": "Ralph Barbosa",
-   "priority": 105
-  },
-  {
-   "name": "Ania Magliano",
-   "priority": 74
+   "priority": 120
   },
   {
    "name": "Andrew Dismukes",
@@ -31,26 +27,46 @@
    "priority": 55
   },
   {
+   "name": "Brian Scott McFadden",
+   "priority": 35
+  },
+  {
    "name": "Ryan Davis",
    "priority": 31
   },
   {
-   "name": "Brian Scott McFadden",
+   "name": "Clint Coley",
    "priority": 20
   },
   {
-   "name": "Clint Coley",
+   "name": "Mike Feeney",
    "priority": 20
   }
  ],
- "run": [],
+ "run": [
+  {
+   "name": "Mike Feeney",
+   "priority": 20,
+   "next": {
+    "id": "mike-feeney-without-a-parachute-nycc-2026-12-13",
+    "date": "2026-12-13",
+    "venue": "New York Comedy Club (Midtown)",
+    "days": 9,
+    "featured": false,
+    "poster": true,
+    "demand": null
+   },
+   "cheap_signals": [],
+   "reason": "in the decision window and not yet decided"
+  }
+ ],
  "reuse": [
   {
    "name": "Demetri Martin",
    "priority": 135,
    "cached": {
     "at": "2026-11-30T13:25:51.907Z",
-    "age_days": 3,
+    "age_days": 3.9,
     "fresh": true,
     "note": "Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Christmas dates (Dec 4 and Dec 5 sold out, Dec 5 9:30 PM on sale) rest on the room's own calendar; a Beacon NYCF date for Wandering Mind Tour is still marked DATE TBA."
    }
@@ -60,7 +76,7 @@
    "priority": 120,
    "cached": {
     "at": "2026-11-30T13:25:51.944Z",
-    "age_days": 3,
+    "age_days": 3.9,
     "fresh": true,
     "note": "Reddit rate-limited (HTTP 429) and Hacker News returned only name-collision hits, so her sold-out Upper West Side Dec 8 date rests on the club's own event page, which offers a waitlist."
    }
@@ -70,29 +86,19 @@
    "priority": 120,
    "cached": {
     "at": "2026-11-30T13:25:51.987Z",
-    "age_days": 3,
+    "age_days": 3.9,
     "fresh": true,
     "note": "Reddit rate-limited and Hacker News found only false positives for the name, so his Union Hall (failure) run rests on the venue's own listing: Dec 9 sold out, Jan 6 and Jan 28 open at 9.26."
    }
   },
   {
    "name": "Ralph Barbosa",
-   "priority": 105,
+   "priority": 120,
    "cached": {
     "at": "2026-11-30T13:25:52.029Z",
-    "age_days": 3,
+    "age_days": 3.9,
     "fresh": true,
     "note": "Reddit returned HTTP 404 and Hacker News found one false positive, so his Bell House run rests on the room's own calendar: Dec 13 9:00 PM on sale, Dec 14 sold out at both 7:30 and 10:00 PM."
-   }
-  },
-  {
-   "name": "Ania Magliano",
-   "priority": 74,
-   "cached": {
-    "at": "2026-11-30T11:43:47.681Z",
-    "age_days": 3.1,
-    "fresh": true,
-    "note": "Nothing new in 30 days: Reddit's keyless search returned zero threads and Hacker News found only false-positive name matches, so her Bell House Peach Fuzz dates rest on the room's own calendar and the ticket pages."
    }
   },
   {
@@ -100,7 +106,7 @@
    "priority": 55,
    "cached": {
     "at": "2026-12-02T12:40:04.158Z",
-    "age_days": 1.1,
+    "age_days": 2,
     "fresh": true,
     "note": "Almost nothing recent: Reddit's keyless search returned zero threads and Hacker News found one story that is not about the comedian (an AI encryption item with a similar name). His Union Hall Sunday slot stands on the room's own calendar and the show's bill, not on buzz."
    }
@@ -110,9 +116,19 @@
    "priority": 55,
    "cached": {
     "at": "2026-12-02T12:40:04.186Z",
-    "age_days": 1.1,
+    "age_days": 2,
     "fresh": true,
     "note": "No recent data at all: Reddit came back HTTP 429 and Hacker News' twelve hits were all other Michael Goods, led by Michael Caine's death and two Michael Nielsen pieces. The Union Hall Sunday show rests on the room's own calendar and the Steve Martin Presents billing."
+   }
+  },
+  {
+   "name": "Brian Scott McFadden",
+   "priority": 35,
+   "cached": {
+    "at": "2026-12-02T12:40:04.216Z",
+    "age_days": 2,
+    "fresh": true,
+    "note": "Nothing usable: Reddit was rate-limited (HTTP 429) and Hacker News' three stories were Brian May and HubSpot's Brian Halligan. The Comic Strip Live Monday rests on the club's own event page, which names him as the headliner."
    }
   },
   {
@@ -120,19 +136,9 @@
    "priority": 31,
    "cached": {
     "at": "2026-12-02T12:40:04.261Z",
-    "age_days": 1.1,
+    "age_days": 2,
     "fresh": true,
     "note": "No data at all: Reddit was rate-limited (HTTP 429) and Hacker News found zero stories for the name. His Brooklyn Improv Friday set rests on the show page alone."
-   }
-  },
-  {
-   "name": "Brian Scott McFadden",
-   "priority": 20,
-   "cached": {
-    "at": "2026-12-02T12:40:04.216Z",
-    "age_days": 1.1,
-    "fresh": true,
-    "note": "Nothing usable: Reddit was rate-limited (HTTP 429) and Hacker News' three stories were Brian May and HubSpot's Brian Halligan. The Comic Strip Live Monday rests on the club's own event page, which names him as the headliner."
    }
   },
   {
@@ -140,18 +146,13 @@
    "priority": 20,
    "cached": {
     "at": "2026-12-03T11:31:54.476Z",
-    "age_days": 0.1,
+    "age_days": 1,
     "fresh": true,
     "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Dec 13 6pm set rests on the room's own calendar, which lists the hour and the ticket page."
    }
   }
  ],
  "skip": [
-  {
-   "name": "Mike Feeney",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
   {
    "name": "Jon Rudnitsky",
    "priority": 20,
@@ -164,7 +165,7 @@
   },
   {
    "name": "Jessica Kirson",
-   "priority": 15,
+   "priority": 10,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
@@ -174,6 +175,11 @@
   },
   {
    "name": "Joey Avery",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Town Hall Tuesday",
    "priority": 5,
    "reason": "outside the top 10 by cheap ranking"
   },
@@ -191,9 +197,16 @@
    "name": "Martin Urbano",
    "priority": 0,
    "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Grace Bahler's Braided",
+   "priority": -10,
+   "reason": "outside the top 10 by cheap ranking"
   }
  ],
  "estimated_tokens_saved": 171000,
- "estimate_basis": "9000 tokens per last30days run, 19 runs avoided out of 19",
- "no_recent_data": []
+ "estimate_basis": "9000 tokens per last30days run, 19 runs avoided out of 20",
+ "no_recent_data": [
+  "Mike Feeney"
+ ]
 }

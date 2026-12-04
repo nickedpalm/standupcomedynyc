@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:26:44.247Z",
+ "generated_at": "2026-12-04T14:55:08.560Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -18,7 +18,14 @@
     "views_prior_30d": 15689,
     "change": -19
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Demetri Martin",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page",
     "3 listings this month",
@@ -73,7 +80,14 @@
     "views_prior_30d": 15689,
     "change": -19
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Demetri Martin",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page",
     "a second show the same night at the same room",
@@ -92,7 +106,14 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Alyce Chan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -108,7 +129,14 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -129,7 +157,14 @@
     "views_prior_30d": 5155,
     "change": -41
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Ralph Barbosa",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -145,7 +180,37 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "sold out on the ticket page"
+   ]
+  },
+  {
+   "id": "alyce-chan-nycc-upper-west-side-2027-01-14",
+   "title": "Alyce Chan",
+   "venue": "New York Comedy Club (Upper West Side)",
+   "date": "2027-01-14",
+   "heat": 100,
+   "demand": "sold_out",
+   "availability": "SoldOut",
+   "second_show": false,
+   "performer": "Alyce Chan",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Alyce Chan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -166,7 +231,14 @@
     "views_prior_30d": 15689,
     "change": -19
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Demetri Martin",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "a second show the same night at the same room",
     "3 listings this month",
@@ -255,10 +327,48 @@
     "views_prior_30d": 27705,
     "change": 38
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Andrew Dismukes",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available",
     "Wikipedia: 1270 views a day"
+   ]
+  },
+  {
+   "id": "ryan-davis-brooklyn-improv-2026-12-11",
+   "title": "Ryan Davis",
+   "venue": "Brooklyn Improv",
+   "date": "2026-12-11",
+   "heat": 11,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Ryan Davis",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Ryan Davis",
+    "posts_30d": 2,
+    "upvotes": 57,
+    "comments": 24,
+    "subreddits": [
+     "PodcastSnarks",
+     "Killtony"
+    ],
+    "top": {
+     "title": "Ryan Davis says white comics need to get better at comedy because too many of them lean on Black jokes as their main material",
+     "subreddit": "PodcastSnarks",
+     "score": 57,
+     "url": "https://www.reddit.com/r/PodcastSnarks/comments/1xvdzlj/ryan_davis_says_white_comics_need_to_get_better/"
+    }
+   },
+   "reasons": [
+    "Reddit: 2 posts in 30 days, 57 upvotes (top: r/PodcastSnarks)"
    ]
   },
   {
@@ -272,7 +382,14 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Immigrant Jam",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available",
     "3 listings this month"
@@ -289,7 +406,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -305,7 +429,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -321,7 +452,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -337,7 +475,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -353,7 +498,14 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Immigrant Jam",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available",
     "3 listings this month"
@@ -375,9 +527,32 @@
     "views_prior_30d": 14104,
     "change": -8
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Jessica Kirson",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "Wikipedia: 432 views a day"
+   ]
+  },
+  {
+   "id": "comedy-night-dont-tell-mama-2026-12-04",
+   "title": "Comedy Night at Don't Tell Mama!",
+   "venue": "Don't Tell Mama",
+   "date": "2026-12-04",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
    ]
   },
   {
@@ -436,6 +611,29 @@
    "availability": "InStock",
    "second_show": false,
    "performer": "Black Cat Fridays",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Black Cat Fridays",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "special-night-of-comedy-grove-34-2026-12-04",
+   "title": "Special Night of Comedy at Grove 34",
+   "venue": "Grove 34",
+   "date": "2026-12-04",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
    "wikipedia": null,
    "reddit": null,
    "reasons": [
@@ -637,10 +835,31 @@
    "second_show": false,
    "performer": "Brian Scott McFadden",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Brian Scott McFadden",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
+  },
+  {
+   "id": "the-2-man-broadway-comedy-club-2026-12-07",
+   "title": "The 2 Man: Pilot Episode",
+   "venue": "Broadway Comedy Club",
+   "date": "2026-12-07",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
   },
   {
    "id": "a-true-york-st-marks-2026-12-07",
@@ -657,6 +876,22 @@
    "reasons": []
   },
   {
+   "id": "tomorrow-is-tonight-caveat-2026-12-07",
+   "title": "Tomorrow is Tonight",
+   "venue": "Caveat",
+   "date": "2026-12-07",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "silver-lining-gianmarco-soresi-bell-house-2026-12-08",
    "title": "The Silver Lining with Gianmarco Soresi",
    "venue": "The Bell House",
@@ -669,6 +904,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "pretty-major-jay-jurden-union-hall-2026-12-08",
+   "title": "PRETTY MAJOR Hosted by Jay Jurden",
+   "venue": "Union Hall",
+   "date": "2026-12-08",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "punderdrome-littlefield-2026-12-08",
@@ -747,6 +998,22 @@
    ]
   },
   {
+   "id": "ruby-setnik-friends-union-hall-2026-12-09",
+   "title": "Ruby Setnik & Friends",
+   "venue": "Union Hall",
+   "date": "2026-12-09",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "joe-devito-graduation-wscc-2026-12-09",
    "title": "Navidades en NYC con Abelardo",
    "venue": "West Side Comedy Club",
@@ -759,6 +1026,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "comedy-on-kingston-salon-2026-12-09",
+   "title": "Comedy On Kingston",
+   "venue": "Salon on Kingston",
+   "date": "2026-12-09",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "dylans-last-show-ever-st-marks-2026-12-09",
@@ -872,20 +1155,6 @@
    "availability": null,
    "second_show": false,
    "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "ryan-davis-brooklyn-improv-2026-12-11",
-   "title": "Ryan Davis",
-   "venue": "Brooklyn Improv",
-   "date": "2026-12-11",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Ryan Davis",
    "wikipedia": null,
    "reddit": null,
    "reasons": []
@@ -1065,7 +1334,14 @@
    "second_show": false,
    "performer": "Clint Coley",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Clint Coley",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1079,7 +1355,14 @@
    "second_show": false,
    "performer": "Mike Feeney",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Mike Feeney",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1121,7 +1404,14 @@
    "second_show": false,
    "performer": "Double Edged",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Double Edged",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1181,6 +1471,20 @@
    "reasons": []
   },
   {
+   "id": "queerlesque-jmv-club-cumming-2026-12-17",
+   "title": "JMV Presents: QUEERLESQUE",
+   "venue": "Club Cumming",
+   "date": "2026-12-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "tight-pants-comedy-show-st-marks-2026-12-17",
    "title": "Tight Pants Comedy Show",
    "venue": "St. Marks Comedy Club",
@@ -1211,9 +1515,41 @@
    ]
   },
   {
+   "id": "one-in-35-whiskey-cellar-2026-12-17",
+   "title": "One in 35",
+   "venue": "Whiskey Cellar NYC",
+   "date": "2026-12-17",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "dont-tell-mama-dec-18-2026",
    "title": "Comedy Night at Don't Tell Mama",
    "venue": "Don't Tell Mama",
+   "date": "2026-12-18",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "two-birds-megan-striff-cave-ruckus-club-cumming-2026-12-18",
+   "title": "Two Birds with Megan Striff-Cave & The Ruckus",
+   "venue": "Club Cumming",
    "date": "2026-12-18",
    "heat": 0,
    "demand": null,
@@ -1295,7 +1631,14 @@
    "second_show": false,
    "performer": "Martin Urbano",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Martin Urbano",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1397,7 +1740,14 @@
    "second_show": false,
    "performer": "Sunday Funday",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Sunday Funday",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1467,7 +1817,14 @@
    "second_show": false,
    "performer": "Nice Try",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Nice Try",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1669,7 +2026,14 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Famous Last Words",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1705,6 +2069,27 @@
    "reasons": [
     "tickets available"
    ]
+  },
+  {
+   "id": "grace-bahlers-braided-club-cumming-2026-12-30",
+   "title": "Grace Bahler's Braided",
+   "venue": "Club Cumming",
+   "date": "2026-12-30",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Grace Bahler's Braided",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Grace Bahler's Braided",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": []
   },
   {
    "id": "a-true-york-st-marks-2026-12-30",
@@ -1745,7 +2130,14 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Wednesday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1789,7 +2181,14 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Best Year Ever",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1981,7 +2380,14 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Yurie Collins",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -2011,6 +2417,27 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
+   "reddit": {
+    "phrase": "Joey Avery",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": []
+  },
+  {
+   "id": "updating-bell-house-2027-01-07",
+   "title": "UpDating",
+   "venue": "The Bell House",
+   "date": "2027-01-07",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
    "reddit": null,
    "reasons": []
   },
@@ -2029,6 +2456,22 @@
    "reasons": []
   },
   {
+   "id": "do-it-live-with-chika-caveat-2027-01-07",
+   "title": "Do It Live with Chika",
+   "venue": "Caveat",
+   "date": "2027-01-07",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "6pm-comedy-show-grisly-pear-2027-01-08",
    "title": "6PM Comedy Show at The Grisly Pear Greenwich Village",
    "venue": "The Grisly Pear",
@@ -2043,6 +2486,22 @@
    "reasons": []
   },
   {
+   "id": "the-earth-is-flat-caveat-2027-01-08",
+   "title": "The Earth is Flat",
+   "venue": "Caveat",
+   "date": "2027-01-08",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "50-first-jokes-bell-house-2027-01-08",
    "title": "50 First Jokes Fest: 20th Annual \"50 First Jokes\" #1",
    "venue": "The Bell House",
@@ -2055,6 +2514,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "arguments-and-grievances-caveat-2027-01-08",
+   "title": "Arguments and Grievances",
+   "venue": "Caveat",
+   "date": "2027-01-08",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "ocean-hates-you-forrest-shaw-caveat-2027-01-09",
@@ -2105,6 +2580,22 @@
    ]
   },
   {
+   "id": "phd-d-caveat-2027-01-10",
+   "title": "PhD&D",
+   "venue": "Caveat",
+   "date": "2027-01-10",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "comedia-criolla-nycc-2027-01-10",
    "title": "Comedia Criolla (En Español)",
    "venue": "New York Comedy Club (Upper West Side)",
@@ -2133,6 +2624,20 @@
    "reasons": []
   },
   {
+   "id": "improv-night-grove-34-2027-01-10",
+   "title": "Improv Night",
+   "venue": "Grove 34",
+   "date": "2027-01-10",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "chelsea-peretti-back-to-work-bell-house-2027-01-11",
    "title": "BACK TO WORK (IN PROGRESS) Chelsea Peretti Live",
    "venue": "The Bell House",
@@ -2147,10 +2652,147 @@
    "reasons": []
   },
   {
+   "id": "the-jewish-dating-game-caveat-2027-01-12",
+   "title": "The Jewish Dating Game!",
+   "venue": "Caveat",
+   "date": "2027-01-12",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "stand-up-on-the-spot-nycc-east-village-2027-01-12",
    "title": "Stand-Up On The Spot",
    "venue": "New York Comedy Club (East Village)",
    "date": "2027-01-12",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "peer-revue-caveat-2027-01-13",
+   "title": "Peer Revue",
+   "venue": "Caveat",
+   "date": "2027-01-13",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "abby-govindan-pushing-30-bell-house-2027-01-14",
+   "title": "Abby Govindan: Pushing 30",
+   "venue": "The Bell House",
+   "date": "2027-01-14",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Abby Govindan",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Abby Govindan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": []
+  },
+  {
+   "id": "after-work-comedy-show-st-marks-2027-01-15",
+   "title": "After Work Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-15",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "wait-wait-comedy-grab-bag-alzo-slade-bell-house-2027-01-15",
+   "title": "Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade!",
+   "venue": "The Bell House",
+   "date": "2027-01-15",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "speakeasy-saturday-night-st-marks-2027-01-16",
+   "title": "Speakeasy Saturday Night",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-16",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "down-bad-comedy-show-st-marks-2027-01-17",
+   "title": "Down Bad Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "3-monday-night-standup-st-marks-2027-01-18",
+   "title": "$3 Monday Night StandUp Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-18",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "two-dykes-and-a-mic-bell-house-2027-01-21",
+   "title": "Two Dykes and a Mic: Soaking Wet Tour",
+   "venue": "The Bell House",
+   "date": "2027-01-21",
    "heat": 0,
    "demand": null,
    "availability": null,
@@ -2173,194 +2815,6 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
-  },
-  {
-   "id": "do-it-live-with-chika-caveat-2027-01-07",
-   "title": "Do It Live with Chika",
-   "venue": "Caveat",
-   "date": "2027-01-07",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "the-earth-is-flat-caveat-2027-01-08",
-   "title": "The Earth is Flat",
-   "venue": "Caveat",
-   "date": "2027-01-08",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "arguments-and-grievances-caveat-2027-01-08",
-   "title": "Arguments and Grievances",
-   "venue": "Caveat",
-   "date": "2027-01-08",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "phd-d-caveat-2027-01-10",
-   "title": "PhD&D",
-   "venue": "Caveat",
-   "date": "2027-01-10",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "the-jewish-dating-game-caveat-2027-01-12",
-   "title": "The Jewish Dating Game!",
-   "venue": "Caveat",
-   "date": "2027-01-12",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "peer-revue-caveat-2027-01-13",
-   "title": "Peer Revue",
-   "venue": "Caveat",
-   "date": "2027-01-13",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "improv-night-grove-34-2027-01-10",
-   "title": "Improv Night",
-   "venue": "Grove 34",
-   "date": "2027-01-10",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "the-2-man-broadway-comedy-club-2026-12-07",
-   "title": "The 2 Man: Pilot Episode",
-   "venue": "Broadway Comedy Club",
-   "date": "2026-12-07",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "comedy-on-kingston-salon-2026-12-09",
-   "title": "Comedy On Kingston",
-   "venue": "Salon on Kingston",
-   "date": "2026-12-09",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "tomorrow-is-tonight-caveat-2026-12-07",
-   "title": "Tomorrow is Tonight",
-   "venue": "Caveat",
-   "date": "2026-12-07",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "comedy-night-dont-tell-mama-2026-12-04",
-   "title": "Comedy Night at Don't Tell Mama!",
-   "venue": "Don't Tell Mama",
-   "date": "2026-12-04",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "pretty-major-jay-jurden-union-hall-2026-12-08",
-   "title": "PRETTY MAJOR Hosted by Jay Jurden",
-   "venue": "Union Hall",
-   "date": "2026-12-08",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
   }
  ]
 }

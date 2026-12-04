@@ -180,6 +180,26 @@
   "verification_note": "Read from the club's own show pages on 2026-11-07, where every checkout lists 'Ages 18 and up only'. The club's second site (stmarkscomedyclub.com) has an FAQ saying the room is 21+, and the Tixr ticket listings say 'Ages 16 and up', so the room's age rule is published inconsistently and the ID check at the door is what settles it. The two-drink minimum, all sales final, first-come seating and the 15-20 minute arrival window come from the same show pages."
  },
  {
+  "id": "caveat",
+  "tier": "club",
+  "name": "Caveat",
+  "rooms": "One cabaret comedy theater deep under Clinton Street; 115 seats and a full bar, and the room is fully accessible",
+  "address": "21A Clinton St, Manhattan",
+  "neighborhood": "Lower East Side",
+  "price_label": "Show by show; the show page lists the price with fees included",
+  "price_low": null,
+  "price_high": null,
+  "minimum": "No drink minimum, and no outside food or drink either",
+  "age": "21+ on every show",
+  "reservations": "Seating is first-come, first-served, and a sold-out show adds standing room. Tickets sell through the show's own page; refunds are allowed up to 24 hours before the show. If someone in your party needs a seat, the room says to tell them and they will reserve a table.",
+  "character": "A cabaret comedy theater that runs four or five shows a night, from straight stand-up to science demonstrations to a scripted science-fiction comedy, so the room you pick depends as much on the night as on the comic.",
+  "calendar_url": "https://www.caveat.nyc/events",
+  "source_url": "https://www.caveat.nyc/faq",
+  "source_label": "The room's own FAQ page, with the address from its Visit page",
+  "verified_at": "2026-12-04",
+  "verification_note": "The room's own FAQ page states the prices include fees, refunds are allowed up to 24 hours before the show, doors usually open 30 minutes before showtime, seating is first-come first-served unless the show page says otherwise, every show is 21+, there is no drink minimum, outside food and drink are not allowed, and the room is fully accessible. The address and the 115-seat room come from the Visit page."
+ },
+ {
   "id": "comic-strip-live",
   "tier": "club",
   "name": "Comic Strip Live",
