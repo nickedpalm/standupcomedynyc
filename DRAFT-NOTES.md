@@ -4075,9 +4075,11 @@ board as sold out. The cover reads "8 SHOWS WORTH YOUR FRIDAY" and the
 caption's first line reads "Friday night. 8 good bets." — the same eight.
 
 Three of the eight (Upper East Side Comedy Club, Black Cat LES, Grove 34) have
-no poster of their own and fall back to the paper card with the venue's photo
-behind it; the fallback works and the cards are legible. The other five are
-photo-first with their own artwork.
+no poster of their own, so they fall back to the paper template — a taped note
+on the site's brick background. None of the venue records carry a `photo`
+field, so the paper fallback uses the brick, not a room photo. The fallback
+works and the cards are legible. The other five are photo-first with their own
+artwork.
 
 Nothing else needed fixing on the cards: the truncation scan came back clean
 for all eight deks, the cover and two pick cards read back with no garbled
