@@ -4043,3 +4043,46 @@ the live site was confirmed at **170 picks** with all four flyers returning
 
 `workspace/tmp/` is now in `.gitignore` — the crash left the job's scratch scripts
 untracked, and the 09:15 Action's `git add -A` would have committed them.
+
+## December 4, 2026 — 19:00 Instagram carousel (published to the site, not to Instagram)
+
+The 19:00 carousel run rendered **9 cards** (cover + 8 picks) for Friday
+December 4, passed `npm test` at 170 picks, and pushed them as `500e20a`
+("IG cards for tonight"). All 9 card URLs return 200 `image/jpeg` on the live
+site and five spot-checks are byte-identical to the local renders.
+
+The **publish to Instagram failed** on the Meta access token that expired
+2026-11-14 (day 20). The exact error from `npm run ig-post -- --tonight`:
+
+```
+ig-post: caption over 2200 chars at blurb cap 180
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Friday, 04-Dec-26 11:03:08 PST.
+```
+
+The caption line is the known false alarm — the caption is 2,053 characters,
+under the 2,200 limit, with all eight blurbs present and none dropped. The
+token is the blocker: `GET /v23.0/me` and `GET /v23.0/refresh_access_token`
+both return HTTP 400, `OAuthException` code 190. `.env` still holds the same
+184-character token it has held since September 20. Attempted once, not
+retried; `POSTED-IG.json` is unchanged at 112 entries, so there is no "IG
+post log" commit to make. The feed is 22 days dark.
+
+**Tonight's board: 11 picks, 3 sold out, 8 in the carousel.** Demetri Martin
+(Bell House), Ismo Live (Brooklyn Improv) and Ethically Sourced (Friends and
+Lovers) carry `demand: "sold_out"` with no `walkup_note`, so `selectTonight()`
+dropped them from the carousel, the caption and the cover. They stay on the
+board as sold out. The cover reads "8 SHOWS WORTH YOUR FRIDAY" and the
+caption's first line reads "Friday night. 8 good bets." — the same eight.
+
+Three of the eight (Upper East Side Comedy Club, Black Cat LES, Grove 34) have
+no poster of their own and fall back to the paper card with the venue's photo
+behind it; the fallback works and the cards are legible. The other five are
+photo-first with their own artwork.
+
+Nothing else needed fixing on the cards: the truncation scan came back clean
+for all eight deks, the cover and two pick cards read back with no garbled
+text and no literal escape sequences, and the UESC price label
+("$22.83 incl. fees (the $12 and $15 early-bird tiers are gone for this
+date)") checks out against Eventbrite's `ticket-information` endpoint, which
+reports a $12.00 minimum and a $22.83 maximum with no early-bird tier
+available.
