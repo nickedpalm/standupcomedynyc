@@ -4130,6 +4130,8 @@ a new token into `/opt/data/profiles/comedy/.env`.
 
 **Tonight's board: 11 picks, 3 sold out, 8 with tickets.** The three
 sold out (Bell House, Brooklyn Improv, Friends and Lovers) carry
-`demand: "sold_out"` and no `walkup_note`, so the story frame leaves them
-off and lists them only inside the "+ 3 more tonight" count — which
-counts every pick with tickets, not the sold-out three.
+`demand: "sold_out"` and no `walkup_note`, so they stay off the frame
+entirely. The "+ 3 more tonight" line is the three remaining shows with
+tickets that did not fit the five rows: Black Cat LES at 9pm (Lower East
+Side), Grove 34 at 9:30pm (Astoria) and Isa Medina and Friends at 10pm
+(Union Hall, Park Slope).
