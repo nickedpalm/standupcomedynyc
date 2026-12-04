@@ -4088,3 +4088,48 @@ text and no literal escape sequences, and the UESC price label
 date)") checks out against Eventbrite's `ticket-information` endpoint, which
 reports a $12.00 minimum and a $22.83 maximum with no early-bird tier
 available.
+
+## 2026-12-04 (20:30 UTC) — IG story for tonight: frame live, publish blocked on the expired token (day 20)
+
+Rendered `web/assets/ig/story-2026-12-04.jpg` (1080x1920) with
+`npm run ig-card -- --story`. The frame holds five rows and says
+"+ 3 more tonight":
+
+- 7pm Immigrant Jam — Caveat · Lower East Side
+- 7pm Comedy Night at Don't Tell Mama! — Don't Tell Mama · Times Square
+- 7:30pm Whiplash — Union Hall · Park Slope
+- 8pm Funny People Live / Stand-up Comedy on the Upper East Side — Upper East Side Comedy Club
+- 8:30pm Friday Night Laughs Comedy Show — St. Marks Comedy Club · East Village
+
+Read the frame back with `vision_analyze`: clean, no escaped-unicode
+artifacts, no overlap, the artwork credit ("Union Hall / show organizer")
+sits bottom-left. The hero is Whiplash's flyer.
+
+`npm test` passed (`check: ok (170 picks, sitemap 8 pages, 24 scripts)`).
+Committed and pushed the frame as "IG story for tonight" (`363c97a`). After
+95 seconds, `https://standupcomedynyc.com/assets/ig/story-2026-12-04.jpg`
+returns HTTP 200 `image/jpeg`, 249111 bytes.
+
+`npm run ig-post -- --tonight --story` then failed on the token:
+
+```
+ig-post: caption over 2200 chars at blurb cap 180
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Friday, 04-Dec-26 12:32:15 PST.
+```
+
+Attempted once, not retried. `npm run ig-post -- --refresh-token` returns
+the same expiry — the refresh path does not work, as documented in the
+skill. `POSTED-IG.json` is byte-identical to HEAD (112 entries, last post
+2026-11-12), so there is no "IG post log" commit to make.
+
+**No carousel publish was owed to this run.** The 19:00 carousel run
+already attempted `ig-post -- --tonight` today and hit the same expiry
+(session `cron_6b022737c542`), so both publishes for the day were
+attempted exactly once each. The feed is 20 days dark; only Nick can mint
+a new token into `/opt/data/profiles/comedy/.env`.
+
+**Tonight's board: 11 picks, 3 sold out, 8 with tickets.** The three
+sold out (Bell House, Brooklyn Improv, Friends and Lovers) carry
+`demand: "sold_out"` and no `walkup_note`, so the story frame leaves them
+off and lists them only inside the "+ 3 more tonight" count — which
+counts every pick with tickets, not the sold-out three.
