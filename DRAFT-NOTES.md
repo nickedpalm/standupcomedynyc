@@ -3930,3 +3930,116 @@ replies" commit to make, and per the rule that Nick only hears from this job whe
 something was sent or left for him, no Telegram message.
 
 `npm test` passes at **160 picks**; nothing on the site changed tonight.
+## 2026-12-04 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; the crashed 11:00 edition recovered
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.**
+
+The Meta token is still dead — day 20. Both API reads failed, so the comment side was
+proven logged out twice, each run against a positive control:
+
+- **In-browser count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json`: **0 comments on every post**, every response carrying a real
+  `og:description` (a null meta match would mean a bad shortcode, not a zero) and
+  every response over 600 KB. The NASA control post `DfahZrMjAqq` read **944**
+  before the sweep and **944** after it, in the same page context.
+- **Local Playwright rendered sweep**, reading each post's DOM:
+  `checked=57 nonzero=0 limited=1 errors=0`, control **944 comments / 12 extracted
+  rows** before and after. All 57 posts rendered "No comments yet." and **0** comment
+  rows — no post had a single row to read.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed in the rendered DOM. That is a different fact from an empty
+thread, so it is reported as a limitation, not a plain zero.
+
+**Grid diff: complete and clean.** Every logged shortcode is live and dated as
+logged — **0 date mismatches across 57 permalinks**. `/standupcomedynyc/embed/`
+reports **57 posts**, matching the 57 carousel entries in the log, and the "More posts
+from standupcomedynyc" rail on the newest permalink shows the newest post as
+**November 12** with nothing newer on the account. The profile grid itself still
+redirects to the login wall logged out, so the embed count plus the rail carries the
+diff. The feed is **22 days dark** (last post 2026-11-12).
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out (re-checked today), and there is no public DM endpoint. The
+token was confirmed dead at the API level, not just at the script level: `GET
+/v23.0/me`, `GET /v23.0/<post_id>/comments` and `GET /v23.0/<ig_user_id>` all return
+`OAuthException` code **190**, "Invalid OAuth access token - Cannot parse access
+token" (the token string itself is 184 chars and well-formed; it is simply no longer
+valid). The last good API read was **2026-11-14 14:00 UTC** (0 conversations, 0
+waiting on us). Nothing has been readable since, so no thread was answered and none
+was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
+replies" commit to make.
+
+---
+
+### The 11:00 edition crashed, and this job recovered it
+
+The **Daily site edition** job (11:00 UTC) died today before it could commit:
+
+```
+RuntimeError: HTTP 404: This model is unavailable for free. The paid version is
+available now - use this slug instead: z-ai/glm-5.2
+```
+
+Its fourth fallback provider (`z-ai/glm-5.2:free` on OpenRouter) had been retired
+free-tier, so the chain ran off the end of its list and the job errored out. It had
+already written **15 verified picks** and the **Caveat club record** into the working
+tree, plus **4 flyer files** and a poster-registry update, but committed nothing. The
+09:15 GitHub Action does `git add -A`, so those files would have gone out tomorrow
+under the message "Nightly: rotate expired picks" — wrong message, and unverified.
+
+**Fixed the fallback chain.** The two dead OpenRouter free slugs
+(`minimax/minimax-m3:free` and `z-ai/glm-5.2:free`) are gone; the chain is now
+MiniMax-M3, MiniMax-M2.7 and `google/gemma-4-26b-a4b-it:free`. All three were probed
+individually with a live one-shot and all three answered. The 19:00 carousel and
+20:30 story jobs would have hit the same wall tonight.
+
+**Re-verified all 15 picks against their source pages** and fixed what the crash
+left behind:
+
+- **St. Marks After Work (Jan 15)** pointed at a slug with one letter missing
+  (`…-ad77bb37`), which **404s**. The live slug is `…-dd77bb37`. Its end time, and
+  the end times of Speakeasy Saturday, Down Bad and the $3 Monday, now match the
+  "Show: X - Y" times the show pages state, and are marked confirmed.
+- **Alyce Chan (Jan 14)** was described as "Shanghai-born", which her own bio does
+  not say (she is Vancouver-raised, and the page only says "immigrant upbringing").
+  Her end time was 2 hours where every other NYCC hour on the board is 90 minutes.
+  The event page says **"This event is SOLD OUT"**, so the pick carries the
+  `sold_out` tag and is not a Tonight candidate.
+- **UpDating** was described as a showcase where "the whole bill comes back to try new
+  material". It is a **live dating show** — two singles on a blindfolded first date
+  in front of the audience. The blurb now says that.
+- **Two Dykes and a Mic** was described as "a touring lesbian stand-up duo". It is
+  the **podcast live show** hosted by McKenzie Goodwin and Rachel Scanlon, and the
+  blurb now names the segments.
+- **The One in 35 flyer** had an alt text quoting "THIRD THURSDAYS, 8:30PM, THE
+  WHISKEY CELLAR, 77 EAST 7 STREET" and describing a red throne. The image is a
+  yellow field of black folding chairs with **one red throne** and a black box
+  reading **ONE IN 35** — no such text. The alt text now describes only what is
+  actually there.
+- **Caveat** had a `$15 to $30` price range. Its FAQ publishes no range; it says
+  prices include fees and the show page carries the number. The club record now says
+  that instead of guessing a range.
+- **Queerlesque** was called a "holiday drag bill" and credited an unsourced remark
+  about the front bar; **Braided** said the 6:30pm slot "is over before the New
+  Year's Eve crowd starts". Both rewritten to what the room's own page supports.
+
+The three picks the crash never applied at all (`add-picks2.js` was written but
+never run) were checked one by one and added: **One in 35** (Thu Dec 17, 8:30pm,
+Whiskey Cellar, $15, no drink minimum), **Ruby Setnik & Friends** (Wed Dec 9, 7:30pm,
+Union Hall, $15.92 all-in, confirmed on Union Hall's own calendar), and **Special
+Night of Comedy at Grove 34** (Fri Dec 4, 9:30pm, $15 with a 7th Street Burger card
+in every ticket). The Grove 34 flyer was never downloaded, so that pick ships without
+artwork rather than pointing at a missing file.
+
+`npm test` passes at **170 picks**; `npm run heat` was re-run so every new pick
+carries a current `demand` and `demand_checked`. The board now reads
+**51 / 28 / 25 / 22 / 17 / 20** over six weeks. Committed as `6b2eaff` and pushed;
+the live site was confirmed at **170 picks** with all four flyers returning
+`image/jpeg`.
+
+`workspace/tmp/` is now in `.gitignore` — the crash left the job's scratch scripts
+untracked, and the 09:15 Action's `git add -A` would have committed them.
