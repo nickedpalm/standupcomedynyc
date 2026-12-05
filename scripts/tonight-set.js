@@ -40,4 +40,15 @@ function selectTonight(picks, venuesByName, day, { mix = true, cap = 2 } = {}) {
   return list;
 }
 
-module.exports = { soldOut, rank, selectTonight };
+// The story frame's list: every pick with tickets left tonight, in start-time order, with NO
+// per-house cap. The story is an itinerary, not a mix -- the frame has room for the whole night.
+//
+// The frame and the story caption must use the same list. They used to differ: the frame was
+// uncapped and the caption went through selectTonight(), so the house cap silently dropped a
+// show from the caption while the frame still showed it. On 2026-12-05 the frame listed 10 shows
+// and the caption said "9 good bets" and left Union Hall's Ash Diggs out of the rundown entirely.
+function selectStory(picks, day) {
+  return picks.filter((p) => p.date === day && !soldOut(p)).sort((a, b) => a.starts_at.localeCompare(b.starts_at));
+}
+
+module.exports = { soldOut, rank, selectTonight, selectStory };

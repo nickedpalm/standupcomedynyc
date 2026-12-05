@@ -216,7 +216,7 @@ if (fs.existsSync(archiveDir)) {
 // "The caption was too long." See scripts/caption.js.
 {
   const { tonightCaption, LIMIT } = require('./caption.js');
-  const { selectTonight } = require('./tonight-set.js');
+  const { selectTonight, selectStory } = require('./tonight-set.js');
   const byName = new Map(venues.map((v) => [v.name, v]));
   const days = [...new Set(picks.map((p) => p.date))].filter((d) => d >= new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date())).sort();
   for (const day of days) {
@@ -224,6 +224,14 @@ if (fs.existsSync(archiveDir)) {
     if (!list.length) continue;
     const { caption } = tonightCaption(list, day);
     if (caption.length > LIMIT) fail(`caption ${day}: ${caption.length} characters, over Instagram's ${LIMIT}-character limit`);
+    // The story caption lists every show with tickets left, so it is the longest of the two.
+    // Check it here too, or a crowded night only discovers the overflow at the publish call.
+    const story = selectStory(picks, day);
+    if (story.length) {
+      const { caption: storyCaption, dropped } = tonightCaption(story, day);
+      if (storyCaption.length > LIMIT) fail(`story caption ${day}: ${storyCaption.length} characters, over Instagram's ${LIMIT}-character limit`);
+      if (dropped.length) fail(`story caption ${day}: dropped the blurb for ${dropped.join(', ')}`);
+    }
   }
 }
 

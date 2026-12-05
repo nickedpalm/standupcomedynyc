@@ -29,9 +29,15 @@ const weekdayOf = (day) => new Intl.DateTimeFormat('en-US', { timeZone: 'America
 // above). A reader comparing the show lines with the summary saw a show in a
 // neighborhood the summary did not name. Measured over the whole board, the
 // closing line is ~120 characters at its worst, so the cap can be generous.
+//
+// Raised 6 -> 8 on 2026-12-05: the story caption now lists every show with
+// tickets left, and that night carried seven distinct neighborhoods, so the cap
+// of 6 dropped Williamsburg from the closing line while After Hours at Flop
+// House sat in the rundown above it. Measured over the whole board, the widest
+// night list carries seven neighborhoods and the line is 104 characters.
 const p0 = (list) => {
   const hoods = [...new Set(list.map((p) => p.neighborhood))];
-  const shown = hoods.length > 6 ? hoods.slice(0, 6) : hoods;
+  const shown = hoods.length > 8 ? hoods.slice(0, 8) : hoods;
   if (shown.length === 1) return shown[0];
   return shown.slice(0, -1).join(', ') + ' and ' + shown[shown.length - 1];
 };

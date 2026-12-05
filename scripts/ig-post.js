@@ -34,7 +34,7 @@ const nyDate = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 
 const longDate = (day) => new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'long', month: 'long', day: 'numeric' }).format(new Date(day + 'T12:00:00-04:00'));
 const picks = JSON.parse(fs.readFileSync(path.join(root, 'web', 'data', 'picks.json'), 'utf8'));
 const venuesByName = new Map(JSON.parse(fs.readFileSync(path.join(root, 'web', 'data', 'venues.json'), 'utf8')).map((v) => [v.name, v]));
-const { selectTonight } = require('./tonight-set.js');
+const { selectTonight, selectStory } = require('./tonight-set.js');
 const { firstSentence } = require('./blurb.js');
 const { tonightCaption, LIMIT } = require('./caption.js');
 const log = fs.existsSync(logFile) ? JSON.parse(fs.readFileSync(logFile, 'utf8')) : [];
@@ -162,7 +162,11 @@ const credits = (list) => { const c = [...new Set(list.filter((p) => p.poster &&
   const day = args.date || nyDate();
   if (args.tonight) {
     // Same selection ig-card.js uses to render, so the posted carousel matches the cards on disk.
-    const list = selectTonight(picks, venuesByName, day, { mix: !args['no-mix'] });
+    // The story is the exception: its frame lists every show with tickets left tonight, so its
+    // caption must use that same list or the frame and the caption disagree on the count.
+    const list = args.story
+      ? selectStory(picks, day)
+      : selectTonight(picks, venuesByName, day, { mix: !args['no-mix'] });
     if (!list.length) { console.error(`ig-post: no picks with tickets left on ${day}`); process.exit(1); }
     const storyId = 'story-' + day;
     // Instagram allows 10 carousel items and the cover takes one, so the carousel carries

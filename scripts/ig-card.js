@@ -60,7 +60,7 @@ const hoodOf = (p) => venuesByName.get(p.venue)?.neighborhood || p.neighborhood 
 // The venue as printed: a parenthetical that only restates the neighborhood is dropped,
 // and the neighborhood is dropped when the venue name already carries it.
 const venueOf = (p) => venueLabel(p.venue, hoodOf(p));
-const { soldOut, selectTonight } = require('./tonight-set.js');
+const { soldOut, selectTonight, selectStory } = require('./tonight-set.js');
 const { firstSentence } = require('./blurb.js');
 const { venueLabel, hoodLabel, venueLine } = require('./venue.js');
 // Full-bleed image for a pick: its own poster, or (when there's no artwork) a credited photo of the venue itself.
@@ -225,7 +225,8 @@ function coverCard(label, day, list) {
     list.forEach((p) => jobs.push({ kind: 'pick', id: p.id, html: (args.photo && heroImage(p)) ? photoCard(p) : pickCard(p), picks: [p.id] }));
   }
   if (args.story) {
-    const list = picks.filter((p) => p.date === day && !soldOut(p)).sort((a, b) => a.starts_at.localeCompare(b.starts_at));
+    // The same list the story caption is built from, so the frame and the caption always agree.
+    const list = selectStory(picks, day);
     if (!list.length) { console.error(`ig-card: no picks with tickets left on ${day}`); process.exit(1); }
     jobs.push({ kind: 'story', id: 'story-' + day, html: storyCard(day, list), picks: list.map((p) => p.id), size: { width: 1080, height: 1920 } });
   }
