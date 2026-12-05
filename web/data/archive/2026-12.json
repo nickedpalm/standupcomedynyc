@@ -818,5 +818,36 @@
   "demand_checked": "2026-12-04",
   "verification_note": "The Eventbrite page gives 9:30pm doors, 10pm show, 1 hour 30 minutes, 21+, no refunds, and names Isa Medina with Gus Heagerty, Sydnee Washington and Corey B, and calls it a night of stand up and crowd work. All-in price from the ticket-information endpoint: $19.26.",
   "archived_at": "2026-12-05"
+ },
+ {
+  "id": "the-donut-show-young-ethels-2026-12-05",
+  "title": "The Donut Show - Standup Comedy and Free Donuts",
+  "date": "2026-12-05",
+  "starts_at": "2026-12-05T13:00:00-05:00",
+  "ends_at": "2026-12-05T15:00:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "1pm · doors 12:30pm",
+  "venue": "Young Ethel's",
+  "neighborhood": "South Slope",
+  "price_amount": 10,
+  "price_label": "$10",
+  "ticket_url": "https://www.eventbrite.com/e/the-donut-show-standup-comedy-and-free-donuts-tickets-2005647911895",
+  "source_url": "https://www.eventbrite.com/e/the-donut-show-standup-comedy-and-free-donuts-tickets-2005647911895",
+  "verified_at": "2026-12-05",
+  "description": "Kaneez Surka, Dan Wilbur, Carolyn Bergier, Rob Cantrell, Shaun Murphy, Zach Sims and Myka Fox work out new material in the South Slope bar, with a free donut and the show over by three.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/archive/the-donut-show-young-ethels-2026-12-05.jpg",
+   "width": 940,
+   "height": 470,
+   "source_url": "https://www.eventbrite.com/e/the-donut-show-standup-comedy-and-free-donuts-tickets-2005647911895",
+   "credit": "Artwork: Matt Koff / show organizer",
+   "alt": "The Donut Show flyer with pink and black lettering, six iced doughnuts on a white field and the special guests listed as Kaneez Surka, Dan Wilbur, Carolyn Bergier, Rob Cantrell, Shaun Murphy and Myka Fox.",
+   "kind": "dated event flyer"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-05",
+  "archived_at": "2026-12-05"
  }
 ]
