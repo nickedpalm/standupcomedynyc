@@ -4182,3 +4182,147 @@ replies" commit to make and no Telegram message under the rule that Nick only
 hears from this job when something was sent or left for him.
 
 `npm test` passed (`check: ok (170 picks, sitemap 8 pages, 24 scripts)`).
+## 2026-12-05 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; the crashed 11:00 edition recovered
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead — day 21, expired 2026-11-14
+07:51 PST — so the comment side was proven logged out twice, each run against a
+positive control:
+
+- **In-browser count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json` (no hand-typed codes): **0 comments on every post**, every
+  response carrying a real `og:description` and a body of 690-699 KB (a null meta
+  match would mean a bad shortcode, not a zero; there were none). The NASA
+  control post `DfahZrMjAqq` read **944** before the sweep and **944** after it,
+  in the same page context.
+- **Local Playwright rendered sweep**, reading each post's DOM:
+  `checked=57 nonzero=0 limited=1 errors=0`, control **944 comments / 12 extracted
+  rows** before and after. All 57 posts rendered "No comments yet." and **0**
+  comment rows.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed in the rendered DOM by the local sweep and re-read by hand
+in the MCP browser. That is a different fact from an empty thread, so it is
+reported as a limitation, not a plain zero. The newest post `Dfp8nl3gMT6`
+(Nov 12) was re-read by hand too: "No comments yet."
+
+**Grid diff: clean.** Every logged shortcode is live and dated as logged — **0
+date mismatches across 57 permalinks**. `/standupcomedynyc/embed/` reports
+**57 posts**, matching the 57 carousel entries in the log, and the "More posts
+from standupcomedynyc" rail shows the newest post as **November 12** with nothing
+newer on the account. The feed is **23 days dark**.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out, and there is no public DM endpoint. The token was confirmed
+dead at the API level, not just at the script level: `GET /v23.0/me` returns
+`OAuthException` code **190**, "Session has expired on Saturday, 14-Nov-26
+07:51:47 PST". The last good API read was **2026-11-14 14:00 UTC** (0
+conversations, 0 waiting on us). Nothing has been readable since, so no thread was
+answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
+replies" commit to make and no Telegram message under the rule that Nick only
+hears from this job when something was sent or left for him.
+
+---
+
+### The 11:00 edition crashed, and this job recovered it
+
+The **Daily site edition** job (11:00 UTC) hit its tool-iteration cap before it
+could commit. Its own closing message read "NOT published — work is in the tree,
+`npm test` will currently fail". It had written **11 new picks**, a **new room**
+(The Gaf Astoria), a **new recurring show**, a **new open mic**, a **new club
+record** (QED Astoria) and a set of **corrections to the St. Marks board** into
+the working tree, but committed nothing. The 09:15 GitHub Action does `git add
+-A`, so those files would have gone out tomorrow under the message "Nightly:
+rotate expired picks" — wrong message, and half-verified.
+
+**The tree was failing `npm test` with 10 problems**, all of them missing poster
+files: the crash pointed five new picks at artwork it never downloaded
+(`ali-macofsky-union-hall-2026-12-12.jpg`, `the-donut-show-young-ethels-2026-12-05.jpg`
+and the three `stand-up-comedy-deluxe-punching-bag-*.jpg` files). Nine poster
+records in `POSTER-SOURCES.json` were also left with `bytes: 0` and an empty
+`sha256`, because the crash never got to the hashing step.
+
+**Downloaded the five missing flyers** from the Eventbrite originals. The
+`img.evbuc.com` URLs need their signed query string — the bare
+`original.<timestamp>` path returns an 11-byte "Too few" body. The signed `w=940`
+variant works and returns a real image. All five were checked by eye and by
+header: **940x470** for the Ali Macofsky and Donut Show flyers, **940x940** for the
+three Stand-Up Comedy Deluxe ones. All nine poster records now carry the real
+byte count, `sha256` and dimensions.
+
+**Fixed the alt text** where it described an image that was not there. The
+Outta Pocket and Captain Pat's alt text were inherited boilerplate; both now
+describe the actual flyer — the gold-and-black Outta Pocket card with Rasheed J
+and Aaron Sabater, and the Captain Pat's card in navy and gold on a black and
+white photograph of a captain in a white hat. The Donut Show alt now names the
+lineup actually printed on it.
+
+**Re-verified every new pick against its source page**, and every St. Marks
+correction the crash made, and fixed what did not hold up:
+
+- **The Donut Show** (Dec 5, 1pm, Young Ethel's, $10) was described with a lineup
+  of "Kaneez Surka, Rob Cantrell, Shaun Murphy, Zach Sims and Myka Fox". The
+  event page and the flyer both list **seven** comics, including **Dan Wilbur**
+  and **Carolyn Bergier**, which the blurb dropped. Corrected.
+- **Ali Macofsky** (Dec 12, 5pm, Union Hall, $15.92) was called "the one show on
+  the board that still has an early afternoon slot". The Donut Show starts at 1pm
+  on the same board. Rewritten to the fact that does hold: a 5pm start makes it
+  the earliest show on the board **that night**.
+- **Eagle Witt** (Dec 12, 6:30pm, $22) was called "the New Zealand comic". The
+  room's own bio does not say where he is from, and neither does the show page.
+  Not ours to assert, so the blurb now sells the show on its own facts — the
+  six-thirty slot, and that the page showed **five tickets left** when we looked.
+- **Down Bad Comedy Show** (Dec 30) was described as asking for "a single drink
+  rather than the usual two" — a comparison against the room's usual bill, which
+  the README forbids. The show page does carry a **one drink minimum** (every
+  other St. Marks show carries two), so the blurb now says that and stops there.
+- **NYE Countdown** (Dec 31, $40) was called "the priciest New Year's Eve ticket
+  in the East Village", a comparison the pages do not make. It is the priciest
+  NYE ticket on our own board, and that is what it now says.
+- **Tony Dabas** (Feb 21, 2027, $44) was called "the priciest ticket on our board
+  that week" — there is exactly one pick in that week, so the comparison said
+  nothing, and "a few feet from the stage" is not on the page. Now: the price,
+  and nothing else.
+- **Outta Pocket** (Dec 19, $24) was described as "the club bills as
+  uncensored". The page says **unfiltered** and "nothing is off-limits", and
+  names Rasheed J and Aaron Sabater as hosts. Reworded to what the page says.
+- **Stand-Up Comedy Deluxe** (Dec 16) had "the room has no drink minimum" plus a
+  "no-refund policy" that the producer's own page does not state — its refund
+  policy is "up to 7 days before event". The blurb now keeps the no-drink-
+  minimum fact, which the producer's FAQ states outright, and drops the claim
+  we could not source.
+
+**Checked every price and time against the pages.** All seven corrected St. Marks
+slugs are live and carry the right `startDate`, `endDate` and price:
+Alexis Carabano Dec 5 6:30pm $14, Speakeasy Saturday Dec 5 8:30pm $23.50,
+Down Bad Dec 30 7:30pm $12, A True York Dec 30 9:30pm $17, NYE Pregame Dec 31
+6:30pm $17, NYE Pregame (late) Dec 31 8:30pm $17, Date Night Dec 10 10:30pm
+$20, LAST WORDS Dec 9 9:30pm $22, Eagle Witt Dec 12 6:30pm $22, Tony Dabas Feb
+21 7:30pm $44. The Eventbrite picks were read out of the JSON-LD on each page:
+Donut Show Dec 5 1pm $10 at Young Ethel's, Ali Macofsky Dec 12 5pm $15.92 at
+Union Hall, Stand-Up Comedy Deluxe Dec 16/23/30 7pm $7.16 at O'Keefe's. Post
+Moves is free with a one drink minimum at Bar Bayeux; Bomb Shelter is free with
+no cover and no drink minimum at The Gaf Astoria, 7pm with 6:30 doors.
+
+**Room and lineup notes.** The Gaf Astoria is the room that used to be the
+Shillelagh Tavern at 47-22 30th Ave; the old registry row is kept so older links
+still resolve, and the live room is registered under its new name with its
+Astoria neighborhood. **QED Astoria** was added as a club from the room's own
+FAQ — no food or drink minimum, 16 and up, general admission first come first
+served, arrive 15 minutes early because the room sells out. The **Open Mic
+Night in Astoria** runs every Wednesday with sign-up from 7:30pm and a show at
+8pm, per the Astoria Music Collective listing. The **Bomb Shelter** Friday show
+is registered as a recurring with the producer's own organizer page.
+
+`npm run heat` was re-run so every new pick carries a current `demand` and
+`demand_checked`. `npm test` passes at **170 picks**; the board reads
+**50 / 28 / 24 / 25 / 19 / 18** over six weeks.
+
+`scripts/link-check.js` and `scripts/fetch-art.js` are kept in the repo: the
+first is the small improvement this edition was supposed to ship, and the second
+is what downloads a flyer and prints its `POSTER-SOURCES.json` record with a real
+sha256 and byte count, so provenance can never drift from the file on disk.
+`scripts/apply-2026-12-05.js` was the crash's own one-off editor and is left in
+`workspace/tmp/`, which `.gitignore` already covers.

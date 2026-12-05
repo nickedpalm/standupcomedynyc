@@ -1004,7 +1004,7 @@
   "note": "Address confirmed by venue header; zip 11233 keeps the Bed-Stuyvesant label."
  },
  {
-  "name": "The Shillelagh Tavern",
+  "name": "The Gaf Astoria (formerly Shillelagh Tavern)",
   "address": "47-22 30th Ave., Queens",
   "neighborhood": "Astoria",
   "borough": "Queens",
@@ -1012,8 +1012,8 @@
   "needs_review": false,
   "source_label": "Instagram only (@shilltavern); own domain parked",
   "access_note": "Astoria Irish bar (47-22 30th Ave). The shillelaghtavern.com domain is a parked Wix page; the venue does not maintain an active own website. Badslava's Wed 7:30pm weekly open mic is promoted only on Instagram — held out of open-mics.json until the venue has its own page or the mic is confirmed by the venue.",
-  "verified_at": "2026-09-14",
-  "note": "No own website. Held out — venue-controlled source for the open mic does not exist."
+  "verified_at": "2026-12-05",
+  "note": "The Shillelagh Tavern closed and the room at 47-22 30th Ave reopened as The Gaf Astoria. Kept as a separate registry row so older listings and links still resolve; the live room is listed as The Gaf Astoria."
  },
  {
   "name": "Postcard Brewing",
@@ -1878,5 +1878,18 @@
   "verified_at": "2026-12-03",
   "note": "Registered from a Reddit lead (r/nycevents, r/crownheights, r/Brooklyn, r/BedStuy, Dec 2 2026) naming a stand-up showcase at The Salon; the date, time and address were confirmed on the producer's Eventbrite page. Neighborhood Crown Heights from the address. The room's own domain (salononkingston.com) does not resolve, so the registry points at its Instagram, which is live.",
   "eventbrite_organizer": "https://www.eventbrite.com/o/comedy-on-kingston-79316897773"
+ },
+ {
+  "name": "The Gaf Astoria",
+  "address": "47-22 30th Ave, Queens",
+  "neighborhood": "Astoria",
+  "borough": "Queens",
+  "website": "https://www.eventbrite.com/e/bomb-shelter-comedy-astoria-every-friday-no-cover-or-drink-minimum-tickets-1981375743185",
+  "calendar_url": "https://ma.to/event/open-mic-night-in-astoria-09-dec-2026",
+  "source_label": "The Bomb Shelter Comedy Eventbrite listing and the Astoria Music Collective listing",
+  "access_note": "Neighbourhood pub on 30th Ave in Astoria, formerly the Shillelagh Tavern. The Friday free comedy show and the Wednesday open mic are both run by outside producers and ticketed on Eventbrite or listed through the Astoria Music Collective, so those listings are the calendar rather than a room site.",
+  "eventbrite_organizer": "https://www.eventbrite.com/o/matt-a-10752062247",
+  "verified_at": "2026-12-05",
+  "note": "Room registered 2026-12-05. The Shillelagh Tavern at the same address (47-22 30th Ave) closed and the room reopened as The Gaf; the old registry entry is kept below so old links and show records still resolve, but the bar is now called The Gaf."
  }
 ]

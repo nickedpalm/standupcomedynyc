@@ -680,5 +680,24 @@
   "source_label": "The room's own DICE listing",
   "verified_at": "2026-12-02",
   "verification_note": "The room's own site lists this series among its upcoming events, and the DICE page for Dec 8 reads \"Wild Card Comedy Free Every Tuesday\", doors 8:30pm, free, 21+, at Alphaville, 140 Wilson Ave. The DoNYC listing for the same series gives the hosts as Zahid Dewji (Tonight Show, Don't Tell Comedy) and Napoleon Emil (Comedy Central, HBO) and describes a stand-up showcase with special guest pop-ins. The lineup is chosen in advance, so this is a recurring showcase and not an open mic."
+ },
+ {
+  "id": "bomb-shelter-comedy-astoria",
+  "tier": "recurring",
+  "title": "Bomb Shelter Comedy Astoria",
+  "cadence": "Every Friday",
+  "weekday": 5,
+  "time_label": "7pm · doors 6:30pm",
+  "venue": "The Gaf Astoria",
+  "address": "47-22 30th Ave, Queens",
+  "neighborhood": "Astoria",
+  "price_label": "Free · no cover and no drink minimum",
+  "price_amount": 0,
+  "format": "Stand-up",
+  "description": "The long-running Bomb Shelter show in Astoria, free with no drink minimum, doors at half six for a seven o’clock start and a new lineup every week.",
+  "source_url": "https://www.eventbrite.com/e/bomb-shelter-comedy-astoria-every-friday-no-cover-or-drink-minimum-tickets-1981375743185",
+  "source_label": "Bomb Shelter Comedy Eventbrite listing",
+  "verified_at": "2026-12-05",
+  "verification_note": "The listing gives the room as The Gaf Astoria, 47-22 30th Avenue, and states the show is every Friday at 7pm with 6:30 doors, no cover and no drink minimum. The listing is a multi-date series, so the Friday cadence comes from the producer’s own wording rather than from a single dated page."
  }
 ]

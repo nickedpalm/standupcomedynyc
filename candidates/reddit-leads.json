@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-04T11:03:01.051Z",
+ "retrieved_at": "2026-12-05T11:02:28.332Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -41,8 +41,8 @@
     "http://onein35.com"
    ],
    "free": true,
-   "new_since_last_run": true,
-   "excerpt": "Our last four shows have sold out, and there are six tickets left for this one. Hope you can come check it out. Always a fun time. [onein35.com](http://onein35.com) "
+   "new_since_last_run": false,
+   "excerpt": "Four tix left. Hope you can come check it out. Always a fun time. [onein35.com](http://onein35.com)"
   },
   {
    "id": "1yc43vy",
@@ -57,7 +57,7 @@
    "time_mentioned": null,
    "links": [],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -65,7 +65,7 @@
    "date": "2026-12-03",
    "subreddit": "nycevents",
    "title": "bk comedy show!!",
-   "score": 2,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycevents/comments/1ybxjr6/bk_comedy_show/",
    "venues_mentioned": [],
@@ -75,7 +75,7 @@
     "https://www.eventbrite.com/e/jenny-alex-try-new-jokes-tickets-2003625757577"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Need chill Sunday plans? Jenny Hagel from Late Night with Seth Meyers, plus a ton of other comedians **(Alex Kumin, Sydnee Washington, Emil Wakim, Zach Zimmerman, Charles McBee,** and **Isabel Hagen)** are performing and it'll be a hoooot \\- tickets on Eventbrite, but they're onl"
   },
   {
@@ -135,7 +135,7 @@
     "https://partiful.com/e/Ver4EV3IA5or8cihhMJ6"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "hey, i'm one of the producers of The 2 Man. its a live dating show thing where two single friends meet another pair of single friends onstage and the audience gets in on it. pilot episode is monday dec 7 at 9 at Broadway Comedy Club (318 w 53rd). two drink minimum, water counts. "
   },
   {
@@ -161,7 +161,7 @@
    "date": "2026-12-03",
    "subreddit": "lowereastside",
    "title": "Dec 17 is our 7th show on 7th St. To help us celebrate, 7th St. Burger is giving free burgers to our audience! The lineup includes comics from Don't Tell Comedy, Netflix, Kevin Hart’s Funny AF, The Late Late Show w/James Corden, and Comedy Central + a one-in-35 chance of free drinks : )",
-   "score": 1,
+   "score": 0,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yc3xo5/dec_17_is_our_7th_show_on_7th_st_to_help_us/",
    "venues_mentioned": [],
@@ -171,8 +171,8 @@
     "http://onein35.com"
    ],
    "free": true,
-   "new_since_last_run": true,
-   "excerpt": "Our last 4 shows sold out, and we have 11 left for this one. Hope to see you there. Comedian bios and tix at [onein35.com](http://onein35.com)"
+   "new_since_last_run": false,
+   "excerpt": "Four tix left for this one. Hope to see you there. Comedian bios and tix at [onein35.com](http://onein35.com)"
   },
   {
    "id": "1yc3wf6",
@@ -189,7 +189,7 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "GIMME COMEDY is a freewheeling stand up show hosted by Kevin O’Brien featuring comics from Subway Takes, Comedy Central, Netflix, and more. No Cover and great drink deals! Lineup Raj Suresh Ali O’Neil Shalewa Sharpe Andrew Polk Julianna Dudley"
   },
   {
@@ -207,7 +207,7 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -225,7 +225,7 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -309,7 +309,7 @@
    "date": "2026-12-02",
    "subreddit": "astoria",
    "title": "A Pop-up Stand-Up Comedy Show with Free Burgers at Grove 34",
-   "score": 12,
+   "score": 9,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1ybeu5o/a_popup_standup_comedy_show_with_free_burgers_at/",
    "venues_mentioned": [
@@ -347,7 +347,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/2-12/9",
-   "score": 13,
+   "score": 15,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1ybdble/crown_heights_events_thread_122129/",
    "venues_mentioned": [
@@ -371,7 +371,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 3,
+   "score": 4,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1yb3a98/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -389,7 +389,7 @@
    "date": "2026-12-02",
    "subreddit": "BedStuy",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 2,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/BedStuy/comments/1yb3f3z/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -481,7 +481,7 @@
    "date": "2026-12-01",
    "subreddit": "williamsburg",
    "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 1,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/williamsburg/comments/1yahgaa/nostalgias_lets_watch_a_movie_presents_black/",
    "venues_mentioned": [],
@@ -521,7 +521,7 @@
    "date": "2026-12-01",
    "subreddit": "Brooklyn",
    "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 5,
+   "score": 6,
    "comments": 0,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yahp99/nostalgias_lets_watch_a_movie_presents_black/",
    "venues_mentioned": [],
@@ -595,7 +595,7 @@
    "date": "2026-11-30",
    "subreddit": "nycevents",
    "title": "Things to do in NYC this week (Nov 30-Dec 3)",
-   "score": 6,
+   "score": 5,
    "comments": 2,
    "url": "https://www.reddit.com/r/nycevents/comments/1y8wmpb/things_to_do_in_nyc_this_week_nov_30dec_3/",
    "venues_mentioned": [
@@ -653,8 +653,8 @@
    "date": "2026-11-30",
    "subreddit": "astoria",
    "title": "Things to Do in Astoria This Week (Mon 11/30 – Sun 12/6), from KOMOS",
-   "score": 5,
-   "comments": 2,
+   "score": 4,
+   "comments": 1,
    "url": "https://www.reddit.com/r/astoria/comments/1y9bivv/things_to_do_in_astoria_this_week_mon_1130_sun/",
    "venues_mentioned": [
     "Grove 34"
@@ -788,7 +788,7 @@
    "date": "2026-11-26",
    "subreddit": "astoria",
    "title": "Post Thanksgiving comedy special at QED (Friday 7:30)",
-   "score": 6,
+   "score": 7,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1y63qv6/post_thanksgiving_comedy_special_at_qed_friday_730/",
    "venues_mentioned": [],
@@ -804,7 +804,7 @@
    "date": "2026-11-26",
    "subreddit": "nyc",
    "title": "Cleveland Orchestra music director Franz Welser-Most's final performances at Carnegie Hall occur in 2027; Jan.19 performance especially appears to celebrate Welser-Most's retirement with a special celebration of \"sound and soaring humanist spirit of Beethoven’s Missa solemnis\"",
-   "score": 18,
+   "score": 17,
    "comments": 0,
    "url": "https://www.reddit.com/r/nyc/comments/1y5ybbe/cleveland_orchestra_music_director_franz/",
    "venues_mentioned": [
@@ -982,7 +982,7 @@
    "date": "2026-11-24",
    "subreddit": "BedStuy",
    "title": "Free Comedy in a speakeasy style cellar on the Bed Stuy / Bushwick border",
-   "score": 11,
+   "score": 10,
    "comments": 6,
    "url": "https://www.reddit.com/r/BedStuy/comments/1y487n7/free_comedy_in_a_speakeasy_style_cellar_on_the/",
    "venues_mentioned": [],
@@ -1014,7 +1014,7 @@
    "date": "2026-11-22",
    "subreddit": "Bushwick",
    "title": "Open Mic / Jam",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1y2swlo/open_mic_jam/",
    "venues_mentioned": [],
@@ -1056,44 +1056,6 @@
    "free": false,
    "new_since_last_run": false,
    "excerpt": ""
-  },
-  {
-   "id": "1y1mhh1",
-   "date": "2026-11-21",
-   "subreddit": "williamsburg",
-   "title": "In 2025, we started a free book club for men. In 2026, we helped other guys start their own. Now we're running it back in 2027.",
-   "score": 199,
-   "comments": 45,
-   "url": "https://www.reddit.com/r/williamsburg/comments/1y1mhh1/in_2025_we_started_a_free_book_club_for_men_in/",
-   "venues_mentioned": [
-    "Union Hall"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.lastcallnewyork.com/",
-    "https://www.lastcallnewyork.com/post/2026-kick-off-union-hall",
-    "https://nymag.com/listings/bar/burp-castle/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Last Call Library is recruiting new members for 2027! We're a free, DIY collective of men's book clubs that meet at neighborhood bars across NYC to discuss good books, shoot the shit, and develop new friendships. If that sounds like your thing, [fill out our interest form](https:"
-  },
-  {
-   "id": "1y1m9fq",
-   "date": "2026-11-21",
-   "subreddit": "astoria",
-   "title": "Back at it tomorrow at 7:30 PM",
-   "score": 5,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/astoria/comments/1y1m9fq/back_at_it_tomorrow_at_730_pm/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": "7:30 PM",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Hey everyone! Monthly Astoria comedy show is back tomorrow at Grove34 at 7:30 PM It’s a fun show, hope to see you there!"
   }
  ]
 }

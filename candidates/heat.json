@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:22:34.520Z",
+ "generated_at": "2026-12-05T19:58:58.619Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -13,7 +13,14 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Alyce Chan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -29,9 +36,17 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
-    "sold out on the ticket page"
+    "sold out on the ticket page",
+    "3 listings this month"
    ]
   },
   {
@@ -50,7 +65,14 @@
     "views_prior_30d": 4909,
     "change": -37
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Ralph Barbosa",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -66,9 +88,17 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
-    "sold out on the ticket page"
+    "sold out on the ticket page",
+    "3 listings this month"
    ]
   },
   {
@@ -82,7 +112,14 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Alyce Chan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -103,7 +140,14 @@
     "views_prior_30d": 15695,
     "change": -18
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Demetri Martin",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "a second show the same night at the same room",
     "Wikipedia: 427 views a day"
@@ -125,7 +169,14 @@
     "views_prior_30d": 15695,
     "change": -18
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Demetri Martin",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "a second show the same night at the same room",
     "Wikipedia: 427 views a day"
@@ -162,6 +213,38 @@
    "reddit": null,
    "reasons": [
     "tickets available",
+    "a second show the same night at the same room"
+   ]
+  },
+  {
+   "id": "nye-pregame-comedy-show-st-marks-2026-12-31",
+   "title": "NYE PREGAME COMEDY SHOW",
+   "venue": "St. Marks Comedy Club",
+   "date": "2026-12-31",
+   "heat": 25,
+   "demand": "going_fast",
+   "availability": null,
+   "second_show": true,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "a second show the same night at the same room"
+   ]
+  },
+  {
+   "id": "nye-pregame-comedy-show-st-marks-2026-12-31-late",
+   "title": "NYE PREGAME COMEDY SHOW",
+   "venue": "St. Marks Comedy Club",
+   "date": "2026-12-31",
+   "heat": 25,
+   "demand": "going_fast",
+   "availability": null,
+   "second_show": true,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
     "a second show the same night at the same room"
    ]
   },
@@ -213,10 +296,48 @@
     "views_prior_30d": 26097,
     "change": 45
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Andrew Dismukes",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available",
     "Wikipedia: 1262 views a day"
+   ]
+  },
+  {
+   "id": "ryan-davis-brooklyn-improv-2026-12-11",
+   "title": "Ryan Davis",
+   "venue": "Brooklyn Improv",
+   "date": "2026-12-11",
+   "heat": 11,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Ryan Davis",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Ryan Davis",
+    "posts_30d": 2,
+    "upvotes": 57,
+    "comments": 24,
+    "subreddits": [
+     "PodcastSnarks",
+     "Killtony"
+    ],
+    "top": {
+     "title": "Ryan Davis says white comics need to get better at comedy because too many of them lean on Black jokes as their main material",
+     "subreddit": "PodcastSnarks",
+     "score": 57,
+     "url": "https://www.reddit.com/r/PodcastSnarks/comments/1xvdzlj/ryan_davis_says_white_comics_need_to_get_better/"
+    }
+   },
+   "reasons": [
+    "Reddit: 2 posts in 30 days, 57 upvotes (top: r/PodcastSnarks)"
    ]
   },
   {
@@ -230,7 +351,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -246,7 +374,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -262,7 +397,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -278,7 +420,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -299,7 +448,14 @@
     "views_prior_30d": 13948,
     "change": -6
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Jessica Kirson",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "Wikipedia: 435 views a day"
    ]
@@ -321,8 +477,8 @@
    ]
   },
   {
-   "id": "a-true-york-st-marks-2026-12-05",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
+   "id": "alexis-carabano-st-marks-2026-12-05",
+   "title": "Alexis Carabano plus COMICS AS SEEN ON HBO, NETFLIX, KILL TONY and TIKTOK",
    "venue": "St. Marks Comedy Club",
    "date": "2026-12-05",
    "heat": 0,
@@ -483,7 +639,14 @@
    "second_show": false,
    "performer": "Brian Scott McFadden",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Brian Scott McFadden",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -685,8 +848,8 @@
    ]
   },
   {
-   "id": "dylans-last-show-ever-st-marks-2026-12-09",
-   "title": "DYLAN'S LAST SHOW EVER",
+   "id": "last-words-st-marks-2026-12-09",
+   "title": "LAST WORDS A Late Night Talk Show from Hell",
    "venue": "St. Marks Comedy Club",
    "date": "2026-12-09",
    "heat": 0,
@@ -801,20 +964,6 @@
    "reasons": []
   },
   {
-   "id": "ryan-davis-brooklyn-improv-2026-12-11",
-   "title": "Ryan Davis",
-   "venue": "Brooklyn Improv",
-   "date": "2026-12-11",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Ryan Davis",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
    "id": "boyz-in-the-woods-friends-and-lovers-2026-12-11",
    "title": "Boyz In The Woods Comedy",
    "venue": "Friends and Lovers",
@@ -851,12 +1000,14 @@
    "date": "2026-12-11",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "friday-night-laughs-st-marks-2026-12-11",
@@ -873,31 +1024,40 @@
    "reasons": []
   },
   {
-   "id": "late-night-stand-up-uesc-2026-12-11",
+   "id": "friday-night-comedy-uesc-2026-12-11",
    "title": "Friday Night Comedy | Late Night Stand-Up on the Upper East Side",
    "venue": "Upper East Side Comedy Club",
    "date": "2026-12-11",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
-   "id": "a-true-york-st-marks-2026-12-12",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
+   "id": "eagle-witt-st-marks-2026-12-12",
+   "title": "Eagle Witt",
    "venue": "St. Marks Comedy Club",
    "date": "2026-12-12",
    "heat": 0,
    "demand": null,
    "availability": null,
    "second_show": false,
-   "performer": null,
+   "performer": "Eagle Witt",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Eagle Witt",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -985,7 +1145,14 @@
    "second_show": false,
    "performer": "Clint Coley",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Clint Coley",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -999,7 +1166,14 @@
    "second_show": false,
    "performer": "Mike Feeney",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Mike Feeney",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1041,7 +1215,14 @@
    "second_show": false,
    "performer": "Double Edged",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Double Edged",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1261,7 +1442,14 @@
    "second_show": false,
    "performer": "Martin Urbano",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Martin Urbano",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1363,7 +1551,14 @@
    "second_show": false,
    "performer": "Sunday Funday",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Sunday Funday",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1433,7 +1628,14 @@
    "second_show": false,
    "performer": "Nice Try",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Nice Try",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1583,10 +1785,10 @@
    ]
   },
   {
-   "id": "tony-dabas-st-marks-2026-12-27",
+   "id": "tony-dabas-st-marks-2027-02-21",
    "title": "Tony Dabas (Tony D Comedy Tour)",
    "venue": "St. Marks Comedy Club",
-   "date": "2026-12-27",
+   "date": "2027-02-21",
    "heat": 0,
    "demand": null,
    "availability": null,
@@ -1635,7 +1837,14 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Famous Last Words",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1683,7 +1892,14 @@
    "second_show": false,
    "performer": "Grace Bahler's Braided",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Grace Bahler's Braided",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1725,21 +1941,14 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-31",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-31",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Wednesday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1769,7 +1978,14 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Best Year Ever",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1805,20 +2021,6 @@
    ]
   },
   {
-   "id": "date-night-comedy-st-marks-2026-12-31",
-   "title": "Date Night Comedy Show x2",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-31",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
    "id": "6pm-comedy-show-grisly-pear-2027-01-01",
    "title": "6PM Comedy Show at The Grisly Pear Greenwich Village",
    "venue": "The Grisly Pear",
@@ -1843,7 +2045,14 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Immigrant Jam",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1977,7 +2186,14 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Yurie Collins",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -2007,7 +2223,14 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Joey Avery",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -2291,7 +2514,14 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Abby Govindan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -2391,6 +2621,172 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "son-of-a-gun-comedy-st-marks-2026-12-17",
+   "title": "Son of a Gun Comedy: Live at St. Marks",
+   "venue": "St. Marks Comedy Club",
+   "date": "2026-12-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "outta-pocket-comedy-st-marks-2026-12-19",
+   "title": "Outta Pocket Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2026-12-19",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "nye-countdown-st-marks-2026-12-31",
+   "title": "NYE Countdown & Champagne Toast Comedy & AfterParty",
+   "venue": "St. Marks Comedy Club",
+   "date": "2026-12-31",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "down-bad-comedy-st-marks-2026-12-30",
+   "title": "Down Bad Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2026-12-30",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "captain-pats-easy-breezy-comedy-hour-caveat-2026-12-10",
+   "title": "Captain Pat's Easy Breezy Comedy Hour",
+   "venue": "Caveat",
+   "date": "2026-12-10",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "ali-macofsky-union-hall-2026-12-12",
+   "title": "Ali Macofsky & Super Special Guests",
+   "venue": "Union Hall",
+   "date": "2026-12-12",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "the-donut-show-young-ethels-2026-12-05",
+   "title": "The Donut Show - Standup Comedy and Free Donuts",
+   "venue": "Young Ethel's",
+   "date": "2026-12-05",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "post-moves-comedy-bar-bayeux-2026-12-06",
+   "title": "Post Moves Comedy",
+   "venue": "Bar Bayeux",
+   "date": "2026-12-06",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "stand-up-comedy-deluxe-punching-bag-2026-12-16",
+   "title": "Stand-Up Comedy Deluxe",
+   "venue": "Punching Bag Comedy",
+   "date": "2026-12-16",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "stand-up-comedy-deluxe-punching-bag-2026-12-23",
+   "title": "Stand-Up Comedy Deluxe",
+   "venue": "Punching Bag Comedy",
+   "date": "2026-12-23",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "stand-up-comedy-deluxe-punching-bag-2026-12-30",
+   "title": "Stand-up Comedy Deluxe",
+   "venue": "Punching Bag Comedy",
+   "date": "2026-12-30",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   }
  ]
 }

@@ -454,6 +454,11 @@
    "at": "2026-12-03T11:31:54.476Z",
    "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Dec 13 6pm set rests on the room's own calendar, which lists the hour and the ticket page.",
    "source": "last30days"
+  },
+  "Mike Feeney": {
+   "at": "2026-12-05T11:32:50.911Z",
+   "note": "Almost nothing recent: Reddit came back HTTP 429 and Hacker News' single hit was a false positive (a Zen 6 podcast with AMD's Mike Clark), so his Dec 13 Without A Parachute hour at New York Comedy Club rests on the club's own event page rather than on buzz.",
+   "source": "last30days"
   }
  }
 }

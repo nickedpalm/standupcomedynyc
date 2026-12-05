@@ -618,5 +618,25 @@
   "source_label": "The room's own show page",
   "verified_at": "2026-12-02",
   "verification_note": "The room's own show page for the Friday comedy night carries the $25 presale ticket, the $30 door price, the $20 two-drink minimum, the 6:30pm seating and 7pm showtime, the no-late-entries rule, the 18+ requirement, the cash-only bar and the note that the showroom is not wheelchair accessible. The price range comes from the room's own calendar, where covers run from $10 to $30."
+ },
+ {
+  "id": "qed-astoria",
+  "tier": "club",
+  "name": "QED Astoria",
+  "rooms": "One room, a bar and cafe at the front",
+  "address": "27-16 23rd Ave, Queens",
+  "neighborhood": "Astoria",
+  "price_label": "Tickets vary by show; the room sells each show through its own site",
+  "price_low": null,
+  "price_high": null,
+  "minimum": "No food or drink minimum",
+  "age": "16 and up; under 18 must come with an adult, and under 21 patrons carry a two-item minimum",
+  "reservations": "Tickets on the room’s own calendar, no refunds or exchanges. General admission, first come first served, and it is a small room that sells out — the room suggests arriving 15 minutes early. Door tickets are often available if the show is not sold out.",
+  "character": "A woman-owned Astoria room running more than a hundred events a month — stand-up, screenings, classes, mics — with no drink minimum and a door price that stays low.",
+  "calendar_url": "https://qedastoria.com/collections/event",
+  "source_url": "https://qedastoria.com/pages/faqs",
+  "source_label": "Club FAQ",
+  "verified_at": "2026-12-05",
+  "verification_note": "Minimum, age, seating and the arrival window come from the room’s own FAQ page. Ticket prices are set per show on the room’s calendar and are not published as a range, so the price fields stay empty rather than guessing."
  }
 ]
