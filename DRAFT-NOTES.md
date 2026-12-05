@@ -4326,3 +4326,124 @@ is what downloads a flyer and prints its `POSTER-SOURCES.json` record with a rea
 sha256 and byte count, so provenance can never drift from the file on disk.
 `scripts/apply-2026-12-05.js` was the crash's own one-off editor and is left in
 `workspace/tmp/`, which `.gitignore` already covers.
+## 2026-12-05 (20:30 UTC) — IG story for tonight: frame live with 10 picks, publish blocked on the expired token (day 21)
+
+**Story frame: rendered, live, 10 picks on it.** 5 rows + "+ 5 MORE TONIGHT" on
+the 1080x1920 frame at `https://standupcomedynyc.com/assets/ig/story-2026-12-05.jpg`
+— HTTP 200 `image/jpeg`, 304256 bytes, byte-identical to the local render.
+
+**Publish failed (attempted once, not retried):**
+```
+ig-post: caption over 2200 chars at blurb cap 100
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Saturday, 05-Dec-26 12:45:22 PST.
+```
+The `caption over 2200 chars` line is the known false alarm — the story caption is
+**2,182 characters**, under the 2,200 limit, with all 10 blurbs present and none
+dropped. The token error is the real blocker. Confirmed independently first at the
+API level: `GET /v23.0/me?fields=id,username` returns HTTP 400, `OAuthException`
+code **190**, same expiry stamp. The token in `.env` is still the same 184-char
+string — no new token has landed (day 21).
+
+`POSTED-IG.json` stayed byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there was **no "IG post log" commit and no empty commit to
+force**. The feed is **23 days dark**. Only a new token in
+`/opt/data/profiles/comedy/.env` unblocks it.
+
+### The 19:00 carousel job failed, so this run did its work too
+
+The 19:00 Instagram daily post job **crashed today** — its session ended with
+`RuntimeError: agent reported failure` and no output, so **no cards were
+rendered, nothing was committed and no carousel went up**. The 20:30 story run
+normally inherits that state; today it had to produce the carousel deliverable
+as well, since a story pointing at a board with no carousel cards is half a job.
+
+Rendered **cover + 9 pick cards** (10 files), all 10 URLs confirmed 200
+`image/jpeg` and byte-identical to the local renders after the 90-second wait.
+The cover reads **"9 SHOWS WORTH YOUR SATURDAY"** with 5 lines and "+4 MORE",
+and the carousel caption's first line reads **"Saturday night. 9 good bets."** —
+the same 9, and the caption lists all 9. The caption was proof-read with
+`--dry-run` before the render: 2,149 characters, all blurbs whole.
+
+**The carousel count (9) and the story count (10) differ on purpose.** The
+carousel keeps the two-per-house cap, so the Bell House / Union Hall house only
+gets two of its three shows; the story is an itinerary and lists everything with
+tickets left. Both counts are correct for what they are.
+
+### The 11:00 edition was stranded for the third day and is now landed
+
+The 11:00 edition job crashed at its tool cap; the 14:00 comment-check run
+recovered and verified its work but hit its own cap before committing. The tree
+held **15 new picks, a new room (The Gaf Astoria), a new recurring show, a new
+open mic, a new club record (QED Astoria), nine flyers and a set of St. Marks
+corrections** — none of it committed, and the 09:15 nightly does `git add -A`,
+so it would have gone out tomorrow under the message "Nightly: rotate expired
+picks".
+
+Landed as its own recovery commit (`2b9003c`), after re-checking the work:
+all 369 poster records hash-match their files, `npm test` passes at **169
+picks**, and the five missing flyers the crash pointed at are on disk with real
+byte counts and sha256s. The scratch the crashed runs left in the repo root
+(`tmp_*.jpg`, `verify*.py`, `scripts/apply-2026-12-05.js`) was deleted or moved
+under the gitignored `workspace/tmp/`.
+
+**Also rotated the Donut Show** (`76ac380`) — it ended at 3pm ET, so it was still
+on the board and still on the story frame at 8:30pm when this run started.
+`npm run rotate` archived it, which cleared the "1 expired pick still in
+picks.json" freshness warning.
+
+### A real bug: the story frame and the story caption listed different shows
+
+Found while proof-reading the caption against the frame. The frame listed **10**
+shows; the caption said **"9 good bets"** and left **Union Hall's Ash Diggs**
+out of the rundown entirely.
+
+Cause: the frame was built from an uncapped list (`picks.filter(date === day &&
+!soldOut)`) while the caption went through `selectTonight()`, which caps each
+house at two shows. The Bell House / Union Hall house has three shows tonight,
+so the house cap dropped one — but only from the caption. A reader who saw the
+frame and the caption side by side got two different lineups for the same
+night.
+
+Fixed by putting the story list in one place. `scripts/tonight-set.js` now
+exports **`selectStory(picks, day)`** — every pick with tickets left tonight, in
+start-time order, no house cap — and both `ig-card.js` (the frame) and
+`ig-post.js` (the caption) call it. The carousel path is untouched: it still
+goes through `selectTonight()` and keeps the house cap.
+
+Measured over every date on the board: **0 frame/caption count mismatches, 0
+picks on a frame that are missing from its caption, 0 blurbs dropped**, worst
+story caption **2,182 characters** against the 2,200 limit.
+
+**`scripts/check.js` now fails the build on a story caption that would overflow
+or drop a blurb**, instead of leaving it to be discovered at the publish call.
+The carousel caption was always checked; the story caption was not, and it is
+the longer of the two.
+
+**Raised the caption's neighborhood cap from 6 to 8** (`scripts/caption.js`).
+With the story caption now listing every show, tonight carried **seven**
+distinct neighborhoods, and the cap of 6 dropped **Williamsburg** from the
+closing line while After Hours at Flop House sat in the rundown above it —
+the same class of bug the cap was introduced to fix on 2026-11-22. Measured
+over the whole board, the widest night list carries seven neighborhoods and the
+closing line is 104 characters.
+
+### What is published
+
+- `2b9003c` Recover the crashed 11:00 edition — 15 verified picks, new Astoria
+  rooms, 9 flyers, link-check and fetch-art
+- `76ac380` Rotate the expired Donut Show off tonight's board
+- `a82e3c0` Story frame and story caption must list the same shows
+- `12e462a` IG story for tonight
+- `3574e16` IG cards for tonight (the failed 19:00 run's deliverable)
+
+The live board now serves **10 picks for tonight**, matching the story frame:
+Comedy Mob Showcase (High Line, 5pm), Alexis Carabano (St. Marks, 6:30),
+Demetri Martin (Bell House, 7pm), Feel The News (Friends and Lovers, 7pm),
+Ash Diggs, Dan Yang & Alex Murdoch (Union Hall, 7:30), Ruperto Vanderpool
+(Comic Strip, 8pm), Speakeasy Saturday Night (St. Marks, 8:30), Demetri Martin
+late (Bell House, 9:30), Ruperto Vanderpool late (Comic Strip, 10:30) and After
+Hours at Flop House (11pm). No show is sold out tonight, so nothing was dropped.
+
+`npm test` passes: `check: ok (169 picks, sitemap 8 pages, 24 scripts)`, four
+pre-existing warnings about poster records for shows that have left the board.
