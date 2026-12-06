@@ -4537,3 +4537,56 @@ answered and none was passed to Nick.
 `IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
 replies" commit to make and no Telegram message under the rule that Nick only
 hears from this job when something was sent or left for him.
+
+## 2026-12-06 (20:30 UTC) — IG story for tonight: frame live with 5 picks, publish blocked on the expired token (day 22)
+
+**Story frame: rendered, live, 5 picks on it.** 5 rows, no "+ N MORE TONIGHT"
+overflow, on the 1080x1920 frame at
+`https://standupcomedynyc.com/assets/ig/story-2026-12-06.jpg` — HTTP 200
+`image/jpeg`, 370,832 bytes, byte-identical to the local render after the
+90-second wait. Committed and pushed as "IG story for tonight" (`94c5d6f`).
+
+**Publish failed (attempted once, not retried):**
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Sunday, 06-Dec-26 12:33:34 PST.
+```
+Confirmed independently at the API level first: `GET /v23.0/me?fields=id,username`
+on `graph.instagram.com` returns HTTP 400, `OAuthException` code **190**, the same
+expiry stamp. The token in `.env` is still the same 184-char `IGAAZCXhEz5j…`
+string — no new token has landed (day 22).
+
+`POSTED-IG.json` stayed byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there was **no "IG post log" commit and no empty commit to
+force**. The feed is **24 days dark**. Only a new `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env` unblocks it.
+
+**The 19:00 carousel job ran clean today**, so this run did not have to inherit
+its work: 6 cards (cover + 5 picks) were rendered, committed as "IG cards for
+tonight" (`26fb5e9`), and all 6 URLs confirmed `image/jpeg`. The 19:00 run also
+fixed four wrong facts in tonight's blurbs (the Comic Strip bill, the Dec 7
+McFadden lineup, Bar Bayeux's neighborhood, and a false uniqueness claim on
+Jenny and Alex).
+
+### Frame, caption and board all agree at 5 — no count drift tonight
+
+The 2026-12-05 bug class (frame listing 10, caption listing 9) did not recur.
+Tonight's board holds exactly **5** picks, all with tickets left, and
+`selectStory()` returns the same 5 in the same order, so the frame's five rows,
+the caption's "Sunday night. 5 good bets." and its full rundown are the same
+five shows:
+
+- 5pm — Steve Martin Presents with Andrew Dismukes and Michael Good (Union Hall, Park Slope)
+- 7:30 — Daniela Inés Calvo Comedy Show (St. Marks Comedy Club, East Village)
+- 7:30 — Jenny and Alex Try New Jokes (Union Hall, Park Slope)
+- 8pm — DF Sweedler, Elyse DeLucci, Alli Breen, Nick Tilleli, Thash Mose, and more (Comic Strip Live, Upper East Side)
+- 8:30 — Post Moves Comedy (Bar Bayeux, Prospect Lefferts Gardens)
+
+The story caption was proof-read with `--dry-run` before the render: **1,565
+characters**, under the 2,200 limit, all five blurbs whole, no double-escaped
+unicode. The frame was read back with `vision_analyze`: no truncated dek, no
+overlapping text, every venue line legible.
+
+**Hand-off for when the token returns:** the frame is at
+`https://standupcomedynyc.com/assets/ig/story-2026-12-06.jpg`; caption first
+line **"Sunday night. 5 good bets."**
