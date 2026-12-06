@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:58:58.619Z",
+ "generated_at": "2026-12-06T09:22:31.738Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -13,14 +13,7 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Alyce Chan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -36,14 +29,7 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Gavin Matts",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page",
     "3 listings this month"
@@ -61,18 +47,11 @@
    "performer": "Ralph Barbosa",
    "wikipedia": {
     "title": "Ralph Barbosa",
-    "views_30d": 3088,
-    "views_prior_30d": 4909,
-    "change": -37
+    "views_30d": 3101,
+    "views_prior_30d": 4802,
+    "change": -35
    },
-   "reddit": {
-    "phrase": "Ralph Barbosa",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -88,14 +67,7 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Gavin Matts",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page",
     "3 listings this month"
@@ -112,108 +84,32 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Alyce Chan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
   },
   {
-   "id": "demetri-martin-bell-house-2026-12-05",
-   "title": "Demetri Martin: Standup Comedy for Christmas",
-   "venue": "The Bell House",
-   "date": "2026-12-05",
+   "id": "steve-martin-presents-union-hall-2026-12-06",
+   "title": "Steve Martin Presents with Andrew Dismukes and Michael Good",
+   "venue": "Union Hall",
+   "date": "2026-12-06",
    "heat": 35,
-   "demand": "going_fast",
-   "availability": null,
-   "second_show": true,
-   "performer": "Demetri Martin",
-   "wikipedia": {
-    "title": "Demetri Martin",
-    "views_30d": 12798,
-    "views_prior_30d": 15695,
-    "change": -18
-   },
-   "reddit": {
-    "phrase": "Demetri Martin",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": [
-    "a second show the same night at the same room",
-    "Wikipedia: 427 views a day"
-   ]
-  },
-  {
-   "id": "demetri-martin-bell-house-2026-12-05-late",
-   "title": "Demetri Martin: Standup Comedy for Christmas",
-   "venue": "The Bell House",
-   "date": "2026-12-05",
-   "heat": 35,
-   "demand": "going_fast",
-   "availability": null,
-   "second_show": true,
-   "performer": "Demetri Martin",
-   "wikipedia": {
-    "title": "Demetri Martin",
-    "views_30d": 12798,
-    "views_prior_30d": 15695,
-    "change": -18
-   },
-   "reddit": {
-    "phrase": "Demetri Martin",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": [
-    "a second show the same night at the same room",
-    "Wikipedia: 427 views a day"
-   ]
-  },
-  {
-   "id": "ruperto-vanderpool-comic-strip-2026-12-05",
-   "title": "Ruperto Vanderpool, Nick Griffin, Vanessa Hollingshead, Joe Matarese and more",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-05",
-   "heat": 25,
-   "demand": "going_fast",
+   "demand": null,
    "availability": "InStock",
-   "second_show": true,
-   "performer": null,
-   "wikipedia": null,
+   "second_show": false,
+   "performer": "Andrew Dismukes",
+   "wikipedia": {
+    "title": "Andrew Dismukes",
+    "views_30d": 37794,
+    "views_prior_30d": 25045,
+    "change": 51
+   },
    "reddit": null,
    "reasons": [
     "tickets available",
-    "a second show the same night at the same room"
-   ]
-  },
-  {
-   "id": "ruperto-vanderpool-comic-strip-2026-12-05-late",
-   "title": "Ruperto Vanderpool, Nick Griffin, Vanessa Hollingshead, Joe Matarese and more",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-05",
-   "heat": 25,
-   "demand": "going_fast",
-   "availability": "InStock",
-   "second_show": true,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available",
-    "a second show the same night at the same room"
+    "Wikipedia: 1260 views a day",
+    "Wikipedia views up 51% over the prior month"
    ]
   },
   {
@@ -281,66 +177,6 @@
    ]
   },
   {
-   "id": "steve-martin-presents-union-hall-2026-12-06",
-   "title": "Steve Martin Presents with Andrew Dismukes and Michael Good",
-   "venue": "Union Hall",
-   "date": "2026-12-06",
-   "heat": 20,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Andrew Dismukes",
-   "wikipedia": {
-    "title": "Andrew Dismukes",
-    "views_30d": 37846,
-    "views_prior_30d": 26097,
-    "change": 45
-   },
-   "reddit": {
-    "phrase": "Andrew Dismukes",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": [
-    "tickets available",
-    "Wikipedia: 1262 views a day"
-   ]
-  },
-  {
-   "id": "ryan-davis-brooklyn-improv-2026-12-11",
-   "title": "Ryan Davis",
-   "venue": "Brooklyn Improv",
-   "date": "2026-12-11",
-   "heat": 11,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Ryan Davis",
-   "wikipedia": null,
-   "reddit": {
-    "phrase": "Ryan Davis",
-    "posts_30d": 2,
-    "upvotes": 57,
-    "comments": 24,
-    "subreddits": [
-     "PodcastSnarks",
-     "Killtony"
-    ],
-    "top": {
-     "title": "Ryan Davis says white comics need to get better at comedy because too many of them lean on Black jokes as their main material",
-     "subreddit": "PodcastSnarks",
-     "score": 57,
-     "url": "https://www.reddit.com/r/PodcastSnarks/comments/1xvdzlj/ryan_davis_says_white_comics_need_to_get_better/"
-    }
-   },
-   "reasons": [
-    "Reddit: 2 posts in 30 days, 57 upvotes (top: r/PodcastSnarks)"
-   ]
-  },
-  {
    "id": "not-ripe-bananas-wscc-2026-12-08",
    "title": "Not Ripe Bananas",
    "venue": "West Side Comedy Club",
@@ -351,14 +187,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "4 listings this month"
    ]
@@ -374,14 +203,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "4 listings this month"
    ]
@@ -397,14 +219,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "4 listings this month"
    ]
@@ -420,14 +235,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "4 listings this month"
    ]
@@ -444,112 +252,13 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 13042,
-    "views_prior_30d": 13948,
-    "change": -6
+    "views_30d": 13122,
+    "views_prior_30d": 13816,
+    "change": -5
    },
-   "reddit": {
-    "phrase": "Jessica Kirson",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": [
-    "Wikipedia: 435 views a day"
-   ]
-  },
-  {
-   "id": "high-line-comedy-club-2026-12-05",
-   "title": "Comedy Mob Showcase at High Line Comedy Club",
-   "venue": "High Line Comedy Club",
-   "date": "2026-12-05",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
    "reddit": null,
    "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "alexis-carabano-st-marks-2026-12-05",
-   "title": "Alexis Carabano plus COMICS AS SEEN ON HBO, NETFLIX, KILL TONY and TIKTOK",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-05",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "feel-the-news-friends-and-lovers-2026-12-05",
-   "title": "Feel The News",
-   "venue": "Friends and Lovers",
-   "date": "2026-12-05",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "ash-diggs-dan-yang-alex-murdoch-union-hall-2026-12-05",
-   "title": "Ash Diggs, Dan Yang & Alex Murdoch Do Some Shit",
-   "venue": "Union Hall",
-   "date": "2026-12-05",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "speakeasy-saturday-night-st-marks-2026-12-05",
-   "title": "Speakeasy Saturday Night",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-05",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "after-hours-flop-house-2026-12-05",
-   "title": "After Hours at Flop House",
-   "venue": "Flop House Comedy",
-   "date": "2026-12-05",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
+    "Wikipedia: 437 views a day"
    ]
   },
   {
@@ -639,14 +348,7 @@
    "second_show": false,
    "performer": "Brian Scott McFadden",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Brian Scott McFadden",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -964,6 +666,20 @@
    "reasons": []
   },
   {
+   "id": "ryan-davis-brooklyn-improv-2026-12-11",
+   "title": "Ryan Davis",
+   "venue": "Brooklyn Improv",
+   "date": "2026-12-11",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Ryan Davis",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "boyz-in-the-woods-friends-and-lovers-2026-12-11",
    "title": "Boyz In The Woods Comedy",
    "venue": "Friends and Lovers",
@@ -1050,14 +766,7 @@
    "second_show": false,
    "performer": "Eagle Witt",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Eagle Witt",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1145,14 +854,7 @@
    "second_show": false,
    "performer": "Clint Coley",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Clint Coley",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1166,14 +868,7 @@
    "second_show": false,
    "performer": "Mike Feeney",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Mike Feeney",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1215,14 +910,7 @@
    "second_show": false,
    "performer": "Double Edged",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Double Edged",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1442,14 +1130,7 @@
    "second_show": false,
    "performer": "Martin Urbano",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Martin Urbano",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1551,14 +1232,7 @@
    "second_show": false,
    "performer": "Sunday Funday",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Sunday Funday",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1628,14 +1302,7 @@
    "second_show": false,
    "performer": "Nice Try",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Nice Try",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1837,14 +1504,7 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Famous Last Words",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1892,14 +1552,7 @@
    "second_show": false,
    "performer": "Grace Bahler's Braided",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Grace Bahler's Braided",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1941,14 +1594,7 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Wednesday Favs",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1978,14 +1624,7 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Best Year Ever",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -2045,14 +1684,7 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Immigrant Jam",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -2186,14 +1818,7 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Yurie Collins",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2223,14 +1848,7 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Joey Avery",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2514,14 +2132,7 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Abby Govindan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2697,22 +2308,6 @@
    "title": "Ali Macofsky & Super Special Guests",
    "venue": "Union Hall",
    "date": "2026-12-12",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "the-donut-show-young-ethels-2026-12-05",
-   "title": "The Donut Show - Standup Comedy and Free Donuts",
-   "venue": "Young Ethel's",
-   "date": "2026-12-05",
    "heat": 0,
    "demand": null,
    "availability": "InStock",
