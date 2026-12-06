@@ -11,9 +11,9 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 21; run 1, reuse 9, skip 11; ~180,000 tokens saved. No recent data: Mike Feeney.
+Ranked 23; run 1, reuse 9, skip 13; ~198,000 tokens saved.
 
-## Week 1: Dec 6 to Dec 12 — 45 picks — 19 without artwork · 32 Eventbrite leads not yet reviewed
+## Week 1: Dec 6 to Dec 12 — 45 picks — 19 without artwork · 45 Eventbrite leads not yet reviewed
 
 - Sun Dec 6 5pm · doors 4:30pm — **Steve Martin Presents with Andrew Dismukes and Michael Good** at Union Hall · heat 35
 - Sun Dec 6 7:30pm — **Daniela Inés Calvo Comedy Show** at St. Marks Comedy Club
@@ -71,7 +71,7 @@ Ranked 21; run 1, reuse 9, skip 11; ~180,000 tokens saved. No recent data: Mike 
   - Mon Dec 7 6:30pm — Night Science at Caveat · from $13.61 · has artwork
   - Mon Dec 7 8pm — While You Were Screening: A Night of Short Films and Standup at Littlefield · from $18.71 · has artwork
 
-## Week 2: Dec 13 to Dec 19 — 28 picks — 12 without artwork · 17 Eventbrite leads not yet reviewed
+## Week 2: Dec 13 to Dec 19 — 28 picks — 12 without artwork · 19 Eventbrite leads not yet reviewed
 
 - Sun Dec 13 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sun Dec 13 6pm · doors 5pm — **Clint Coley** at The Bell House
@@ -109,10 +109,10 @@ Ranked 21; run 1, reuse 9, skip 11; ~180,000 tokens saved. No recent data: Mike 
   - Mon Dec 14 7pm — Attention Deficit Disorder Cabaret at Club Cumming · from $23.18 · has artwork
   - Mon Dec 14 8pm — Paul Mecurio! at Comic Strip Live · from $25.71 · has artwork
   - Tue Dec 15 8pm — Once More, With Feeling: Live! 25th Anniversary Show at Littlefield · from $11.79 · has artwork
-  - Wed Dec 16 7pm — Stand-up Comedy Deluxe at Punching Bag Comedy · from $7.16 · has artwork
+  - Tue Dec 15 8pm — Mike Burton, Marla Schultz, Jordan Rock, Lenny Marcus, Jason Salmon, & more at Comic Strip Live · from $25.71 · has artwork
   - Wed Dec 16 7pm — Barefooting Through The Snow with Tom Hearn at Club Cumming · from $17.85 · has artwork
 
-## Week 3: Dec 20 to Dec 26 — 22 picks — 12 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 3: Dec 20 to Dec 26 — 22 picks — 12 without artwork
 
 - Sun Dec 20 4pm — **Laughing Buddha Comedy** at New York Comedy Club (Upper West Side)
 - Sun Dec 20 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -136,9 +136,6 @@ Ranked 21; run 1, reuse 9, skip 11; ~180,000 tokens saved. No recent data: Mike 
 - Sat Dec 26 8pm — **8PM Primetime Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Sat Dec 26 8pm · doors 7:30pm — **Stand-Up Comedy NYC | Top Comedians on the Upper East Side** at Upper East Side Comedy Club
 - Sat Dec 26 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club
-
-  Leads to review:
-  - Wed Dec 23 7pm — Stand-Up Comedy Deluxe at Punching Bag Comedy · from $7.16 · has artwork
 
 ## Week 4: Dec 27 to Jan 2 — 24 picks — 10 without artwork · 2 Eventbrite leads not yet reviewed
 
@@ -168,8 +165,8 @@ Ranked 21; run 1, reuse 9, skip 11; ~180,000 tokens saved. No recent data: Mike 
 - Sat Jan 2 9:30pm · doors 9pm — **A Night of Un-Topical Comedy** at Caveat
 
   Leads to review:
-  - Wed Dec 30 7pm — Stand-up Comedy Deluxe at Punching Bag Comedy · from $7.16 · has artwork
   - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
+  - Wed Dec 30 9pm — Is This Gay? (with Evan Lazarus & Erik Martini) at Club Cumming · from $17.85 · has artwork
 
 ## Week 5: Jan 3 to Jan 9 — 21 picks — 6 without artwork
 
