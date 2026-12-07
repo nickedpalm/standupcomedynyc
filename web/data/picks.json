@@ -13,8 +13,8 @@
   "price_label": "$15.92 advance",
   "ticket_url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2005096386267",
   "source_url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2005096386267",
-  "verified_at": "2026-12-02",
-  "description": "The people behind Butterboy put a rotating host in the chair and hand the mic to the guests, and on this one it is Jake Cornell, Tata Sherise and Matthew Broussard working out what lands.",
+  "verified_at": "2026-12-07",
+  "description": "The people behind Butterboy hand the mic to a rotating host and the guests, and tonight Jake Cornell, Tata Sherise, Matthew Broussard and Ali Macofsky work out what lands.",
   "tier": "special",
   "featured": false,
   "poster": {
@@ -44,7 +44,7 @@
   "price_label": "$12.50 all-in",
   "ticket_url": "https://www.comedyinharlem.com/shows/385195",
   "source_url": "https://www.comedyinharlem.com/shows/385195",
-  "verified_at": "2026-12-02",
+  "verified_at": "2026-12-07",
   "description": "Monifah and Jamie Roberts host an R&B karaoke night with comedy between the songs, steps from the A, B, C and D at 145th Street, and a $12.50 all-in ticket for the whole night.",
   "tier": "special",
   "featured": false,
@@ -67,8 +67,8 @@
   "price_label": "$25.71 incl. fees (two-item minimum inside the show room)",
   "ticket_url": "https://www.eventbrite.com/e/brian-scott-mcfadden-tickets-2005160147980",
   "source_url": "https://comicstriplive.com/brian-scott-mcfadden-david-letterman/",
-  "description": "The Letterman writer headlines a Monday at the Strip, on a bill that also has Subhah Agarwal (Westworld), Paul Mecurio (The Daily Show) and Mike Yard.",
-  "verification_note": "The club's own show page gives Monday December 7, 8:00 pm, and the Eventbrite listing gives doors 7:30pm, show 8pm, 17+ unless with a guardian, a two-item minimum, no refunds, and $25.71. The listing prints no end time for the 8pm show, so ends_at is an estimate. The room's schedule as it read on 2026-12-06 names six comics for this date — Mike Burton, Subhah Agarwal, Elyse DeLucci, Paul Mecurio, Brian Scott McFadden and Mike Yard; lineups change, so the copy names the ones the room listed last. The Strip runs a second set only on Friday and Saturday, so a Monday is a single 8pm show.",
+  "description": "The Letterman writer headlines a Monday at the Strip, and the room bills him solo on this one.",
+  "verification_note": "The club's own show page gives Monday December 7, 8:00 pm, and the Eventbrite listing gives doors 7:30pm, show 8pm, 17+ unless with a guardian, a two-item minimum, no refunds, and $25.71. The listing prints no end time for the 8pm show, so ends_at is an estimate. Re-read on 2026-12-07: the room's schedule and the show page list this Monday as Brian Scott McFadden alone — the six-comic bill the copy used to name (Burton, Agarwal, DeLucci, Mecurio, McFadden, Yard) is the Tuesday December 8 slot, and the copy was corrected to say he is billed solo. The Strip runs a second set only on Friday and Saturday, so a Monday is a single 8pm show.",
   "verified_at": "2026-12-06",
   "tier": "special",
   "featured": false,
@@ -98,13 +98,14 @@
   "price_label": "$30 plus a two-drink minimum",
   "ticket_url": "https://partiful.com/e/Ver4EV3IA5or8cihhMJ6",
   "source_url": "https://www.broadwaycomedyclub.com/shows/the-2-man-pilot-episode/",
-  "verified_at": "2026-12-03",
+  "verified_at": "2026-12-07",
   "description": "Two best friends meet two more on stage as a live dating game show, and the friendships are tested as hard as the chemistry. The pilot, on a Monday, in the Main Room.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-07"
+  "demand_checked": "2026-12-07",
+  "verification_note": "Re-read the room's own show page and the Partiful listing on 2026-12-07: Monday December 7, Main Room, 9pm show, 18 or over, two drink minimum (non-alcoholic drinks count), no refunds, 20 percent gratuity added, and the Partiful event page carries the $30 price and the club's address, 318 West 53rd Street. The page prints no end time, so ends_at is an estimate."
  },
  {
   "id": "a-true-york-st-marks-2026-12-07",
@@ -120,13 +121,14 @@
   "price_label": "$17.00 all-in ($15 + $2 fee)",
   "ticket_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-07-b316bb6f",
   "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-07-b316bb6f",
-  "verified_at": "2026-11-30",
+  "verified_at": "2026-12-07",
   "description": "The Monday late show at 12 St Marks Place, doors at nine so the East Village is still open afterwards and the two-drink minimum buys the tab you were going to spend anyway.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-07"
+  "demand_checked": "2026-12-07",
+  "verification_note": "Re-read the club's own show page and its calendar on 2026-12-07: A TRUE YORK COMEDY EXPERIENCE on Monday December 7, doors 9:00 PM, show 9:30 PM, 12 St. Marks Place, $17 fees included, ages 18+, two drink minimum. The show page carries the same 9:30 PM start and a $17.00 price."
  },
  {
   "id": "tomorrow-is-tonight-caveat-2026-12-07",
@@ -142,7 +144,7 @@
   "price_label": "$18.76 incl. fees",
   "ticket_url": "https://www.eventbrite.com/e/tomorrow-is-tonight-tickets-2004094066301",
   "source_url": "https://www.eventbrite.com/e/tomorrow-is-tonight-tickets-2004094066301",
-  "verified_at": "2026-12-03",
+  "verified_at": "2026-12-07",
   "description": "A scripted comedy show set in 2070, part variety hour and part theme park, with digital puppets, video games and real ones on stage.",
   "tier": "special",
   "featured": false,
@@ -156,7 +158,8 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-07"
+  "demand_checked": "2026-12-07",
+  "verification_note": "Re-read the Eventbrite listing on 2026-12-07: Caveat presents Tomorrow is Tonight, Monday December 7, doors 9:00 PM, show 9:30 PM to 11:00 PM, 21 A Clinton Street, and $18.76 incl. fees. The listing's own overview calls it a multimedia scripted comedy show set in 2070 — part variety show, part theme park, with interactive video games, digital puppets and real puppets."
  },
  {
   "id": "alyce-chan-nycc-2026-12-08",
