@@ -4685,3 +4685,51 @@ to Nick.
 `IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
 replies" commit to make and no Telegram message under the rule that Nick only hears
 from this job when something was sent or left for him.
+
+## 2026-12-07 (19:00 UTC) — IG cards for tonight: cover + 6 picks rendered, two copy bugs fixed before publish
+
+**Cards:** cover + 6 pick cards (7 files) rendered with
+`npm run ig-card -- --tonight --photo`, `npm test` passed (`check: ok (154 picks,
+sitemap 8 pages, 24 scripts)`), committed as "IG cards for tonight" (`24e5f5d`).
+The cover reads **"6 SHOWS WORTH YOUR MONDAY"** and the caption's first line reads
+**"Monday night. 6 good bets."** — the same 6, so no count drift. Every card was
+read back with `vision_analyze`: no escaped unicode, no truncated dek, no overlay
+cutting into flyer words.
+
+**Two real copy bugs found by reading tonight's sources, and fixed:**
+
+1. **The Comic Strip blurb named the wrong night's bill.** It read "on a bill that
+   also has Subhah Agarwal (Westworld), Paul Mecurio (The Daily Show) and Mike
+   Yard." Re-read `comicstriplive.com/schedule/` and the show page in the managed
+   browser: **the six-comic bill — Mike Burton, Subhah Agarwal, Elyse DeLucci,
+   Paul Mecurio, Brian Scott McFadden and Mike Yard — is the Tuesday December 8
+   slot.** This Monday is billed as **Brian Scott McFadden alone**. Rewritten to
+   "The Letterman writer headlines a Monday at the Strip, and the room bills him
+   solo on this one." The verification note now records the correction and why.
+2. **The Frankenstein's Baby blurb cut the guest list and broke mid-list on the
+   card.** Its 187-character description was over the card's 180-character cap, so
+   `blurb.js` fell back to cutting at a separator and the card read a dangling
+   fragment ending "…Tata Sherise." The Eventbrite overview also names a fourth
+   guest the copy omitted: rotating hosts Josh Gondelman, Joyelle Nicole Johnson,
+   Alison Leiby and Tyrone Thornhill, special guests **Jake Cornell, TaTa Sherise,
+   Matthew Broussard and Ali Macofsky**. Rewritten to "The people behind Butterboy
+   hand the mic to a rotating host and the guests, and tonight Jake Cornell, Tata
+   Sherise, Matthew Broussard and Ali Macofsky work out what lands." — 171
+   characters, whole on both the card and the caption.
+
+**Three picks had no verification note at all** (2 Man, A True York, Tomorrow is
+Tonight) — a gap, not a style choice. All three were re-read on their own pages
+and now carry one, with `verified_at` stamped 2026-12-07:
+
+- **The 2 Man** — the room's show page and the Partiful listing: Monday Dec 7,
+  Main Room, 9pm, 18+, two-drink minimum, no refunds, 20% gratuity, $30.
+- **A True York** — the club's show page and its calendar: doors 9:00 PM, show
+  9:30 PM, $17 fees included, 18+, two-drink minimum.
+- **Tomorrow is Tonight** — the Eventbrite listing: doors 9:00 PM, show 9:30 to
+  11:00 PM, $18.76 incl. fees; its own overview calls it a multimedia scripted
+  show set in 2070 with interactive video games, digital puppets and real puppets.
+
+All six of tonight's picks now carry `verified_at: 2026-12-07`.
+
+**R&B Karaoke price confirmed from the club's own checkout**: the all-in table
+reads **$12.50** for 12/07/2026 8:00 PM, door time 7:00 PM — matching the board.
