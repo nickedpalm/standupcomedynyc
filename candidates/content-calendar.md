@@ -11,9 +11,9 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 23; run 1, reuse 9, skip 13; ~198,000 tokens saved.
+Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle Witt, Paula J. Leon.
 
-## Week 1: Dec 7 to Dec 13 — 44 picks — 19 without artwork · 41 Eventbrite leads not yet reviewed
+## Week 1: Dec 7 to Dec 13 — 44 picks — 19 without artwork · 47 Eventbrite leads not yet reviewed
 
 - Mon Dec 7 7:30pm · doors 7pm — **Frankenstein's Baby** at Union Hall
 - Mon Dec 7 8pm · doors 7pm — **R&B Karaoke and Comedy** at Comedy In Harlem · NO ARTWORK
@@ -70,7 +70,7 @@ Ranked 23; run 1, reuse 9, skip 13; ~198,000 tokens saved.
   - Tue Dec 8 9:30pm — Hallmark Presents: Franz Kafka's The Metamorphosis at Caveat · from $22.35 · has artwork
   - Tue Dec 8 9:30pm — CROWD WORKIN COMEDY SHOW at Flop House Comedy · from $12.51 · has artwork
 
-## Week 2: Dec 14 to Dec 20 — 29 picks — 15 without artwork · 17 Eventbrite leads not yet reviewed
+## Week 2: Dec 14 to Dec 20 — 29 picks — 15 without artwork · 19 Eventbrite leads not yet reviewed
 
 - Mon Dec 14 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Mon Dec 14 10pm · doors 9:30pm — **Ralph Barbosa** at The Bell House · SOLD OUT · heat 100
@@ -165,7 +165,7 @@ Ranked 23; run 1, reuse 9, skip 13; ~198,000 tokens saved.
   - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
   - Wed Dec 30 9pm — Is This Gay? (with Evan Lazarus & Erik Martini) at Club Cumming · from $17.85 · has artwork
 
-## Week 5: Jan 4 to Jan 10 — 23 picks — 8 without artwork
+## Week 5: Jan 4 to Jan 10 — 23 picks — 8 without artwork · 1 Eventbrite lead not yet reviewed
 
 - Mon Jan 4 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
@@ -190,6 +190,9 @@ Ranked 23; run 1, reuse 9, skip 13; ~198,000 tokens saved.
 - Sun Jan 10 6:30pm — **Comedia Criolla (En Español)** at New York Comedy Club (Upper West Side) · NO ARTWORK
 - Sun Jan 10 7pm — **50 First Jokes Fest: 20th Annual "50 First Jokes" #2** at The Bell House
 - Sun Jan 10 7pm · doors 6:45pm — **Improv Night** at Grove 34 · NO ARTWORK
+
+  Leads to review:
+  - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $0 · has artwork
 
 ## Week 6: Jan 11 to Jan 17 — 11 picks — 7 without artwork
 

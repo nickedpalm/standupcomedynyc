@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-06T11:02:56.249Z",
+ "retrieved_at": "2026-12-07T11:02:09.554Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,20 +27,121 @@
  ],
  "leads": [
   {
-   "id": "1ye1u1a",
+   "id": "1yee640",
+   "date": "2026-12-06",
+   "subreddit": "nycevents",
+   "title": "NYC Weekday Events Roundup: Mon Dec 7 – Thu Dec 10, 2026",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yee640/nyc_weekday_events_roundup_mon_dec_7_thu_dec_10/",
+   "venues_mentioned": [
+    "Littlefield",
+    "Carnegie Hall",
+    "Brooklyn Paramount",
+    "Bowery Ballroom",
+    "Le Poisson Rouge",
+    "Symphony Space",
+    "Bar Bayeux"
+   ],
+   "when_mentioned": "MONDAY, DEC 7 # Manhattan * [**Elephants in th",
+   "time_mentioned": "6PM",
+   "links": [
+    "https://www.nycfunevents.com/",
+    "https://www.nycfunevents.com/newsletter/",
+    "https://lu.ma/5esolkmb"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi NYC! This week brings Yo La Tengo's Hanukkah run at Bowery Ballroom, Ira Glass in conversation in a small Bushwick room, Princess Lockerooo's waacking *NutWAACKer* at the Guggenheim, and a group walk through the Dyker Heights lights. There's also free jazz, curator tours, meno"
+  },
+  {
+   "id": "1yejy53",
+   "date": "2026-12-06",
+   "subreddit": "astoria",
+   "title": "Things to do in Astoria this week: Mon Dec 7 – Sun Dec 13, 2026",
+   "score": 20,
+   "comments": 5,
+   "url": "https://www.reddit.com/r/astoria/comments/1yejy53/things_to_do_in_astoria_this_week_mon_dec_7_sun/",
+   "venues_mentioned": [
+    "Grove 34"
+   ],
+   "when_mentioned": "MONDAY, DEC 7 * [**Merry and Bright: A Night o",
+   "time_mentioned": "7PM",
+   "links": [
+    "https://www.nycfunevents.com/",
+    "https://www.nycfunevents.com/newsletter/",
+    "https://qedastoria.com/products/merry-and-bright-a-night-of-festive-short-plays"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Astoria! This week Karina Longworth introduces The Clock at the Museum of the Moving Image, It's a Wonderful Life turns 80 with a screening and book event, MoMI runs a string of early Kubrick films, and the Martha Graham Dance Company performs at the Noguchi Museum. Add anythi"
+  },
+  {
+   "id": "1yejwqw",
+   "date": "2026-12-06",
+   "subreddit": "crownheights",
+   "title": "Things to do in Crown Heights this week: Mon Dec 7 – Sun Dec 13, 2026",
+   "score": 18,
+   "comments": 3,
+   "url": "https://www.reddit.com/r/crownheights/comments/1yejwqw/things_to_do_in_crown_heights_this_week_mon_dec_7/",
+   "venues_mentioned": [
+    "Bar Bayeux",
+    "Friends and Lovers",
+    "Salon on Kingston"
+   ],
+   "when_mentioned": "Tuesday's jam, plus Pinc Louds at Juna",
+   "time_mentioned": "6:30PM",
+   "links": [
+    "https://www.nycfunevents.com/",
+    "https://www.nycfunevents.com/newsletter/",
+    "https://rosierudavsky.com/classes-happening-now"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Crown Heights! Bar Bayeux has a big week: Stephan Crump's free *Passerine* album release show, Ben Monder's quartet and Gilad Hekselman leading Tuesday's jam, plus Pinc Louds at Juna. Add anything I missed in the comments! *More at* [*NYC Fun Events*](https://www.nycfunevents."
+  },
+  {
+   "id": "1yegkrg",
+   "date": "2026-12-06",
+   "subreddit": "crownheights",
+   "title": "TONIGHT! Free Comedy @ Bar Bayeux!",
+   "score": 2,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/crownheights/comments/1yegkrg/tonight_free_comedy_bar_bayeux/",
+   "venues_mentioned": [
+    "Bar Bayeux"
+   ],
+   "when_mentioned": "Sunday, 8:30PM at Bar Bayeux, we feature club ",
+   "time_mentioned": "8:30PM",
+   "links": [
+    "https://www.eventbrite.com/e/free-brooklyn-nyc-standup-comedy-show-post-moves-comedy-every-sunday-tickets-662659320867?aff=erelpanelorg"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hey! I run a stand-up comedy show called Post Moves Comedy. Every Sunday, 8:30PM at Bar Bayeux, we feature club comics and folks who’ve been on TV, Don’t Tell, Netflix, and more. This next show will feature some HITTERS! RSVP now for a chance at a free drink and pull up for some "
+  },
+  {
+   "id": "1yek21f",
    "date": "2026-12-06",
    "subreddit": "eastvillage",
-   "title": "Off-Broadway Play debuting Tuesday, set in Thompson Square Park",
-   "score": 4,
-   "comments": 1,
-   "url": "https://www.reddit.com/r/eastvillage/comments/1ye1u1a/offbroadway_play_debuting_tuesday_set_in_thompson/",
-   "venues_mentioned": [],
-   "when_mentioned": "Tuesday, set in Thompson Square Park There's a ",
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
+   "title": "Things to do in the East Village this week: Mon Dec 7 – Sun Dec 13, 2026",
+   "score": 9,
+   "comments": 2,
+   "url": "https://www.reddit.com/r/eastvillage/comments/1yek21f/things_to_do_in_the_east_village_this_week_mon/",
+   "venues_mentioned": [
+    "Webster Hall",
+    "Club Cumming"
+   ],
+   "when_mentioned": "Tuesday and Shakey Graves on Wednesday",
+   "time_mentioned": "8:30PM",
+   "links": [
+    "https://www.nycfunevents.com/",
+    "https://www.nycfunevents.com/newsletter/",
+    "https://www.anthologyfilmarchives.org/film_screenings/calendar?view=list&amp;month=12&amp;year=2026#showing-62382"
+   ],
+   "free": true,
    "new_since_last_run": true,
-   "excerpt": "There's a play opening this Tuesday set in Thompson Sq Playground. Basically a comedy about the parents hanging out and the absurdity of it all, I've read script it is hilarious!! It is written by Andy Bragen who grew up and lives in the East Village (and raised his kid here) -- "
+   "excerpt": "Hi East Village! Webster Hall has Jalen Ngonda on Tuesday and Shakey Graves on Wednesday. Kim David Smith brings his Weimar-style Christmas to Club Cumming and Lebert Bethune is at Anthology in person on Friday. Add anything I missed in the comments! *More at* [*NYC Fun Events*]("
   },
   {
    "id": "1ycf9ht",
@@ -325,7 +426,7 @@
    "date": "2026-12-02",
    "subreddit": "astoria",
    "title": "A Pop-up Stand-Up Comedy Show with Free Burgers at Grove 34",
-   "score": 9,
+   "score": 13,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1ybeu5o/a_popup_standup_comedy_show_with_free_burgers_at/",
    "venues_mentioned": [
@@ -345,7 +446,7 @@
    "date": "2026-12-02",
    "subreddit": "Brooklyn",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 2,
+   "score": 5,
    "comments": 1,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yb3vye/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -363,7 +464,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/2-12/9",
-   "score": 13,
+   "score": 14,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1ybdble/crown_heights_events_thread_122129/",
    "venues_mentioned": [
@@ -517,7 +618,7 @@
    "date": "2026-12-01",
    "subreddit": "Bushwick",
    "title": "wild card comedy at alphaville is free every tuesday, 8:30",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ya8b2y/wild_card_comedy_at_alphaville_is_free_every/",
    "venues_mentioned": [
@@ -537,7 +638,7 @@
    "date": "2026-12-01",
    "subreddit": "Brooklyn",
    "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 6,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yahp99/nostalgias_lets_watch_a_movie_presents_black/",
    "venues_mentioned": [],
@@ -557,7 +658,7 @@
    "date": "2026-12-01",
    "subreddit": "parkslope",
    "title": "Free comedy show at Wild East Brewing 12/3",
-   "score": 1,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/parkslope/comments/1y9pfwp/free_comedy_show_at_wild_east_brewing_123/",
    "venues_mentioned": [],
@@ -575,7 +676,7 @@
    "date": "2026-12-01",
    "subreddit": "crownheights",
    "title": "Crown Heights Comedy Night this Friday! Come see what at least several people have been talking about!",
-   "score": 4,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yaeipp/crown_heights_comedy_night_this_friday_come_see/",
    "venues_mentioned": [],
@@ -611,7 +712,7 @@
    "date": "2026-11-30",
    "subreddit": "nycevents",
    "title": "Things to do in NYC this week (Nov 30-Dec 3)",
-   "score": 6,
+   "score": 5,
    "comments": 2,
    "url": "https://www.reddit.com/r/nycevents/comments/1y8wmpb/things_to_do_in_nyc_this_week_nov_30dec_3/",
    "venues_mentioned": [
@@ -806,7 +907,7 @@
    "date": "2026-11-26",
    "subreddit": "astoria",
    "title": "Post Thanksgiving comedy special at QED (Friday 7:30)",
-   "score": 7,
+   "score": 8,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1y63qv6/post_thanksgiving_comedy_special_at_qed_friday_730/",
    "venues_mentioned": [],
@@ -1010,70 +1111,6 @@
    "free": true,
    "new_since_last_run": false,
    "excerpt": "I use my cellar a block from Bar Cornelia for comedy shows on Tuesday at 7 and open mics at 10 and midnight on Fridays. Check it out? **This week: Tuesday, November 24, 7pm:** **Doors: 6:45** This week: **SHALEWA SHARPE** Bushwick Legend: Comedy Central / HBO / The CW / Showtime "
-  },
-  {
-   "id": "1y2swzk",
-   "date": "2026-11-22",
-   "subreddit": "williamsburg",
-   "title": "Open Mic / Jam",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/williamsburg/comments/1y2swzk/open_mic_jam/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1y2swlo",
-   "date": "2026-11-22",
-   "subreddit": "Bushwick",
-   "title": "Open Mic / Jam",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1y2swlo/open_mic_jam/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Hosting an open mic jam today at Tiny Cupboard 🎤 bring your instruments! "
-  },
-  {
-   "id": "1y2sxo5",
-   "date": "2026-11-22",
-   "subreddit": "BedStuy",
-   "title": "Open Mic / Jam",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/BedStuy/comments/1y2sxo5/open_mic_jam/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1y2sxfp",
-   "date": "2026-11-22",
-   "subreddit": "ridgewood",
-   "title": "Open Mic / Jam",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/ridgewood/comments/1y2sxfp/open_mic_jam/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-06T11:02:33.998Z",
+ "retrieved_at": "2026-12-07T11:01:45.579Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -100,177 +100,6 @@
   }
  ],
  "events": [
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "I Will Not Die Alone",
-   "date": "2026-12-06",
-   "time": "2:30pm",
-   "starts_at": "2026-12-06T14:30:00-05:00",
-   "ends_at": "2026-12-06T15:30:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 24.41,
-   "url": "https://www.eventbrite.com/e/i-will-not-die-alone-tickets-2000643754325",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193277515%2F207096185123%2F1%2Foriginal.20260911-173112?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=75c8e798be73a8198fbd6ed4fea39981",
-   "description": "Join Kamala Rose on a journey of personal growth as she uses music and comedy to search for hope in NYC's bleak dating landscape.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "Rouge Salon: Rogues and Rebels",
-   "date": "2026-12-06",
-   "time": "5pm",
-   "starts_at": "2026-12-06T17:00:00-05:00",
-   "ends_at": "2026-12-06T19:00:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 24.41,
-   "url": "https://www.eventbrite.com/e/rouge-salon-rogues-and-rebels-tickets-2004498118833",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197455466%2F207096185123%2F1%2Foriginal.20261106-201933?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3072%2C1536&s=222ed3527ab74630fa312e3fa78b2c91",
-   "description": "Five veteran storytellers illuminate obscure histories for your curiosity and delight.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Steve Martin Presents with Andrew Dismukes and Michael Good",
-   "date": "2026-12-06",
-   "time": "5pm",
-   "starts_at": "2026-12-06T17:00:00-05:00",
-   "ends_at": "2026-12-06T18:30:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 15.92,
-   "url": "https://www.eventbrite.com/e/steve-martin-presents-with-andrew-dismukes-and-michael-good-tickets-2002913839210",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198874910%2F282041210522%2F1%2Foriginal.20261129-210524?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6c45ff1dbf2f48c9f2f0c29e8324ffbc",
-   "description": "Steve Martin Presents - Sunday, December 6 - 4:30pm Doors / 5:00pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "Bombshell Comedy - Dec 2026",
-   "date": "2026-12-06",
-   "time": "6:30pm",
-   "starts_at": "2026-12-06T18:30:00-05:00",
-   "ends_at": "2026-12-06T20:30:00-05:00",
-   "location_name": "Tipsy Village",
-   "location_address": "201 Allen Street, #Store 2, New York, NY 10002, New York",
-   "price_from": 12.51,
-   "url": "https://www.eventbrite.com/e/bombshell-comedy-dec-2026-tickets-2004595485058",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196387623%2F369144123539%2F1%2Foriginal.20261022-183145?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=6a94106087ae7fc318c2923b5f995d4a",
-   "description": "Blonde comics and Blonde adjacent. Theme show",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "Ingenue Hour",
-   "date": "2026-12-06",
-   "time": "7pm",
-   "starts_at": "2026-12-06T19:00:00-05:00",
-   "ends_at": "2026-12-06T20:30:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 12.51,
-   "url": "https://www.eventbrite.com/e/ingenue-hour-tickets-2003633715379",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195888847%2F369144123539%2F1%2Foriginal.20261015-182928?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=b656dd81f2e528495425cb1b84c85f3a",
-   "description": "Marcella Denby, Katherine Duffy, Claire Grant, Victoria Pla, and Grace Lobo are splitting an hour!",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "Comedians Interview Experts: Mental Health with Jon Rudnitsky and Dr. Isaiah Pickens",
-   "date": "2026-12-06",
-   "time": "7:30pm",
-   "starts_at": "2026-12-06T19:30:00-05:00",
-   "ends_at": "2026-12-06T21:30:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 24.41,
-   "url": "https://www.eventbrite.com/e/comedians-interview-experts-mental-health-with-jon-rudnitsky-and-dr-isaiah-pickens-tickets-2000859598922",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198699912%2F207096185123%2F1%2Foriginal.20261125-190443?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=8df0d8c48ae54c6e0b2572b9b8283b42",
-   "description": "This week comedian Jon Rudnitsky interviews doctor Isaiah Pickens about mental health.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Jenny & Alex Try New Jokes",
-   "date": "2026-12-06",
-   "time": "7:30pm",
-   "starts_at": "2026-12-06T19:30:00-05:00",
-   "ends_at": "2026-12-06T21:00:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 15.92,
-   "url": "https://www.eventbrite.com/e/jenny-alex-try-new-jokes-tickets-2003625757577",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198619706%2F282041210522%2F1%2Foriginal.20261124-163219?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=48799edd1f6b5cc8125b286f86b59cbd",
-   "description": "Jenny & Alex Try New Jokes - Sunday, December 6 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Littlefield",
-   "neighborhood": "Gowanus",
-   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
-   "title": "About Last Night: Dating Disaster Stories NYC!",
-   "date": "2026-12-06",
-   "time": "8pm",
-   "starts_at": "2026-12-06T20:00:00-05:00",
-   "ends_at": "2026-12-06",
-   "location_name": "littlefield",
-   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
-   "price_from": 24.36,
-   "url": "https://www.eventbrite.com/e/about-last-night-dating-disaster-stories-nyc-tickets-2003928039711",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196612195%2F404652903161%2F1%2Foriginal.20261026-170836?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1f78ea5dc97e2f8f137773fbef8689a4",
-   "description": "NYC locals get on stage and share their worst dating & hookup stories while a live musician turns the stories into songs!",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "DF Sweedler, Elyse DeLucci, Alli Breen, Nick Tilleli, Thash Mose, & more!",
-   "date": "2026-12-06",
-   "time": "8pm",
-   "starts_at": "2026-12-06T20:00:00-05:00",
-   "ends_at": "2026-12-06",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 25.71,
-   "url": "https://www.eventbrite.com/e/df-sweedler-elyse-delucci-alli-breen-nick-tilleli-thash-mose-more-tickets-2005159306463",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198412335%2F136153380524%2F1%2Foriginal.20261120-192758?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=907b9f328724897f188cde9475a01b8d",
-   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
   {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
@@ -535,7 +364,7 @@
    "description": "Experts give fun talks, then Comedians improv/e them, sight unseen",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Punching Bag Comedy",
@@ -706,7 +535,7 @@
    "description": "A Palestinian comic's double life collides at an Israeli checkpoint, forcing her to face the cost of liberation.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Flop House Comedy",
@@ -725,7 +554,7 @@
    "description": "An L Train Productions Comedy Show and film screening of the short indie film DOG, where you will see comedians on the show in the film DOG.",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -741,7 +570,7 @@
    "price_from": 19.26,
    "url": "https://www.eventbrite.com/e/gavin-matts-failure-tickets-2003414181748",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197923606%2F282041210522%2F1%2Foriginal.20261113-153118?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4034695aaad697f9001696c73991fe43",
-   "description": "Gavin Matts: profound - Wednesday, December 9 - 9:30pm Doors / 10:00pm Show",
+   "description": "Gavin Matts: (failure) - Wednesday, December 9 - 9:30pm Doors / 10:00pm Show",
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
@@ -763,7 +592,7 @@
    "description": "Start your weekend off early with hilarious stand up comedy from local NYC legends. Different lineups every week! 1 item minimum",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -839,7 +668,7 @@
    "description": "Stand-up comedy show featuring local NYC comedians from all over the world",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -896,7 +725,7 @@
    "description": "Stand-Up Variety Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Flop House Comedy",
@@ -915,7 +744,7 @@
    "description": "A hilarious line up of the funniest comedians of color in New York City",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -972,7 +801,7 @@
    "description": "The Unhinged Variety Show asks performers to bring their strangest, most experimental, and avant-garde bits to the stage",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -991,7 +820,7 @@
    "description": "NYC's home for wordplay comedy explores ALPHABETS!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Flop House Comedy",
@@ -1010,7 +839,7 @@
    "description": "Hush Up and Laugh! An intimate stand-up comedy showcase featuring nationally touring headliners, as well as up-and-coming NYC favorites!",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Friends and Lovers",
@@ -1048,7 +877,7 @@
    "description": "Hack City Comedy - Friday, December 11 - 7:00pm Doors / 7:30pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Comic Strip Live",
@@ -1070,6 +899,25 @@
    "seen_before": true
   },
   {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg",
+   "date": "2026-12-11",
+   "time": "8pm",
+   "starts_at": "2026-12-11T20:00:00-05:00",
+   "ends_at": "2026-12-11T21:30:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 7.18,
+   "url": "https://www.eventbrite.com/e/the-prime-time-show-at-flop-house-stand-up-comedy-in-williamsburg-tickets-2004696677728",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187515756%2F369144123539%2F1%2Foriginal.20260623-211226?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=12aaf8d6970088698166439988134958",
+   "description": "Flop House Comedy Club, Williamsburg · 8:00–9:30pm · 362 Grand St, Brooklyn. Featuring comics seen on Netflix, HBO, and Comedy Central.",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Club Cumming",
    "neighborhood": "East Village",
    "organizer": "https://www.eventbrite.com/o/33126418015",
@@ -1089,6 +937,25 @@
    "seen_before": true
   },
   {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "I shouldn't be telling you this",
+   "date": "2026-12-11",
+   "time": "8:30pm",
+   "starts_at": "2026-12-11T20:30:00-05:00",
+   "ends_at": "2026-12-11T22:00:00-05:00",
+   "location_name": "Tipsy Village",
+   "location_address": "201 Allen Street, #Store 2, New York, NY 10002, New York",
+   "price_from": 12.51,
+   "url": "https://www.eventbrite.com/e/i-shouldnt-be-telling-you-this-tickets-2003633786592",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195387256%2F369144123539%2F1%2Foriginal.20261008-173651?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=6870f4d85ffc4a6f1892a49a3646e911",
+   "description": "A stand up comedy showcase with NYC's best up and coming comics expect a brutally honest, wildly inappropriate night of laughter!",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
    "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
@@ -1105,7 +972,7 @@
    "description": "EconLoL is the world’s first, best, and only economics-themed comedy variety show.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -1124,7 +991,7 @@
    "description": "Nico Carney Live! - Friday, December 11 - 9:30pm Doors / 10:00pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -1146,6 +1013,44 @@
    "seen_before": true
   },
   {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "The Bisque: Comedy for Charity.",
+   "date": "2026-12-12",
+   "time": "1:30pm",
+   "starts_at": "2026-12-12T13:30:00-05:00",
+   "ends_at": "2026-12-12T14:45:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 15.67,
+   "url": "https://www.eventbrite.com/e/the-bisque-comedy-for-charity-tickets-1991777623489",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186760940%2F207096185123%2F1%2Foriginal.20260612-135845?w=940&auto=format%2Ccompress&q=75&sharp=10&s=88625b40edda231d11dd79519964e5b7",
+   "description": "A three-course meal of some of the best improv and stand up in NYC - raising money for abortion access!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "HAHApocalypse",
+   "date": "2026-12-12",
+   "time": "4pm",
+   "starts_at": "2026-12-12T16:00:00-05:00",
+   "ends_at": "2026-12-12T18:00:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 24.41,
+   "url": "https://www.eventbrite.com/e/hahapocalypse-tickets-2004965282131",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198182081%2F207096185123%2F1%2Foriginal.20261117-183828?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=40096761e87ee6e0df884ff50248da03",
+   "description": "Laugh in the face of potential apocalypse with your favorite NYC climate comedy show!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Union Hall",
    "neighborhood": "Park Slope",
    "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
@@ -1162,6 +1067,25 @@
    "description": "Ali Macofsky & Super Special Guests - Saturday, December 12 - 4:30pm Doors / 5:00pm Show",
    "venue_name_matches": true,
    "already_a_pick": true,
+   "seen_before": true
+  },
+  {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Conor Janda",
+   "date": "2026-12-12",
+   "time": "7:30pm",
+   "starts_at": "2026-12-12T19:30:00-05:00",
+   "ends_at": "2026-12-12T21:00:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 25.69,
+   "url": "https://www.eventbrite.com/e/conor-janda-tickets-1999537188557",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192489983%2F282041210522%2F1%2Foriginal.20260902-164406?w=940&auto=format%2Ccompress&q=75&sharp=10&s=1e3ea9f4d1b3171b6d948a5758ed1df4",
+   "description": "Conor Janda - Saturday, December 12 - 7:00pm Doors / 7:30pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
    "seen_before": false
   },
   {
@@ -1222,6 +1146,25 @@
    "seen_before": true
   },
   {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Liza Treyger",
+   "date": "2026-12-12",
+   "time": "10pm",
+   "starts_at": "2026-12-12T22:00:00-05:00",
+   "ends_at": "2026-12-12T23:30:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 25.69,
+   "url": "https://www.eventbrite.com/e/liza-treyger-tickets-2002468696777",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194559963%2F282041210522%2F1%2Foriginal.20260928-200331?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0cce4f86de3714d16510426e604dbb03",
+   "description": "Liza Treyger - Saturday, December 12 - 9:30pm Doors / 10:00pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Upper East Side Comedy Club",
    "neighborhood": "Upper East Side",
    "organizer": "https://www.eventbrite.com/o/121391640642",
@@ -1234,8 +1177,8 @@
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 12,
    "url": "https://www.eventbrite.com/e/late-night-stand-up-nyc-comedy-on-the-upper-east-side-tickets-2004491796924",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197443298%2F156982928809%2F1%2Foriginal.20260524-150505?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1121%2C632&s=fdd2a80e8d2451c6dfdc8aedd63630a7",
-   "description": "Featuring NYC's top working comics with credits from Netflix, HBO, Comedy Central, Don't Tell Comedy, Jimmy Kimmel Live, Jimmy Fallon, Just",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199318831%2F156982928809%2F1%2Foriginal.20261207-083350?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=76aba9dff1c55e1ad385357bcc9875d0",
+   "description": "Featuring Simeon Goodson (Don’t Tell Comedy), Marito Lopez (Netflix), Meredith Dietz (Bizzfeed), Chris Faga (Gas Digital) & More!",
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
@@ -1428,7 +1371,7 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Punching Bag Comedy",
@@ -1542,7 +1485,7 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1557,7 +1500,7 @@
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 12,
    "url": "https://www.eventbrite.com/e/stand-up-comedy-nyc-nycs-best-weekly-thursday-show-tickets-2004491807957",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196144907%2F156982928809%2F1%2Foriginal.20261019-232537?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.49&fp-y=0.298&s=f106dcbc9dd96e129cc2c03387657deb",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199283146%2F156982928809%2F1%2Foriginal.20261206-144350?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=67694de37b90af72da58ea92f19cc4ad",
    "description": "Featuring Harrison Greenbaum (Colbert), Michael Good (Kill Tony), Yvette Segan (NYCF), Sam rubinoff (Are You Garbage) & More!",
    "venue_name_matches": true,
    "already_a_pick": false,
@@ -1650,10 +1593,29 @@
    "ends_at": "2026-12-18",
    "location_name": "littlefield",
    "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
-   "price_from": 29.5,
+   "price_from": 11.79,
    "url": "https://www.eventbrite.com/e/morir-sonando-holiday-live-podcast-comedy-show-tickets-2004976088453",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198201246%2F3019219475971%2F1%2Foriginal.20261117-224152?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7b9228c63978d6cf7d7e3d9a5511615f",
    "description": "Join Glorelys Mora and Sasha Merci for a night of hilarious conversations, comedy, laughter, and holiday cheer at Littlefield!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "Sheba Mason, Jason Salmon, Kerri Louise, Craig Gass, Mick Thomas",
+   "date": "2026-12-18",
+   "time": "8pm",
+   "starts_at": "2026-12-18T20:00:00-05:00",
+   "ends_at": "2026-12-18",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 25.71,
+   "url": "https://www.eventbrite.com/e/sheba-mason-jason-salmon-kerri-louise-craig-gass-mick-thomas-tickets-2005161178061",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414159%2F136153380524%2F1%2Foriginal.20261120-195757?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1957a6da6fa734e9cb4450433f17f77a",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": false
@@ -1732,7 +1694,7 @@
    "description": "Featuring Harrison Greenbaum (Colbert), Byron Austin (NYCF), Lee Syatt (Church of What’s Happening), Alaina Hirschi (NYCF) & More!",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1751,7 +1713,7 @@
    "description": "Featuring Harrison Greenbaum (Colbert), Byron Austin (NYCF), Lee Syatt (Church of What’s Happening), Alaina Hirschi (NYCF) & More!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1770,7 +1732,7 @@
    "description": "An annual festival spotlighting Asian musicians, comedians, drag artists and more, hosted by musician/comedian Charlene Kaye.",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Friends and Lovers",
@@ -1790,6 +1752,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Littlefield",
+   "neighborhood": "Gowanus",
+   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
+   "title": "Reggae Rewind",
+   "date": "2026-12-19",
+   "time": "11pm",
+   "starts_at": "2026-12-19T23:00:00-05:00",
+   "ends_at": "2026-12-20",
+   "location_name": "littlefield",
+   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
+   "price_from": 18.71,
+   "url": "https://www.eventbrite.com/e/reggae-rewind-tickets-2005728544068",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199021422%2F3019219475971%2F1%2Foriginal.20261201-220534?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C10%2C1050%2C525&s=a75ee410d093eb2eaecfe5c5b3265ea2",
+   "description": "ONE LAST DANCE!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Punching Bag Comedy",
@@ -1863,6 +1844,25 @@
    "url": "https://www.eventbrite.com/e/is-this-gay-with-evan-lazarus-erik-martini-tickets-2006008810352",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199259052%2F533246917959%2F1%2Foriginal.20261205-201322?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.519&fp-y=0.613&s=44b949f85fa0d3fd06fa548c51deba42",
    "description": "Is This Gay? (with Evan Lazarus & Erik Martini) / Wednesday, December 30th / 9pm / 21+",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Don't Tell Mama",
+   "neighborhood": "Times Square",
+   "organizer": "https://www.eventbrite.com/o/84564213653",
+   "title": "Comedy Night at Don't Tell Mama!",
+   "date": "2027-01-09",
+   "time": "7pm",
+   "starts_at": "2027-01-09T19:00:00-05:00",
+   "ends_at": "2027-01-09T21:00:00-05:00",
+   "location_name": "Don't Tell Mama",
+   "location_address": "343 West 46th Street, New York, NY 10036, New York",
+   "price_from": 0,
+   "url": "https://www.eventbrite.com/e/comedy-night-at-dont-tell-mama-tickets-2006053394705",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189323669%2F177387228043%2F1%2Foriginal.20260721-165348?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=13ee6ee6b082f263de9bc16b8022335a",
+   "description": "Get ready to laugh at this popular stand-up comedy show featuring some of NYC’s best pros and rising talent!",
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": false
