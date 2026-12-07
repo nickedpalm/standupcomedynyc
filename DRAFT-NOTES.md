@@ -4733,3 +4733,78 @@ All six of tonight's picks now carry `verified_at: 2026-12-07`.
 
 **R&B Karaoke price confirmed from the club's own checkout**: the all-in table
 reads **$12.50** for 12/07/2026 8:00 PM, door time 7:00 PM — matching the board.
+
+---
+
+## 2026-12-07 (20:30 UTC) — IG story for tonight: frame live with 5 rows + 1 more, publish blocked on the expired token (day 23)
+
+**Story frame: rendered, live, 5 rows plus "+ 1 MORE TONIGHT" — 6 shows.** The
+1080x1920 frame at
+`https://standupcomedynyc.com/assets/ig/story-2026-12-07.jpg` — HTTP 200
+`image/jpeg`, 268,796 bytes, byte-identical to the local render after the
+90-second wait. Committed and pushed as "IG story for tonight" (`41f01ee`).
+
+**Publish failed (attempted once, not retried):**
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Monday, 07-Dec-26 12:32:58 PST.
+```
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username` on
+`graph.instagram.com` returns HTTP 400, `OAuthException` code **190**, the same
+expiry stamp. The token in `.env` is still the same 184-char string — no new token
+has landed (day 23).
+
+`POSTED-IG.json` stayed byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there was **no "IG post log" commit and no empty commit to
+force**. The feed is **25 days dark**. Only a new `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env` unblocks it.
+
+**The 19:00 carousel job ran clean today**, so this run did not inherit its work.
+The 7 cards (cover + 6 picks) were rendered, committed as "IG cards for tonight"
+(`24e5f5d`) and all 7 URLs confirmed `image/jpeg`. The 19:00 run also fixed two
+wrong facts in tonight's blurbs (the Comic Strip bill and the Frankenstein's Baby
+guest list).
+
+### Frame, caption and board all agree at 6 — no count drift tonight
+
+The 2026-12-05 bug class (frame listing 10, caption listing 9) did not recur.
+Tonight's board holds exactly **6** picks, all with tickets left, and
+`selectStory()` returns the same 6 in the same order as `selectTonight()` — the
+house cap did not bite — so the frame's five rows plus its "+ 1 MORE TONIGHT"
+line, the caption's "Monday night. 6 good bets." and its full rundown are the same
+six shows:
+
+- 7:30 — Frankenstein's Baby (Union Hall, Park Slope)
+- 8pm — R&B Karaoke and Comedy (Comedy In Harlem, Harlem)
+- 8pm — Brian Scott McFadden (Comic Strip Live, Upper East Side)
+- 9pm — The 2 Man: Pilot Episode (Broadway Comedy Club, Midtown West)
+- 9:30 — A True York Comedy Experience (St. Marks Comedy Club, East Village)
+- 9:30 — Tomorrow is Tonight (Caveat, Lower East Side)
+
+The story caption was proof-read with `--dry-run` before the render: all six
+blurbs whole, under the 2,200-character limit, no double-escaped unicode. The
+frame was read back with `vision_analyze`: the "TONIGHT" badge and "MONDAY,
+DECEMBER 7" date line sit clear of the background art, every venue line is
+legible, and no flyer text collides with the overlay. The background is the
+Comic Strip Live artwork, credited in the footer line.
+
+**Hand-off for when the token returns:** the frame is at
+`https://standupcomedynyc.com/assets/ig/story-2026-12-07.jpg`; caption first
+line **"Monday night. 6 good bets."**
+
+### The 11:00 edition's candidate refresh was stranded and got landed here
+
+The 11:00 edition cron died at its tool cap with a dirty tree: refreshed lead
+feeds (`badslava-ny.json`, `eventbrite.json`, `reddit-leads.json`), a fresh
+`heat.json`, a re-ranked `research-plan.json` and the regenerated
+`content-calendar.md` — all uncommitted. The 09:15 nightly runs `git add -A`, so
+that work would have been published under "Nightly: rotate expired picks". It was
+landed as its own commit (`ea8d798`, "Candidates: refresh lead feeds, heat signals
+and the research plan") before the push, ahead of the story frame.
+
+**The edition's real work is still outstanding.** The 11:00 run verified five
+candidate picks (Union Hall Dec 10 + Dec 11, Comic Strip Dec 18, Club Cumming
+Dec 30, Flop House Dec 11) and re-opened 17 stale picks' source pages, but
+added no picks and committed none. The next 11:00 run should add those five,
+re-stamp the 17 re-verified picks, and apply the `SHOW_TITLES` fix for "Town Hall
+Tuesday" in `scripts/research-plan.js`.
