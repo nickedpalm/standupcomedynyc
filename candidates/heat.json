@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:22:31.738Z",
+ "generated_at": "2026-12-07T09:27:20.637Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -47,8 +47,8 @@
    "performer": "Ralph Barbosa",
    "wikipedia": {
     "title": "Ralph Barbosa",
-    "views_30d": 3101,
-    "views_prior_30d": 4802,
+    "views_30d": 3051,
+    "views_prior_30d": 4702,
     "change": -35
    },
    "reddit": null,
@@ -87,29 +87,6 @@
    "reddit": null,
    "reasons": [
     "sold out on the ticket page"
-   ]
-  },
-  {
-   "id": "steve-martin-presents-union-hall-2026-12-06",
-   "title": "Steve Martin Presents with Andrew Dismukes and Michael Good",
-   "venue": "Union Hall",
-   "date": "2026-12-06",
-   "heat": 35,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Andrew Dismukes",
-   "wikipedia": {
-    "title": "Andrew Dismukes",
-    "views_30d": 37794,
-    "views_prior_30d": 25045,
-    "change": 51
-   },
-   "reddit": null,
-   "reasons": [
-    "tickets available",
-    "Wikipedia: 1260 views a day",
-    "Wikipedia views up 51% over the prior month"
    ]
   },
   {
@@ -252,59 +229,13 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 13122,
-    "views_prior_30d": 13816,
+    "views_30d": 13067,
+    "views_prior_30d": 13824,
     "change": -5
    },
    "reddit": null,
    "reasons": [
-    "Wikipedia: 437 views a day"
-   ]
-  },
-  {
-   "id": "daniela-ines-calvo-st-marks-2026-12-06",
-   "title": "Daniela Inés Calvo Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-06",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "jenny-alex-try-new-jokes-union-hall-2026-12-06",
-   "title": "Jenny & Alex Try New Jokes",
-   "venue": "Union Hall",
-   "date": "2026-12-06",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "df-sweedler-comic-strip-2026-12-06",
-   "title": "DF Sweedler, Elyse DeLucci, Alli Breen, Nick Tilleli, Thash Mose, & more!",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-06",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
+    "Wikipedia: 436 views a day"
    ]
   },
   {
@@ -2308,22 +2239,6 @@
    "title": "Ali Macofsky & Super Special Guests",
    "venue": "Union Hall",
    "date": "2026-12-12",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "post-moves-comedy-bar-bayeux-2026-12-06",
-   "title": "Post Moves Comedy",
-   "venue": "Bar Bayeux",
-   "date": "2026-12-06",
    "heat": 0,
    "demand": null,
    "availability": "InStock",
