@@ -4918,3 +4918,42 @@ under a "Nightly: rotate expired picks" message.
 landing it:** 148 picks, **7 sold out**, **4 going fast**, and all 7 sold-out
 picks agree with the board's own tag — 0 mismatches. `npm test` passes
 (`check: ok (148 picks, sitemap 8 pages, 24 scripts)`).
+
+## 2026-12-08 (19:00 UTC) — Daily Instagram carousel: cards published, post failed on the dead token (day 24)
+
+**Cards: done and live. Post: did not go up. The feed is now 26 days dark.**
+
+`npm run ig-card -- --tonight --photo` rendered **6 photo-first cards** for
+2026-12-08 — the cover plus 5 picks (Silver Lining w/ Gianmarco Soresi at The
+Bell House, Not Ripe Bananas at West Side Comedy Club, Punderdrome at
+Littlefield, The Gong Show at St. Marks, Pretty Major w/ Jay Jurden at Union
+Hall). `npm test` passes (`check: ok (148 picks, sitemap 8 pages, 24
+scripts)`; 5 warnings, all pre-existing: 4 retired poster records and the
+freshness list). Cards committed as `1ffd373` "IG cards for tonight" and pushed
+to main. After the 90s wait, **all 6 card URLs return HTTP 200 with
+`image/jpeg`** (162–227 KB) on the live site.
+
+`npm run ig-post -- --tonight` **failed** on the first and only attempt:
+
+    ig-post: /28335663372757999/media: Error validating access token: Session
+    has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is
+    Tuesday, 08-Dec-26 11:02:56 PST.
+
+No retry was made, per the job's rule. The failure is the token, not the
+content: `GET /v23.0/me?fields=id,username` returns the same
+`OAuthException` code 190, and `refresh_access_token` with
+`grant_type=ig_refresh_token` **also fails** with the same error — the session
+is fully dead, not merely expired, so no local refresh can recover it. A new
+long-lived token from Meta's Instagram Login flow is the only fix. The token in
+`/opt/data/profiles/comedy/.env` is still the same `IGAAZCXhEz5j…` string.
+
+`POSTED-IG.json` was **not** touched: the log entry is written only after
+`media_publish` succeeds, so there is no "IG post log" commit to make and no
+entry for 2026-12-08 (0 matches). The log still holds its 57 entries and the
+newest is still the Nov 12 post `Dfp8nl3gMT6`.
+
+**The caption that would have gone up** was produced by a `--dry-run` (no API
+call): first line "Tuesday night. 5 good bets." — the carousel, cover plus 5
+picks, all in one post. The dry run also confirmed the card order and the
+photo-first renders are correct (the Union Hall card was opened and checked:
+full-bleed photo, legible headline, photo credit on the card face).
