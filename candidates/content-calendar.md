@@ -13,7 +13,7 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle Witt, Paula J. Leon.
 
-## Week 1: Dec 8 to Dec 14 — 40 picks — 17 without artwork · 48 Eventbrite leads not yet reviewed
+## Week 1: Dec 8 to Dec 14 — 40 picks — 17 without artwork · 49 Eventbrite leads not yet reviewed
 
 - Tue Dec 8 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · SOLD OUT · heat 100
 - Tue Dec 8 7:30pm — **The Silver Lining with Gianmarco Soresi** at The Bell House

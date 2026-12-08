@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-07T11:01:45.579Z",
+ "retrieved_at": "2026-12-08T11:02:13.925Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -100,101 +100,6 @@
   }
  ],
  "events": [
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "Night Science",
-   "date": "2026-12-07",
-   "time": "6:30pm",
-   "starts_at": "2026-12-07T18:30:00-05:00",
-   "ends_at": "2026-12-07T20:30:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 13.61,
-   "url": "https://www.eventbrite.com/e/night-science-tickets-2005570548499",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198949469%2F207096185123%2F1%2Foriginal.20261130-224514?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C4320%2C2160&s=09dee70ca76b6e368a544dc492f22e30",
-   "description": "Where do ideas come from? Learn how to use improv for your next big thing in this workshop for scientists and non-scientists alike,",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Frankenstein's Baby",
-   "date": "2026-12-07",
-   "time": "7:30pm",
-   "starts_at": "2026-12-07T19:30:00-05:00",
-   "ends_at": "2026-12-07T21:00:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 15.92,
-   "url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2005096386267",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199111494%2F282041210522%2F1%2Foriginal.20261203-035130?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=450866ecb9f885185403807d1d81dad9",
-   "description": "Frankenstein’s Baby - Monday, December 7 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Littlefield",
-   "neighborhood": "Gowanus",
-   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
-   "title": "While You Were Screening: A Night of Short Films and Standup",
-   "date": "2026-12-07",
-   "time": "8pm",
-   "starts_at": "2026-12-07T20:00:00-05:00",
-   "ends_at": "2026-12-07",
-   "location_name": "littlefield",
-   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
-   "price_from": 18.71,
-   "url": "https://www.eventbrite.com/e/while-you-were-screening-a-night-of-short-films-and-standup-tickets-2004099374177",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197450661%2F3019219475971%2F1%2Foriginal.20261106-191347?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c9f104944963da9a0db6b66d80ad0d24",
-   "description": "Coming off their world premiere, join the cast and crew of The Cleanup and Partners in Crush for their NYC screening.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "Brian Scott McFadden!",
-   "date": "2026-12-07",
-   "time": "8pm",
-   "starts_at": "2026-12-07T20:00:00-05:00",
-   "ends_at": "2026-12-07",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 25.71,
-   "url": "https://www.eventbrite.com/e/brian-scott-mcfadden-tickets-2005160147980",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198412810%2F136153380524%2F1%2Foriginal.20261120-193440?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=137f56b861072b84ac8c4da0b22bb5d0",
-   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "Tomorrow is Tonight",
-   "date": "2026-12-07",
-   "time": "9:30pm",
-   "starts_at": "2026-12-07T21:30:00-05:00",
-   "ends_at": "2026-12-07T23:00:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 18.76,
-   "url": "https://www.eventbrite.com/e/tomorrow-is-tonight-tickets-2004094066301",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196888967%2F207096185123%2F1%2Foriginal.20261029-211534?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2000%2C1000&s=c2ebfa509cffa49aa89745ab6aea7f35",
-   "description": "Travel to a surreal future in this immersive science fiction scripted comedy show.",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
   {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
@@ -678,13 +583,13 @@
    "date": "2026-12-10",
    "time": "8pm",
    "starts_at": "2026-12-10T20:00:00-05:00",
-   "ends_at": "2026-12-10T22:00:00-05:00",
+   "ends_at": "2026-12-10T21:30:00-05:00",
    "location_name": "Upper East Side Comedy Club at Bedford Falls, NYC",
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 12,
    "url": "https://www.eventbrite.com/e/stand-up-comedy-nyc-nycs-best-weekly-thursday-show-tickets-2004491729723",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196144907%2F156982928809%2F1%2Foriginal.20261019-232537?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.49&fp-y=0.298&s=f106dcbc9dd96e129cc2c03387657deb",
-   "description": "Featuring Harrison Greenbaum (Colbert), Michael Good (Kill Tony), Yvette Segan (NYCF), Sam rubinoff (Are You Garbage) & More!",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199379312%2F156982928809%2F1%2Foriginal.20261208-013047?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.261&fp-y=0.161&s=ebd74d92bcbf3b3aa1e42eccff2c7f3c",
+   "description": "Featuring Janelle Draper (Anxiety Club), Gotdon TyBaker Bone (Don’t Tell Comedy), Mikey Greenblatt (Kill Tony), Allie Mae (NYCF) & More!",
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
@@ -697,13 +602,13 @@
    "date": "2026-12-10",
    "time": "8pm",
    "starts_at": "2026-12-10T20:00:00-05:00",
-   "ends_at": "2026-12-10T22:00:00-05:00",
+   "ends_at": "2026-12-10T21:30:00-05:00",
    "location_name": "Upper East Side Comedy Club at Bedford Falls, NYC",
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 12,
    "url": "https://www.eventbrite.com/e/stand-up-comedy-nyc-nycs-best-weekly-thursday-show-tickets-2004491758810",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196144907%2F156982928809%2F1%2Foriginal.20261019-232537?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.49&fp-y=0.298&s=f106dcbc9dd96e129cc2c03387657deb",
-   "description": "Featuring Harrison Greenbaum (Colbert), Michael Good (Kill Tony), Yvette Segan (NYCF), Sam rubinoff (Are You Garbage) & More!",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199311372%2F156982928809%2F1%2Foriginal.20261207-033438?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7a0dd6b08da154a37f12480a43b25602",
+   "description": "Featuring Gordon Baker Bone (Don’t Tell Comedy), Allie Mae (NYCF), Mikey (Kill Tony), Sam Rubinoff (Ate You Garbage) & More!",
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
@@ -761,25 +666,6 @@
    "url": "https://www.eventbrite.com/e/buttons-with-jer-block-and-adrienne-hunter-tickets-2005651020192",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198930642%2F282041210522%2F1%2Foriginal.20261130-182310?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=e44067406eb556d61f76017366838ab6",
    "description": "Buttons with Jer Block and Adrienne Hunter - Thursday, December 10 - 9:30pm Doors / 10:00pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Friends and Lovers",
-   "neighborhood": "Crown Heights",
-   "organizer": "https://www.eventbrite.com/o/10023790784",
-   "title": "Music So Good (MSG)",
-   "date": "2026-12-11",
-   "time": "10am",
-   "starts_at": "2026-12-11T10:00:00-05:00",
-   "ends_at": "2026-12-12T04:00:00-05:00",
-   "location_name": "Friends and Lovers",
-   "location_address": "641 Classon Avenue, Brooklyn, NY 11238, Brooklyn",
-   "price_from": 7.18,
-   "url": "https://www.eventbrite.com/e/music-so-good-msg-tickets-2005730665413",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199023863%2F2328850250333%2F1%2Foriginal.20261201-224438?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1206%2C603&s=43f8a96a6e67565dbb422f449e1a3de0",
-   "description": "Kung Flow returns with another night of live instrumentation, global grooves and umami for your ears, served alongside amita and Matt FX.",
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
@@ -915,7 +801,7 @@
    "description": "Flop House Comedy Club, Williamsburg · 8:00–9:30pm · 362 Grand St, Brooklyn. Featuring comics seen on Netflix, HBO, and Comedy Central.",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -953,7 +839,7 @@
    "description": "A stand up comedy showcase with NYC's best up and coming comics expect a brutally honest, wildly inappropriate night of laughter!",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -994,6 +880,25 @@
    "seen_before": true
   },
   {
+   "venue": "Friends and Lovers",
+   "neighborhood": "Crown Heights",
+   "organizer": "https://www.eventbrite.com/o/10023790784",
+   "title": "Music So Good (MSG)",
+   "date": "2026-12-11",
+   "time": "10pm",
+   "starts_at": "2026-12-11T22:00:00-05:00",
+   "ends_at": "2026-12-12T00:00:00-05:00",
+   "location_name": "Friends and Lovers",
+   "location_address": "641 Classon Avenue, Brooklyn, NY 11238, Brooklyn",
+   "price_from": 7.18,
+   "url": "https://www.eventbrite.com/e/music-so-good-msg-tickets-2005730665413",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199023863%2F2328850250333%2F1%2Foriginal.20261201-224438?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1206%2C603&s=43f8a96a6e67565dbb422f449e1a3de0",
+   "description": "Kung Flow returns with another night of live instrumentation, global grooves and umami for your ears, served alongside amita and Matt FX.",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": true
+  },
+  {
    "venue": "Club Cumming",
    "neighborhood": "East Village",
    "organizer": "https://www.eventbrite.com/o/33126418015",
@@ -1029,7 +934,7 @@
    "description": "A three-course meal of some of the best improv and stand up in NYC - raising money for abortion access!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -1048,7 +953,7 @@
    "description": "Laugh in the face of potential apocalypse with your favorite NYC climate comedy show!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -1070,6 +975,25 @@
    "seen_before": true
   },
   {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "Isabella & Sydney's Christmas Spectacular",
+   "date": "2026-12-12",
+   "time": "7pm",
+   "starts_at": "2026-12-12T19:00:00-05:00",
+   "ends_at": "2026-12-12T21:00:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 30.08,
+   "url": "https://www.eventbrite.com/e/isabella-sydneys-christmas-spectacular-tickets-2004807993677",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197907571%2F207096185123%2F1%2Foriginal.20261113-094602?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2476%2C1238&s=7706c3df67f268508b8a44fc4cc0565b",
+   "description": "Don your Santa hats, ring those jingle bells, and join Isabella and Sydney for a festive night of sketches, songs, and stories.",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Union Hall",
    "neighborhood": "Park Slope",
    "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
@@ -1086,7 +1010,7 @@
    "description": "Conor Janda - Saturday, December 12 - 7:00pm Doors / 7:30pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Comic Strip Live",
@@ -1120,8 +1044,8 @@
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 12,
    "url": "https://www.eventbrite.com/e/stand-up-comedy-nyc-top-comedians-on-the-upper-east-side-tickets-2004491787897",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196190662%2F156982928809%2F1%2Foriginal.20261020-143144?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2d1f0eeadfc137a60ba04f99b0dea5d9",
-   "description": "Featuring Michael Brigante (Comedy Cellar), Dan St Germain (Conan), James Patrick (Laughing Buddha), Allie Mae (NYCF) & More!",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199360277%2F156982928809%2F1%2Foriginal.20261207-202647?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.527&fp-y=0.034&s=2e72cf922158ae410ad1b587c217e5ee",
+   "description": "Featuring Kerryn Feehan (Tires), Danny Polishchuk (The Boyscast), Shivani Dave (NYCF), Cab Washington (Amazon Prime) & More!",
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
@@ -1162,7 +1086,7 @@
    "description": "Liza Treyger - Saturday, December 12 - 9:30pm Doors / 10:00pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1618,7 +1542,7 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1735,6 +1659,25 @@
    "seen_before": true
   },
   {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "Tom Van Horn, Jordan Rock, Craig Gass, Kerri Louise, & Nick Griffin!",
+   "date": "2026-12-19",
+   "time": "8pm",
+   "starts_at": "2026-12-19T20:00:00-05:00",
+   "ends_at": "2026-12-19",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 25.71,
+   "url": "https://www.eventbrite.com/e/tom-van-horn-jordan-rock-craig-gass-kerri-louise-nick-griffin-tickets-2005161186085",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414183%2F136153380524%2F1%2Foriginal.20261120-195823?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.366&fp-y=0.253&s=a2ee0ef46c9e3936383ac47d16c23ecb",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Friends and Lovers",
    "neighborhood": "Crown Heights",
    "organizer": "https://www.eventbrite.com/o/10023790784",
@@ -1752,25 +1695,6 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
-  },
-  {
-   "venue": "Littlefield",
-   "neighborhood": "Gowanus",
-   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
-   "title": "Reggae Rewind",
-   "date": "2026-12-19",
-   "time": "11pm",
-   "starts_at": "2026-12-19T23:00:00-05:00",
-   "ends_at": "2026-12-20",
-   "location_name": "littlefield",
-   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
-   "price_from": 18.71,
-   "url": "https://www.eventbrite.com/e/reggae-rewind-tickets-2005728544068",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199021422%2F3019219475971%2F1%2Foriginal.20261201-220534?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C10%2C1050%2C525&s=a75ee410d093eb2eaecfe5c5b3265ea2",
-   "description": "ONE LAST DANCE!",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": false
   },
   {
    "venue": "Punching Bag Comedy",
@@ -1865,7 +1789,7 @@
    "description": "Get ready to laugh at this popular stand-up comedy show featuring some of NYC’s best pros and rising talent!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   }
  ],
  "errors": []
