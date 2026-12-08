@@ -1,4 +1,4 @@
-# Content calendar — generated 2026-12-07
+# Content calendar — generated 2026-12-08
 
 Six weeks ahead from the board. Regenerated on every build; edit the data, not this file.
 
@@ -13,14 +13,8 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle Witt, Paula J. Leon.
 
-## Week 1: Dec 7 to Dec 13 — 44 picks — 19 without artwork · 47 Eventbrite leads not yet reviewed
+## Week 1: Dec 8 to Dec 14 — 40 picks — 17 without artwork · 48 Eventbrite leads not yet reviewed
 
-- Mon Dec 7 7:30pm · doors 7pm — **Frankenstein's Baby** at Union Hall
-- Mon Dec 7 8pm · doors 7pm — **R&B Karaoke and Comedy** at Comedy In Harlem · NO ARTWORK
-- Mon Dec 7 8pm · doors 7:30pm — **Brian Scott McFadden** at Comic Strip Live
-- Mon Dec 7 9pm — **The 2 Man: Pilot Episode** at Broadway Comedy Club · NO ARTWORK
-- Mon Dec 7 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
-- Mon Dec 7 9:30pm · doors 9pm — **Tomorrow is Tonight** at Caveat
 - Tue Dec 8 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · SOLD OUT · heat 100
 - Tue Dec 8 7:30pm — **The Silver Lining with Gianmarco Soresi** at The Bell House
 - Tue Dec 8 7:30pm · doors 7pm — **PRETTY MAJOR Hosted by Jay Jurden** at Union Hall
@@ -32,7 +26,7 @@ Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle
 - Wed Dec 9 7:30pm · doors 7pm — **Gorge Night with Jake Cornell** at Club Cumming
 - Wed Dec 9 7:30pm · doors 7pm — **Ruby Setnik & Friends** at Union Hall · NO ARTWORK
 - Wed Dec 9 8pm — **Navidades en NYC con Abelardo** at West Side Comedy Club
-- Wed Dec 9 8:30pm · doors 8pm — **Comedy On Kingston** at Salon on Kingston · NO ARTWORK
+- Wed Dec 9 8:30pm · doors 8pm — **Comedy On Kingston** at Salon on Kingston · NO ARTWORK · SOLD OUT · heat 100
 - Wed Dec 9 9:30pm · doors 9pm — **LAST WORDS A Late Night Talk Show from Hell** at St. Marks Comedy Club · NO ARTWORK
 - Wed Dec 9 10pm · doors 9:30pm — **Gavin Matts: (failure)** at Union Hall · SOLD OUT · heat 100
 - Thu Dec 10 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
@@ -59,21 +53,21 @@ Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle
 - Sun Dec 13 6pm · doors 5pm — **Clint Coley** at The Bell House
 - Sun Dec 13 7pm — **Mike Feeney: Without A Parachute (Unscripted Stand-Up & Crowd Work)** at New York Comedy Club (Midtown)
 - Sun Dec 13 7:30pm — **John Oliver & Seth Meyers** at Beacon Theatre
+- Mon Dec 14 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Mon Dec 14 10pm · doors 9:30pm — **Ralph Barbosa** at The Bell House · SOLD OUT · heat 100
 
   Leads to review:
-  - Mon Dec 7 6:30pm — Night Science at Caveat · from $13.61 · has artwork
-  - Mon Dec 7 8pm — While You Were Screening: A Night of Short Films and Standup at Littlefield · from $18.71 · has artwork
   - Tue Dec 8 7pm — RISK! live show and story slam in New York at Caveat · from $16.7 · has artwork
   - Tue Dec 8 8pm — Mike Burton, Subhah Agarwal, Elyse DeLucci, Paul Mecurio, Brian McFadden+! at Comic Strip Live · from $25.71 · has artwork
   - Tue Dec 8 8pm — Town Hall Tuesday at Flop House Comedy · from $17.85 · has artwork
   - Tue Dec 8 8:30pm — Attention Deficit Disorder Cabaret at Club Cumming · from $23.18 · has artwork
   - Tue Dec 8 9:30pm — Hallmark Presents: Franz Kafka's The Metamorphosis at Caveat · from $22.35 · has artwork
   - Tue Dec 8 9:30pm — CROWD WORKIN COMEDY SHOW at Flop House Comedy · from $12.51 · has artwork
+  - Wed Dec 9 7pm — Peer Revue at Caveat · from $18.76 · has artwork
+  - Wed Dec 9 8pm — Mortified NYC Live Show at Littlefield · from $14.86 · has artwork
 
-## Week 2: Dec 14 to Dec 20 — 29 picks — 15 without artwork · 19 Eventbrite leads not yet reviewed
+## Week 2: Dec 15 to Dec 21 — 30 picks — 16 without artwork · 16 Eventbrite leads not yet reviewed
 
-- Mon Dec 14 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
-- Mon Dec 14 10pm · doors 9:30pm — **Ralph Barbosa** at The Bell House · SOLD OUT · heat 100
 - Tue Dec 15 7:30pm — **Double Edged: Paula J. Leon and Mario Pisano** at New York Comedy Club (Upper West Side) · NO ARTWORK
 - Tue Dec 15 7:30pm — **How Nick Stole Christmas: A Christmas Comedy Cabaret** at The Bell House
 - Tue Dec 15 8pm — **Not Ripe Bananas** at West Side Comedy Club
@@ -101,27 +95,27 @@ Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle
 - Sun Dec 20 7pm · doors 6pm — **Carmen & Fiends** at The Bell House · NO ARTWORK
 - Sun Dec 20 7pm · doors 6:15pm — **Mixtape Comedy Show** at Gotham Comedy Club · NO ARTWORK
 - Sun Dec 20 7:30pm · doors 7pm — **Sunday Funday** at St. Marks Comedy Club · NO ARTWORK
+- Mon Dec 21 7:30pm — **Good Eggs Presented by Mark Normand, Gary Vider, Matt Ruby** at New York Comedy Club (Upper West Side)
+- Mon Dec 21 8pm · doors 7pm — **R&B Karaoke and Comedy Hosted by Monifah and Jamie Roberts** at Comedy In Harlem · NO ARTWORK
+- Mon Dec 21 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 
   Leads to review:
-  - Mon Dec 14 7pm — NIME: New Interfaces for Musical Expression at Littlefield · from $0 · has artwork
-  - Mon Dec 14 7pm — Attention Deficit Disorder Cabaret at Club Cumming · from $23.18 · has artwork
-  - Mon Dec 14 8pm — Paul Mecurio! at Comic Strip Live · from $25.71 · has artwork
   - Tue Dec 15 8pm — Once More, With Feeling: Live! 25th Anniversary Show at Littlefield · from $11.79 · has artwork
   - Tue Dec 15 8pm — Mike Burton, Marla Schultz, Jordan Rock, Lenny Marcus, Jason Salmon, & more at Comic Strip Live · from $25.71 · has artwork
   - Wed Dec 16 7pm — Barefooting Through The Snow with Tom Hearn at Club Cumming · from $17.85 · has artwork
   - Wed Dec 16 8pm — The Christmas Song Parody Competition at Littlefield · from $11.79 · has artwork
   - Wed Dec 16 9pm — Barefooting Through The Snow with Tom Hearn (Late Show) at Club Cumming · from $17.85 · has artwork
+  - Thu Dec 17 8pm — A Christmas Carol & The Nightmare Before Christmas Entirely From Memory at Littlefield · from $14.86 · has artwork
+  - Thu Dec 17 8pm — Upcoming Event! at Comic Strip Live · from $25.71
+  - Thu Dec 17 8pm — Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
 
-## Week 3: Dec 21 to Dec 27 — 19 picks — 10 without artwork
+## Week 3: Dec 22 to Dec 28 — 17 picks — 8 without artwork
 
-- Mon Dec 21 7:30pm — **Good Eggs Presented by Mark Normand, Gary Vider, Matt Ruby** at New York Comedy Club (Upper West Side)
-- Mon Dec 21 8pm · doors 7pm — **R&B Karaoke and Comedy Hosted by Monifah and Jamie Roberts** at Comedy In Harlem · NO ARTWORK
-- Mon Dec 21 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Tue Dec 22 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Tue Dec 22 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Tue Dec 22 8pm — **Nice Try** at New York Comedy Club (East Village)
 - Wed Dec 23 7pm — **Stand-Up Comedy Deluxe** at Punching Bag Comedy
-- Wed Dec 23 7:30pm · doors 7pm — **Pizzazz with Gary Gulman** at Union Hall
+- Wed Dec 23 7:30pm · doors 7pm — **Pizzazz with Gary Gulman** at Union Hall · SOLD OUT · heat 100
 - Wed Dec 23 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Thu Dec 24 7pm — **Aruba Ray the Red Nosed Reindeer: Xmas Eve Stand-Up for All** at New York Comedy Club (East Village)
 - Thu Dec 24 8pm — **Hobocop** at The Grisly Pear · NO ARTWORK
@@ -133,10 +127,10 @@ Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle
 - Sat Dec 26 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club
 - Sun Dec 27 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Sun Dec 27 9:30pm · doors 9pm — **Sunday Late Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-
-## Week 4: Dec 28 to Jan 3 — 24 picks — 8 without artwork · 2 Eventbrite leads not yet reviewed
-
 - Mon Dec 28 7:30pm · doors 7pm — **Famous Last Words** at Union Hall
+
+## Week 4: Dec 29 to Jan 4 — 24 picks — 9 without artwork · 2 Eventbrite leads not yet reviewed
+
 - Tue Dec 29 7:30pm · doors 7pm — **PRETTY MAJOR Hosted by Jay Jurden** at Union Hall
 - Tue Dec 29 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Tue Dec 29 8pm · doors 7pm — **PERU FLORES: HANDLE WITH CARE** at Littlefield · NO ARTWORK
@@ -160,14 +154,14 @@ Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle
 - Sat Jan 2 9:30pm · doors 9pm — **A Night of Un-Topical Comedy** at Caveat
 - Sun Jan 3 4:30pm · doors 4pm — **Mira, I'm Just Sayin'** at Eastville Comedy Club
 - Sun Jan 3 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Myke Dede** at Eastville Comedy Club
+- Mon Jan 4 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 
   Leads to review:
   - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
   - Wed Dec 30 9pm — Is This Gay? (with Evan Lazarus & Erik Martini) at Club Cumming · from $17.85 · has artwork
 
-## Week 5: Jan 4 to Jan 10 — 23 picks — 8 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 5: Jan 5 to Jan 11 — 23 picks — 7 without artwork · 1 Eventbrite lead not yet reviewed
 
-- Mon Jan 4 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
 - Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Wed Jan 6 7pm — **Yurie Collins: People Different** at New York Comedy Club (Upper West Side)
@@ -190,13 +184,13 @@ Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle
 - Sun Jan 10 6:30pm — **Comedia Criolla (En Español)** at New York Comedy Club (Upper West Side) · NO ARTWORK
 - Sun Jan 10 7pm — **50 First Jokes Fest: 20th Annual "50 First Jokes" #2** at The Bell House
 - Sun Jan 10 7pm · doors 6:45pm — **Improv Night** at Grove 34 · NO ARTWORK
+- Mon Jan 11 7:30pm — **BACK TO WORK (IN PROGRESS) Chelsea Peretti Live** at The Bell House
 
   Leads to review:
   - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $0 · has artwork
 
-## Week 6: Jan 11 to Jan 17 — 11 picks — 7 without artwork
+## Week 6: Jan 12 to Jan 18 — 11 picks — 8 without artwork
 
-- Mon Jan 11 7:30pm — **BACK TO WORK (IN PROGRESS) Chelsea Peretti Live** at The Bell House
 - Tue Jan 12 7pm — **Jessica Kirson Live in New York** at New York Comedy Club (Midtown) · NO ARTWORK
 - Tue Jan 12 7pm · doors 6:30pm — **The Jewish Dating Game!** at Caveat
 - Tue Jan 12 10:30pm — **Stand-Up On The Spot** at New York Comedy Club (East Village)
@@ -207,4 +201,5 @@ Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle
 - Fri Jan 15 7:30pm — **Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade!** at The Bell House · NO ARTWORK
 - Sat Jan 16 8:30pm · doors 7:30pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
 - Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 
