@@ -5,4 +5,5 @@ node_modules/
 *.log
 .DS_Store
 candidates/tmp/
+candidates/tmp-*
 workspace/tmp/
