@@ -4997,3 +4997,52 @@ call): first line "Tuesday night. 5 good bets.", ending "Full board + tickets
 → link in bio. NYC comedy tonight, Gowanus, Park Slope, Upper West Side and
 East Village." A new long-lived token from Meta's Instagram Login flow is the
 only fix.
+
+## 2026-12-08 (23:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs still unverifiable (day 24, fourth pass)
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead — expired 2026-11-14 07:51 PST,
+now **day 24** — so the comment side was proven logged out again, twice, each
+against a positive control:
+
+- **In-browser count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json` (no hand-typed codes): `checked=57 nonzero=0 badOg=0
+  dateMismatches=0`. Every response carried a real `og:description`, so no bad
+  shortcode slipped in and read as a zero. NASA control post `DfahZrMjAqq` read
+  **947** before the sweep and **947** after it, in the same page context.
+- **Local Playwright rendered sweep**, reading each post's DOM:
+  `checked=57 nonzero=0 limited=1 errors=0`, control **947 comments / 11 extracted
+  rows** before and after. All 57 posts rendered "No comments yet.", `comment_count`
+  was **0** on every one, and **0** comment rows were extracted from any post.
+- **MCP browser, independent third read:** the newest post `Dfp8nl3gMT6` rendered
+  "No comments yet." in the DOM, with no limited banner.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed again in the rendered DOM, and again invisible to the
+`fetch()` count sweep. That is a different fact from an empty thread, so it is
+reported as a limitation, not a plain zero.
+
+**Grid diff: clean, three ways.** `/standupcomedynyc/embed/` reports **57 posts**,
+matching the 57 carousel entries in the log. The "More posts from standupcomedynyc"
+rail returns 10 codes and **every one is in our log** (0 unknown). The newest post
+is still `Dfp8nl3gMT6` (Nov 12) with nothing newer on the account, and all 57
+logged shortcodes are live and dated as logged. The feed is **26 days dark**.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out (checked in the browser this run), and there is no public DM
+endpoint. The token was confirmed dead at the API level, not just at the script
+level: `GET /v23.0/me?fields=id,username` on `graph.instagram.com` returns HTTP
+400, `OAuthException` code **190**, "Session has expired on Saturday,
+14-Nov-26 07:51:47 PST" (the error carries the current time, 08-Dec-26 07:00
+PST). The token in `/opt/data/profiles/comedy/.env` is still the same 184-char
+`IGAAZCXhEz5j…` string (file mtime unchanged since 2026-09-20) — no new token has
+landed. The last good API read was **2026-11-14 14:00 UTC** (0 conversations, 0
+waiting on us). Nothing has been readable since, so no thread was answered and
+none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
+replies" commit to make and no Telegram message under the rule that Nick only hears
+from this job when something was sent or left for him.
+
+`npm test` passes (`check: ok (148 picks, sitemap 8 pages, 24 scripts)`; the same
+5 pre-existing warnings).
