@@ -4858,7 +4858,7 @@ from this job when something was sent or left for him.
 carousel, the 20:30 story and the DM inbox. The 19:00 and 20:30 runs today
 produced their card and frame files as usual; the publishes failed on the expiry.
 
-## 2026-12-08 (23:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs still unverifiable (day 24, third pass)
+## 2026-12-08 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs still unverifiable (day 24, third pass)
 
 **Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
 on the comment side.** The Meta token is still dead — expired 2026-11-14 07:51 PST,
@@ -4901,3 +4901,20 @@ has been readable since, so no thread was answered and none was passed to Nick.
 `IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
 replies" commit to make and no Telegram message under the rule that Nick only hears
 from this job when something was sent or left for him.
+
+**Also cleaned up the tree the crashed 11:00 edition run left.** That run died at
+its tool cap with a dirty tree: refreshed `badslava-ny.json`, `eventbrite.json`,
+`reddit-leads.json` and `heat.json` uncommitted, plus **24 scratch files
+(`candidates/tmp-*.html`, `tmp-*.py`, `tmp-*.json`, 2.7 MB) that are not covered by
+the `.gitignore` rule for `candidates/tmp/`** — a `git add -A` would have published
+them into the public repo under whatever commit ran next. The edition job's own
+report said "Scratch files left in `candidates/` need deleting before any commit."
+None of them is referenced by any tracked script or JSON, so they were moved into
+the already-ignored `candidates/tmp/` rather than deleted. The refreshed lead
+feeds were then landed as their own commit (`2dbc010`) instead of riding along
+under a "Nightly: rotate expired picks" message.
+
+**The refreshed heat data was cross-checked against `web/data/picks.json` before
+landing it:** 148 picks, **7 sold out**, **4 going fast**, and all 7 sold-out
+picks agree with the board's own tag — 0 mismatches. `npm test` passes
+(`check: ok (148 picks, sitemap 8 pages, 24 scripts)`).
