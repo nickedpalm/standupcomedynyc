@@ -4957,3 +4957,43 @@ call): first line "Tuesday night. 5 good bets." — the carousel, cover plus 5
 picks, all in one post. The dry run also confirmed the card order and the
 photo-first renders are correct (the Union Hall card was opened and checked:
 full-bleed photo, legible headline, photo credit on the card face).
+
+## 2026-12-08 (20:30 UTC) — Daily Instagram story: frame rendered and live, post failed on the dead token (day 24)
+
+**Frame: done and live. Story: did not go up.** Same dead token as the 19:00
+carousel run.
+
+`npm run ig-card -- --story` rendered the 1080x1920 story frame for
+2026-12-08 with **5 picks** — Silver Lining w/ Gianmarco Soresi (Bell House,
+7:30), Pretty Major w/ Jay Jurden (Union Hall, 7:30), Not Ripe Bananas (West
+Side Comedy Club, 8pm), PUNDERDOME (Littlefield, 8pm), The Gong Show (St.
+Marks, 9:30). Alyce Chan at New York Comedy Club is correctly excluded: it
+is `demand: sold_out`. The frame was opened and checked — photo-first with the
+Littlefield hero, no literal escape sequences, no clipped or overlapping text,
+and the "+N more" line is absent because 5 fits the frame.
+
+`npm test` passes (`check: ok (148 picks, sitemap 8 pages, 24 scripts)`; the
+same 5 pre-existing warnings). The frame was committed as `5e0baf7` "IG story
+for tonight" and pushed to main. After the 90s wait,
+`https://standupcomedynyc.com/assets/ig/story-2026-12-08.jpg` returns **HTTP
+200 with `image/jpeg`** (278 KB).
+
+`npm run ig-post -- --tonight --story` **failed** on the first and only
+attempt:
+
+    ig-post: /28335663372757999/media: Error validating access token: Session
+    has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is
+    Tuesday, 08-Dec-26 12:32:35 PST.
+
+No retry was made, per the job's rule. This is the same expired session as the
+19:00 carousel run — day 24. `POSTED-IG.json` was **not** touched (the entry is
+written only after `media_publish` succeeds), so there is no "IG post log"
+commit to make and no entry for 2026-12-08. The log still holds its 112
+entries, 55 stories and 57 carousels; the newest is still the Nov 12 carousel
+`Dfp8nl3gMT6`.
+
+The caption that would have gone up was produced by a `--dry-run` (no API
+call): first line "Tuesday night. 5 good bets.", ending "Full board + tickets
+→ link in bio. NYC comedy tonight, Gowanus, Park Slope, Upper West Side and
+East Village." A new long-lived token from Meta's Instagram Login flow is the
+only fix.
