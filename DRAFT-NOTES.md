@@ -5235,3 +5235,75 @@ string, unchanged since 2026-09-20. This is day 25 of the outage.
 `media_publish` succeeds, so there is no "IG post log" commit to make and no
 entry for 2026-12-09 (0 matches). The log still holds its 112 entries and the
 newest is still the Nov 12 post `Dfp8nl3gMT6`.
+
+## 2026-12-09 (23:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs still unverifiable (day 25, sixth pass); and the 14:00 run's board-date question closed as a false alarm
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead — expired 2026-11-14 07:51 PST,
+now **day 25** — so the comment side was proven logged out again, twice, each
+against a positive control:
+
+- **In-browser count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json` (no hand-typed codes): `checked=57 nonzero=0 badOg=0
+  dateMismatches=0`. Every response carried a real `og:description`, so no bad
+  shortcode slipped in and read as a zero. NASA control post `DfahZrMjAqq` read
+  **947** before the sweep and **947** after it, in the same page context.
+- **Local Playwright rendered sweep**, reading each post's DOM:
+  `checked=57 nonzero=0 limited=1 errors=0`, control **947 comments / 11 extracted
+  rows** before and after. All 57 posts rendered "No comments yet.", `comment_count`
+  was **0** on every one, and **0** comment rows were extracted from any post.
+- **MCP browser, independent third read:** the newest post `Dfp8nl3gMT6` rendered
+  "No comments yet." in the DOM, with no limited banner, and the rail underneath it
+  returned the 10 newest permalinks.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — confirmed again in the rendered DOM, and again invisible to the
+`fetch()` count sweep. That is a different fact from an empty thread, so it is
+reported as a limitation, not a plain zero.
+
+**Grid diff: clean, three ways.** `/standupcomedynyc/embed/` reports **57 posts**,
+matching the 57 carousel entries in the log. The "More posts from standupcomedynyc"
+rail returns 10 codes and **every one is in our log** (0 unknown), the newest
+still `Dfp8nl3gMT6` (Nov 12), so nothing newer went up. The feed is **27 days
+dark**.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the Instagram
+login wall logged out (checked in the browser this run), and there is no public DM
+endpoint. The token was confirmed dead at the API level, not just at the script
+level: `GET /v23.0/me?fields=id,username` on `graph.instagram.com` returns HTTP
+400, `OAuthException` code **190**, "Session has expired on Saturday,
+14-Nov-26 07:51:47 PST" (the error carries the current time, 09-Dec-26 15:01
+PST). The token in `/opt/data/profiles/comedy/.env` is still the same 184-char
+`IGAAZCXhEz5j…` string (file mtime unchanged since 2026-09-20) — no new token has
+landed. The last good API read was **2026-11-14 14:00 UTC** (0 conversations, 0
+waiting on us). Nothing has been readable since, so no thread was answered and
+none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no "IG
+replies" commit to make and no Telegram message under the rule that Nick only hears
+from this job when something was sent or left for him.
+
+**Closed the open question the 14:00 run left behind: the two board dates it
+flagged are correct, not errors.** That run hit its tool cap mid-check and could
+not finish, so its suspicion was never resolved. Both picks were re-verified
+against their live source pages this run:
+
+- `one-in-35-whiskey-cellar-2026-12-17` — the Eventbrite listing is a **recurring
+  series**, so its JSON-LD `startDate` is the *series* start (`2026-06-18`) and
+  `endDate` is the series end (`2027-02-18`); neither is the show date. The
+  embedded event JSON carries `nextAvailableSession: 2026-12-17T20:30:00-05`,
+  which matches the board's `starts_at` of `2026-12-17T20:30:00-05:00` exactly.
+  The pick is right.
+- `date-night-comedy-st-marks-2026-12-10` — the St. Marks page's live
+  `startDate` is `2026-12-10T22:30:00-05:00`, matching the board's
+  `starts_at` of `2026-12-10T22:30:00-05:00` exactly. The pick is right.
+
+**Reading rule for future checks:** for a recurring Eventbrite event, judge the
+date by `nextAvailableSession` (or the session list), never by the JSON-LD
+`startDate`/`endDate` — those span the whole run and make a correct pick look
+wrong. This is the same class of trap as the stale live tiers, and it is what
+made the 14:00 run suspect two good picks.
+
+`npm test` passes (`check: ok (142 picks, sitemap 8 pages, 24 scripts)`; the same
+5 pre-existing warnings: 4 retired-artwork notices and the freshness warning on
+28 upcoming picks).
