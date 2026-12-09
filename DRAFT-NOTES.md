@@ -5110,3 +5110,65 @@ sit in `candidates/tmp-*` and are gitignored, so they cannot reach the live site
 `npm test` passes (`check: ok (142 picks, sitemap 8 pages, 24 scripts)`; the same
 5 pre-existing warnings: 4 retired-artwork notices and the freshness warning on
 28 upcoming picks).
+
+## 2026-12-09 (19:00 UTC) — Daily Instagram carousel: cards published, post failed on the dead token (day 25); and a wrong-performer photo caught before it went out
+
+**Cards: done and live. Post: did not go up. The feed is now 27 days dark.**
+
+`npm run ig-card -- --tonight --photo` rendered **7 photo-first cards** for
+2026-12-09 — the cover plus 6 picks (Ivan Richter at The Punching Bag, Down Bad
+at St. Marks, Gorge Night w/ Jake Cornell at Club Cumming, Ruby Setnik & Friends
+at Union Hall, Navidades en NYC con Abelardo at West Side Comedy Club, Last Words
+at St. Marks). Two of the eight picks on tonight's board were correctly left out:
+**Comedy On Kingston** (Salon on Kingston) and **Gavin Matts: (failure)** (Union
+Hall) are both `sold_out`, and sold-out shows never go in the Tonight carousel.
+
+**A wrong-performer photo was caught on the Abelardo card and fixed before it
+could go out.** The pick `joe-devito-graduation-wscc-2026-12-09` carried the
+title "Navidades en NYC con Abelardo" but its poster was **Joe DeVito's
+headshot** — left over from the retired "Joe DeVito Graduation" listing that
+this pick replaced on 2026-11-26. The West Side Comedy Club's own page for
+tonight's show (`/shows/navidades-en-nyc-con-abelardo-16340`) uses a different
+image entirely: a black-and-white photo of **Jesús Abelardo** on stage with a
+microphone, which is the same man as our archived NYCF Abelardo poster
+(`abelardo-la-dulce-vida-nycc-2026-10-11.jpg`, credit New York Comedy Club). The
+club's December calendar lists **only** this 8pm show on Dec 9, so the DeVito
+artwork had no show of its own behind it any more — it would have put a
+different comedian's face under Abelardo's name on tonight's card and in the
+caption. Fixed in `f1bdc6d`: the artwork was pulled from the club's own image
+(`headshotJPG69c65291-e2ae-48ef-8058-7082c8bf4cf1.webp`, the canonical original
+behind the punchup.live asset proxy), the pick id and the poster file are renamed
+for the show the club actually lists, the POSTER-SOURCES record is rewritten with
+the new provenance, and the old `joe-devito-graduation-wscc-2026-12-09.webp`
+file is deleted. The card was re-rendered and checked by eye: black-and-white
+Abelardo, headline "NAVIDADES EN NYC CON ABELARDO", credit "Artwork: West Side
+Comedy Club". The verification note on the pick now records the correction.
+
+`npm test` passes (`check: ok (142 picks, sitemap 8 pages, 24 scripts)`; the same
+5 pre-existing warnings: 4 retired-artwork notices and the freshness warning on
+28 upcoming picks). Cards committed as `e6efd03` "IG cards for tonight" and the
+artwork fix as `f1bdc6d`, both pushed to main. After the wait, **all 7 card URLs
+return HTTP 200 with `image/jpeg`** (188–252 KB) on the live site, including
+the corrected `navidades-en-nyc-con-abelardo-wscc-2026-12-09.jpg` (204,508 bytes).
+
+`npm run ig-post -- --tonight` **failed** on the first and only attempt:
+
+    ig-post: /28335663372757999/media: Error validating access token: Session
+    has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is
+    Wednesday, 09-Dec-26 11:21:30 PST.
+
+No retry was made, per the job's rule. The failure is the token, not the
+content: `GET /v23.0/me?fields=id,username` returns HTTP 400, `OAuthException`
+code **190**, with the same expired-session message. The token in
+`/opt/data/profiles/comedy/.env` is still the same 184-char `IGAAZCXhEz5j…`
+string, unchanged since 2026-09-20. This is day 25 of the outage.
+
+`POSTED-IG.json` was **not** touched: the log entry is written only after
+`media_publish` succeeds, so there is no "IG post log" commit to make and no
+entry for 2026-12-09 (0 matches). The log still holds its 112 entries and the
+newest is still the Nov 12 post `Dfp8nl3gMT6`.
+
+**The caption that would have gone up** was produced by a `--dry-run` (no API
+call): first line "Wednesday night. 6 good bets." — 7 cards in one carousel
+(cover plus 6 picks). The dry run confirmed the card order and the corrected
+Abelardo card URL.
