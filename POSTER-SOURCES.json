@@ -98,7 +98,7 @@
  },
  {
   "event_id": "alyce-chan-nycc-2026-12-08",
-  "src": "/assets/posters/alyce-chan-nycc-2026-12-08.jpg",
+  "src": "/assets/posters/archive/alyce-chan-nycc-2026-12-08.jpg",
   "width": 768,
   "height": 660,
   "source_url": "https://newyorkcomedyclub.com/events/alyce-chan-2026-12-08193000",
@@ -109,7 +109,8 @@
   "retrieved_at": "2026-10-28",
   "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only.",
   "bytes": 36430,
-  "sha256": "52ee81cc15baf1b2fb8092d2fd59324d0d40fd20a1d30c302c8c943859564f3a"
+  "sha256": "52ee81cc15baf1b2fb8092d2fd59324d0d40fd20a1d30c302c8c943859564f3a",
+  "archived": true
  },
  {
   "event_id": "and-scene-caveat-2026-09-21",
@@ -2916,7 +2917,7 @@
  },
  {
   "event_id": "not-ripe-bananas-wscc-2026-12-08",
-  "src": "/assets/posters/not-ripe-bananas-wscc-2026-12-08.webp",
+  "src": "/assets/posters/archive/not-ripe-bananas-wscc-2026-12-08.webp",
   "width": 792,
   "height": 660,
   "source_url": "https://www.westsidecomedyclub.com/shows/not-ripe-bananas-9276",
@@ -2927,7 +2928,8 @@
   "retrieved_at": "2026-10-28",
   "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only.",
   "bytes": 22456,
-  "sha256": "ca4cc4c90bec1deadbf2a103eda1258f4520eb9a3062fd696862be1c0ef9175c"
+  "sha256": "ca4cc4c90bec1deadbf2a103eda1258f4520eb9a3062fd696862be1c0ef9175c",
+  "archived": true
  },
  {
   "event_id": "not-ripe-bananas-wscc-2026-12-15",
@@ -3405,7 +3407,7 @@
  },
  {
   "event_id": "punderdrome-littlefield-2026-12-08",
-  "src": "/assets/posters/punderdrome-littlefield-2026-12-08.jpg",
+  "src": "/assets/posters/archive/punderdrome-littlefield-2026-12-08.jpg",
   "width": 1880,
   "height": 1255,
   "source_url": "https://littlefieldnyc.com/event/?wfea_eb_id=2003588724811",
@@ -3416,7 +3418,8 @@
   "retrieved_at": "2026-10-28",
   "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only.",
   "bytes": 152708,
-  "sha256": "80259ee7aba86fdf1f05cffacb6a8dec2dd767ddc7b185b7ba3400f649355292"
+  "sha256": "80259ee7aba86fdf1f05cffacb6a8dec2dd767ddc7b185b7ba3400f649355292",
+  "archived": true
  },
  {
   "event_id": "quacks-whacks-20260913",
@@ -3773,7 +3776,7 @@
  },
  {
   "event_id": "silver-lining-gianmarco-soresi-bell-house-2026-12-08",
-  "src": "/assets/posters/silver-lining-gianmarco-soresi-bell-house-2026-12-08.jpg",
+  "src": "/assets/posters/archive/silver-lining-gianmarco-soresi-bell-house-2026-12-08.jpg",
   "width": 2048,
   "height": 1152,
   "source_url": "https://www.livenation.com/event/1AYZkfaGkd06AdJ/the-silver-lining-with-gianmarco-soresi",
@@ -3784,7 +3787,8 @@
   "retrieved_at": "2026-11-02",
   "reuse_status": "Official promotional artwork from the show's Live Nation / Ticketmaster listing; no separate reuse license identified. Site display with credit only.",
   "bytes": 205898,
-  "sha256": "dcfcdf2692e6ee3c4ee2a5e0a04bfebabfc875e7f5ca917fd456884461801699"
+  "sha256": "dcfcdf2692e6ee3c4ee2a5e0a04bfebabfc875e7f5ca917fd456884461801699",
+  "archived": true
  },
  {
   "event_id": "skintag-and-friends-union-hall-2026-11-06",
@@ -5637,7 +5641,7 @@
  },
  {
   "event_id": "pretty-major-jay-jurden-union-hall-2026-12-08",
-  "src": "/assets/posters/pretty-major-union-hall-2026-12-08.jpg",
+  "src": "/assets/posters/archive/pretty-major-union-hall-2026-12-08.jpg",
   "width": 2160,
   "height": 1080,
   "source_url": "https://www.eventbrite.com/e/pretty-major-hosted-by-jay-jurden-tickets-2004713898235",
@@ -5648,7 +5652,8 @@
   "retrieved_at": "2026-12-03",
   "bytes": 3070464,
   "sha256": "333c66c54eda32e5f3c714467e00eb34a4d9f6bbe1162cbd483971f8dd1ced1f",
-  "reuse_status": "Official promotional artwork from the show's public listing; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork from the show's public listing; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "two-birds-megan-striff-cave-ruckus-club-cumming-2026-12-18",
