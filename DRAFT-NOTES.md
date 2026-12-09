@@ -5172,3 +5172,66 @@ newest is still the Nov 12 post `Dfp8nl3gMT6`.
 call): first line "Wednesday night. 6 good bets." — 7 cards in one carousel
 (cover plus 6 picks). The dry run confirmed the card order and the corrected
 Abelardo card URL.
+
+## 2026-12-09 (20:30 UTC) — Daily Instagram story: frame live, post failed on the dead token (day 25)
+
+**Frame: done and live. Story: did not go up. The feed is now 28 days dark.**
+
+`npm run ig-card -- --story` rendered the 1080x1920 story frame
+`web/assets/ig/story-2026-12-09.jpg` (336,313 bytes). The frame carries **5 rows
+plus "+ 1 MORE TONIGHT"** — **6 shows in all**, which is every pick on tonight's
+board with tickets left: Ivan Richter at The Punching Bag (7pm, Downtown
+Brooklyn), Down Bad at St. Marks (7:30, East Village), Gorge Night with Jake
+Cornell at Club Cumming (7:30, East Village), Ruby Setnik & Friends at Union Hall
+(7:30, Park Slope), Navidades en NYC con Abelardo at West Side Comedy Club (8pm,
+Upper West Side) and LAST WORDS at St. Marks (9:30, East Village). The two
+`sold_out` picks — Comedy On Kingston (Salon) and Gavin Matts: (failure) (Union
+Hall) — are correctly off the frame.
+
+**Frame and caption agree at 6.** The caption from a `--dry-run` (no API call)
+reads "Wednesday night. 6 good bets." and lists the same six shows, each blurb
+whole: `selectStory()` feeds both, so the 2026-12-05 count-drift bug (frame 10 /
+caption 9) did not recur.
+
+**The frame was read back with `vision_analyze`.** The gold "TONIGHT" badge, the
+"WEDNESDAY, DECEMBER 9" line and all five visible rows are legible over the
+Club Cumming "GORGE NIGHT" flyer; every venue line reads clean; the sixth show is
+announced on the "+ 1 MORE TONIGHT" line, so no show is silently dropped. The
+hero artwork is the Club Cumming poster (Jake Cornell, portrait 1122x1402) —
+`gorge-night` and `navidades` are the only two picks with artwork tonight, and
+the Club Cumming poster outranks the 800x1200 Abelardo shot on area.
+
+`npm test` passes (`check: ok (142 picks, sitemap 8 pages, 24 scripts)`; the same
+5 pre-existing warnings: 4 retired-artwork notices and the freshness warning on
+28 upcoming picks). The frame was committed as `bb81c1a` "IG story for tonight"
+and pushed. After the 90-second wait, **the story URL returns HTTP 200
+`image/jpeg`** at 336,313 bytes, **byte-identical** to the local render.
+
+**The stranded 11:00 edition work was landed first.** The tree was dirty when the
+run started — the 11:00 edition's `heat.js` fix and its refreshed candidate
+feeds (`badslava-ny.json`, `eventbrite.json`, `reddit-leads.json`, `heat.json`,
+`research-plan.json`, the regenerated `content-calendar.md`) written but never
+committed. The 09:15 nightly runs `git add -A`, so that work would have shipped
+under "Nightly: rotate expired picks". It was landed as its own commit (`67d31ad`)
+before the story frame. The `heat.js` fix stops a weekly show that a room
+re-lists under a fresh Eventbrite id from counting as a second show and picking
+up a false "going fast" tag; the four real double bills (St. Marks NYE pregame
+6:30/8:30, Upper East Side late show 8:00/10:00, 50JF Bell House 7:00/10:00)
+still count. Demand tags on the board are unchanged.
+
+`npm run ig-post -- --tonight --story` **failed** on the first and only attempt:
+
+    ig-post: /28335663372757999/media: Error validating access token: Session
+    has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is
+    Wednesday, 09-Dec-26 12:42:41 PST.
+
+No retry was made, per the job's rule. The failure is the token, not the
+content: `GET /v23.0/me?fields=id,username` returns HTTP 400, `OAuthException`
+code **190**, with the same expired-session message. The token in
+`/opt/data/profiles/comedy/.env` is still the same 184-char `IGAAZCXhEz5j…`
+string, unchanged since 2026-09-20. This is day 25 of the outage.
+
+`POSTED-IG.json` was **not** touched: the log entry is written only after
+`media_publish` succeeds, so there is no "IG post log" commit to make and no
+entry for 2026-12-09 (0 matches). The log still holds its 112 entries and the
+newest is still the Nov 12 post `Dfp8nl3gMT6`.
