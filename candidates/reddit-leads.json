@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-08T11:02:38.345Z",
+ "retrieved_at": "2026-12-09T11:03:00.403Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,6 +27,62 @@
  ],
  "leads": [
   {
+   "id": "1yfxm3c",
+   "date": "2026-12-08",
+   "subreddit": "williamsburg",
+   "title": "Local horror comedy show this weekend!",
+   "score": 0,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/williamsburg/comments/1yfxm3c/local_horror_comedy_show_this_weekend/",
+   "venues_mentioned": [
+    "Flop House Comedy"
+   ],
+   "when_mentioned": "Sunday, December 13 ⏰ Doors at 7 PM, movie and",
+   "time_mentioned": "7 PM",
+   "links": [
+    "https://flophousecomedy.com/d4746cdc-a0b5-45ce-b897-afcb896b1851/event/0210846f-d7e3-41e1-83e7-04157e5cb814"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "See the B-movie cheesefest *Howling II: Your Sister is a Werewolf* with live commentary from some of NYC’s most entertaining comedians at Scream Scene’s horror comedy show Die Laughing! 📅 Sunday, December 13 ⏰ Doors at 7 PM, movie and show at 7:30 📍 Flop House Comedy Club at 36"
+  },
+  {
+   "id": "1ygane3",
+   "date": "2026-12-08",
+   "subreddit": "BedStuy",
+   "title": "Free Secret Comedy Tonight (12/8) at 7pm a Block from Bar Cornelia",
+   "score": 2,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/BedStuy/comments/1ygane3/free_secret_comedy_tonight_128_at_7pm_a_block/",
+   "venues_mentioned": [],
+   "when_mentioned": "Tuesday 12/8 7pm off the Halsey J (doors 6:45) ",
+   "time_mentioned": "7pm",
+   "links": [
+    "https://www.instagram.com/p/C1-PlatgkKG/",
+    "https://www.instagram.com/p/DXRqiJJjbFp/",
+    "https://www.instagram.com/p/DRNMRpqjznH/"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "On the Bedstuy/Bushwick border. I use my cellar pictured above on Tuesdays to do comedy shows at 7pm with real comics who get paid to do comedy and have been passed at major clubs around the City and the world. It's actually free with no drink minimums - in fact there's free beer"
+  },
+  {
+   "id": "1yg6uyh",
+   "date": "2026-12-08",
+   "subreddit": "BedStuy",
+   "title": "Local poetry nights?",
+   "score": 2,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/BedStuy/comments/1yg6uyh/local_poetry_nights/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Looking for a place to read / listen to others read poetry. Any open mic nights around here? Or close by? "
+  },
+  {
    "id": "1yfdr53",
    "date": "2026-12-07",
    "subreddit": "nycevents",
@@ -43,7 +99,7 @@
     "https://www.skipthesmalltalk.com/store/skip-the-small-talk-night-at-mccarren-parkhouse-monday-december-14-2026"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "As we get closer to the end of the year, take the opportunity to make real connections through Skip the Small Talk. It’s a comfy, supportive, fun way to meet new people! We have events in both Brooklyn and Manhattan this month. You rotate through short conversations with prompts "
   },
   {
@@ -62,7 +118,7 @@
     "https://www.eventbrite.com/e/rebecca-kaplan-how-to-act-normal-special-taping-tickets-1985331918211?aff=erelpanelorg"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hi Reddit - I would love to see you at my special taping this Thursday in Brooklyn. It's at 7 and 9 pm in PLG. Use code REDDIT for free tickets to the [9 pm taping](https://www.eventbrite.com/e/rebecca-kaplan-how-to-act-normal-special-taping-tickets-1998388285156?aff=oddtdtcreato"
   },
   {
@@ -82,7 +138,7 @@
     "https://tinycupboardgames.com/poetry-open-mic"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Come perform tonight 630pm (free just support the bar) @ the tiny cupboard in the comedy club. Hosted by Grace Caiazza. Grace is an artist whose work interrogates the perceptual, political, and epistemological possibilities of collective acts of looking. She received her master's"
   },
   {
@@ -140,7 +196,7 @@
    "date": "2026-12-06",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 28,
+   "score": 27,
    "comments": 4,
    "url": "https://www.reddit.com/r/crownheights/comments/1yejwqw/things_to_do_in_crown_heights_this_week_mon_dec_7/",
    "venues_mentioned": [
@@ -184,7 +240,7 @@
    "date": "2026-12-06",
    "subreddit": "eastvillage",
    "title": "Things to do in the East Village this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 12,
+   "score": 16,
    "comments": 2,
    "url": "https://www.reddit.com/r/eastvillage/comments/1yek21f/things_to_do_in_the_east_village_this_week_mon/",
    "venues_mentioned": [
@@ -467,7 +523,7 @@
    "date": "2026-12-02",
    "subreddit": "nycevents",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 5,
+   "score": 4,
    "comments": 1,
    "url": "https://www.reddit.com/r/nycevents/comments/1yb3gjs/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -485,7 +541,7 @@
    "date": "2026-12-02",
    "subreddit": "astoria",
    "title": "A Pop-up Stand-Up Comedy Show with Free Burgers at Grove 34",
-   "score": 9,
+   "score": 11,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1ybeu5o/a_popup_standup_comedy_show_with_free_burgers_at/",
    "venues_mentioned": [
@@ -505,7 +561,7 @@
    "date": "2026-12-02",
    "subreddit": "Brooklyn",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 5,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yb3vye/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -523,7 +579,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/2-12/9",
-   "score": 13,
+   "score": 14,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1ybdble/crown_heights_events_thread_122129/",
    "venues_mentioned": [
@@ -547,7 +603,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 5,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1yb3a98/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -565,7 +621,7 @@
    "date": "2026-12-02",
    "subreddit": "BedStuy",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 3,
+   "score": 2,
    "comments": 1,
    "url": "https://www.reddit.com/r/BedStuy/comments/1yb3f3z/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -677,7 +733,7 @@
    "date": "2026-12-01",
    "subreddit": "Bushwick",
    "title": "wild card comedy at alphaville is free every tuesday, 8:30",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ya8b2y/wild_card_comedy_at_alphaville_is_free_every/",
    "venues_mentioned": [
@@ -697,7 +753,7 @@
    "date": "2026-12-01",
    "subreddit": "Brooklyn",
    "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 5,
+   "score": 6,
    "comments": 0,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yahp99/nostalgias_lets_watch_a_movie_presents_black/",
    "venues_mentioned": [],
@@ -717,7 +773,7 @@
    "date": "2026-12-01",
    "subreddit": "parkslope",
    "title": "Free comedy show at Wild East Brewing 12/3",
-   "score": 2,
+   "score": 1,
    "comments": 1,
    "url": "https://www.reddit.com/r/parkslope/comments/1y9pfwp/free_comedy_show_at_wild_east_brewing_123/",
    "venues_mentioned": [],
@@ -771,7 +827,7 @@
    "date": "2026-11-30",
    "subreddit": "nycevents",
    "title": "Things to do in NYC this week (Nov 30-Dec 3)",
-   "score": 6,
+   "score": 5,
    "comments": 2,
    "url": "https://www.reddit.com/r/nycevents/comments/1y8wmpb/things_to_do_in_nyc_this_week_nov_30dec_3/",
    "venues_mentioned": [
@@ -829,7 +885,7 @@
    "date": "2026-11-30",
    "subreddit": "astoria",
    "title": "Things to Do in Astoria This Week (Mon 11/30 – Sun 12/6), from KOMOS",
-   "score": 6,
+   "score": 7,
    "comments": 1,
    "url": "https://www.reddit.com/r/astoria/comments/1y9bivv/things_to_do_in_astoria_this_week_mon_1130_sun/",
    "venues_mentioned": [
@@ -966,7 +1022,7 @@
    "date": "2026-11-26",
    "subreddit": "astoria",
    "title": "Post Thanksgiving comedy special at QED (Friday 7:30)",
-   "score": 6,
+   "score": 7,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1y63qv6/post_thanksgiving_comedy_special_at_qed_friday_730/",
    "venues_mentioned": [],
@@ -982,7 +1038,7 @@
    "date": "2026-11-26",
    "subreddit": "nyc",
    "title": "Cleveland Orchestra music director Franz Welser-Most's final performances at Carnegie Hall occur in 2027; Jan.19 performance especially appears to celebrate Welser-Most's retirement with a special celebration of \"sound and soaring humanist spirit of Beethoven’s Missa solemnis\"",
-   "score": 19,
+   "score": 17,
    "comments": 0,
    "url": "https://www.reddit.com/r/nyc/comments/1y5ybbe/cleveland_orchestra_music_director_franz/",
    "venues_mentioned": [
@@ -1000,51 +1056,11 @@
    "excerpt": "Carnegie Hall always celebrates its Cleveland Orchestra performances, now in their second century. The 2027 performances likely will present two of the most celebrated programs in the orchestra's Carnegie Hall history. [https://www.carnegiehall.org/Explore/Articles/2024/01/17/Fiv"
   },
   {
-   "id": "1y4y6il",
-   "date": "2026-11-25",
-   "subreddit": "williamsburg",
-   "title": "Thanksgiving Comedy Potluck (8:00 PM)",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/williamsburg/comments/1y4y6il/thanksgiving_comedy_potluck_800_pm/",
-   "venues_mentioned": [
-    "Bushwick Comedy Club"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": "8:00 PM",
-   "links": [
-    "https://www.bushwickcomedy.com/event-details/thanksgiving-comedy-potluck-8-00-pm-2"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Hi folks, Don't know how many people remember \"Joe the BBQ Guy\" from a few years back, but I've got an open invite for everyone reading this. My friend Kyle and I have put together a potluck, comedy show, and karaoke night every Thanksgiving for a few years now, starting with the"
-  },
-  {
-   "id": "1y4y56i",
-   "date": "2026-11-25",
-   "subreddit": "Bushwick",
-   "title": "Thanksgiving Comedy Potluck (8:00 PM)",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1y4y56i/thanksgiving_comedy_potluck_800_pm/",
-   "venues_mentioned": [
-    "Bushwick Comedy Club"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": "8:00 PM",
-   "links": [
-    "https://www.bushwickcomedy.com/event-details/thanksgiving-comedy-potluck-8-00-pm-2"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "https://preview.redd.it/vahgq9e9ro3i1.png?width=1080&amp;format=png&amp;auto=webp&amp;s=aee24c9db716e769e5f634f37210ef14b6ac2e8f Hi folks, Don't know how many people remember \"Joe the BBQ Guy\" from a few years back, but I've got an open invite for everyone reading this. My friend"
-  },
-  {
    "id": "1y5jund",
    "date": "2026-11-25",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 11/25-12/2 THANKSGIVING EDITION",
-   "score": 25,
+   "score": 26,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1y5jund/crown_heights_events_thread_1125122_thanksgiving/",
    "venues_mentioned": [
@@ -1062,98 +1078,6 @@
    "free": true,
    "new_since_last_run": false,
    "excerpt": "Happy Thanksgiving, r/crownheights! Please stay inside tomorrow and don't travel if you don't have to. Sorry there aren't as many events posted, the draft disappeared and I'm away from my computer this week. As always, comment your suggestions and they'll be added to the roster! "
-  },
-  {
-   "id": "1y4y6gn",
-   "date": "2026-11-25",
-   "subreddit": "ridgewood",
-   "title": "Thanksgiving Comedy Potluck (8:00 PM)",
-   "score": 5,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/ridgewood/comments/1y4y6gn/thanksgiving_comedy_potluck_800_pm/",
-   "venues_mentioned": [
-    "Bushwick Comedy Club"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": "8:00 PM",
-   "links": [
-    "https://www.bushwickcomedy.com/event-details/thanksgiving-comedy-potluck-8-00-pm-2"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Hi folks, Don't know how many people remember \"Joe the BBQ Guy\" from a few years back, but I've got an open invite for everyone reading this. My friend Kyle and I have put together a potluck, comedy show, and karaoke night every Thanksgiving for a few years now, starting with the"
-  },
-  {
-   "id": "1y4old3",
-   "date": "2026-11-24",
-   "subreddit": "nycevents",
-   "title": "Late-night hidden comedy show in Williamsburg THIS WEDNESDAY 11/25 | 10:30pm, $15",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1y4old3/latenight_hidden_comedy_show_in_williamsburg_this/",
-   "venues_mentioned": [],
-   "when_mentioned": "WEDNESDAY 11/25 | 10:30pm, $15 Late-night hidden ",
-   "time_mentioned": "10:30pm",
-   "links": [
-    "https://www.eventbrite.com/e/the-late-night-comedy-show-at-kelloggs-diner-tickets-2003776111289?aff=odcleoeventsincollection"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Late-night hidden comedy show in the back room of a Kellogg’s Diner in Williamsburg, Brooklyn. Featuring a brand new lineup of top-tier comedians every week! From Netflix, HBO, Comedy Central, Viral Tik-Toks and more. Order food and drinks before or during the show! The room has "
-  },
-  {
-   "id": "1y4hy5r",
-   "date": "2026-11-24",
-   "subreddit": "nycevents",
-   "title": "New Standup Show in NYC",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1y4hy5r/new_standup_show_in_nyc/",
-   "venues_mentioned": [
-    "Eastville Comedy Club"
-   ],
-   "when_mentioned": "Tuesday",
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "I'm starting to produce a new comedy show in Brooklyn, at Eastville Comedy Club in Brooklyn, every Tuesday. I've been a server in comedy clubs for years, and I've met all the best comics. I'm finally starting to produce my own show with my favorites. I hope you can come out and s"
-  },
-  {
-   "id": "1y4mmkh",
-   "date": "2026-11-24",
-   "subreddit": "nycComedy",
-   "title": "An All-Canadian Comedy Show for Canadians (and those who love them) who are alone in the city this Thanksgiving weekend!",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1y4mmkh/an_allcanadian_comedy_show_for_canadians_and/",
-   "venues_mentioned": [
-    "The Stand"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.eventbrite.com/e/the-canadian-thanksgiving-comedy-show-tickets-2004566960741?aff=oddtdtcreator"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Ft. comedians from Seth Meyers, Just For Laughs and The Stand! [https://www.eventbrite.com/e/the-canadian-thanksgiving-comedy-show-tickets-2004566960741?aff=oddtdtcreator](https://www.eventbrite.com/e/the-canadian-thanksgiving-comedy-show-tickets-2004566960741?aff=oddtdtcreator)"
-  },
-  {
-   "id": "1y4l1yj",
-   "date": "2026-11-24",
-   "subreddit": "astoria",
-   "title": "Free Comedy show featuring Netflix, tv and social media talents",
-   "score": 0,
-   "comments": 2,
-   "url": "https://www.reddit.com/r/astoria/comments/1y4l1yj/free_comedy_show_featuring_netflix_tv_and_social/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": ""
   }
  ]
 }

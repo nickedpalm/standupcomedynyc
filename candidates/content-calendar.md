@@ -11,9 +11,9 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle Witt, Paula J. Leon.
+Ranked 20; run 4, reuse 3, skip 13; ~144,000 tokens saved. No recent data: Eagle Witt.
 
-## Week 1: Dec 9 to Dec 15 — 37 picks — 17 without artwork · 45 Eventbrite leads not yet reviewed
+## Week 1: Dec 9 to Dec 15 — 37 picks — 17 without artwork · 51 Eventbrite leads not yet reviewed
 
 - Wed Dec 9 7pm — **Ivan Richter at The Punching Bag** at Punching Bag Comedy · NO ARTWORK
 - Wed Dec 9 7:30pm · doors 7pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -63,7 +63,7 @@ Ranked 22; run 3, reuse 7, skip 12; ~171,000 tokens saved. No recent data: Eagle
   - Wed Dec 9 9:30pm — DOG COMEDY SHOW & FILM SCREENING at Flop House Comedy · from $12.51 · has artwork
   - Thu Dec 10 7pm — Weekend on Thursdays at Flop House Comedy · from $12.51 · has artwork
 
-## Week 2: Dec 16 to Dec 22 — 30 picks — 16 without artwork · 14 Eventbrite leads not yet reviewed
+## Week 2: Dec 16 to Dec 22 — 30 picks — 16 without artwork · 17 Eventbrite leads not yet reviewed
 
 - Wed Dec 16 7pm — **Stand-Up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 16 7:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK

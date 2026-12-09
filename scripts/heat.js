@@ -285,8 +285,30 @@ async function wikipedia(name) {
     // it as one put a false "going fast" tag on the Upper East Side Thursday pick (Dec 10).
     // A real second show sits in a different slot: it starts at a different time.
     const slot = (s) => String(s || '').slice(0, 19); // YYYY-MM-DDTHH:MM:SS, local room time
+    // Start times alone cannot tell a second show from a duplicate listing. Our board's starts_at
+    // often comes from the room's own calendar ("show 8:00 PM") while the Eventbrite listing for
+    // that very pick says 8:45 PM, and that 45-minute gap reads as a different slot. It is not one:
+    // the room's calendar for Dec 10 lists the Thursday show ONCE, at doors 7:30 / show 8:00, and
+    // both Eventbrite ids for it carry the identical 8:45-10:45 window -- the same performance
+    // listed twice. Counting it as a second show put a false "going fast" tag on that pick.
+    // Two windows mean one performance when they match exactly (the same listing re-issued) or sit
+    // within 90 minutes of each other on both ends (the same show re-listed with a shifted start).
+    // A real second show is further apart than that: the New Year's Eve pregame double bill at
+    // St. Marks is 6:30 and 8:30, the Friday late show at Upper East Side is 8:00 and 10:00, and
+    // the 50JF Bell House double bill is 7:00 and 10:00.
+    const NEAR_MS = 90 * 60 * 1000;
+    const windowOf = (o) => ({ start: Date.parse(o.starts_at || ''), end: Date.parse(o.ends_at || '') });
+    const near = (a, b) => Number.isFinite(a) && Number.isFinite(b) && Math.abs(a - b) <= NEAR_MS;
+    const samePerformance = (l) => {
+      const lw = windowOf(l), pw = windowOf(p);
+      if (!Number.isFinite(lw.start) || !Number.isFinite(pw.start)) return false;
+      if (lw.start === pw.start && lw.end === pw.end) return true;
+      if (Number.isFinite(lw.end) && Number.isFinite(pw.end) && near(lw.start, pw.start) && near(lw.end, pw.end)) return true;
+      return false;
+    };
     const sameSlot = (l) => l.venue === p.venue && l.date === p.date && norm(l.title) === key;
     const distinctShow = (l) => {
+      if (samePerformance(l)) return false; // the same performance, listed twice
       const ls = slot(l.starts_at), ps = slot(p.starts_at);
       if (ls && ps) return ls !== ps;
       const d = String(l.description || '').trim(), pd = String(p.description || '').trim();
