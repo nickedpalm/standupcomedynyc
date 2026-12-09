@@ -5307,3 +5307,65 @@ made the 14:00 run suspect two good picks.
 `npm test` passes (`check: ok (142 picks, sitemap 8 pages, 24 scripts)`; the same
 5 pre-existing warnings: 4 retired-artwork notices and the freshness warning on
 28 upcoming picks).
+
+## 2026-12-09 (23:00 UTC) — Correction: two Upper East Side shows moved from Dec 11 to Dec 18, the fix the 14:00 run never landed
+
+The 14:00 run told Nick these two picks had the wrong date and said the fix was
+"still only in the working tree, not live." It then ran out of tool budget. It was
+right about the defect and it never fixed it. **Dec 11 is tomorrow**, so the site
+was telling readers to go to a show the room had moved a week out.
+
+Both picks were re-verified from three independent surfaces before changing
+anything:
+
+- **The room's own calendar** (`uppereastsidecomedyclub.com/comedy-shows-bedfordfalls-nyc`):
+  its event cards for ids `2004491827014` and `2004491842059` both read **"Fri,
+  Dec 18"** -- doors 7:30 / show 8:00 and doors 9:30 / show 10:00. There is **no
+  December 11 entry anywhere on the page** (35 listed events, none on Dec 11).
+- **Both Eventbrite listings**: `startDate` **2026-12-18T20:00** and
+  **2026-12-18T22:00**, and the ticket-information endpoint confirms sales run to
+  `2026-12-18T20:30` and `2026-12-18T22:30` local. Prices are unchanged:
+  $12/$17.52/$22.83 and $10/$14.32/$17.52, all-in.
+- **The flyers**: the December 11 flyer URLs now **404**; the December 18 flyers
+  are live (200). Both are the same performer photos (the files share the same
+  image hash as the ones on disk), so only the date on the filename changed.
+
+The lineups are unchanged, which is what confirms it is a date move and not a
+different show: FUNNY PEOPLE is still Charles Engle, Allie Mae, Alingon Mitra
+and Kareem Green; the late show is still Harrison Greenbaum, Byron Austin, Lee
+Syatt and Alaina Hirschi.
+
+**What changed on the board:**
+
+- `funny-people-uesc-2026-12-11` -> `funny-people-uesc-2026-12-18`, date 12-18,
+  8:00-10:00pm.
+- `friday-night-comedy-uesc-2026-12-11` -> `friday-night-comedy-uesc-2026-12-18`,
+  date 12-18, 10:00-11:30pm.
+- Both `verified_at` moved to 2026-12-09, both verification notes rewritten to
+  record the move, and both `demand` tags cleared (they are not sold out; the
+  ticket pages are on sale).
+- New artwork fetched from the room's December 18 flyers with
+  `scripts/fetch-art.js` (so the provenance record matches the file byte for
+  byte); the stale December 11 poster files and their `POSTER-SOURCES.json`
+  records were retired.
+
+**A board-wide sweep confirms this was the only instance.** All 46 Eventbrite-linked
+picks were re-checked against their live listing: **1 remaining mismatch**, and it
+is the recurring-series false positive (see below) -- 0 real date errors.
+
+**The third mismatch is NOT an error: `one-in-35-whiskey-cellar-2026-12-17`.** Its
+Eventbrite listing is a **recurring series**, so the JSON-LD `startDate`
+(`2026-06-18`) is when the series began and `endDate` (`2027-02-18`) when it ends.
+The embedded event JSON carries `nextAvailableSession: 2026-12-17T20:30:00-05`,
+which matches the board's `starts_at` exactly. The pick is right.
+
+**Reading rule, now written into the site skill:** for a recurring Eventbrite
+event, judge the date by `nextAvailableSession` (or the session list), never by
+the JSON-LD `startDate`/`endDate`. The 14:00 run made exactly this mistake and
+flagged a good pick as suspect.
+
+`npm run heat` was re-run after the move: **5 sold out, 4 going fast**, and the
+four going-fast picks are the real double bills (St. Marks NYE 6:30/8:30, Bell
+House 50JF 7:00/10:00). `npm test` passes (`check: ok (142 picks, sitemap 8 pages,
+24 scripts)`; **4** warnings, one fewer than before -- the retired-artwork notice
+for the old December 11 flyer cleared).

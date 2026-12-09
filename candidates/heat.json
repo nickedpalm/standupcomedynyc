@@ -1,23 +1,7 @@
 {
- "generated_at": "2026-12-09T14:40:41.114Z",
+ "generated_at": "2026-12-09T23:18:44.728Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
-  {
-   "id": "comedy-on-kingston-salon-2026-12-09",
-   "title": "Comedy On Kingston",
-   "venue": "Salon on Kingston",
-   "date": "2026-12-09",
-   "heat": 100,
-   "demand": "sold_out",
-   "availability": "SoldOut",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "sold out on the ticket page"
-   ]
-  },
   {
    "id": "gavin-matts-failure-union-hall-2026-12-09",
    "title": "Gavin Matts: (failure)",
@@ -211,7 +195,7 @@
    "reddit": {
     "phrase": "Ryan Davis",
     "posts_30d": 2,
-    "upvotes": 56,
+    "upvotes": 54,
     "comments": 24,
     "subreddits": [
      "PodcastSnarks",
@@ -220,12 +204,12 @@
     "top": {
      "title": "Ryan Davis says white comics need to get better at comedy because too many of them lean on Black jokes as their main material",
      "subreddit": "PodcastSnarks",
-     "score": 56,
+     "score": 54,
      "url": "https://www.reddit.com/r/PodcastSnarks/comments/1xvdzlj/ryan_davis_says_white_comics_need_to_get_better/"
     }
    },
    "reasons": [
-    "Reddit: 2 posts in 30 days, 56 upvotes (top: r/PodcastSnarks)"
+    "Reddit: 2 posts in 30 days, 54 upvotes (top: r/PodcastSnarks)"
    ]
   },
   {
@@ -388,7 +372,7 @@
    ]
   },
   {
-   "id": "joe-devito-graduation-wscc-2026-12-09",
+   "id": "navidades-en-nyc-con-abelardo-wscc-2026-12-09",
    "title": "Navidades en NYC con Abelardo",
    "venue": "West Side Comedy Club",
    "date": "2026-12-09",
@@ -400,6 +384,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "comedy-on-kingston-salon-2026-12-09",
+   "title": "Comedy On Kingston",
+   "venue": "Salon on Kingston",
+   "date": "2026-12-09",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "last-words-st-marks-2026-12-09",
@@ -548,10 +548,10 @@
    "reasons": []
   },
   {
-   "id": "funny-people-uesc-2026-12-11",
+   "id": "funny-people-uesc-2026-12-18",
    "title": "FUNNY PEOPLE Live | Stand-Up Comedy on the Upper East Side",
    "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "heat": 0,
    "demand": null,
    "availability": "InStock",
@@ -578,10 +578,10 @@
    "reasons": []
   },
   {
-   "id": "friday-night-comedy-uesc-2026-12-11",
+   "id": "friday-night-comedy-uesc-2026-12-18",
    "title": "Friday Night Comedy | Late Night Stand-Up on the Upper East Side",
    "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-11",
+   "date": "2026-12-18",
    "heat": 0,
    "demand": null,
    "availability": "InStock",

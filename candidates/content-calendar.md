@@ -13,14 +13,14 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 20; run 4, reuse 3, skip 13; ~144,000 tokens saved. No recent data: Eagle Witt.
 
-## Week 1: Dec 9 to Dec 15 — 37 picks — 17 without artwork · 51 Eventbrite leads not yet reviewed
+## Week 1: Dec 9 to Dec 15 — 35 picks — 17 without artwork · 51 Eventbrite leads not yet reviewed
 
 - Wed Dec 9 7pm — **Ivan Richter at The Punching Bag** at Punching Bag Comedy · NO ARTWORK
 - Wed Dec 9 7:30pm · doors 7pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Wed Dec 9 7:30pm · doors 7pm — **Gorge Night with Jake Cornell** at Club Cumming
 - Wed Dec 9 7:30pm · doors 7pm — **Ruby Setnik & Friends** at Union Hall · NO ARTWORK
 - Wed Dec 9 8pm — **Navidades en NYC con Abelardo** at West Side Comedy Club
-- Wed Dec 9 8:30pm · doors 8pm — **Comedy On Kingston** at Salon on Kingston · NO ARTWORK · SOLD OUT · heat 100
+- Wed Dec 9 8:30pm · doors 8pm — **Comedy On Kingston** at Salon on Kingston · NO ARTWORK
 - Wed Dec 9 9:30pm · doors 9pm — **LAST WORDS A Late Night Talk Show from Hell** at St. Marks Comedy Club · NO ARTWORK
 - Wed Dec 9 10pm · doors 9:30pm — **Gavin Matts: (failure)** at Union Hall · SOLD OUT · heat 100
 - Thu Dec 10 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
@@ -34,9 +34,7 @@ Ranked 20; run 4, reuse 3, skip 13; ~144,000 tokens saved. No recent data: Eagle
 - Fri Dec 11 7pm — **Ryan Davis** at Brooklyn Improv
 - Fri Dec 11 7pm — **Boyz In The Woods Comedy** at Friends and Lovers
 - Fri Dec 11 7:30pm — **Grove Comedy** at Grove 34 · NO ARTWORK
-- Fri Dec 11 8pm · doors 7:30pm — **FUNNY PEOPLE Live | Stand-Up Comedy on the Upper East Side** at Upper East Side Comedy Club
 - Fri Dec 11 8:30pm · doors 8pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Fri Dec 11 10pm · doors 9:30pm — **Friday Night Comedy | Late Night Stand-Up on the Upper East Side** at Upper East Side Comedy Club
 - Sat Dec 12 5pm · doors 4:30pm — **Ali Macofsky & Super Special Guests** at Union Hall
 - Sat Dec 12 6:30pm · doors 6pm — **Eagle Witt** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 12 7:30pm — **Emily Wilson & Friends** at The Bell House
@@ -63,7 +61,7 @@ Ranked 20; run 4, reuse 3, skip 13; ~144,000 tokens saved. No recent data: Eagle
   - Wed Dec 9 9:30pm — DOG COMEDY SHOW & FILM SCREENING at Flop House Comedy · from $12.51 · has artwork
   - Thu Dec 10 7pm — Weekend on Thursdays at Flop House Comedy · from $12.51 · has artwork
 
-## Week 2: Dec 16 to Dec 22 — 30 picks — 16 without artwork · 17 Eventbrite leads not yet reviewed
+## Week 2: Dec 16 to Dec 22 — 32 picks — 16 without artwork · 17 Eventbrite leads not yet reviewed
 
 - Wed Dec 16 7pm — **Stand-Up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 16 7:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -75,8 +73,10 @@ Ranked 20; run 4, reuse 3, skip 13; ~144,000 tokens saved. No recent data: Eagle
 - Thu Dec 17 8:30pm · doors 8pm — **Landline Comedy at Wild East Brewing** at Wild East Brewing Co.
 - Thu Dec 17 8:30pm — **One in 35** at Whiskey Cellar NYC
 - Fri Dec 18 7pm · doors 6:15pm — **Comedy Night at Don't Tell Mama** at Don't Tell Mama
+- Fri Dec 18 8pm · doors 7:30pm — **FUNNY PEOPLE Live | Stand-Up Comedy on the Upper East Side** at Upper East Side Comedy Club
 - Fri Dec 18 8pm · doors 7:30pm — **Two Birds with Megan Striff-Cave & The Ruckus** at Club Cumming
 - Fri Dec 18 8:30pm · doors 8pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Fri Dec 18 10pm · doors 9:30pm — **Friday Night Comedy | Late Night Stand-Up on the Upper East Side** at Upper East Side Comedy Club
 - Fri Dec 18 10:30pm · doors 10pm — **Late Night Speakeasy Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 19 4:30pm · doors 4pm — **Am I the asshole? Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 19 6:30pm · doors 6pm — **Outta Pocket Comedy Show** at St. Marks Comedy Club
