@@ -6,4 +6,17 @@ node_modules/
 .DS_Store
 candidates/tmp/
 candidates/tmp-*
+# Research scratch dropped directly in candidates/ (raw page dumps). The 09:15
+# nightly Action does `git add -A`, so anything left untracked here would be
+# committed and pushed to the public repo. Only the known output files above
+# are tracked.
+candidates/*.html
+candidates/*.txt
+candidates/*.jpg
+candidates/*.jpeg
+candidates/*.pdf
+candidates/eb*.json
+candidates/ev*.json
+!candidates/eventbrite.json
+candidates/wscc_payload.json
 workspace/tmp/
