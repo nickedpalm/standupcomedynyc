@@ -176,8 +176,8 @@
    "source": "last30days"
   },
   "Nico Carney": {
-   "at": "2026-10-22T11:16:19.271Z",
-   "note": "Two Reddit threads in 30 days and both are false positives from r/soccer and r/aze_geeks, no stand-up chatter about the Union Hall Thursday show.",
+   "at": "2026-12-10T11:20:30.764Z",
+   "note": "No usable recent data: Reddit failed with HTTP 404 and Hacker News found nothing, so his Union Hall set rests on the room's own calendar.",
    "source": "last30days"
   },
   "Sydnee Washington": {
@@ -446,8 +446,8 @@
    "source": "last30days"
   },
   "Ryan Davis": {
-   "at": "2026-12-02T12:40:04.261Z",
-   "note": "No data at all: Reddit was rate-limited (HTTP 429) and Hacker News found zero stories for the name. His Brooklyn Improv Friday set rests on the show page alone.",
+   "at": "2026-12-10T11:20:30.670Z",
+   "note": "Reddit came back HTTP 404 and Hacker News found nothing but podcast noise about a different Ryan Davis, so his Brooklyn Improv set rests on the room's own calendar.",
    "source": "last30days"
   },
   "Clint Coley": {
@@ -458,6 +458,21 @@
   "Mike Feeney": {
    "at": "2026-12-05T11:32:50.911Z",
    "note": "Almost nothing recent: Reddit came back HTTP 429 and Hacker News' single hit was a false positive (a Zen 6 podcast with AMD's Mike Clark), so his Dec 13 Without A Parachute hour at New York Comedy Club rests on the club's own event page rather than on buzz.",
+   "source": "last30days"
+  },
+  "Eagle Witt": {
+   "at": "2026-12-10T11:20:30.704Z",
+   "note": "No recent data at all: Reddit failed with HTTP 404 and the single Hacker News hit was a 404 Media story about scientists and eagles, so his St. Marks Saturday set rests on the club's own listing.",
+   "source": "last30days"
+  },
+  "Econ LOL": {
+   "at": "2026-12-10T11:20:30.735Z",
+   "note": "Nothing recent to find: Reddit failed with HTTP 404 and Hacker News had zero hits, so her Caveat set rests on the room's own event page.",
+   "source": "last30days"
+  },
+  "Conor Janda": {
+   "at": "2026-12-10T11:20:30.796Z",
+   "note": "No recent data: Reddit failed with HTTP 404 and Hacker News returned zero stories for the name, so his Union Hall Saturday hour rests on the room's own calendar.",
    "source": "last30days"
   }
  }

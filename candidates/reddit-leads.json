@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-09T11:03:00.403Z",
+ "retrieved_at": "2026-12-10T11:02:25.750Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,6 +27,106 @@
  ],
  "leads": [
   {
+   "id": "1yh14wh",
+   "date": "2026-12-09",
+   "subreddit": "nycevents",
+   "title": "TONIGHT 🔥 Every Wednesday Night | Hidden Late-Night Comedy show in Williamsburg. Doors open at 10:30PM, $15. Use code \"REDDIT100\" for 100% off.",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yh14wh/tonight_every_wednesday_night_hidden_latenight/",
+   "venues_mentioned": [
+    "Kellogg's Diner"
+   ],
+   "when_mentioned": "Wednesday Night | Hidden Late-Night Comedy show i",
+   "time_mentioned": "10:30PM",
+   "links": [
+    "https://www.eventbrite.com/e/the-late-night-comedy-show-at-kelloggs-diner-tickets-2003776111289?aff=oddtdtcreator"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Late-night hidden comedy show in the back room of a diner. Featuring a brand new lineup of top-tier comedians every Wednesday! From Netflix, HBO, Comedy Central, Viral Tik-Toks and more. Order food and drinks before or during the show! The room has its own designated server. You'"
+  },
+  {
+   "id": "1ygvit9",
+   "date": "2026-12-09",
+   "subreddit": "lowereastside",
+   "title": "Cat-themed holiday variety show at Caveat on Clinton St, Sat 12/19",
+   "score": 2,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/lowereastside/comments/1ygvit9/catthemed_holiday_variety_show_at_caveat_on/",
+   "venues_mentioned": [
+    "Caveat"
+   ],
+   "when_mentioned": "Saturday, December 19",
+   "time_mentioned": "9pm",
+   "links": [
+    "https://www.caveat.nyc/events/catbaret-nycs-cat-themed-variety-show-meowy-x-mas--happy-hanukkats-12-19-2026"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi neighbors! I produce Catbaret, a cat-themed variety show that's been running in NYC since 2018 and has called Caveat on Clinton St home since 2024. Our holiday show is Saturday, December 19. The lineup is comedy from Marina Franklin and Blaire Postman, burlesque from Belladonn"
+  },
+  {
+   "id": "1ygph13",
+   "date": "2026-12-09",
+   "subreddit": "Bushwick",
+   "title": "Local poetry nights?",
+   "score": 2,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/Bushwick/comments/1ygph13/local_poetry_nights/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Looking for a place to read / listen to others read poetry. Any open mic nights around here? Or close by?"
+  },
+  {
+   "id": "1ygs82b",
+   "date": "2026-12-09",
+   "subreddit": "astoria",
+   "title": "Hey Astoria, I'm putting on a comedy show about all my medical issues this Friday at 9:30 at Grove 34",
+   "score": 14,
+   "comments": 6,
+   "url": "https://www.reddit.com/r/astoria/comments/1ygs82b/hey_astoria_im_putting_on_a_comedy_show_about_all/",
+   "venues_mentioned": [
+    "Grove 34"
+   ],
+   "when_mentioned": "Friday at 9:30 at Grove 34 Would love to have ",
+   "time_mentioned": null,
+   "links": [
+    "https://grove34.com/shows/ben-miller-medical-marvel"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Would love to have you laugh at my weird body, tickets here: [https://grove34.com/shows/ben-miller-medical-marvel](https://grove34.com/shows/ben-miller-medical-marvel)"
+  },
+  {
+   "id": "1ygzfyb",
+   "date": "2026-12-09",
+   "subreddit": "crownheights",
+   "title": "Crown Heights Events Thread 12/9-12/16",
+   "score": 9,
+   "comments": 3,
+   "url": "https://www.reddit.com/r/crownheights/comments/1ygzfyb/crown_heights_events_thread_1291216/",
+   "venues_mentioned": [
+    "The Corner Store",
+    "Bar Bayeux",
+    "Salon on Kingston"
+   ],
+   "when_mentioned": "Sunday](https://www",
+   "time_mentioned": "9pm",
+   "links": [
+    "https://www.instagram.com/p/DeabuxENhml/",
+    "https://www.instagram.com/p/DgXqDUfO85k/",
+    "https://www.pickupline.dance/tickets?e=prod_VetZlY4zqOwUlZ"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Stay warm out there, lots of local holiday markets this weekend! As always, comment your suggestions and they'll be added to the roster *Wed 12/9* * 6-9pm - [Chess &amp; Cheers](https://www.instagram.com/p/DeabuxENhml/) @ The Corner Store, 753 Nostrand Ave * 6pm-12am - [Queer Ape"
+  },
+  {
    "id": "1yfxm3c",
    "date": "2026-12-08",
    "subreddit": "williamsburg",
@@ -43,7 +143,7 @@
     "https://flophousecomedy.com/d4746cdc-a0b5-45ce-b897-afcb896b1851/event/0210846f-d7e3-41e1-83e7-04157e5cb814"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "See the B-movie cheesefest *Howling II: Your Sister is a Werewolf* with live commentary from some of NYC’s most entertaining comedians at Scream Scene’s horror comedy show Die Laughing! 📅 Sunday, December 13 ⏰ Doors at 7 PM, movie and show at 7:30 📍 Flop House Comedy Club at 36"
   },
   {
@@ -63,7 +163,7 @@
     "https://www.instagram.com/p/DRNMRpqjznH/"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "On the Bedstuy/Bushwick border. I use my cellar pictured above on Tuesdays to do comedy shows at 7pm with real comics who get paid to do comedy and have been passed at major clubs around the City and the world. It's actually free with no drink minimums - in fact there's free beer"
   },
   {
@@ -79,7 +179,7 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Looking for a place to read / listen to others read poetry. Any open mic nights around here? Or close by? "
   },
   {
@@ -87,7 +187,7 @@
    "date": "2026-12-07",
    "subreddit": "nycevents",
    "title": "skip the small talk events (friending and dating), brooklyn/manhattan, prices vary",
-   "score": 1,
+   "score": 0,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycevents/comments/1yfdr53/skip_the_small_talk_events_friending_and_dating/",
    "venues_mentioned": [],
@@ -174,7 +274,7 @@
    "date": "2026-12-06",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 24,
+   "score": 26,
    "comments": 6,
    "url": "https://www.reddit.com/r/astoria/comments/1yejy53/things_to_do_in_astoria_this_week_mon_dec_7_sun/",
    "venues_mentioned": [
@@ -196,7 +296,7 @@
    "date": "2026-12-06",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 27,
+   "score": 33,
    "comments": 4,
    "url": "https://www.reddit.com/r/crownheights/comments/1yejwqw/things_to_do_in_crown_heights_this_week_mon_dec_7/",
    "venues_mentioned": [
@@ -240,7 +340,7 @@
    "date": "2026-12-06",
    "subreddit": "eastvillage",
    "title": "Things to do in the East Village this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 16,
+   "score": 18,
    "comments": 2,
    "url": "https://www.reddit.com/r/eastvillage/comments/1yek21f/things_to_do_in_the_east_village_this_week_mon/",
    "venues_mentioned": [
@@ -541,7 +641,7 @@
    "date": "2026-12-02",
    "subreddit": "astoria",
    "title": "A Pop-up Stand-Up Comedy Show with Free Burgers at Grove 34",
-   "score": 11,
+   "score": 10,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1ybeu5o/a_popup_standup_comedy_show_with_free_burgers_at/",
    "venues_mentioned": [
@@ -603,7 +703,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 3,
+   "score": 5,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1yb3a98/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -733,7 +833,7 @@
    "date": "2026-12-01",
    "subreddit": "Bushwick",
    "title": "wild card comedy at alphaville is free every tuesday, 8:30",
-   "score": 5,
+   "score": 6,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ya8b2y/wild_card_comedy_at_alphaville_is_free_every/",
    "venues_mentioned": [
@@ -753,7 +853,7 @@
    "date": "2026-12-01",
    "subreddit": "Brooklyn",
    "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 6,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yahp99/nostalgias_lets_watch_a_movie_presents_black/",
    "venues_mentioned": [],
@@ -773,7 +873,7 @@
    "date": "2026-12-01",
    "subreddit": "parkslope",
    "title": "Free comedy show at Wild East Brewing 12/3",
-   "score": 1,
+   "score": 2,
    "comments": 1,
    "url": "https://www.reddit.com/r/parkslope/comments/1y9pfwp/free_comedy_show_at_wild_east_brewing_123/",
    "venues_mentioned": [],
@@ -791,7 +891,7 @@
    "date": "2026-12-01",
    "subreddit": "crownheights",
    "title": "Crown Heights Comedy Night this Friday! Come see what at least several people have been talking about!",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yaeipp/crown_heights_comedy_night_this_friday_come_see/",
    "venues_mentioned": [],
@@ -885,7 +985,7 @@
    "date": "2026-11-30",
    "subreddit": "astoria",
    "title": "Things to Do in Astoria This Week (Mon 11/30 – Sun 12/6), from KOMOS",
-   "score": 7,
+   "score": 6,
    "comments": 1,
    "url": "https://www.reddit.com/r/astoria/comments/1y9bivv/things_to_do_in_astoria_this_week_mon_1130_sun/",
    "venues_mentioned": [
@@ -1032,52 +1132,6 @@
    "free": false,
    "new_since_last_run": false,
    "excerpt": "Come join us for our Holiday special. Bring the family or give yourself a break from the family by laughing with us. We promise you all of the laughs with comedians from NYCF, Comedy Central &amp; more! Tickets only $15 Line Up Santiago Angel Megan McMurtry Hyde Healy Michael Bri"
-  },
-  {
-   "id": "1y5ybbe",
-   "date": "2026-11-26",
-   "subreddit": "nyc",
-   "title": "Cleveland Orchestra music director Franz Welser-Most's final performances at Carnegie Hall occur in 2027; Jan.19 performance especially appears to celebrate Welser-Most's retirement with a special celebration of \"sound and soaring humanist spirit of Beethoven’s Missa solemnis\"",
-   "score": 17,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nyc/comments/1y5ybbe/cleveland_orchestra_music_director_franz/",
-   "venues_mentioned": [
-    "Carnegie Hall"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.carnegiehall.org/Explore/Articles/2024/01/17/Five-Things-to-Know-About-The-Cleveland-Orchestra",
-    "https://en.wikipedia.org/wiki/Franz\\_Welser-M%C3%B6st",
-    "https://en.wikipedia.org/wiki/Franz_Welser-M%C3%B6st"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Carnegie Hall always celebrates its Cleveland Orchestra performances, now in their second century. The 2027 performances likely will present two of the most celebrated programs in the orchestra's Carnegie Hall history. [https://www.carnegiehall.org/Explore/Articles/2024/01/17/Fiv"
-  },
-  {
-   "id": "1y5jund",
-   "date": "2026-11-25",
-   "subreddit": "crownheights",
-   "title": "Crown Heights Events Thread 11/25-12/2 THANKSGIVING EDITION",
-   "score": 26,
-   "comments": 1,
-   "url": "https://www.reddit.com/r/crownheights/comments/1y5jund/crown_heights_events_thread_1125122_thanksgiving/",
-   "venues_mentioned": [
-    "The Corner Store",
-    "Bar Bayeux",
-    "Salon on Kingston"
-   ],
-   "when_mentioned": "Sunday](https://www",
-   "time_mentioned": "9pm",
-   "links": [
-    "https://www.instagram.com/p/DeabuxENhml/",
-    "https://www.fnlbk.com/upcoming/2026/11/25/open-jams",
-    "https://www.instagram.com/p/DfnP3YAMJJE/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Happy Thanksgiving, r/crownheights! Please stay inside tomorrow and don't travel if you don't have to. Sorry there aren't as many events posted, the draft disappeared and I'm away from my computer this week. As always, comment your suggestions and they'll be added to the roster! "
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-09T11:07:04.195Z",
- "performers_considered": 20,
+ "generated_at": "2026-12-10T11:06:23.163Z",
+ "performers_considered": 25,
  "shortlist": [
-  {
-   "name": "Gavin Matts",
-   "priority": 135
-  },
   {
    "name": "Ralph Barbosa",
    "priority": 120
+  },
+  {
+   "name": "Gavin Matts",
+   "priority": 105
   },
   {
    "name": "Alyce Chan",
@@ -19,16 +19,16 @@
    "priority": 46
   },
   {
-   "name": "Eagle Witt",
-   "priority": 30
-  },
-  {
    "name": "Clint Coley",
-   "priority": 20
+   "priority": 35
   },
   {
    "name": "Mike Feeney",
-   "priority": 20
+   "priority": 35
+  },
+  {
+   "name": "Eagle Witt",
+   "priority": 30
   },
   {
    "name": "Econ LOL",
@@ -45,13 +45,30 @@
  ],
  "run": [
   {
+   "name": "Ryan Davis",
+   "priority": 46,
+   "next": {
+    "id": "ryan-davis-brooklyn-improv-2026-12-11",
+    "date": "2026-12-11",
+    "venue": "Brooklyn Improv",
+    "days": 1,
+    "featured": false,
+    "poster": true,
+    "demand": null
+   },
+   "cheap_signals": [
+    "Reddit: 2 posts in 30 days, 57 upvotes (top: r/PodcastSnarks)"
+   ],
+   "reason": "show within 3 days and not yet decided"
+  },
+  {
    "name": "Eagle Witt",
    "priority": 30,
    "next": {
     "id": "eagle-witt-st-marks-2026-12-12",
     "date": "2026-12-12",
     "venue": "St. Marks Comedy Club",
-    "days": 3,
+    "days": 2,
     "featured": false,
     "poster": false,
     "demand": null
@@ -66,7 +83,7 @@
     "id": null,
     "date": "2026-12-11",
     "venue": "Caveat",
-    "days": 2,
+    "days": 1,
     "lead": true
    },
    "cheap_signals": [
@@ -81,7 +98,7 @@
     "id": null,
     "date": "2026-12-11",
     "venue": "Union Hall",
-    "days": 2,
+    "days": 1,
     "lead": true
    },
    "cheap_signals": [
@@ -96,7 +113,7 @@
     "id": null,
     "date": "2026-12-12",
     "venue": "Union Hall",
-    "days": 3,
+    "days": 2,
     "lead": true
    },
    "cheap_signals": [
@@ -107,31 +124,21 @@
  ],
  "reuse": [
   {
-   "name": "Ryan Davis",
-   "priority": 46,
-   "cached": {
-    "at": "2026-12-02T12:40:04.261Z",
-    "age_days": 6.9,
-    "fresh": true,
-    "note": "No data at all: Reddit was rate-limited (HTTP 429) and Hacker News found zero stories for the name. His Brooklyn Improv Friday set rests on the show page alone."
-   }
-  },
-  {
    "name": "Clint Coley",
-   "priority": 20,
+   "priority": 35,
    "cached": {
     "at": "2026-12-03T11:31:54.476Z",
-    "age_days": 6,
+    "age_days": 7,
     "fresh": true,
     "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Dec 13 6pm set rests on the room's own calendar, which lists the hour and the ticket page."
    }
   },
   {
    "name": "Mike Feeney",
-   "priority": 20,
+   "priority": 35,
    "cached": {
     "at": "2026-12-05T11:32:50.911Z",
-    "age_days": 4,
+    "age_days": 5,
     "fresh": true,
     "note": "Almost nothing recent: Reddit came back HTTP 429 and Hacker News' single hit was a false positive (a Zen 6 podcast with AMD's Mike Clark), so his Dec 13 Without A Parachute hour at New York Comedy Club rests on the club's own event page rather than on buzz."
    }
@@ -139,13 +146,13 @@
  ],
  "skip": [
   {
-   "name": "Gavin Matts",
-   "priority": 135,
+   "name": "Ralph Barbosa",
+   "priority": 120,
    "reason": "already sold out; research cannot change the call"
   },
   {
-   "name": "Ralph Barbosa",
-   "priority": 120,
+   "name": "Gavin Matts",
+   "priority": 105,
    "reason": "already sold out; research cannot change the call"
   },
   {
@@ -155,6 +162,31 @@
   },
   {
    "name": "Liza Treyger",
+   "priority": 20,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Person Place Thing",
+   "priority": 20,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Talking",
+   "priority": 20,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Dolphins",
+   "priority": 20,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Brian Furey",
+   "priority": 20,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Diana Reiss",
    "priority": 20,
    "reason": "outside the top 10 by cheap ranking"
   },
@@ -204,8 +236,8 @@
    "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 144000,
- "estimate_basis": "9000 tokens per last30days run, 16 runs avoided out of 20",
+ "estimated_tokens_saved": 180000,
+ "estimate_basis": "9000 tokens per last30days run, 20 runs avoided out of 25",
  "no_recent_data": [
   "Eagle Witt"
  ]

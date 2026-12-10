@@ -11,12 +11,12 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 20; run 4, reuse 3, skip 13; ~144,000 tokens saved. No recent data: Eagle Witt.
+Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle Witt.
 
-## Week 1: Dec 10 to Dec 16 — 30 picks — 13 without artwork · 47 Eventbrite leads not yet reviewed
+## Week 1: Dec 10 to Dec 16 — 30 picks — 13 without artwork · 54 Eventbrite leads not yet reviewed
 
 - Thu Dec 10 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
-- Thu Dec 10 7pm — **The Party Clown Party** at West Side Comedy Club
+- Thu Dec 10 7pm — **Thursday Favs** at West Side Comedy Club
 - Thu Dec 10 7:30pm · doors 7pm — **Bodega Chat Live** at Union Hall
 - Thu Dec 10 8pm · doors 7:30pm — **Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show** at Upper East Side Comedy Club · NO ARTWORK
 - Thu Dec 10 8:30pm · doors 8pm — **Bourne With Talent Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -56,7 +56,7 @@ Ranked 20; run 4, reuse 3, skip 13; ~144,000 tokens saved. No recent data: Eagle
   - Thu Dec 10 9:30pm — Brownie Points Comedy Show at Flop House Comedy · from $23.18 · has artwork
   - Thu Dec 10 10pm — Buttons with Jer Block and Adrienne Hunter at Union Hall · from $15.92 · has artwork
 
-## Week 2: Dec 17 to Dec 23 — 32 picks — 16 without artwork · 14 Eventbrite leads not yet reviewed
+## Week 2: Dec 17 to Dec 23 — 32 picks — 16 without artwork · 16 Eventbrite leads not yet reviewed
 
 - Thu Dec 17 6:30pm · doors 6pm — **Son of a Gun Comedy: Live at St. Marks** at St. Marks Comedy Club
 - Thu Dec 17 7:30pm — **Don't Stop I'm About to Jazz** at The Bell House
