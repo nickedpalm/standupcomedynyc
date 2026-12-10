@@ -13,12 +13,13 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle Witt.
 
-## Week 1: Dec 10 to Dec 16 — 30 picks — 13 without artwork · 54 Eventbrite leads not yet reviewed
+## Week 1: Dec 10 to Dec 16 — 31 picks — 13 without artwork · 54 Eventbrite leads not yet reviewed
 
 - Thu Dec 10 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Thu Dec 10 7pm — **Thursday Favs** at West Side Comedy Club
 - Thu Dec 10 7:30pm · doors 7pm — **Bodega Chat Live** at Union Hall
 - Thu Dec 10 8pm · doors 7:30pm — **Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show** at Upper East Side Comedy Club · NO ARTWORK
+- Thu Dec 10 8pm · doors 7:30pm — **CRACKED COMEDY CLUB LIVE TAPING!** at Eastville Comedy Club
 - Thu Dec 10 8:30pm · doors 8pm — **Bourne With Talent Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Thu Dec 10 9:30pm · doors 9pm — **Captain Pat's Easy Breezy Comedy Hour** at Caveat
 - Thu Dec 10 10:30pm · doors 10pm — **Date Night Comedy Show x2** at St. Marks Comedy Club · NO ARTWORK
@@ -179,7 +180,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
   Leads to review:
   - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $0 · has artwork
 
-## Week 6: Jan 14 to Jan 20 — 7 picks — only 7 picks; target 8 · 7 without artwork
+## Week 6: Jan 14 to Jan 20 — 8 picks — 7 without artwork
 
 - Thu Jan 14 7:30pm · doors 6:30pm — **Abby Govindan: Pushing 30** at The Bell House · NO ARTWORK
 - Thu Jan 14 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · NO ARTWORK · SOLD OUT · heat 100
@@ -187,5 +188,6 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
 - Fri Jan 15 7:30pm — **Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade!** at The Bell House · NO ARTWORK
 - Sat Jan 16 8:30pm · doors 7:30pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
 - Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Sun Jan 17 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 - Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 
