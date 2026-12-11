@@ -5511,3 +5511,162 @@ the calendar.
 `npm run heat` re-run: **4 sold out, 4 going fast**, and the four going-fast
 picks are the real double bills (St. Marks NYE 6:30/8:30, Bell House 50JF
 7:00/10:00).
+
+## 2026-12-11 (20:30 UTC) — Daily Instagram story: five real data errors found and fixed before the frame
+
+The 19:00 carousel run died at its tool cap after finding these errors but before
+fixing them, so the tree still carried the wrong copy. Each one was re-verified
+against the source by hand before anything was changed.
+
+**1. Ryan Davis was a sold-out set priced as a live one.** The board pointed at
+the **7pm** Ticketweb event (id 14240174) and carried **$33.36**, which is the
+**9:30pm** set's price. The club's own comic page now reads **"Wait List"** for
+the 7pm set: those tickets are gone, and the page was selling the 7pm set as
+"Starts at $31.56" while the 9:30 set read "Buy Tickets — Starts at $33.36".
+A reader clicking the board's ticket link would have hit a wait list at a price
+that belonged to a different set. The pick now points at the **9:30** set
+(Ticketweb id 14231464) at **$33.36**, which is the set that still has tickets.
+The old note also claimed he plays "four times on Friday" — the page lists two
+sets (7pm and 9:30pm), and the blurb now says "twice".
+
+**2. Friday Night Laughs was priced at another night's show.** The board said
+**$23.50**. The club's checkout reads **$17 ticket plus $2 service = $19**, and
+the club's own calendar lists it at $19 fees included. $23.50 is Saturday's
+**Speakeasy Saturday Night**, not the Friday show. Fixed to $17.
+
+> **Corrected on review, 2026-12-11 (23:00 UTC).** The note above first put this
+> at $19. The club's own live checkout reads **$15 ticket + $2 service = $17
+> total**, and the club's own calendar card lists the show at **$17 (fees
+> included)**. Both agree, so the board now carries **$17**. The original $23.50
+> was still wrong and is now gone.
+
+**3. The Comedy Olympics' blurb described a show that does not exist.** It
+promised "gold, silver and bronze" and "the podium show two weeks later". No
+such follow-up appears anywhere on the club's calendar, and no page states it.
+The club's actual description, read off its calendar card: "5 comedians will
+compete by performing their best 10 min sets for the right to call themselves
+medalists and we need your help! The audience will vote." Rewritten to that,
+with the real lineup added (Daniela Mora hosting, Corey Yoskowitz, Noah Reedy,
+Subhah Agarwal, John Bennett, Brandon Ledesma, Oscar Salem — all seven names
+confirmed in the show page's Lineup block).
+
+**4. Grove 34's corking fee and a comparative.** The room's own show page says
+BYOB is allowed with a **$25** corking fee. The "one room on this list that
+takes your own bottle" claim also went: it compares against rooms the reader
+cannot see from the card. Now it says the room takes your own bottle for a
+corking fee, which the room's own page supports.
+
+> **Corrected on review, 2026-12-11 (23:00 UTC).** The note above said the
+> room's Tito checkout reads $20 and that the two pages of the room disagreed.
+> The Tito checkout for this event could not be read directly (its API needs a
+> token, and the widget is script-rendered), so the $20 was never confirmed and
+> is not claimed anywhere in the data. The board states the $25 figure the room's
+> own page does print, and the blurb names no figure at all.
+
+**5. Boyz In The Woods' "the room keeps the door open long enough for the crowd
+to talk"** had no source. The room's calendar, the Eventbrite page and the
+organizer's listing do not support it. Replaced with tonight's actual card
+from the room's own calendar: Elle Orlando, Darius Dinkins, Marty Cunie,
+Grace Johnson.
+
+The **Friday Night Laughs** blurb also claimed it is "on the same bill as the
+6:30". It is not — the 8:30pm show has its own lineup, and the 6:30pm Comedy
+Olympiics is a separate bill. The lineup in the old verification note (Shivani
+Dave, Alexis Carabano, Danny Carabano, Macy Kwok) was also incomplete; the
+club's page lists eight names, now recorded in full.
+
+**The frame itself.** `npm run ig-card -- --story` renders
+`story-2026-12-11.jpg` (1080x1920). Five rows, no "+N more tonight" line, since
+tonight's board is five shows with tickets left. Read back with vision: the
+gold TONIGHT badge, the FRIDAY, DECEMBER 11 line and all five rows are legible
+over the Brooklyn Improv headshot; no overlaps, no clipped rows, no baked-in
+flyer text, no venue line repeating its neighborhood. The story caption from a
+`--dry-run` reads "Friday night. 5 good bets." and lists the same five shows,
+so the frame and the caption agree. The 7pm Ryan Davis row is gone from the
+frame, because that set is a wait list and no longer a pick anyone can act on.
+
+## 2026-12-11 (23:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs unverifiable (day 27)
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent.** The Meta token
+is still dead — expired 2026-11-14 07:51 PST, now **day 27** — so both API
+reads (`npm run ig-comments -- --list`, `npm run ig-messages -- --list`) failed
+with the expired-token error. The comment side was proven logged out twice,
+each against a positive control:
+
+- **In-browser count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json` (never hand-typed): `checked=57 nonzero=0 badOg=0
+  dateMismatches=0`. Every response carried a real `og:description`, so no bad
+  shortcode slipped in and read as a zero. NASA control `DfahZrMjAqq` read
+  **947** before the sweep and **947** after it, in the same page context.
+- **Local Playwright rendered sweep**: `checked=57 nonzero=0 limited=1
+  errors=0`, control **947 comments / 11 extracted rows** before and after. All
+  57 posts render "No comments yet.", `comment_count` 0 on every one, and **0**
+  comment rows were extracted from any post.
+- **MCP browser, independent third read**: newest post `Dfp8nl3gMT6` renders
+  "No comments yet."; the Nov 4 post `DfVK817G-gr` still carries **"Comments on
+  this post have been limited."** — confirmed in the rendered DOM, and again
+  invisible to the `fetch()` count sweep. That is a different fact from an
+  empty thread, so it is reported as a limitation, not a plain zero.
+
+**Grid diff clean.** `/standupcomedynyc/embed/` reports **57 posts**, matching
+the 57 carousel entries in the log. The 10-post rail returns 10 codes and
+**every one is in our log** (0 unknown). The newest post is still `Dfp8nl3gMT6`
+(Nov 12) with nothing newer on the account. The feed is **29 days dark**.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the
+Instagram login wall logged out (checked in the browser this run), and there is
+no public DM endpoint. Token confirmed dead at the API level, not just at the
+script level: `GET /v23.0/me?fields=id,username` on `graph.instagram.com`
+returns HTTP 400, `OAuthException` code **190**, "Session has expired on
+Saturday, 14-Nov-26 07:51:47 PST". The last good API read was **2026-11-14
+14:00 UTC** (0 conversations, 0 waiting on us). Nothing has been readable since,
+so no thread was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no
+"IG replies" commit to make and no Telegram message under the rule that Nick
+only hears from this job when something was sent or left for him.
+
+### The 20:30 story job's uncommitted fixes, reviewed and landed
+
+The 20:30 job had found five real data errors and rewritten them into the
+working tree, but never committed them. Rather than trust that draft, each
+claim was re-verified against the room's own page first. **Two of the five did
+not survive review**, and both are now corrected:
+
+1. **Friday Night Laughs was put at $19. It is $17.** The club's own live
+   checkout reads **$15 ticket + $2 service = $17 total**, and the club's own
+   calendar card lists the show at **$17 (fees included)**. Two independent
+   surfaces of the same room agree on $17. The draft's $19 (built on "$17
+   ticket + $2 service") was itself $2 high. The original board error was
+   $23.50 — Saturday's Speakeasy Saturday Night price — and that is gone.
+2. **Grove 34's "$20 vs $25 corking fee" disagreement was never real.** The
+   draft claimed the room's Tito checkout reads $20 while its show page reads
+   $25. The Tito checkout for this event cannot be read directly — its API
+   requires a token (401) and the widget is script-rendered — so the $20 was
+   never confirmed. The note now claims only the $25 the room's own page
+   prints, and the blurb names no figure at all.
+
+The other three held up and are landed as written: Ryan Davis now points at the
+**9:30pm** set (the club's own JSON-LD on the comic page marks the 7pm set
+`availability: SoldOut` at $31.56 and the 9:30 set `InStock` at $33.36, and
+the page's own links read WAIT LIST / BUY TICKETS respectively); the Comedy
+Olympics blurb now quotes the club's real calendar text ("5 comedians will
+compete by performing their best 10 min sets for the right to call themselves
+medalists... The audience will vote") instead of the invented gold/silver/
+bronze podium show; and Boyz In The Woods now carries tonight's actual card
+(Elle Orlando, Darius Dinkins, Marty Cunie, Grace Johnson — all four confirmed
+in the Eventbrite listing's own markup, hosts Tawanda Gona, Jeff Wright and
+Joshua Stokes).
+
+The **Friday Night Laughs** blurb also claimed it is "on the same bill as the
+6:30". It is not — the 8:30pm show has its own lineup, and the 6:30pm Comedy
+Olympiics is a separate bill. The lineup in the old verification note was also
+incomplete; the club's page lists eight names, now recorded in full.
+
+Four `verified_at` dates that still read 2026-12-02 were re-verified today and
+now read 2026-12-11, so the freshness warnings measure what was actually
+checked.
+
+`npm test` passes: `check: ok (131 picks, sitemap 8 pages, 24 scripts)`, 4
+warnings (all pre-existing: three retirable posters and the standing
+freshness list for January picks).

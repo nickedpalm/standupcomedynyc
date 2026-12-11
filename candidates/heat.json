@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:16:06.875Z",
+ "generated_at": "2026-12-11T23:18:58.718Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -170,7 +170,7 @@
    "reddit": {
     "phrase": "Ryan Davis",
     "posts_30d": 2,
-    "upvotes": 54,
+    "upvotes": 57,
     "comments": 24,
     "subreddits": [
      "PodcastSnarks",
@@ -179,12 +179,12 @@
     "top": {
      "title": "Ryan Davis says white comics need to get better at comedy because too many of them lean on Black jokes as their main material",
      "subreddit": "PodcastSnarks",
-     "score": 54,
+     "score": 57,
      "url": "https://www.reddit.com/r/PodcastSnarks/comments/1xvdzlj/ryan_davis_says_white_comics_need_to_get_better/"
     }
    },
    "reasons": [
-    "Reddit: 2 posts in 30 days, 54 upvotes (top: r/PodcastSnarks)"
+    "Reddit: 2 posts in 30 days, 57 upvotes (top: r/PodcastSnarks)"
    ]
   },
   {
@@ -282,36 +282,6 @@
    },
    "reasons": [
     "Wikipedia: 420 views a day"
-   ]
-  },
-  {
-   "id": "double-edged-paula-j-leon-mario-pisano-nycc-2026-12-15",
-   "title": "Double Edged: Paula J. Leon and Mario Pisano",
-   "venue": "New York Comedy Club (Upper West Side)",
-   "date": "2026-12-15",
-   "heat": 5,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Double Edged",
-   "wikipedia": null,
-   "reddit": {
-    "phrase": "Double Edged",
-    "posts_30d": 1,
-    "upvotes": 6,
-    "comments": 2,
-    "subreddits": [
-     "AutisticAdults"
-    ],
-    "top": {
-     "title": "Special interests being a double edged sword",
-     "subreddit": "AutisticAdults",
-     "score": 6,
-     "url": "https://www.reddit.com/r/AutisticAdults/comments/1yhwldg/special_interests_being_a_double_edged_sword/"
-    }
-   },
-   "reasons": [
-    "Reddit: 1 post in 30 days, 6 upvotes (top: r/AutisticAdults)"
    ]
   },
   {
@@ -551,6 +521,27 @@
    "performer": null,
    "wikipedia": null,
    "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "double-edged-paula-j-leon-mario-pisano-nycc-2026-12-15",
+   "title": "Double Edged: Paula J. Leon and Mario Pisano",
+   "venue": "New York Comedy Club (Upper West Side)",
+   "date": "2026-12-15",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Double Edged",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Double Edged",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {

@@ -16,10 +16,10 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
 ## Week 1: Dec 11 to Dec 17 — 29 picks — 10 without artwork · 58 Eventbrite leads not yet reviewed
 
 - Fri Dec 11 6:30pm · doors 6pm — **The Comedy Olympics** at St. Marks Comedy Club · NO ARTWORK
-- Fri Dec 11 7pm — **Ryan Davis** at Brooklyn Improv
 - Fri Dec 11 7pm — **Boyz In The Woods Comedy** at Friends and Lovers
 - Fri Dec 11 7:30pm — **Grove Comedy** at Grove 34 · NO ARTWORK
 - Fri Dec 11 8:30pm · doors 8pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Fri Dec 11 9:30pm — **Ryan Davis** at Brooklyn Improv
 - Sat Dec 12 5pm · doors 4:30pm — **Ali Macofsky & Super Special Guests** at Union Hall
 - Sat Dec 12 6:30pm · doors 6pm — **Eagle Witt** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 12 7:30pm — **Emily Wilson & Friends** at The Bell House
