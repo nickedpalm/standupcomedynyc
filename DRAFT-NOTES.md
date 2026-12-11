@@ -5369,3 +5369,145 @@ four going-fast picks are the real double bills (St. Marks NYE 6:30/8:30, Bell
 House 50JF 7:00/10:00). `npm test` passes (`check: ok (142 picks, sitemap 8 pages,
 24 scripts)`; **4** warnings, one fewer than before -- the retired-artwork notice
 for the old December 11 flyer cleared).
+
+---
+
+## 2026-12-11 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs still unverifiable (day 27)
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent. Nothing left for Nick
+on the comment side.** The Meta token is still dead — day 27, expired 2026-11-14
+07:51 PST — so both API reads failed and the comment side was proven logged out
+twice, each run against a positive control:
+
+- **In-browser count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json` (never hand-typed): `checked=57 nonzero=0 badOg=0
+  dateMismatches=0`, every response carrying a real `og:description` and a
+  ~700 KB body. The NASA control post `DfahZrMjAqq` read **948** before the
+  sweep and **948** after it, in the same page context.
+- **Local Playwright rendered sweep**, reading each post's DOM:
+  `checked=57 nonzero=0 limited=1 errors=0`, control **948 comments / 11
+  extracted rows** before and after. All 57 posts rendered "No comments yet."
+  and **0** comment rows.
+
+The Nov 4 post `DfVK817G-gr` still carries **"Comments on this post have been
+limited."** — only the rendered sweep catches that banner. That is a different
+fact from an empty thread, so it is reported as a limitation, not a plain zero.
+
+**Grid diff: clean.** `/standupcomedynyc/embed/` reports **57 posts**, matching
+the 57 carousel entries in the log, and the "More posts from standupcomedynyc"
+rail on the newest permalink shows the newest post as **November 12**, with
+nothing newer on the account. Every logged shortcode is live and dated as
+logged — **0 date mismatches across 57 permalinks**. The feed is **29 days
+dark**.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` redirects to the
+Instagram login wall logged out (re-checked today: HTTP 302 to
+`/accounts/login/?next=.../direct/inbox/`), and there is no public DM endpoint.
+The token was confirmed dead at the API level, not just at the script level:
+`GET /v23.0/me?fields=id,username` on `graph.instagram.com` returns
+`OAuthException` code **190**, "Session has expired on Saturday, 14-Nov-26
+07:51:47 PST". The last good API read was **2026-11-14 14:00 UTC** (0
+conversations, 0 waiting on us). Nothing has been readable since, so no thread
+was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) — no replies were sent, so there is no
+"IG replies" commit to make.
+
+**The token census was not repeated.** The publish runbook's reference file
+already records a full streaming scan of `state.db`, the WAL, the logs and the
+terminal snapshots: exactly **5 distinct `IGAA` strings**, all dead (one 184-char
+expired token, four `Failed to decrypt` prefixes of a Meta *app* token). A quick
+recheck of the curator backup blobs found the same app-token prefixes and no new
+credential, and no Meta app id or secret exists on the box — so **only Nick can
+mint a new token**, landing in `/opt/data/profiles/comedy/.env` as
+`IG_ACCESS_TOKEN`.
+
+### The stranded 11:00 edition, recovered
+
+The 11:00 edition job hit its tool-iteration cap before writing a single file,
+so **nothing it found was published**. Its own closing report named six
+candidate shows it had verified. Each one was re-opened and re-read here before
+anything shipped, and the report's one price claim was checked against the
+room's own dated price list rather than taken on trust.
+
+**One real reader-facing price error, found and fixed.** The board carried
+**Down Bad Comedy Show (Sun Dec 13, St. Marks) at $17.00 after fees**. St.
+Marks' own shows list page prints **$10 (fees included)** for that date and
+slot, and the show page itself says "Tickets from $8". The list page is the
+room's dated per-show price, so $10 all-in is the figure now carried, with
+`verified_at` moved to 2026-12-11.
+
+**The whole St. Marks board was checked against that same list page** — all 32
+St. Marks picks, price, doors and show time, parsed from the page and
+compared field by field. **Exactly one mismatch (the Down Bad price); the other
+31 match to the cent.** That is the audit that proves the fix is the only one
+needed rather than the first of several.
+
+**Three January shows added, clearing the week-6 horizon gap** (the week of
+Jan 15-21 was at 7 picks against a target of 8; it is now 10):
+
+| Date | Show | Room | Time | Price |
+|---|---|---|---|---|
+| Fri Jan 15 | Plain Slice Comedy | Fort Hamilton Distillery, Sunset Park | 7:30pm, doors 7, cocktail hour 6 | Free, RSVP |
+| Sat Jan 16 | Afternoon Delight | West Side Comedy Club, Upper West Side | 4pm, doors 3:15 | $28.10 incl. fees |
+| Wed Jan 20 | Mom Nights Out | West Side Comedy Club, Upper West Side | 7pm, doors 6:15 | $28.10 incl. fees |
+
+- **Plain Slice Comedy** — the distillery's own event page gives "Friday,
+  January 15, 2027 / 7:30 PM / 9:30 PM" with cocktail hour at 6, doors at 7,
+  show at 7:30 and an RSVP link. The room's upcoming-events list carries the
+  same date and start. The recurring record for the series already holds the
+  third-Friday cadence and the same times.
+- **Afternoon Delight** — the club's show page gives "Saturday, January 16,
+  2027 · 4:00 PM - 5:30 PM" and the host credit "Hosted By Iris Bahr Featuring
+  Comics, Singers Storytellers and Special Guest Speakers". The ticket page
+  lists one General Admission tier at $28.10 including $3.10 in fees.
+- **Mom Nights Out** — the club's show page gives "Wednesday, January 20, 2027
+  · 7:00 PM - 8:30 PM" with Casey Balsham, Dena Blizzard, Liz Glazer, Felicia
+  Madison and Frenchie Ferenczi. The ticket page lists General Admission at
+  $28.10 including $3.10 in fees, plus party bundles of four at $17.60 and
+  eight at $14.97.
+
+All six new URLs (three show pages, two ticket pages, the distillery event
+page) return **HTTP 200**.
+
+**Three posters added, each read by eye before it was attached.**
+
+- **Afternoon Delight** is a real dated flyer and says so: "JAN 16TH @ 4 PM",
+  hosted by Iris Bahr, "A VARIETY SHOW". Recorded as a `dated event flyer`.
+- **Plain Slice Comedy** is an **undated series card** — the Fort Hamilton
+  wordmark over red "Plain Slice Comedy" inside a gingham border, with no date,
+  time or lineup printed. Recorded as `undated official show artwork` with alt
+  text that says exactly that, rather than as a dated flyer.
+- **Mom Nights Out** has **no flyer at all** — the club's show page carries a
+  headshot for each of the five comics and no dated image. The page's
+  `og:image` is Casey Balsham's headshot, so it is recorded as a `performer
+  headshot from the event page` with an alt that says so. This is the same
+  treatment the Comic Strip headshots already get.
+
+Every file was fetched with `scripts/fetch-art.js`, so each record carries the
+real byte count and sha256, and all three were verified byte-for-byte against
+the files on disk.
+
+### The PIT added to clubs.json, and its dead domain fixed
+
+**The PIT (Peoples Improv Theater, 154 W 29th St) was missing from
+`clubs.json`** even though it has been in the venue registry since September. It
+is now a club, with the policy read from the theater's own **Theater FAQ**
+page: no refunds on any purchase (a credit may be issued if you call the box
+office before 6pm the day of the show), late seating at the discretion of night
+management with unclaimed seats on a sold-out show going to the stand-by list,
+a stand-by list that opens at the box office at 6:00PM the night of the show and
+is signed up in person, first come first served; the theater recommends
+audiences be 18+ and recommends arriving about 30 minutes early; and all
+tickets and class prices carry processing fees.
+
+**The registry row pointed at a domain that does not resolve.** It listed
+`thepitcomedy.com`, which fails DNS; the theater's real site is
+**`thepit-nyc.com`**, and the venue row now points there for both the site and
+the calendar.
+
+`npm test` passes at **131 picks**, 37 rooms, 40 mics, 33 clubs. The board reads
+**29 / 29 / 24 / 17 / 20 / 10** over six weeks — the horizon warning is gone.
+`npm run heat` re-run: **4 sold out, 4 going fast**, and the four going-fast
+picks are the real double bills (St. Marks NYE 6:30/8:30, Bell House 50JF
+7:00/10:00).

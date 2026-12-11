@@ -638,5 +638,25 @@
   "source_label": "Club FAQ",
   "verified_at": "2026-12-05",
   "verification_note": "Minimum, age, seating and the arrival window come from the room’s own FAQ page. Ticket prices are set per show on the room’s calendar and are not published as a range, so the price fields stay empty rather than guessing."
+ },
+ {
+  "id": "the-pit",
+  "tier": "club",
+  "name": "The PIT",
+  "rooms": "Second-floor improv theater over a 29th Street storefront, 154 W 29th St",
+  "address": "154 W 29th St, Manhattan",
+  "neighborhood": "Chelsea",
+  "price_label": "Show by show; the show page lists the price",
+  "price_low": null,
+  "price_high": null,
+  "minimum": "No drink minimum is stated on the theater's FAQ page",
+  "age": "The theater recommends audiences be 18+; its content is live and uncensored",
+  "reservations": "Advance purchase through the theater's site; the door price is higher. Box office 212-244-1722, info@thepit-nyc.com.",
+  "character": "Peoples Improv Theater, an improv school and theater running since 2002, where the schedule is classes and jams by day and a mixed bill of improv, musical improv and sketch shows at night.",
+  "calendar_url": "https://thepit-nyc.com/calendar/",
+  "source_url": "https://thepit-nyc.com/theater-faqs/",
+  "source_label": "The theater's own Theater FAQ page, with the address from its site footer",
+  "verified_at": "2026-12-11",
+  "verification_note": "Read from the theater's own Theater FAQ page on 2026-12-11: no refunds on any PIT purchase, though a credit may be issued if you call the box office before 6pm the day of the show; late seating is at the discretion of night management and on a sold-out show unclaimed seats may go to the stand-by list; a stand-by list opens at the box office at 6:00PM the night of the show and is signed up in person, first come first served; the theater recommends audiences be 18+; it recommends arriving about 30 minutes early; and all tickets and class prices are subject to processing fees. The address, 154 W 29th St, New York NY 10001, comes from the site footer. The theater's own domain is thepit-nyc.com; thepitcomedy.com does not resolve."
  }
 ]

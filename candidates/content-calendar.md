@@ -13,7 +13,7 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle Witt.
 
-## Week 1: Dec 11 to Dec 17 — 29 picks — 10 without artwork · 51 Eventbrite leads not yet reviewed
+## Week 1: Dec 11 to Dec 17 — 29 picks — 10 without artwork · 58 Eventbrite leads not yet reviewed
 
 - Fri Dec 11 6:30pm · doors 6pm — **The Comedy Olympics** at St. Marks Comedy Club · NO ARTWORK
 - Fri Dec 11 7pm — **Ryan Davis** at Brooklyn Improv
@@ -55,7 +55,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
   - Fri Dec 11 8pm — Kim David Smith's "A Wery Weimar Christmas" at Club Cumming · from $28.52 · has artwork
   - Fri Dec 11 8:30pm — I shouldn't be telling you this at Flop House Comedy · from $12.51 · has artwork
 
-## Week 2: Dec 18 to Dec 24 — 29 picks — 16 without artwork · 11 Eventbrite leads not yet reviewed
+## Week 2: Dec 18 to Dec 24 — 29 picks — 16 without artwork · 12 Eventbrite leads not yet reviewed
 
 - Fri Dec 18 7pm · doors 6:15pm — **Comedy Night at Don't Tell Mama** at Don't Tell Mama
 - Fri Dec 18 8pm · doors 7:30pm — **FUNNY PEOPLE Live | Stand-Up Comedy on the Upper East Side** at Upper East Side Comedy Club
@@ -97,7 +97,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
   - Sat Dec 19 10:30pm — Tom Van Horn, Jordan Rock, Kerri Louise, Craig Gass, & Nick Griffin! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 19 11pm — Reggae Rewind at Littlefield · from $18.71 · has artwork
 
-## Week 3: Dec 25 to Dec 31 — 24 picks — 12 without artwork · 2 Eventbrite leads not yet reviewed
+## Week 3: Dec 25 to Dec 31 — 24 picks — 12 without artwork · 3 Eventbrite leads not yet reviewed
 
 - Fri Dec 25 6:30pm · doors 6pm — **Kosher Chinese – A Christmas Comedy Show!** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 26 4:30pm · doors 4pm — **Prime Time Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -125,6 +125,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
 - Thu Dec 31 10:30pm · doors 10pm — **NYE Countdown & Champagne Toast Comedy & AfterParty** at St. Marks Comedy Club
 
   Leads to review:
+  - Sat Dec 26 11pm — Dancehall Forever at Littlefield · from $0 · has artwork
   - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
   - Wed Dec 30 9pm — Is This Gay? (with Evan Lazarus & Erik Martini) at Club Cumming · from $17.85 · has artwork
 
@@ -174,13 +175,16 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
   Leads to review:
   - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $0 · has artwork
 
-## Week 6: Jan 15 to Jan 21 — 7 picks — only 7 picks; target 8 · 6 without artwork
+## Week 6: Jan 15 to Jan 21 — 10 picks — 6 without artwork
 
 - Fri Jan 15 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Fri Jan 15 7:30pm — **Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade!** at The Bell House · NO ARTWORK
+- Fri Jan 15 7:30pm · doors 7pm · cocktail hour 6pm — **Plain Slice Comedy** at Fort Hamilton Distillery & Tasting Room
+- Sat Jan 16 4pm · doors 3:15pm — **Afternoon Delight** at West Side Comedy Club
 - Sat Jan 16 8:30pm · doors 7:30pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
 - Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sun Jan 17 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 - Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Wed Jan 20 7pm · doors 6:15pm — **Mom Nights Out** at West Side Comedy Club
 - Thu Jan 21 7:30pm — **Two Dykes and a Mic: Soaking Wet Tour** at The Bell House · NO ARTWORK
 

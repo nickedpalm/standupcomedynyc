@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-10T11:01:57.509Z",
+ "retrieved_at": "2026-12-11T11:01:47.503Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -100,196 +100,6 @@
   }
  ],
  "events": [
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "Weekend on Thursdays",
-   "date": "2026-12-10",
-   "time": "7pm",
-   "starts_at": "2026-12-10T19:00:00-05:00",
-   "ends_at": "2026-12-10T21:00:00-05:00",
-   "location_name": "Tipsy Village",
-   "location_address": "201 Allen Street, #Store 2, New York, NY 10002, New York",
-   "price_from": 12.51,
-   "url": "https://www.eventbrite.com/e/weekend-on-thursdays-tickets-2004330908703",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195226870%2F369144123539%2F1%2Foriginal.20261006-214324?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=2a0f2edd1cc37714ef9e6735fecb6471",
-   "description": "Start your weekend off early with hilarious stand up comedy from local NYC legends. Different lineups every week! 1 item minimum",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Bodega Chat Live",
-   "date": "2026-12-10",
-   "time": "7:30pm",
-   "starts_at": "2026-12-10T19:30:00-05:00",
-   "ends_at": "2026-12-10T21:00:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 15.92,
-   "url": "https://www.eventbrite.com/e/bodega-chat-live-tickets-2004793849371",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197878518%2F282041210522%2F1%2Foriginal.20261112-213040?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=72087e0971dabf1f77f9715f9ab3e797",
-   "description": "Bodega Chat Live - Thursday, December 10 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Club Cumming",
-   "neighborhood": "East Village",
-   "organizer": "https://www.eventbrite.com/o/33126418015",
-   "title": "The Revue  (An All Femme Variety Benefit Show)",
-   "date": "2026-12-10",
-   "time": "7:30pm",
-   "starts_at": "2026-12-10T19:30:00-05:00",
-   "ends_at": "2026-12-10T21:00:00-05:00",
-   "location_name": "Club Cumming",
-   "location_address": "505 East 6th Street, New York, NY 10009, New York",
-   "price_from": 23.18,
-   "url": "https://www.eventbrite.com/e/the-revue-an-all-femme-variety-benefit-show-tickets-2004735763635",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197870078%2F533246917959%2F1%2Foriginal.20261112-193512?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.013&s=c498933870284447202c5a41f9f5b65f",
-   "description": "The Revue (An All Femme Variety Benefit Show) / Thursday, December 10th / 7:30pm / 21+",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "Gladys Presents!",
-   "date": "2026-12-10",
-   "time": "8pm",
-   "starts_at": "2026-12-10T20:00:00-05:00",
-   "ends_at": "2026-12-10",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 25.71,
-   "url": "https://www.eventbrite.com/e/gladys-presents-tickets-2005160181079",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198412894%2F136153380524%2F1%2Foriginal.20261120-193616?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fd2e189476efe4ba231d4260ed304287",
-   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "Strait Jacket Comedy",
-   "date": "2026-12-10",
-   "time": "8pm",
-   "starts_at": "2026-12-10T20:00:00-05:00",
-   "ends_at": "2026-12-10T21:30:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 14.64,
-   "url": "https://www.eventbrite.com/e/strait-jacket-comedy-tickets-2003633519794",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190231904%2F369144123539%2F1%2Foriginal.20260803-210517?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=2fea51fd3b9755278996fe6f1eef2011",
-   "description": "Stand-up comedy show featuring local NYC comedians from all over the world",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Upper East Side Comedy Club",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/121391640642",
-   "title": "Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show",
-   "date": "2026-12-10",
-   "time": "8:45pm",
-   "starts_at": "2026-12-10T20:45:00-05:00",
-   "ends_at": "2026-12-10T22:45:00-05:00",
-   "location_name": "Upper East Side Comedy Club at Bedford Falls, NYC",
-   "location_address": "206 E 67th St, New York, NY 10065, New York",
-   "price_from": 12,
-   "url": "https://www.eventbrite.com/e/stand-up-comedy-nyc-nycs-best-weekly-thursday-show-tickets-2004491729723",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199379312%2F156982928809%2F1%2Foriginal.20261208-013047?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.261&fp-y=0.161&s=ebd74d92bcbf3b3aa1e42eccff2c7f3c",
-   "description": "Featuring Janelle Draper (Anxiety Club), Gotdon Baker Bone (Don’t Tell Comedy), Mikey Greenblatt (Kill Tony), Allie Mae (NYCF) & More!",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Upper East Side Comedy Club",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/121391640642",
-   "title": "Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show",
-   "date": "2026-12-10",
-   "time": "8:45pm",
-   "starts_at": "2026-12-10T20:45:00-05:00",
-   "ends_at": "2026-12-10T22:45:00-05:00",
-   "location_name": "Upper East Side Comedy Club at Bedford Falls, NYC",
-   "location_address": "206 E 67th St, New York, NY 10065, New York",
-   "price_from": 12,
-   "url": "https://www.eventbrite.com/e/stand-up-comedy-nyc-nycs-best-weekly-thursday-show-tickets-2004491758810",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199311372%2F156982928809%2F1%2Foriginal.20261207-033438?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7a0dd6b08da154a37f12480a43b25602",
-   "description": "Featuring Gordon Baker Bone (Don’t Tell Comedy), Allie Mae (NYCF), Mikey (Kill Tony), Sam Rubinoff (Ate You Garbage) & More!",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "Captain Pat's Easy Breezy Comedy Hour",
-   "date": "2026-12-10",
-   "time": "9:30pm",
-   "starts_at": "2026-12-10T21:30:00-05:00",
-   "ends_at": "2026-12-10T22:45:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 18.76,
-   "url": "https://www.eventbrite.com/e/captain-pats-easy-breezy-comedy-hour-tickets-2004298277101",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197181438%2F207096185123%2F1%2Foriginal.20261103-160824?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1254%2C627&s=9f2159fc2cfb648cc8ddbbdd728ed4e6",
-   "description": "Stand-Up Variety Show",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "Brownie Points Comedy Show",
-   "date": "2026-12-10",
-   "time": "9:30pm",
-   "starts_at": "2026-12-10T21:30:00-05:00",
-   "ends_at": "2026-12-10T23:00:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 23.18,
-   "url": "https://www.eventbrite.com/e/brownie-points-comedy-show-tickets-2005054538098",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187941492%2F369144123539%2F1%2Foriginal.20260630-181100?w=940&auto=format%2Ccompress&q=75&sharp=10&s=f470c125c32133aa24583910e7143a18",
-   "description": "A hilarious line up of the funniest comedians of color in New York City",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Buttons with Jer Block and Adrienne Hunter",
-   "date": "2026-12-10",
-   "time": "10pm",
-   "starts_at": "2026-12-10T22:00:00-05:00",
-   "ends_at": "2026-12-10T23:30:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 15.92,
-   "url": "https://www.eventbrite.com/e/buttons-with-jer-block-and-adrienne-hunter-tickets-2005651020192",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198930642%2F282041210522%2F1%2Foriginal.20261130-182310?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=e44067406eb556d61f76017366838ab6",
-   "description": "Buttons with Jer Block and Adrienne Hunter - Thursday, December 10 - 9:30pm Doors / 10:00pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
   {
    "venue": "Flop House Comedy",
    "neighborhood": "Williamsburg",
@@ -649,7 +459,7 @@
    "description": "A Storytelling Comedy Show About Family, Heartbreak, and How to Put Yourself Back Together Again",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -687,7 +497,7 @@
    "description": "Comedian Mat The W performs a solo improv show playing a game called “7 Characters” where he performs a monoscene as 7 different characters.",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -744,7 +554,7 @@
    "description": "Flop House Comedy Club, Williamsburg · 8:00–9:30pm · 362 Grand St, Brooklyn",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -766,6 +576,25 @@
    "seen_before": true
   },
   {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "Hot Commodity",
+   "date": "2026-12-12",
+   "time": "8:30pm",
+   "starts_at": "2026-12-12T20:30:00-05:00",
+   "ends_at": "2026-12-12T22:00:00-05:00",
+   "location_name": "Tipsy Village",
+   "location_address": "201 Allen Street, #Store 2, New York, NY 10002, New York",
+   "price_from": 17.85,
+   "url": "https://www.eventbrite.com/e/hot-commodity-tickets-2004457755104",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195653112%2F369144123539%2F1%2Foriginal.20261013-002705?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=a24209556ffa19ce40df3fb1c08290b8",
+   "description": "The funniest comedians we can find making you laugh harder than you knew possible.",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
    "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
@@ -783,6 +612,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "The Late Show at Flop House | Stand-Up Comedy in Williamsburg",
+   "date": "2026-12-12",
+   "time": "9:30pm",
+   "starts_at": "2026-12-12T21:30:00-05:00",
+   "ends_at": "2026-12-12T23:00:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 7.18,
+   "url": "https://www.eventbrite.com/e/the-late-show-at-flop-house-stand-up-comedy-in-williamsburg-tickets-2004753322153",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187519848%2F369144123539%2F1%2Foriginal.20260623-221337?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=6a69513e9e69e4ffb6a9d9adbf6560ea",
+   "description": "Flop House Comedy Club, Williamsburg · 9:30pm - 11pm · 362 Grand St, Brooklyn, featuring comics seen on Netflix, HBO, and Comedy Central.",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Union Hall",
@@ -880,6 +728,25 @@
    "seen_before": true
   },
   {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "After Hours at Flop House | Late-Night Stand-Up Comedy in Williamsburg",
+   "date": "2026-12-12",
+   "time": "11pm",
+   "starts_at": "2026-12-12T23:00:00-05:00",
+   "ends_at": "2026-12-13T00:30:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 12.51,
+   "url": "https://www.eventbrite.com/e/after-hours-at-flop-house-late-night-stand-up-comedy-in-williamsburg-tickets-2004753325162",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188390959%2F369144123539%2F1%2Foriginal.20260707-181030?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=18c06d6e363515deffe802e2bdf03d2b",
+   "description": "Flop House Comedy Club, Williamsburg · 11:00pm–[12:30am] · 362 Grand St, Brooklyn Rapid-fire, late-night, only $10, Surprise lineup.",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
    "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
@@ -915,7 +782,7 @@
    "description": "A live radio recording of Person Place Thing with host Randy Cohen, guest Dan Toomey, and musician (TK).",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -934,7 +801,7 @@
    "description": "Comedian Brian Furey interviews Diana Reiss about how to talk to dolphins (and whether we can)",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -1010,7 +877,7 @@
    "description": "Actors are given a scene & learn their lines, improvisers are given nothing & must make it work.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1067,7 +934,7 @@
    "description": "Untitled New Miss Claus Musical - Monday, December 14 - 7:00pm Doors / 7:30pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Comic Strip Live",
@@ -1089,6 +956,25 @@
    "seen_before": true
   },
   {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "Jo March Madness",
+   "date": "2026-12-14",
+   "time": "9:30pm",
+   "starts_at": "2026-12-14T21:30:00-05:00",
+   "ends_at": "2026-12-14T23:00:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 18.76,
+   "url": "https://www.eventbrite.com/e/jo-march-madness-tickets-2003204368190",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195446704%2F207096185123%2F1%2Foriginal.20261009-132124?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C4000%2C2000&s=54e1f8d43606b078c5251e3c1bdb6e1b",
+   "description": "Welcome to the bracket where YOU decide the winner - join our host, Ben Langhorst, on a gay fantasia of mentally ill proportions.",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": true
+  },
+  {
    "venue": "Union Hall",
    "neighborhood": "Park Slope",
    "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
@@ -1103,6 +989,44 @@
    "url": "https://www.eventbrite.com/e/untitled-new-miss-claus-musical-second-show-added-tickets-2004605309443",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197619580%2F282041210522%2F1%2Foriginal.20261109-192008?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b57f79e36084229e487f0e99961b713c",
    "description": "Untitled New Miss Claus Musical - Monday, December 14 - 9:30pm Doors / 10:00pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "Jewish Dating Game",
+   "date": "2026-12-15",
+   "time": "7pm",
+   "starts_at": "2026-12-15T19:00:00-05:00",
+   "ends_at": "2026-12-15T20:30:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 24.41,
+   "url": "https://www.eventbrite.com/e/jewish-dating-game-tickets-2003437450345",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198512164%2F207096185123%2F1%2Foriginal.20261123-052256?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1782%2C891&s=f4bd86f6187c1c2455605712b4cb59bf",
+   "description": "Got Chutzpah? Blind date live for the chance to win dinner dates all over the city, or just come watch people fall in love!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Charlie Bardey Presents THE PROMISE OF THE HEARTH  Part III",
+   "date": "2026-12-15",
+   "time": "7:30pm",
+   "starts_at": "2026-12-15T19:30:00-05:00",
+   "ends_at": "2026-12-15T21:00:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 19.26,
+   "url": "https://www.eventbrite.com/e/charlie-bardey-presents-the-promise-of-the-hearth-part-iii-tickets-2002924131996",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195876406%2F282041210522%2F1%2Foriginal.20261015-160313?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dd0351f991c7e8eccacf59c4368acc7b",
+   "description": "Charlie Bardey Presents: THE PROMISE OF THE HEARTH - Part III: The Crawling of the Vine - Tuesday, December 15 - 7:00pm Doors / 7:30pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": false
@@ -1163,6 +1087,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Honey Drops the Act at Union Hall",
+   "date": "2026-12-15",
+   "time": "10pm",
+   "starts_at": "2026-12-15T22:00:00-05:00",
+   "ends_at": "2026-12-15T23:30:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 15.92,
+   "url": "https://www.eventbrite.com/e/honey-drops-the-act-at-union-hall-tickets-2004247561409",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199530891%2F282041210522%2F1%2Foriginal.20261210-043534?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=23a48873023fcacdbf9a22b87d46ce6f",
+   "description": "Honey Drops the Act at Union Hall - Tuesday, December 15 - 9:30pm Doors / 10:00pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Punching Bag Comedy",
@@ -1424,8 +1367,8 @@
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 12,
    "url": "https://www.eventbrite.com/e/funny-people-live-stand-up-comedy-on-the-upper-east-side-tickets-2004491827014",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196145082%2F156982928809%2F1%2Foriginal.20261019-232838?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9b30155ab50a949937ddf74a13642e64",
-   "description": "Featuring Charles Engle (Don't Tell Comedy), Allie Mae (NYCF), Alingon Mitra (Daily Show), Kareem Green (Showtime) & More!",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199527716%2F156982928809%2F1%2Foriginal.20261210-030516?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3b4d8e6c97bafe16b8bad8875e439ef9",
+   "description": "Featuring Zach McGovern (MTV), Daniel Dellano (Netflix Funny AF), Ryan O'Toole (New York Comedy Club) & Many More!",
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
@@ -1481,8 +1424,8 @@
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 10,
    "url": "https://www.eventbrite.com/e/friday-night-comedy-late-night-stand-up-on-the-upper-east-side-tickets-2004491842059",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196145357%2F156982928809%2F1%2Foriginal.20261019-233243?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9ac52ef2e68506c7b03c4d1f689cb264",
-   "description": "Featuring Harrison Greenbaum (Colbert), Byron Austin (NYCF), Lee Syatt (Church of What’s Happening), Alaina Hirschi (NYCF) & More!",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199528165%2F156982928809%2F1%2Foriginal.20261210-031247?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b34fbfee57faccb44fb2c5d322b5b974",
+   "description": "Featuring Daniel Dellano (Netflix Funny AF), Zach McGovern (MTV), Jules Baluffi (The Other Orphan) & Many More!",
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
@@ -1561,7 +1504,7 @@
    "description": "Featuring Michael Brigante (Comedy Cellar), Dan St Germain (Conan), James Patrick (Laughing Buddha), Allie Mae (NYCF) & More!",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Friends and Lovers",
@@ -1656,6 +1599,25 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "Nick Tilleli!",
+   "date": "2026-12-21",
+   "time": "8pm",
+   "starts_at": "2026-12-21T20:00:00-05:00",
+   "ends_at": "2026-12-21",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 25.71,
+   "url": "https://www.eventbrite.com/e/nick-tilleli-tickets-2005162086779",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414536%2F136153380524%2F1%2Foriginal.20261120-200455?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6f15d72e39f26a31744e5dee75150935",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
+   "venue_name_matches": true,
+   "already_a_pick": false,
    "seen_before": false
   },
   {
@@ -1694,7 +1656,26 @@
    "description": "Review Mode with Carson Olshansky / Wednesday, December 23rd / 7:30pm / 21+",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
+  },
+  {
+   "venue": "Littlefield",
+   "neighborhood": "Gowanus",
+   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
+   "title": "Dancehall Forever",
+   "date": "2026-12-26",
+   "time": "11pm",
+   "starts_at": "2026-12-26T23:00:00-05:00",
+   "ends_at": "2026-12-27",
+   "location_name": "littlefield",
+   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
+   "price_from": 0,
+   "url": "https://www.eventbrite.com/e/dancehall-forever-tickets-2005296236023",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198545013%2F3019219475971%2F1%2Foriginal.20261123-170842?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e2062947c19c9ef65e6a1f03227c2117",
+   "description": "This is a party for Dancehall lovers, bringing together the energy, music and dances behind the movement. 90% Dancehall 10% everything else.",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": true
   },
   {
    "venue": "Punching Bag Comedy",

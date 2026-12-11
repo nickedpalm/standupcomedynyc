@@ -1129,3 +1129,48 @@ comedy is the Friday Killer Comedy Night at 7pm, $25 presale and $30 at the
 door, with a $20 two-drink minimum that food does not count toward, 18+, first
 come first served seating, no late entries, a cash-only bar for food and drink,
 and a showroom that is not wheelchair accessible.
+
+## 2026-12-11 — Fort Hamilton Distillery and West Side Comedy Club
+
+**Fort Hamilton Distillery & Tasting Room** (68 34th Street, Building 6, 2nd
+Floor, Brooklyn, Sunset Park) runs **Plain Slice Comedy** on the third Friday
+of the month: cocktail hour at 6, doors at 7, show at 7:30, ending 9:30, free
+with an RSVP and cocktails and mocktails for sale at the bar. The January 15,
+2027 instance is confirmed on the distillery's own event page, and it is now
+on the board as a dated pick. The series was already in `recurring.json` with
+the third-Friday cadence; the room's own November instance carried the same
+times, which the January page confirms again.
+
+**West Side Comedy Club** (201 W 75th St, Manhattan, Upper West Side) keeps two
+of its own shows on the board for January, both read from the club's show pages
+and priced from its ticketing partner Tixologi:
+
+- **Afternoon Delight**, Saturday January 16, 2027, 4:00 PM - 5:30 PM, doors
+  45 minutes before the first show. Hosted by Iris Bahr, and the ticket page
+  bills it as "Comics, Singers, Storytellers and Special Guest Speakers"
+  rather than a straight stand-up set — a variety show, not a five-comic bill.
+  $28.10 including $3.10 in fees, two-item minimum, 16+ with a guardian or 18+
+  without, no refunds or exchanges, not wheelchair accessible.
+- **Mom Nights Out**, Wednesday January 20, 2027, 7:00 PM - 8:30 PM, doors 45
+  minutes before the first show. Casey Balsham, Dena Blizzard, Liz Glazer,
+  Felicia Madison and Frenchie Ferenczi. $28.10 including $3.10 in fees, with
+  party bundles of four at $17.60 and eight at $14.97 if you are going as a
+  group. Two-item minimum, 16+ with a guardian or 18+ without, no refunds or
+  exchanges, not wheelchair accessible.
+
+**Peoples Improv Theater (The PIT)**, 154 W 29th St, Chelsea, is now a club in
+`clubs.json` with its policy taken from its own Theater FAQ page: no refunds on
+any purchase, though a credit may be issued if you call the box office at
+212-244-1722 before 6pm the day of the show; late seating is at the discretion
+of night management, and on a sold-out show unclaimed seats may go to the
+stand-by list; the stand-by list opens at the box office at 6:00PM the night of
+the show and is signed up in person, first come first served; the theater
+recommends audiences be 18+; it recommends arriving about 30 minutes early and
+notes that doors open right at show time; and all tickets and class prices are
+subject to processing fees. It stays out of `recurring.json` because its
+schedule is classes, jams and a changing mix of improv, musical improv and
+sketch shows rather than a fixed paid stand-up showcase.
+
+**One registry fix:** the PIT's venue row pointed at `thepitcomedy.com`, which
+does not resolve. The theater's own domain is **thepit-nyc.com**, and both the
+site and the calendar now point there.
