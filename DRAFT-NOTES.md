@@ -5733,3 +5733,46 @@ where they belong.
 `npm test` passes: `check: ok (130 picks, sitemap 8 pages, 24 scripts)`, 4
 warnings (three retirable posters and the standing freshness list). The
 horizon warning for week 6 is gone - that week now carries 11 picks.
+
+## 2026-12-12 (23:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs unverifiable (day 28, second pass)
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent, nothing left for
+Nick.** The Meta token is still dead - expired 2026-11-14 07:51:47 PST, now
+**day 28** - so both API reads failed with the expired-token error:
+`npm run ig-comments -- --list` and `npm run ig-messages -- --list` printed their
+fallback messages instead of a list. The comment side was then proven logged out
+three ways, every one against a positive control:
+
+- **In-page count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json` (never hand-typed): `checked=57 nonzero=0 badOg=0
+  dateMismatches=0`. Every response carried a real `og:description`, so no bad
+  shortcode slipped in and read as a zero. NASA control `DfahZrMjAqq` read
+  **948** before the sweep and **948** after it, in the same page context.
+- **Local Playwright rendered sweep** (`sweep_1212d.js`): `checked=57
+  nonzero=0 limited=1 errors=0`, control **948 comments / 11 extracted rows**
+  before and after. All 57 posts render "No comments yet." with `comment_count`
+  0, and **0** comment rows were extracted from any post.
+- **MCP browser, independent third read**: newest post `Dfp8nl3gMT6` renders
+  "No comments yet."; the Nov 4 post `DfVK817G-gr` still carries **"Comments on
+  this post have been limited."** - confirmed in the rendered DOM, and again
+  invisible to the `fetch()` count sweep. A limitation is a different fact from
+  an empty thread, so it is reported as a limitation, not a plain zero.
+
+**Grid diff clean.** `/standupcomedynyc/embed/` reports **57 posts**, matching the
+57 carousel entries in the log. The 10-post rail returns 10 codes and **every
+one is in our log** (0 unknown). The newest post on the account is still
+`Dfp8nl3gMT6` (Nov 12) - the feed is **30 days dark**, since the Meta token died
+and the 19:00 and 20:30 jobs have been unable to publish since.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` has no logged-out
+surface (it redirects to the Instagram login wall), and the token is confirmed
+dead at the API level, not just at the script level: `GET
+/v23.0/me?fields=id,username` on `graph.instagram.com` returns HTTP 400,
+`OAuthException` code **190**, "Session has expired on Saturday, 14-Nov-26
+07:51:47 PST"; the `/messages` endpoint returns the same. The last good API
+read was **2026-11-14 14:00 UTC** (0 conversations, 0 waiting on us). Nothing has
+been readable since, so no thread was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) - no replies were sent, so there is no
+"IG replies" commit to make and no Telegram message under the rule that Nick
+only hears from this job when something was sent or left for him.
