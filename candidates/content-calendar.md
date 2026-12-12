@@ -13,7 +13,7 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle Witt.
 
-## Week 1: Dec 12 to Dec 18 — 30 picks — 9 without artwork · 48 Eventbrite leads not yet reviewed
+## Week 1: Dec 12 to Dec 18 — 30 picks — 9 without artwork · 59 Eventbrite leads not yet reviewed
 
 - Sat Dec 12 5pm · doors 4:30pm — **Ali Macofsky & Super Special Guests** at Union Hall
 - Sat Dec 12 6:30pm · doors 6pm — **Eagle Witt** at St. Marks Comedy Club · NO ARTWORK
@@ -40,7 +40,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
 - Thu Dec 17 8:30pm · doors 8pm — **Landline Comedy at Wild East Brewing** at Wild East Brewing Co.
 - Thu Dec 17 8:30pm — **One in 35** at Whiskey Cellar NYC
 - Fri Dec 18 7pm · doors 6:15pm — **Comedy Night at Don't Tell Mama** at Don't Tell Mama
-- Fri Dec 18 8pm · doors 7:30pm — **FUNNY PEOPLE Live | Stand-Up Comedy on the Upper East Side** at Upper East Side Comedy Club
+- Fri Dec 18 8pm · doors 7:30pm — **FUNNY PEOPLE Live | Stand-Up Comedy on the Upper East Side** at Upper East Side Comedy Club · going fast · heat 25
 - Fri Dec 18 8pm · doors 7:30pm — **Two Birds with Megan Striff-Cave & The Ruckus** at Club Cumming
 - Fri Dec 18 8:30pm · doors 8pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Fri Dec 18 10pm · doors 9:30pm — **Friday Night Comedy | Late Night Stand-Up on the Upper East Side** at Upper East Side Comedy Club
@@ -56,7 +56,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
   - Sat Dec 12 8pm — Mike Burton, Mick Thomas, Connor O'Brien, Paul Mecurio, & Chuck Nice! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 12 8pm — The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
 
-## Week 2: Dec 19 to Dec 25 — 24 picks — 15 without artwork · 8 Eventbrite leads not yet reviewed
+## Week 2: Dec 19 to Dec 25 — 24 picks — 15 without artwork · 10 Eventbrite leads not yet reviewed
 
 - Sat Dec 19 4:30pm · doors 4pm — **Am I the asshole? Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 19 6:30pm · doors 6pm — **Outta Pocket Comedy Show** at St. Marks Comedy Club
@@ -85,13 +85,13 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
 
   Leads to review:
   - Sat Dec 19 8pm — Tom Van Horn, Jordan Rock, Craig Gass, Kerri Louise, & Nick Griffin! at Comic Strip Live · from $25.71 · has artwork
+  - Sat Dec 19 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
   - Sat Dec 19 10pm — QUENCH Presents Algo.Riddim: Epic B & Uproot Andy at Friends and Lovers · from $7.18 · has artwork
   - Sat Dec 19 10:30pm — Tom Van Horn, Jordan Rock, Kerri Louise, Craig Gass, & Nick Griffin! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 19 11pm — Reggae Rewind at Littlefield · from $18.71 · has artwork
   - Sun Dec 20 7pm — LPR Presents: The Slackers at Littlefield · from $0 · has artwork
   - Sun Dec 20 8pm — DF Sweedler, Howard Feller, Subhah Agarwal, Dan Naturman, & more! at Comic Strip Live · from $25.71 · has artwork
   - Mon Dec 21 8pm — Nick Tilleli! at Comic Strip Live · from $25.71 · has artwork
-  - Wed Dec 23 7:30pm — Review Mode with Carson Olshansky at Club Cumming · from $17.85 · has artwork
 
 ## Week 3: Dec 26 to Jan 1 — 25 picks — 12 without artwork · 3 Eventbrite leads not yet reviewed
 
@@ -173,13 +173,17 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
   Leads to review:
   - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $0 · has artwork
 
-## Week 6: Jan 16 to Jan 22 — 7 picks — only 7 picks; target 8 · 4 without artwork
+## Week 6: Jan 16 to Jan 22 — 11 picks — 4 without artwork
 
 - Sat Jan 16 4pm · doors 3:15pm — **Afternoon Delight** at West Side Comedy Club
 - Sat Jan 16 8:30pm · doors 7:30pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
 - Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sun Jan 17 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 - Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Tue Jan 19 7:30pm · doors 7pm — **BAGWORK with Ontonio Kareem** at Union Hall
+- Tue Jan 19 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Wed Jan 20 7pm · doors 6:15pm — **Mom Nights Out** at West Side Comedy Club
 - Thu Jan 21 7:30pm — **Two Dykes and a Mic: Soaking Wet Tour** at The Bell House · NO ARTWORK
+- Thu Jan 21 7:30pm · doors 7pm — **The Liva Experiment** at Union Hall
+- Fri Jan 22 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club
 
