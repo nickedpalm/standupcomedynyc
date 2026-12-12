@@ -18,7 +18,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
 - Sat Dec 12 5pm · doors 4:30pm — **Ali Macofsky & Super Special Guests** at Union Hall
 - Sat Dec 12 6:30pm · doors 6pm — **Eagle Witt** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 12 7:30pm — **Emily Wilson & Friends** at The Bell House
-- Sat Dec 12 7:30pm · doors 7pm — **BrownPoint Comedy NYC** at Alke Cafe
+- Sat Dec 12 8pm · doors 7pm — **BrownPoint Comedy NYC** at Alke Cafe
 - Sat Dec 12 8pm · doors 7:30pm — **Stand-Up Comedy NYC | Top Comedians on the Upper East Side** at Upper East Side Comedy Club
 - Sat Dec 12 8:30pm · doors 8pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
 - Sun Dec 13 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
