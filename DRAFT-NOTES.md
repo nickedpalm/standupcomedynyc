@@ -5670,3 +5670,66 @@ checked.
 `npm test` passes: `check: ok (131 picks, sitemap 8 pages, 24 scripts)`, 4
 warnings (all pre-existing: three retirable posters and the standing
 freshness list for January picks).
+
+## 2026-12-12 (14:00 UTC) — Instagram comment check, plus the stranded 11:00 edition recovered
+
+**Comment side: 0 unanswered across all 57 posts. Nothing replied, nothing left
+for Nick on the comment side.** The Meta token is still dead (expired
+2026-11-14 07:51 PST, day 28), so both API reads failed and the comment side was
+proven logged out three ways, each against a positive control: the in-page count
+sweep over shortcodes read straight out of `POSTED-IG.json` (57 checked, 0 with
+comments, 0 bad shortcodes, 0 date mismatches, NASA control `DfahZrMjAqq` reading
+947 before and after); the local Playwright rendered sweep (57 checked, 0 with
+comments, 1 limited post, 0 errors, control 947 comments / 11 rows before and
+after); and the MCP browser on the newest post `Dfp8nl3gMT6`, which renders "No
+comments yet." The Nov 4 post `DfVK817G-gr` still carries "Comments on this post
+have been limited" - a limitation, not an empty thread. `/embed/` reports 57
+posts, matching the 57 logged carousels. The DM inbox is unverifiable, not
+empty: there is no logged-out DM surface.
+
+**The 11:00 edition died at its tool cap and left the January week short.** Its
+run had verified four January shows and written them up, but never edited
+`picks.json`, so the 09:15 nightly would have shipped the tree under "Nightly:
+rotate expired picks" and week 6 (Jan 16-22) would have stayed at 7 picks, under
+the 8-pick floor. Every one of the four was re-verified here against a second
+surface before landing, not taken on the dead run's word:
+
+- **BAGWORK with Ontonio Kareem** - Union Hall, Tue Jan 19, doors 7pm, show
+  7:30pm, ends 9pm, $15.92 all-in. The Eventbrite listing's JSON-LD gives the
+  start and end times; its ticket-information endpoint reads `on_sale`, one
+  all-in class at $15.92, `hasAvailableTickets` true.
+- **The Liva Experiment** - Union Hall, Thu Jan 21, doors 7pm, show 7:30pm, ends
+  9pm, $15.92 all-in. Same two surfaces, same reading.
+- **Not Ripe Bananas** - West Side Comedy Club, Tue Jan 19, 8pm to 9:30pm, free.
+  The club's own show page gives the date and prints the end time.
+- **Late Night Stand-Up NYC** - Upper East Side Comedy Club, Fri Jan 22, doors
+  9:30pm, show 10pm to 11:30pm, $18.33 all-in (only the top tier is left of the
+  three the listing carries). The club's own shows page gives the date and the
+  lineup, the Eventbrite listing confirms the run, and its
+  ticket-information endpoint reads `on_sale` with tickets available.
+
+The same Jan 22 8pm show was **held**: its ticket page reads `SoldOut` and
+`sales_ended`, so it does not go on the board.
+
+**Four pieces of official artwork**, each with a `POSTER-SOURCES.json` record
+carrying its own sha256, and each read back by eye: the BAGWORK flyer (Union
+Hall, Ontonio Kareem), The Liva Experiment flyer (magenta and green, Union Hall
+logo), the room's own Late Night Stand-Up NYC flyer for Jan 22, and the
+Not Ripe Bananas weekly card (bananas, "NOT RIPE JOKES EVERY TUESDAY" - the show
+runs every Tuesday, so the card names no calendar date).
+
+### One correction that reaches readers: Not Ripe Bananas is not minimum-free
+
+Three of the four Not Ripe Bananas picks on the board said "no cover, no drink or
+food minimum", quoting the show's own description. The room's own checkout
+disagrees. On every one of the four dates - Dec 15, Dec 22, Dec 29 and Jan 19 -
+the checkout prints **"Requirements: 2 item minimum per person"**. The copy is
+the show's; the minimum is what the room enforces at the till. The price label
+now reads "Free (no cover; the room's checkout prints a 2 item minimum per
+person)" on all four, and each verification note records that the two surfaces
+disagree rather than picking a side. The show's own words stay in the blurb,
+where they belong.
+
+`npm test` passes: `check: ok (130 picks, sitemap 8 pages, 24 scripts)`, 4
+warnings (three retirable posters and the standing freshness list). The
+horizon warning for week 6 is gone - that week now carries 11 picks.
