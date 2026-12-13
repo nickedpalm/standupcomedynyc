@@ -11,9 +11,9 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle Witt.
+Ranked 28; run 7, reuse 0, skip 21; ~189,000 tokens saved. No recent data: Clint Coley, Paula J. Leon, Mario Pisano.
 
-## Week 1: Dec 13 to Dec 19 — 30 picks — 12 without artwork · 46 Eventbrite leads not yet reviewed
+## Week 1: Dec 13 to Dec 19 — 30 picks — 12 without artwork · 59 Eventbrite leads not yet reviewed
 
 - Sun Dec 13 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sun Dec 13 6pm · doors 5pm — **Clint Coley** at The Bell House
@@ -56,7 +56,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
   - Sun Dec 13 8pm — Dinner for One Presents: PRESENTS! at Littlefield · from $18.71 · has artwork
   - Sun Dec 13 8pm — DF Sweedler, Tobin Miller, Vanessa Hollingshead, Harrison Greenbaum, more! at Comic Strip Live · from $25.71 · has artwork
 
-## Week 2: Dec 20 to Dec 26 — 22 picks — 12 without artwork · 6 Eventbrite leads not yet reviewed
+## Week 2: Dec 20 to Dec 26 — 22 picks — 12 without artwork · 9 Eventbrite leads not yet reviewed
 
 - Sun Dec 20 4pm — **Laughing Buddha Comedy** at New York Comedy Club (Upper West Side)
 - Sun Dec 20 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -87,7 +87,9 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
   - Mon Dec 21 8pm — Nick Tilleli! at Comic Strip Live · from $25.71 · has artwork
   - Tue Dec 22 8pm — Barry Weintraub, Harrison Greenbaum, Alli Breen, Mike Yard, Marla Schultz,+ at Comic Strip Live · from $25.71 · has artwork
   - Wed Dec 23 7:30pm — Review Mode with Carson Olshansky at Club Cumming · from $17.85 · has artwork
-  - Sat Dec 26 11pm — Dancehall Forever at Littlefield · from $0 · has artwork
+  - Wed Dec 23 8pm — Tom Van Horn, Jason Choi, Jordan Rock, Vanessa Hollingshead, Mike Yard, +! at Comic Strip Live · from $25.71 · has artwork
+  - Thu Dec 24 7:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
+  - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
 
 ## Week 3: Dec 27 to Jan 2 — 24 picks — 10 without artwork · 2 Eventbrite leads not yet reviewed
 
@@ -145,7 +147,7 @@ Ranked 25; run 5, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Eagle
 - Sat Jan 9 10pm — **50FJ FEST: THE DIRTY 30!** at The Bell House · going fast · heat 25
 
   Leads to review:
-  - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $0 · has artwork
+  - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $28.52 · has artwork
 
 ## Week 5: Jan 10 to Jan 16 — 16 picks — 8 without artwork
 

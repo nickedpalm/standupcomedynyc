@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T11:06:23.163Z",
- "performers_considered": 25,
+ "generated_at": "2026-12-13T11:14:38.359Z",
+ "performers_considered": 28,
  "shortlist": [
   {
    "name": "Ralph Barbosa",
-   "priority": 120
+   "priority": 135
   },
   {
    "name": "Gavin Matts",
@@ -15,59 +15,74 @@
    "priority": 100
   },
   {
-   "name": "Ryan Davis",
-   "priority": 46
+   "name": "Mike Feeney",
+   "priority": 40
   },
   {
    "name": "Clint Coley",
    "priority": 35
   },
   {
-   "name": "Mike Feeney",
-   "priority": 35
-  },
-  {
-   "name": "Eagle Witt",
+   "name": "Paula J. Leon",
    "priority": 30
   },
   {
-   "name": "Econ LOL",
+   "name": "Mario Pisano",
+   "priority": 30
+  },
+  {
+   "name": "Person Place Thing",
    "priority": 20
   },
   {
-   "name": "Nico Carney",
+   "name": "Talking",
    "priority": 20
   },
   {
-   "name": "Conor Janda",
+   "name": "Dolphins",
    "priority": 20
   }
  ],
  "run": [
   {
-   "name": "Ryan Davis",
-   "priority": 46,
+   "name": "Mike Feeney",
+   "priority": 40,
    "next": {
-    "id": "ryan-davis-brooklyn-improv-2026-12-11",
-    "date": "2026-12-11",
-    "venue": "Brooklyn Improv",
-    "days": 1,
+    "id": "mike-feeney-without-a-parachute-nycc-2026-12-13",
+    "date": "2026-12-13",
+    "venue": "New York Comedy Club (Midtown)",
+    "days": 0,
     "featured": false,
     "poster": true,
     "demand": null
    },
    "cheap_signals": [
-    "Reddit: 2 posts in 30 days, 57 upvotes (top: r/PodcastSnarks)"
+    "Reddit: 1 post in 30 days, 0 upvotes (top: r/ToolBand)"
    ],
    "reason": "show within 3 days and not yet decided"
   },
   {
-   "name": "Eagle Witt",
+   "name": "Clint Coley",
+   "priority": 35,
+   "next": {
+    "id": "clint-coley-bell-house-2026-12-13",
+    "date": "2026-12-13",
+    "venue": "The Bell House",
+    "days": 0,
+    "featured": false,
+    "poster": true,
+    "demand": null
+   },
+   "cheap_signals": [],
+   "reason": "show within 3 days and not yet decided"
+  },
+  {
+   "name": "Paula J. Leon",
    "priority": 30,
    "next": {
-    "id": "eagle-witt-st-marks-2026-12-12",
-    "date": "2026-12-12",
-    "venue": "St. Marks Comedy Club",
+    "id": "double-edged-paula-j-leon-mario-pisano-nycc-2026-12-15",
+    "date": "2026-12-15",
+    "venue": "New York Comedy Club (Upper West Side)",
     "days": 2,
     "featured": false,
     "poster": false,
@@ -77,43 +92,58 @@
    "reason": "show within 3 days and not yet decided"
   },
   {
-   "name": "Econ LOL",
-   "priority": 20,
+   "name": "Mario Pisano",
+   "priority": 30,
    "next": {
-    "id": null,
-    "date": "2026-12-11",
-    "venue": "Caveat",
-    "days": 1,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "show within 3 days and not yet decided"
-  },
-  {
-   "name": "Nico Carney",
-   "priority": 20,
-   "next": {
-    "id": null,
-    "date": "2026-12-11",
-    "venue": "Union Hall",
-    "days": 1,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "show within 3 days and not yet decided"
-  },
-  {
-   "name": "Conor Janda",
-   "priority": 20,
-   "next": {
-    "id": null,
-    "date": "2026-12-12",
-    "venue": "Union Hall",
+    "id": "double-edged-paula-j-leon-mario-pisano-nycc-2026-12-15",
+    "date": "2026-12-15",
+    "venue": "New York Comedy Club (Upper West Side)",
     "days": 2,
+    "featured": false,
+    "poster": false,
+    "demand": null
+   },
+   "cheap_signals": [],
+   "reason": "show within 3 days and not yet decided"
+  },
+  {
+   "name": "Person Place Thing",
+   "priority": 20,
+   "next": {
+    "id": null,
+    "date": "2026-12-13",
+    "venue": "Caveat",
+    "days": 0,
+    "lead": true
+   },
+   "cheap_signals": [
+    "Eventbrite lead only"
+   ],
+   "reason": "show within 3 days and not yet decided"
+  },
+  {
+   "name": "Talking",
+   "priority": 20,
+   "next": {
+    "id": null,
+    "date": "2026-12-13",
+    "venue": "Caveat",
+    "days": 0,
+    "lead": true
+   },
+   "cheap_signals": [
+    "Eventbrite lead only"
+   ],
+   "reason": "show within 3 days and not yet decided"
+  },
+  {
+   "name": "Dolphins",
+   "priority": 20,
+   "next": {
+    "id": null,
+    "date": "2026-12-13",
+    "venue": "Caveat",
+    "days": 0,
     "lead": true
    },
    "cheap_signals": [
@@ -122,32 +152,11 @@
    "reason": "show within 3 days and not yet decided"
   }
  ],
- "reuse": [
-  {
-   "name": "Clint Coley",
-   "priority": 35,
-   "cached": {
-    "at": "2026-12-03T11:31:54.476Z",
-    "age_days": 7,
-    "fresh": true,
-    "note": "No recent data at all: Reddit came back HTTP 404 and Hacker News found zero stories for the name, so his Bell House Dec 13 6pm set rests on the room's own calendar, which lists the hour and the ticket page."
-   }
-  },
-  {
-   "name": "Mike Feeney",
-   "priority": 35,
-   "cached": {
-    "at": "2026-12-05T11:32:50.911Z",
-    "age_days": 5,
-    "fresh": true,
-    "note": "Almost nothing recent: Reddit came back HTTP 429 and Hacker News' single hit was a false positive (a Zen 6 podcast with AMD's Mike Clark), so his Dec 13 Without A Parachute hour at New York Comedy Club rests on the club's own event page rather than on buzz."
-   }
-  }
- ],
+ "reuse": [],
  "skip": [
   {
    "name": "Ralph Barbosa",
-   "priority": 120,
+   "priority": 135,
    "reason": "already sold out; research cannot change the call"
   },
   {
@@ -161,26 +170,6 @@
    "reason": "already sold out; research cannot change the call"
   },
   {
-   "name": "Liza Treyger",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Person Place Thing",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Talking",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Dolphins",
-   "priority": 20,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
    "name": "Brian Furey",
    "priority": 20,
    "reason": "outside the top 10 by cheap ranking"
@@ -191,13 +180,23 @@
    "reason": "outside the top 10 by cheap ranking"
   },
   {
-   "name": "Paula J. Leon",
-   "priority": 15,
+   "name": "Jo March Madness",
+   "priority": 20,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
-   "name": "Mario Pisano",
-   "priority": 15,
+   "name": "Charlie Bardey",
+   "priority": 20,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Sing",
+   "priority": 20,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Tell",
+   "priority": 20,
    "reason": "outside the top 10 by cheap ranking"
   },
   {
@@ -226,6 +225,26 @@
    "reason": "outside the top 10 by cheap ranking"
   },
   {
+   "name": "Afternoon Delight",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Mom Nights Out",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Caitlin Cook",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Holmes Street",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
    "name": "Reggae Rewind",
    "priority": 5,
    "reason": "outside the top 10 by cheap ranking"
@@ -234,11 +253,18 @@
    "name": "Abby Govindan",
    "priority": 0,
    "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Dancehall Forever",
+   "priority": -10,
+   "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 180000,
- "estimate_basis": "9000 tokens per last30days run, 20 runs avoided out of 25",
+ "estimated_tokens_saved": 189000,
+ "estimate_basis": "9000 tokens per last30days run, 21 runs avoided out of 28",
  "no_recent_data": [
-  "Eagle Witt"
+  "Clint Coley",
+  "Paula J. Leon",
+  "Mario Pisano"
  ]
 }

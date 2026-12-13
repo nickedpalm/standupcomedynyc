@@ -20,3 +20,7 @@ candidates/ev*.json
 !candidates/eventbrite.json
 candidates/wscc_payload.json
 workspace/tmp/
+# Research scratch at the repo root (.scratch/). The 09:15 nightly Action does
+# `git add -A`, so anything left untracked here would be committed and pushed to
+# the public repo. Same rule as candidates/ above.
+.scratch/

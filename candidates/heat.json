@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:24:46.455Z",
+ "generated_at": "2026-12-13T11:07:19.490Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -18,7 +18,14 @@
     "views_prior_30d": 3972,
     "change": -27
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Ralph Barbosa",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -50,7 +57,14 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -66,7 +80,14 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Alyce Chan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -179,7 +200,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -195,7 +223,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -211,7 +246,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
    ]
@@ -232,7 +274,14 @@
     "views_prior_30d": 13793,
     "change": -11
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Jessica Kirson",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "Wikipedia: 410 views a day"
    ]
@@ -248,9 +297,76 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "4 listings this month"
+   ]
+  },
+  {
+   "id": "mike-feeney-without-a-parachute-nycc-2026-12-13",
+   "title": "Mike Feeney: Without A Parachute (Unscripted Stand-Up & Crowd Work)",
+   "venue": "New York Comedy Club (Midtown)",
+   "date": "2026-12-13",
+   "heat": 5,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Mike Feeney",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Mike Feeney",
+    "posts_30d": 1,
+    "upvotes": 0,
+    "comments": 17,
+    "subreddits": [
+     "ToolBand"
+    ],
+    "top": {
+     "title": "On today’s episode of @ruinsomeonesdayshow comedian Mike Feeney said tool is overrated?!? He is insane.",
+     "subreddit": "ToolBand",
+     "score": 0,
+     "url": "https://www.reddit.com/r/ToolBand/comments/1yip8sx/on_todays_episode_of_ruinsomeonesdayshow_comedian/"
+    }
+   },
+   "reasons": [
+    "Reddit: 1 post in 30 days, 0 upvotes (top: r/ToolBand)"
+   ]
+  },
+  {
+   "id": "nice-try-nycc-east-village-2026-12-22",
+   "title": "Nice Try",
+   "venue": "New York Comedy Club (East Village)",
+   "date": "2026-12-22",
+   "heat": 5,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Nice Try",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Nice Try",
+    "posts_30d": 1,
+    "upvotes": 6,
+    "comments": 0,
+    "subreddits": [
+     "ihatethissmug"
+    ],
+    "top": {
+     "title": "i hate it when people (especially corporations) are like “nice try” even though I FAILED",
+     "subreddit": "ihatethissmug",
+     "score": 6,
+     "url": "https://www.reddit.com/r/ihatethissmug/comments/1yjhfox/i_hate_it_when_people_especially_corporations_are/"
+    }
+   },
+   "reasons": [
+    "Reddit: 1 post in 30 days, 6 upvotes (top: r/ihatethissmug)"
    ]
   },
   {
@@ -278,21 +394,14 @@
    "second_show": false,
    "performer": "Clint Coley",
    "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "mike-feeney-without-a-parachute-nycc-2026-12-13",
-   "title": "Mike Feeney: Without A Parachute (Unscripted Stand-Up & Crowd Work)",
-   "venue": "New York Comedy Club (Midtown)",
-   "date": "2026-12-13",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Mike Feeney",
-   "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Clint Coley",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -334,7 +443,14 @@
    "second_show": false,
    "performer": "Double Edged",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Double Edged",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -614,7 +730,14 @@
    "second_show": false,
    "performer": "Martin Urbano",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Martin Urbano",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -716,7 +839,14 @@
    "second_show": false,
    "performer": "Sunday Funday",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Sunday Funday",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -771,20 +901,6 @@
    "availability": null,
    "second_show": false,
    "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "nice-try-nycc-east-village-2026-12-22",
-   "title": "Nice Try",
-   "venue": "New York Comedy Club (East Village)",
-   "date": "2026-12-22",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Nice Try",
    "wikipedia": null,
    "reddit": null,
    "reasons": []
@@ -974,7 +1090,14 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Famous Last Words",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1022,7 +1145,14 @@
    "second_show": false,
    "performer": "Grace Bahler's Braided",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Grace Bahler's Braided",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1080,7 +1210,14 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Wednesday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1124,7 +1261,14 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Best Year Ever",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1198,7 +1342,14 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Immigrant Jam",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1332,7 +1483,14 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Yurie Collins",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1362,7 +1520,14 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Joey Avery",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1646,7 +1811,14 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Abby Govindan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1702,7 +1874,14 @@
    "second_show": false,
    "performer": "Afternoon Delight",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Afternoon Delight",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1788,7 +1967,14 @@
    "second_show": false,
    "performer": "Mom Nights Out",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Mom Nights Out",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
