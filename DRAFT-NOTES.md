@@ -5870,3 +5870,47 @@ bets." and its rundown lists the same four. Caption proof-read with
 `--dry-run` before the attempt — all four blurbs whole, no double-escaped
 unicode. The cover artwork is the Bell House / Live Nation Clint Coley image;
 the wordmark chip sits on clean black and obscures no flyer text.
+
+## 2026-12-13 (20:30 UTC) — Instagram story: frame rendered and published to the site, the post did not go up (day 30)
+
+**Frame: live. Post: failed.** The Meta token has been dead since
+2026-11-14 07:51 PST, now **day 30**.
+
+`npm run ig-card -- --story` rendered one 1080x1920 frame with **4 picks** —
+Down Bad Comedy Show (St. Marks Comedy Club, East Village, 5:30), Clint Coley
+(The Bell House, Gowanus, 6pm), Mike Feeney: Without A Parachute (New York
+Comedy Club Midtown, Kips Bay, 7pm) and John Oliver & Seth Meyers (Beacon
+Theatre, Upper West Side, 7:30). `npm test` passed at 124 picks (4 pre-existing
+warnings only). The frame was committed and pushed as "IG story for tonight"
+(`adf79f0e`) and the URL returned 200 `image/jpeg` after the 90-second wait.
+
+Read back with `vision_analyze`: clean — the TONIGHT badge, the "SUNDAY,
+DECEMBER 13" line, all four rows and the footer pill are legible, the Bell
+House flyer survives the 9:16 crop, no overlap, no literal `\uXXXX` escapes.
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Sunday, 13-Dec-26 12:32:31 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username` on
+`graph.instagram.com` returns HTTP 400, `OAuthException` code **190**, the same
+expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the same
+184-char value and that file's mtime is still 2026-09-20, so **no new token
+has landed**.
+
+**The carousel the 19:00 run owed was also attempted once** and failed with
+the identical expiry. A failed publish writes nothing, so there is no
+double-post risk in attempting it. `POSTED-IG.json` stayed byte-identical to
+HEAD at **112 entries** (last post 2026-11-12), so there is **no "IG post log"
+commit and no empty commit to force**. The feed is **30 days dark**.
+
+The frame and the caption agree at 4: the story caption's first line is
+"Sunday night. 4 good bets." and its rundown lists the same four shows, each
+blurb whole. Caption proof-read with `--dry-run` before the attempt.
+
+**One thing Nick has to do:** put a fresh token in
+`/opt/data/profiles/comedy/.env` as `IG_ACCESS_TOKEN`. Everything else is
+staged and live, so a catch-up publish is two commands away.
