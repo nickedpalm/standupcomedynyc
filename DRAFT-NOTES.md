@@ -5831,3 +5831,42 @@ message "Nightly: rotate expired picks". I scanned them for credentials first
 again. Verified: `git check-ignore -v .scratch/tixkey.py` matches the new rule,
 and `git add -A --dry-run` no longer lists any `.scratch/` file. The same rule
 is now written into the site skill.
+
+## 2026-12-13 (19:00 UTC) — Instagram carousel: cards rendered and published to the site, the post did not go up (day 29)
+
+**Cards: live. Post: failed.** The Meta token has been dead since
+2026-11-14 07:51 PST, now **day 29**.
+
+`npm run ig-card -- --tonight --photo` rendered 5 cards — the cover plus four
+picks: Down Bad Comedy Show (St. Marks, 5:30), Clint Coley (The Bell House,
+6pm), Mike Feeney: Without A Parachute (New York Comedy Club Midtown, 7pm) and
+John Oliver & Seth Meyers (Beacon Theatre, 7:30). Three are photo-first; Down
+Bad Comedy Show has no poster and fell back to the paper card. `npm test`
+passed at 124 picks. The cards were committed and pushed as "IG cards for
+tonight" (`21068dbf`) and all five URLs returned 200 `image/jpeg` after the
+90-second wait.
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Sunday, 13-Dec-26 11:03:16 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
+on `graph.instagram.com` returns HTTP 400, `OAuthException` code **190**, the
+same expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the
+same 184-char value and that file's mtime is still 2026-09-20, so no new token
+has landed. **Only Nick can mint a new one**, as `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env`.
+
+`POSTED-IG.json` stayed byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there is **no "IG post log" commit and no empty commit to
+force**. The feed is **29 days dark**.
+
+The cover and the caption agree at 4: the cover reads "4 SHOWS WORTH YOUR
+SUNDAY" and lists all four, the caption's first line is "Sunday night. 4 good
+bets." and its rundown lists the same four. Caption proof-read with
+`--dry-run` before the attempt — all four blurbs whole, no double-escaped
+unicode. The cover artwork is the Bell House / Live Nation Clint Coley image;
+the wordmark chip sits on clean black and obscures no flyer text.
