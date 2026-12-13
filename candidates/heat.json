@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:32:15.478Z",
+ "generated_at": "2026-12-13T09:24:46.455Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -14,18 +14,11 @@
    "performer": "Ralph Barbosa",
    "wikipedia": {
     "title": "Ralph Barbosa",
-    "views_30d": 2920,
-    "views_prior_30d": 4111,
-    "change": -29
+    "views_30d": 2881,
+    "views_prior_30d": 3972,
+    "change": -27
    },
-   "reddit": {
-    "phrase": "Ralph Barbosa",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -57,14 +50,7 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Gavin Matts",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -80,14 +66,23 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Alyce Chan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
+   "reasons": [
+    "sold out on the ticket page"
+   ]
+  },
+  {
+   "id": "late-night-stand-up-nyc-upper-east-side-2027-01-22",
+   "title": "Late Night Stand-Up NYC | Comedy on the Upper East Side",
+   "venue": "Upper East Side Comedy Club",
+   "date": "2027-01-22",
+   "heat": 100,
+   "demand": "sold_out",
+   "availability": "SoldOut",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -184,14 +179,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "4 listings this month"
    ]
@@ -207,14 +195,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "4 listings this month"
    ]
@@ -230,14 +211,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "4 listings this month"
    ]
@@ -254,20 +228,13 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 12495,
-    "views_prior_30d": 13738,
-    "change": -9
+    "views_30d": 12303,
+    "views_prior_30d": 13793,
+    "change": -11
    },
-   "reddit": {
-    "phrase": "Jessica Kirson",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
-    "Wikipedia: 417 views a day"
+    "Wikipedia: 410 views a day"
    ]
   },
   {
@@ -281,144 +248,10 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "4 listings this month"
    ]
-  },
-  {
-   "id": "mike-feeney-without-a-parachute-nycc-2026-12-13",
-   "title": "Mike Feeney: Without A Parachute (Unscripted Stand-Up & Crowd Work)",
-   "venue": "New York Comedy Club (Midtown)",
-   "date": "2026-12-13",
-   "heat": 5,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Mike Feeney",
-   "wikipedia": null,
-   "reddit": {
-    "phrase": "Mike Feeney",
-    "posts_30d": 1,
-    "upvotes": 0,
-    "comments": 16,
-    "subreddits": [
-     "ToolBand"
-    ],
-    "top": {
-     "title": "On today’s episode of @ruinsomeonesdayshow comedian Mike Feeney said tool is overrated?!? He is insane.",
-     "subreddit": "ToolBand",
-     "score": 0,
-     "url": "https://www.reddit.com/r/ToolBand/comments/1yip8sx/on_todays_episode_of_ruinsomeonesdayshow_comedian/"
-    }
-   },
-   "reasons": [
-    "Reddit: 1 post in 30 days, 0 upvotes (top: r/ToolBand)"
-   ]
-  },
-  {
-   "id": "ali-macofsky-union-hall-2026-12-12",
-   "title": "Ali Macofsky & Super Special Guests",
-   "venue": "Union Hall",
-   "date": "2026-12-12",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "eagle-witt-st-marks-2026-12-12",
-   "title": "Eagle Witt",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-12",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Eagle Witt",
-   "wikipedia": null,
-   "reddit": {
-    "phrase": "Eagle Witt",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": []
-  },
-  {
-   "id": "emily-wilson-friends-bell-house-2026-12-12",
-   "title": "Emily Wilson & Friends",
-   "venue": "The Bell House",
-   "date": "2026-12-12",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "brownpoint-comedy-alke-cafe-2026-12-12",
-   "title": "BrownPoint Comedy NYC",
-   "venue": "Alke Cafe",
-   "date": "2026-12-12",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "stand-up-comedy-nyc-top-comedians-uesc-2026-12-12",
-   "title": "Stand-Up Comedy NYC | Top Comedians on the Upper East Side",
-   "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-12",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "speakeasy-saturday-night-st-marks-2026-12-12",
-   "title": "Speakeasy Saturday Night",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-12",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "down-bad-comedy-show-st-marks-2026-12-13",
@@ -445,14 +278,21 @@
    "second_show": false,
    "performer": "Clint Coley",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Clint Coley",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "mike-feeney-without-a-parachute-nycc-2026-12-13",
+   "title": "Mike Feeney: Without A Parachute (Unscripted Stand-Up & Crowd Work)",
+   "venue": "New York Comedy Club (Midtown)",
+   "date": "2026-12-13",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Mike Feeney",
+   "wikipedia": null,
+   "reddit": null,
    "reasons": []
   },
   {
@@ -494,14 +334,7 @@
    "second_show": false,
    "performer": "Double Edged",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Double Edged",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -781,14 +614,7 @@
    "second_show": false,
    "performer": "Martin Urbano",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Martin Urbano",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -890,14 +716,7 @@
    "second_show": false,
    "performer": "Sunday Funday",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Sunday Funday",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -967,14 +786,7 @@
    "second_show": false,
    "performer": "Nice Try",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Nice Try",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1162,14 +974,7 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Famous Last Words",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1217,14 +1022,7 @@
    "second_show": false,
    "performer": "Grace Bahler's Braided",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Grace Bahler's Braided",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1282,14 +1080,7 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Wednesday Favs",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1333,14 +1124,7 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Best Year Ever",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1414,14 +1198,7 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Immigrant Jam",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1555,14 +1332,7 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Yurie Collins",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1592,14 +1362,7 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Joey Avery",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1883,14 +1646,7 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Abby Govindan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1946,14 +1702,7 @@
    "second_show": false,
    "performer": "Afternoon Delight",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Afternoon Delight",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2039,14 +1788,7 @@
    "second_show": false,
    "performer": "Mom Nights Out",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Mom Nights Out",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2068,22 +1810,6 @@
    "title": "The Liva Experiment",
    "venue": "Union Hall",
    "date": "2027-01-21",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "late-night-stand-up-nyc-upper-east-side-2027-01-22",
-   "title": "Late Night Stand-Up NYC | Comedy on the Upper East Side",
-   "venue": "Upper East Side Comedy Club",
-   "date": "2027-01-22",
    "heat": 0,
    "demand": null,
    "availability": "InStock",
