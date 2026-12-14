@@ -6098,3 +6098,69 @@ Comedy Club's own listing and Eventbrite disagree on whether its Jan 21-23
 shows are on sale, so they need a real edit rather than a commit. They stay
 untracked, and the new 25 MiB guard means they are safe to leave there: even if
 the nightly Action picks them up, none of them can break the deploy.
+
+## 2026-12-14 (19:00 UTC) — Instagram carousel: cards live, the post did not go up (day 31), and two board errors fixed while reading tonight's sources
+
+**Cards: live. Post: failed.** The Meta token has been dead since
+2026-11-14 07:51 PST, now **day 31**.
+
+`npm run ig-card -- --tonight --photo` rendered **3 cards** — the cover plus two
+picks: $3 Monday Night StandUp Show (St. Marks, 7:30pm) and A TRUE YORK COMEDY
+EXPERIENCE (St. Marks, 9:30pm). Ralph Barbosa at the Bell House (10pm) is
+`sold_out`, so it stays on the board with its Sold out tag and out of the
+carousel, as the rules require. `npm test` passed at 122 picks. The cards were
+committed and pushed as "IG cards for tonight" (`9470947f`) and all three URLs
+returned 200 `image/jpeg` after the 90-second wait.
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Monday, 14-Dec-26 11:14:24 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username` on
+`graph.instagram.com` returns HTTP 400, `OAuthException` code **190**, the same
+expiry stamp. `POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last
+post 2026-11-12), so there is **no "IG post log" commit and no empty commit to
+force**. The feed is **31 days dark**.
+
+**Two real board errors found by reading tonight's sources.** The token being
+dead does not make the copy safe to publish, and `check.js` catches
+describe-only copy and unearned scarcity claims, never a false fact. Reading
+St. Marks' own pages for tonight found both:
+
+1. **A show tonight was missing from the board.** The club's own show page for
+   Monday December 14 lists **A TRUE YORK COMEDY EXPERIENCE at 9:30pm, doors
+   9pm, ending 11:00pm** — eight comics (Mariel O'Reilly, Sienna Hubert-Ross,
+   Danny Carabano, Macy Kwok, Alexis Carabano, Jake Domanski, Reuben Egan, Riley
+   Flanagan). The board had every other A TRUE YORK date in December
+   (Dec 10, 15, 16, 18, 21, 22, 23, 24, 26, 28, 29, 30) and not this one.
+   Added as `a-true-york-st-marks-2026-12-14` at **$15 all-in** (the page's
+   checkout prints 1 x Ticket $13.00 + Service Fee $2.00, free popcorn, two-drink
+   minimum, ages 18+). Before tonight's board, the site showed a Monday with one
+   7:30 show and nothing after it.
+2. **A false claim in a blurb that was about to go on Instagram.** The $3
+   Monday show's blurb called it "the cheapest seat on the whole board". The
+   board lists **six free upcoming picks** (West Side's Not Ripe Bananas, Wild
+   East's Landline, Plain Slice at Fort Hamilton), so the claim is false on its
+   face. Rewritten to sell what the page actually prints: the three-dollar
+   ticket, the two-drink minimum that is the rest of the bill, and ninety
+   minutes in the brick room. The **January 18 sibling pick** carried the same
+   claim ("the cheapest ticket we list") and was rewritten the same way. Both
+   were re-verified against their own show pages today, which is also why their
+   `verified_at` moved to 2026-12-14 and both now carry a `verification_note`.
+
+The $3 pick's `price_label` also went from `$3` to `$3 (fees included)`: the
+checkout prints a $1.00 ticket plus a $2.00 service fee for a $3.00 total, and
+the label now says what the reader pays.
+
+**The board's own order is now correct.** The new 9:30pm pick was inserted
+between the 7:30pm and the 10pm ones so `picks.json` stays in date and
+start-time order.
+
+**Cover and caption agree at two.** The cover reads "2 SHOWS WORTH YOUR MONDAY"
+and lists the same two; the caption's first line is "Monday night. Two good
+bets." and its rundown lists both blurbs whole. Caption proof-read with
+`--dry-run`. Cards read back with `vision_analyze`: clean, no literal escapes,
+no overlap, no cut-off text.
