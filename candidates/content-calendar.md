@@ -11,11 +11,12 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 28; run 7, reuse 0, skip 21; ~189,000 tokens saved. No recent data: Clint Coley, Paula J. Leon, Mario Pisano.
+Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula J. Leon, Mario Pisano.
 
-## Week 1: Dec 14 to Dec 20 — 31 picks — 15 without artwork · 53 Eventbrite leads not yet reviewed
+## Week 1: Dec 14 to Dec 20 — 32 picks — 16 without artwork · 58 Eventbrite leads not yet reviewed
 
 - Mon Dec 14 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Mon Dec 14 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Mon Dec 14 10pm · doors 9:30pm — **Ralph Barbosa** at The Bell House · SOLD OUT · heat 100
 - Tue Dec 15 7:30pm — **Double Edged: Paula J. Leon and Mario Pisano** at New York Comedy Club (Upper West Side) · NO ARTWORK
 - Tue Dec 15 7:30pm — **How Nick Stole Christmas: A Christmas Comedy Cabaret** at The Bell House
@@ -57,7 +58,7 @@ Ranked 28; run 7, reuse 0, skip 21; ~189,000 tokens saved. No recent data: Clint
   - Mon Dec 14 9:30pm — Jo March Madness at Caveat · from $18.76 · has artwork
   - Mon Dec 14 10pm — Untitled New Miss Claus Musical (second show added) at Union Hall · from $19.26 · has artwork
 
-## Week 2: Dec 21 to Dec 27 — 19 picks — 10 without artwork · 7 Eventbrite leads not yet reviewed
+## Week 2: Dec 21 to Dec 27 — 19 picks — 10 without artwork · 10 Eventbrite leads not yet reviewed
 
 - Mon Dec 21 7:30pm — **Good Eggs Presented by Mark Normand, Gary Vider, Matt Ruby** at New York Comedy Club (Upper West Side)
 - Mon Dec 21 8pm · doors 7pm — **R&B Karaoke and Comedy Hosted by Monifah and Jamie Roberts** at Comedy In Harlem · NO ARTWORK
@@ -85,10 +86,11 @@ Ranked 28; run 7, reuse 0, skip 21; ~189,000 tokens saved. No recent data: Clint
   - Wed Dec 23 7:30pm — Review Mode with Carson Olshansky at Club Cumming · from $17.85 · has artwork
   - Wed Dec 23 8pm — Tom Van Horn, Jason Choi, Jordan Rock, Vanessa Hollingshead, Mike Yard, +! at Comic Strip Live · from $25.71 · has artwork
   - Thu Dec 24 7:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
+  - Thu Dec 24 9:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, Mike Yard! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
-  - Sat Dec 26 11pm — Dancehall Forever at Littlefield · from $0 · has artwork
+  - Sat Dec 26 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
 
-## Week 3: Dec 28 to Jan 3 — 24 picks — 8 without artwork · 2 Eventbrite leads not yet reviewed
+## Week 3: Dec 28 to Jan 3 — 24 picks — 8 without artwork · 3 Eventbrite leads not yet reviewed
 
 - Mon Dec 28 7:30pm · doors 7pm — **Famous Last Words** at Union Hall
 - Tue Dec 29 7:30pm · doors 7pm — **PRETTY MAJOR Hosted by Jay Jurden** at Union Hall
@@ -117,6 +119,7 @@ Ranked 28; run 7, reuse 0, skip 21; ~189,000 tokens saved. No recent data: Clint
 
   Leads to review:
   - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
+  - Wed Dec 30 8pm — THE SLOPPY BOYS at Littlefield · from $26.42 · has artwork
   - Wed Dec 30 9pm — Is This Gay? (with Evan Lazarus & Erik Martini) at Club Cumming · from $17.85 · has artwork
 
 ## Week 4: Jan 4 to Jan 10 — 23 picks — 8 without artwork · 1 Eventbrite lead not yet reviewed
@@ -165,7 +168,7 @@ Ranked 28; run 7, reuse 0, skip 21; ~189,000 tokens saved. No recent data: Clint
 - Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sun Jan 17 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 
-## Week 6: Jan 18 to Jan 24 — 7 picks — only 7 picks; target 8 · 2 without artwork · weekend is thin
+## Week 6: Jan 18 to Jan 24 — 8 picks — 2 without artwork
 
 - Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Tue Jan 19 7:30pm · doors 7pm — **BAGWORK with Ontonio Kareem** at Union Hall
@@ -173,5 +176,6 @@ Ranked 28; run 7, reuse 0, skip 21; ~189,000 tokens saved. No recent data: Clint
 - Wed Jan 20 7pm · doors 6:15pm — **Mom Nights Out** at West Side Comedy Club
 - Thu Jan 21 7:30pm — **Two Dykes and a Mic: Soaking Wet Tour** at The Bell House · NO ARTWORK
 - Thu Jan 21 7:30pm · doors 7pm — **The Liva Experiment** at Union Hall
+- Fri Jan 22 9:30pm · doors 9pm — **HR Will See You Now** at Caveat
 - Fri Jan 22 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club · SOLD OUT · heat 100
 

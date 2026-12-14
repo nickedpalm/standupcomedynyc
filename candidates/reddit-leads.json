@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-13T11:02:21.554Z",
+ "retrieved_at": "2026-12-14T11:02:27.341Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,11 +27,150 @@
  ],
  "leads": [
   {
+   "id": "1ykboec",
+   "date": "2026-12-14",
+   "subreddit": "nycevents",
+   "title": "R Line Comedy show Bay Ridge Bklyn",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ykboec/r_line_comedy_show_bay_ridge_bklyn/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [
+    "https://www.eventbrite.com/o/68001097793"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "[https://www.eventbrite.com/o/68001097793](https://www.eventbrite.com/o/68001097793)"
+  },
+  {
+   "id": "1ykb8qq",
+   "date": "2026-12-14",
+   "subreddit": "williamsburg",
+   "title": "Things to do in Williamsburg this week: Mon Dec 14 – Sun Dec 20, 2026",
+   "score": 7,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/williamsburg/comments/1ykb8qq/things_to_do_in_williamsburg_this_week_mon_dec_14/",
+   "venues_mentioned": [
+    "Brooklyn Improv",
+    "Pete's Candy Store"
+   ],
+   "when_mentioned": "MONDAY, DEC 14 * [**Miniatures Club: Winter Wo",
+   "time_mentioned": "6:30PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/williamsburg/",
+    "https://luma.com/80o4mfet",
+    "https://luma.com/ik5k84yy"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Williamsburg! This week brings Creatine Price's theatrical drag spin on Handel's *Messiah* at National Sawdust, a very gay Nativity play at 3 Dollar Bill, a free screening of Wong Kar-wai's *Fallen Angels* at Leonard Library, and a Night of 1000 Dollys benefit for animal rescu"
+  },
+  {
+   "id": "1ykb4wj",
+   "date": "2026-12-14",
+   "subreddit": "Bushwick",
+   "title": "Things to do in Bushwick this week: Mon Dec 14 – Sun Dec 20, 2026",
+   "score": 35,
+   "comments": 5,
+   "url": "https://www.reddit.com/r/Bushwick/comments/1ykb4wj/things_to_do_in_bushwick_this_week_mon_dec_14_sun/",
+   "venues_mentioned": [
+    "Starr Bar",
+    "Le Poisson Rouge",
+    "Alphaville"
+   ],
+   "when_mentioned": "MONDAY, DEC 14 * [**parol party — a holiday ar",
+   "time_mentioned": "6PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/bushwick/",
+    "https://luma.com/to1e246m",
+    "https://luma.com/cpx84tl7"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Bushwick! Highlights this week include Son Lux &amp; Friends at Elsewhere, Bossa Nova Civic Club's 14-year anniversary with Joey Beltram, Combo Chimbita's 10-year anniversary show, and a free *Star Wars Holiday Special* watch party at Wonderville. Add anything I missed in the "
+  },
+  {
+   "id": "1yk6i9c",
+   "date": "2026-12-13",
+   "subreddit": "nycevents",
+   "title": "See Kippy, Mark Normand &amp; More Live @ Broadway Comedy Club!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yk6i9c/see_kippy_mark_normand_more_live_broadway_comedy/",
+   "venues_mentioned": [
+    "Broadway Comedy Club"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1yk4el1",
+   "date": "2026-12-13",
+   "subreddit": "nycevents",
+   "title": "Comedy Show: Saturday, December 19th @ 9 PM",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yk4el1/comedy_show_saturday_december_19th_9_pm/",
+   "venues_mentioned": [],
+   "when_mentioned": "Saturday, December 19th @ 9 PM Happy holiday sea",
+   "time_mentioned": "9 PM",
+   "links": [
+    "https://www.instagram.com/rlinecomedy/",
+    "https://maps.app.goo.gl/QbEyUWdMjkB6rB4u9",
+    "https://www.eventbrite.com/e/cheers-beers-tickets-2005238883480?utm_campaign=social&amp;utm_content=attendeeshare&amp;utm_medium=discovery&amp;utm_term=es1-listing-t&amp;aff=ebdsshcopyurl"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Happy holiday season, Bay Ridge! We're wrapping up another year, and [R Line Comedy](https://www.instagram.com/rlinecomedy/) is excited to bring our Cheers &amp; Beers comedy event back to [PC's Bar](https://maps.app.goo.gl/QbEyUWdMjkB6rB4u9) on 5th Ave. **Our events are donation"
+  },
+  {
+   "id": "1yk7scf",
+   "date": "2026-12-13",
+   "subreddit": "nycComedy",
+   "title": "Mark headlining midtown!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1yk7scf/mark_headlining_midtown/",
+   "venues_mentioned": [
+    "Broadway Comedy Club"
+   ],
+   "when_mentioned": "Wednesday, December 16th at 9pm",
+   "time_mentioned": "9pm",
+   "links": [
+    "https://www.broadwaycomedyclub.com/shows/2026-12-16-broadway-after-dark-900-pm/"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "https://www.broadwaycomedyclub.com/shows/2026-12-16-broadway-after-dark-900-pm/ Hey guys, I’m an independent comedy producer in NYC and I’ve got Mark Normand and Kevin Ryan from Are You Garbage on a show I’m producing at Broadway Comedy Club this Wednesday, December 16th at 9pm. "
+  },
+  {
+   "id": "1yjvr5k",
+   "date": "2026-12-13",
+   "subreddit": "nycComedy",
+   "title": "New Comedy Show and Open Mic in Bayside, Queens",
+   "score": 4,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1yjvr5k/new_comedy_show_and_open_mic_in_bayside_queens/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
    "id": "1yjmmnt",
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "Untopical Comedy",
-   "score": 1,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjmmnt/untopical_comedy/",
    "venues_mentioned": [
@@ -43,7 +182,7 @@
     "https://caveat.nyc/events/a-night-of-un-topical-comedy-2027-01-02"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "https://caveat.nyc/events/a-night-of-un-topical-comedy-2027-01-02"
   },
   {
@@ -51,7 +190,7 @@
    "date": "2026-12-13",
    "subreddit": "lowereastside",
    "title": "Comedy in The Lower East Side",
-   "score": 1,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yjmkg1/comedy_in_the_lower_east_side/",
    "venues_mentioned": [],
@@ -59,8 +198,125 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
+  },
+  {
+   "id": "1yk1oz2",
+   "date": "2026-12-13",
+   "subreddit": "astoria",
+   "title": "Things to do in Astoria this week: Mon Dec 14 – Sun Dec 20, 2026",
+   "score": 8,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/astoria/comments/1yk1oz2/things_to_do_in_astoria_this_week_mon_dec_14_sun/",
+   "venues_mentioned": [
+    "Grove 34"
+   ],
+   "when_mentioned": "MONDAY, DEC 14 * [**Not Right in the Head**](h",
+   "time_mentioned": "7:30PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/astoria/",
+    "https://www.nycfunevents.com/newsletter/",
+    "https://qedastoria.com/products/not-right-in-the-head"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Astoria! Talking Heads' Tina Weymouth and Chris Frantz are heading to the Museum of the Moving Image for a *Ramones* album listening session, Gary Gulman is playing a $12 set at Q.E.D., and MoMI has a full holiday weekend of *The Nightmare Before Christmas* in 3D and Muppet Ch"
+  },
+  {
+   "id": "1yjvu1e",
+   "date": "2026-12-13",
+   "subreddit": "Brooklyn",
+   "title": "White Elephant Comedy Show In Park Slope!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/Brooklyn/comments/1yjvu1e/white_elephant_comedy_show_in_park_slope/",
+   "venues_mentioned": [],
+   "when_mentioned": "Wednesday, December 16 | 9 PM | Halyards** Featur",
+   "time_mentioned": "9 PM",
+   "links": [
+    "https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "A white-elephant gift-exchange comedy show! [FREE TICKETS HERE](https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554) A come"
+  },
+  {
+   "id": "1yk0yam",
+   "date": "2026-12-13",
+   "subreddit": "AskNYC",
+   "title": "Poetry open mics tonight?",
+   "score": 0,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/AskNYC/comments/1yk0yam/poetry_open_mics_tonight/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "I'm in Manhattan (but am willing to go anywhere in NYC), and it's my last night here for a while. I've shared very little of my poetry in such a public setting, but NYC is a hub for it, so I want to try out reading my poetry at an NYC open mic. Is there any going on tonight that "
+  },
+  {
+   "id": "1yjvtch",
+   "date": "2026-12-13",
+   "subreddit": "parkslope",
+   "title": "White Elephant Comedy Show In Park Slope!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/parkslope/comments/1yjvtch/white_elephant_comedy_show_in_park_slope/",
+   "venues_mentioned": [],
+   "when_mentioned": "Wednesday, December 16 | 9 PM | Halyards** Featur",
+   "time_mentioned": "9 PM",
+   "links": [
+    "https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "A white-elephant gift-exchange comedy show! [FREE TICKETS HERE](https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554) A come"
+  },
+  {
+   "id": "1yk8qvj",
+   "date": "2026-12-13",
+   "subreddit": "crownheights",
+   "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
+   "score": 13,
+   "comments": 2,
+   "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
+   "venues_mentioned": [
+    "Bar Bayeux",
+    "Friends and Lovers"
+   ],
+   "when_mentioned": "MONDAY, DEC 14 * [**Strauss Hauss 24**](https:",
+   "time_mentioned": "7PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/crown-heights/",
+    "https://www.fnlbk.com/upcoming/2026/12/14/strauss-hauss-24",
+    "https://luma.com/ak7b32vm"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Crown Heights! I put together some of the best events happening in the area - leave a comment if I'm missing any. You can also find the full list of things happening on [NYC Fun Events' Crown Heights page](https://www.nycfunevents.com/neighborhoods/crown-heights/) # 📅 MONDAY,"
+  },
+  {
+   "id": "1yk218x",
+   "date": "2026-12-13",
+   "subreddit": "crownheights",
+   "title": "TONIGHT! Free Comedy at Bar Bayeux",
+   "score": 6,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/crownheights/comments/1yk218x/tonight_free_comedy_at_bar_bayeux/",
+   "venues_mentioned": [
+    "Bar Bayeux"
+   ],
+   "when_mentioned": "Sunday",
+   "time_mentioned": "8:30PM",
+   "links": [
+    "https://www.eventbrite.com/e/free-brooklyn-nyc-standup-comedy-show-post-moves-comedy-every-sunday-tickets-662659320867"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hey! I run a stand-up comedy show called Post Moves Comedy. Every Sunday. Doors at 8 / show at 8:30PM at Bar Bayeux. We feature club comics and folks who’ve been on TV, Don’t Tell, Netflix, and more. This next show will feature some HITTERS! RSVP now for a chance at a free drink "
   },
   {
    "id": "1yj6v1f",
@@ -77,7 +333,7 @@
    "time_mentioned": "8pm",
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -95,7 +351,7 @@
    "time_mentioned": "8pm",
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -239,26 +495,6 @@
    "excerpt": "Come check out a comedy show at a GYM on the Lower East Side THIS SATURDAY 12/12 at 7pm! Killer lineup (flyer attached). BYOB. Venue: [720 Strength Lower East Side (36 Ludlow Street)](https://www.google.com/maps/place/720+Strength+Lower+East+Side/@40.716001,-73.9927479,17z/data=!"
   },
   {
-   "id": "1yhv4zb",
-   "date": "2026-12-10",
-   "subreddit": "nycComedy",
-   "title": "Show Saturday at the PIT",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1yhv4zb/show_saturday_at_the_pit/",
-   "venues_mentioned": [
-    "The PIT"
-   ],
-   "when_mentioned": "Saturday at the PIT 👑 💗🎀 This is your invite ",
-   "time_mentioned": null,
-   "links": [
-    "https://thepit-nyc.com/events/witty/"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "👑 💗🎀 This is your invite to see the prettiest wittiest girls in comedy at Ms. Pretty Witty, on Saturday December 12th at 7:30 at the PIT. Be there or be a misogynist. Tix are only $10. Get yours now! 👑 💗🎀 https://thepit-nyc.com/events/witty/"
-  },
-  {
    "id": "1yhppkh",
    "date": "2026-12-10",
    "subreddit": "nycComedy",
@@ -350,7 +586,7 @@
    "date": "2026-12-10",
    "subreddit": "AskNYC",
    "title": "How to Dispose of Popcorn Machine?",
-   "score": 25,
+   "score": 26,
    "comments": 24,
    "url": "https://www.reddit.com/r/AskNYC/comments/1yhm7ew/how_to_dispose_of_popcorn_machine/",
    "venues_mentioned": [],
@@ -368,7 +604,7 @@
    "date": "2026-12-10",
    "subreddit": "parkslope",
    "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 2,
+   "score": 1,
    "comments": 0,
    "url": "https://www.reddit.com/r/parkslope/comments/1yhppd7/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
    "venues_mentioned": [],
@@ -456,7 +692,7 @@
    "date": "2026-12-09",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/9-12/16",
-   "score": 10,
+   "score": 11,
    "comments": 4,
    "url": "https://www.reddit.com/r/crownheights/comments/1ygzfyb/crown_heights_events_thread_1291216/",
    "venues_mentioned": [
@@ -480,7 +716,7 @@
    "date": "2026-12-08",
    "subreddit": "williamsburg",
    "title": "Local horror comedy show this weekend!",
-   "score": 0,
+   "score": 1,
    "comments": 0,
    "url": "https://www.reddit.com/r/williamsburg/comments/1yfxm3c/local_horror_comedy_show_this_weekend/",
    "venues_mentioned": [
@@ -623,7 +859,7 @@
    "date": "2026-12-06",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 26,
+   "score": 27,
    "comments": 6,
    "url": "https://www.reddit.com/r/astoria/comments/1yejy53/things_to_do_in_astoria_this_week_mon_dec_7_sun/",
    "venues_mentioned": [
@@ -645,7 +881,7 @@
    "date": "2026-12-06",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 32,
+   "score": 31,
    "comments": 4,
    "url": "https://www.reddit.com/r/crownheights/comments/1yejwqw/things_to_do_in_crown_heights_this_week_mon_dec_7/",
    "venues_mentioned": [
@@ -689,7 +925,7 @@
    "date": "2026-12-06",
    "subreddit": "eastvillage",
    "title": "Things to do in the East Village this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 21,
+   "score": 20,
    "comments": 3,
    "url": "https://www.reddit.com/r/eastvillage/comments/1yek21f/things_to_do_in_the_east_village_this_week_mon/",
    "venues_mentioned": [
@@ -990,7 +1226,7 @@
    "date": "2026-12-02",
    "subreddit": "astoria",
    "title": "A Pop-up Stand-Up Comedy Show with Free Burgers at Grove 34",
-   "score": 9,
+   "score": 12,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1ybeu5o/a_popup_standup_comedy_show_with_free_burgers_at/",
    "venues_mentioned": [
@@ -1052,7 +1288,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 5,
+   "score": 4,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1yb3a98/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -1182,7 +1418,7 @@
    "date": "2026-12-01",
    "subreddit": "Bushwick",
    "title": "wild card comedy at alphaville is free every tuesday, 8:30",
-   "score": 7,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ya8b2y/wild_card_comedy_at_alphaville_is_free_every/",
    "venues_mentioned": [
@@ -1222,7 +1458,7 @@
    "date": "2026-12-01",
    "subreddit": "parkslope",
    "title": "Free comedy show at Wild East Brewing 12/3",
-   "score": 2,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/parkslope/comments/1y9pfwp/free_comedy_show_at_wild_east_brewing_123/",
    "venues_mentioned": [],
@@ -1272,64 +1508,6 @@
    "excerpt": "Late-night hidden comedy show in the back room of a diner. Featuring a brand new lineup of top-tier comedians every Wednesday! From Netflix, HBO, Comedy Central, Viral Tik-Toks and more. Order food and drinks before or during the show! The room has its own designated server. You'"
   },
   {
-   "id": "1y8wmpb",
-   "date": "2026-11-30",
-   "subreddit": "nycevents",
-   "title": "Things to do in NYC this week (Nov 30-Dec 3)",
-   "score": 5,
-   "comments": 2,
-   "url": "https://www.reddit.com/r/nycevents/comments/1y8wmpb/things_to_do_in_nyc_this_week_nov_30dec_3/",
-   "venues_mentioned": [
-    "The Bell House",
-    "Union Hall",
-    "The Stand",
-    "The Town Hall",
-    "Carnegie Hall",
-    "Brooklyn Paramount",
-    "Brooklyn Steel",
-    "Webster Hall",
-    "Irving Plaza",
-    "Warsaw",
-    "Music Hall of Williamsburg",
-    "Bowery Ballroom",
-    "Le Poisson Rouge",
-    "Radio City Music Hall",
-    "Madison Square Garden",
-    "The Stand West"
-   ],
-   "when_mentioned": "Monday, Nov 30 through Thursday, Dec 3**, brok",
-   "time_mentioned": "11AM",
-   "links": [
-    "https://nycfunevents.com/",
-    "https://nycfunevents.com/highlights/",
-    "https://nycfunevents.com/newsletter/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hi NYC! Here are the some top event picks for **Monday, Nov 30 through Thursday, Dec 3**, broken down by day and borough. It's a huge post-Thanksgiving week: Doja Cat at MSG, Brent Faiyaz at Barclays, LCD Soundsystem's Brooklyn Steel residency, two Lucy Dacus shows, Renée Fleming"
-  },
-  {
-   "id": "1y8z9wd",
-   "date": "2026-11-30",
-   "subreddit": "Bushwick",
-   "title": "Ayanna Dookie Headlines this week at Bibblebash - which maybe you read about in Grimes Square? An actually free, DIY comedy venue a block from Bar Cornelia.",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1y8z9wd/ayanna_dookie_headlines_this_week_at_bibblebash/",
-   "venues_mentioned": [
-    "Comedy Cellar",
-    "Bibblebash"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "[https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/](https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/) Maybe you read this article a few months back and meant to visit? There was a 3 month hiatus for all sorts of rea"
-  },
-  {
    "id": "1y9bivv",
    "date": "2026-11-30",
    "subreddit": "astoria",
@@ -1348,89 +1526,6 @@
    "free": true,
    "new_since_last_run": false,
    "excerpt": "Here's what's on in Astoria this week, from the venues' own listings: a horror movie club, music bingo, trivia, karaoke, improv and live jazz. I'm one of the founders of KOMOS, a free iPhone app for finding where to go out in NYC, and I pulled these from what's listed on it. Add "
-  },
-  {
-   "id": "1y8zcpt",
-   "date": "2026-11-30",
-   "subreddit": "crownheights",
-   "title": "Ayanna Dookie Headlines this week at Bibblebash - which maybe you read about in Grimes Square? An actually free, DIY comedy venue a block from Bar Cornelia.",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/crownheights/comments/1y8zcpt/ayanna_dookie_headlines_this_week_at_bibblebash/",
-   "venues_mentioned": [
-    "Comedy Cellar",
-    "Bibblebash"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "[https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/](https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/) Maybe you read this article a few months back and meant to visit? There was a 3 month hiatus for all sorts of rea"
-  },
-  {
-   "id": "1y8zbrm",
-   "date": "2026-11-30",
-   "subreddit": "BedStuy",
-   "title": "Ayanna Dookie Headlines this week at Bibblebash on the Bushwick Bed Stuy border - which maybe you read about in Grimes Square? An actually free, DIY comedy venue a block from Bar Cornelia.",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/BedStuy/comments/1y8zbrm/ayanna_dookie_headlines_this_week_at_bibblebash/",
-   "venues_mentioned": [
-    "Comedy Cellar",
-    "Bibblebash"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "[https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/](https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/) Maybe you read this article a few months back and meant to visit? There was a 3 month hiatus for all sorts of rea"
-  },
-  {
-   "id": "1y8zcj6",
-   "date": "2026-11-30",
-   "subreddit": "ridgewood",
-   "title": "Ayanna Dookie Headlines this week at Bibblebash - which maybe you read about in Grimes Square? An actually free, DIY comedy venue a block from Bar Cornelia.",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/ridgewood/comments/1y8zcj6/ayanna_dookie_headlines_this_week_at_bibblebash/",
-   "venues_mentioned": [
-    "Comedy Cellar",
-    "Bibblebash"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "[https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/](https://grime-square.com/2026/07/26/bibblebash-laramie-flick-comedy-club-opening/) Maybe you read this article a few months back and meant to visit? There was a 3 month hiatus for all sorts of rea"
-  },
-  {
-   "id": "1y8pgcm",
-   "date": "2026-11-29",
-   "subreddit": "nycevents",
-   "title": "December 12th we have our Brown Point comedy show amplifying black and brown voices for the holidays!",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1y8pgcm/december_12th_we_have_our_brown_point_comedy_show/",
-   "venues_mentioned": [
-    "Alke Cafe"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": "8pm",
-   "links": [
-    "https://www.eventbrite.com/e/bigger-than-me-comedy-presents-brownpoint-comedy-nyc-tickets-2004635368350?aff=oddtdtcreator&amp;keep\\_tld=true"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "8pm Alke Cafe https://www.eventbrite.com/e/bigger-than-me-comedy-presents-brownpoint-comedy-nyc-tickets-2004635368350?aff=oddtdtcreator&amp;keep\\_tld=true"
   }
  ]
 }
