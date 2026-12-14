@@ -3243,5 +3243,35 @@
   "poster": null,
   "demand": null,
   "demand_checked": "2026-12-14"
+ },
+ {
+  "id": "hr-will-see-you-now-caveat-2027-01-22",
+  "title": "HR Will See You Now",
+  "date": "2027-01-22",
+  "starts_at": "2027-01-22T21:30:00-05:00",
+  "ends_at": "2027-01-22T23:00:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "9:30pm · doors 9pm",
+  "venue": "Caveat",
+  "neighborhood": "Lower East Side",
+  "price_amount": 24.41,
+  "price_label": "$24.41 incl. fees; $30 at the door",
+  "ticket_url": "https://www.eventbrite.com/e/hr-will-see-you-now-tickets-2005167152932",
+  "source_url": "https://caveat.nyc/events/hr-will-see-you-now-2027-01-22",
+  "verified_at": "2026-12-14",
+  "description": "Four comics run the worst HR department in New York and hand the audience the decisions: the interview you should refuse, the complaint that gets worse every time you open your mouth, Employee of the Month with no criteria. Ula Mikus spent 18 years in real HR and runs a 200K-follower workplace meme page, so the bad advice is at least lived in.",
+  "tier": "special",
+  "featured": false,
+  "poster": {
+   "src": "/assets/posters/hr-will-see-you-now-caveat-2027-01-22.png",
+   "width": 2000,
+   "height": 1125,
+   "source_url": "https://caveat.nyc/events/hr-will-see-you-now-2027-01-22",
+   "credit": "Artwork: Caveat",
+   "alt": "HR WILL SEE YOU NOW — Caveat, NYC, 9:30 PM, January 22, 2027, with Peter Stewart, Ula Mikus, Luke Strathmann and Aram Martinez.",
+   "kind": "dated event flyer"
+  },
+  "demand": null,
+  "demand_checked": "2026-12-14"
  }
 ]

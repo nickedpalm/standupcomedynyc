@@ -6005,5 +6005,21 @@
   "bytes": 30978,
   "sha256": "14d261aecbad987373a198f04ff70b5fe94a7812a4bc0e7377954e813ad9fa43",
   "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
+ },
+ {
+  "event_id": "hr-will-see-you-now-caveat-2027-01-22",
+  "src": "/assets/posters/hr-will-see-you-now-caveat-2027-01-22.png",
+  "width": 2000,
+  "height": 1125,
+  "source_url": "https://caveat.nyc/events/hr-will-see-you-now-2027-01-22",
+  "credit": "Artwork: Caveat",
+  "alt": "HR WILL SEE YOU NOW — Caveat, NYC, 9:30 PM, January 22, 2027, with Peter Stewart, Ula Mikus, Luke Strathmann and Aram Martinez.",
+  "kind": "dated event flyer",
+  "original_image_url": "https://caveat-web.s3.us-east-1.amazonaws.com/showposting/a9fe2fe3-d5f9-4414-8460-fed9c2c02eb1_20261114_182126_Comedy_Show_Flyer_HR_Will_See_You_Now.png",
+  "retrieved_at": "2026-12-14",
+  "bytes": 3536791,
+  "sha256": "fe348b527d54c70fc3babf81a51baeeaea6fe231ac0b302910abc15d40566ed6",
+  "reuse_status": "Official promotional artwork from the show’s own listing; no separate reuse license identified. Site display with credit only.",
+  "format_note": "Resized from the room’s own 6000x3375 png (28,037,743 bytes) to 2000x1125 on 2026-12-14: the original is over the Cloudflare Pages 25 MiB per-asset limit and would have broken the deploy. The room’s flyer is unchanged."
  }
 ]

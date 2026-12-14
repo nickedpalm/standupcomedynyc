@@ -5957,3 +5957,144 @@ was answered and none was passed to Nick.
 `IG-REPLIES.json` is unchanged (`[]`) - no replies were sent, so there is no
 "IG replies" commit to make and no Telegram message under the rule that Nick
 only hears from this job when something was sent or left for him.
+
+## 2026-12-14 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs unverifiable (day 30); and a deploy-breaking asset caught
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent, nothing left for
+Nick.** The Meta token is still dead - expired 2026-11-14 07:51:47 PST, now
+**day 30** - so both API reads failed with the expired-token error and printed
+their fallback messages instead of a list:
+`npm run ig-comments -- --list` and `npm run ig-messages -- --list`. The token
+was confirmed dead at the API level, not just at the script level:
+`GET /v23.0/me?fields=id,username` on `graph.instagram.com` returns HTTP 400,
+`OAuthException` code **190**, "Session has expired on Saturday, 14-Nov-26
+07:51:47 PST". The comment side was then proven logged out three ways, every one
+against a positive control:
+
+- **In-page count sweep** over all 57 shortcodes read straight out of
+  `POSTED-IG.json` (never hand-typed): `checked=57 nonzero=0 badOg=0
+  dateMismatches=0`. Every response carried a real `og:description`, so no bad
+  shortcode slipped in and read as a zero. NASA control `DfahZrMjAqq` read
+  **948** before the sweep and **948** after it, in the same page context.
+- **Local Playwright rendered sweep** (`sweep_1214.js`): `checked=57
+  nonzero=0 limited=1 errors=0`, control **948 comments / 11 extracted rows**
+  before and after. All 57 posts render "No comments yet." with `comment_count`
+  0, and **0** comment rows were extracted from any post.
+- **MCP browser, independent third read**: the newest post `Dfp8nl3gMT6`
+  (Nov 12) renders "No comments yet." with `comment_count` 0; the Nov 4 post
+  `DfVK817G-gr` still carries **"Comments on this post have been limited."** -
+  confirmed in the rendered DOM, and again invisible to the `fetch()` count
+  sweep. A limitation is a different fact from an empty thread, so it is
+  reported as a limitation, not a plain zero.
+
+**Grid diff clean.** `/standupcomedynyc/embed/` reports **57 posts**, matching
+the 57 carousel entries in the log. The 10-post rail returns 10 codes and
+**every one is in our log** (0 unknown). The newest post on the account is
+still `Dfp8nl3gMT6` (Nov 12) - the feed is **32 days dark**, since the Meta
+token died and the 19:00 and 20:30 jobs have been unable to publish since.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` has no logged-out
+surface (it redirects to the Instagram login wall, re-checked today), and the
+token is confirmed dead at the API level. The last good API read was
+**2026-11-14 14:00 UTC** (0 conversations, 0 waiting on us). Nothing has been
+readable since, so no thread was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) - no replies were sent, so there is no
+"IG replies" commit to make and no Telegram message under the rule that Nick
+only hears from this job when something was sent or left for him.
+
+### A deploy-breaking asset caught before the nightly Action published it
+
+The stranded 11:00 edition job left **nine untracked artwork files** in
+`web/assets/posters/` plus regenerated `candidates/` feeds, none of it
+committed. The 09:15 nightly Action runs `git add -A`, so all of it was queued
+to ship tomorrow under the message "Nightly: rotate expired picks". One of
+those files would have **broken the deploy**: `hr-will-see-you-now-caveat-2027-01-22.png`
+was **26.7 MiB** (6000x3375), and Cloudflare Pages refuses to deploy a single
+asset over **25 MiB** - the whole build fails, not just that one poster. The
+sibling job's own report says it had downscaled this file to 3.2 MB and then
+"accidentally re-fetched the original", so the oversized file was live on disk.
+
+Fixed before it could ship:
+
+- The poster was re-scaled to **2000x1125, 3.2 MiB** with ffmpeg, and **read by
+  eye afterwards** to confirm it is still intact and legible: "HR WILL SEE YOU
+  NOW", Caveat NYC, 9:30 PM, January 22, 2027, with Peter Stewart, Ula Mikus,
+  Luke Strathmann and Aram Martinez named on it. New sha256
+  `fe348b527d54c70fc3babf81a51baeeaea6fe231ac0b302910abc15d40566ed6`, 3,536,791
+  bytes. It is the only file over 5 MiB now; the largest remaining file in
+  `web/assets` is 10.4 MiB and is safely under the limit.
+- **`scripts/check.js` gained a permanent guard.** It now walks every shipped
+  file under `web/` and fails the check on any asset over 25 MiB, naming the
+  file and its size. This class of bug can no longer reach a deploy. The guard
+  was **verified to fire**, not just written: a 26 MiB scratch file was dropped
+  into `web/assets/posters/` and the check failed with "asset over the
+  Cloudflare Pages 25 MiB limit (26.0 MiB): assets/posters/_guardtest.bin"
+  (exit 1); the scratch file was then removed.
+
+`npm test` passes against the tree: **120 picks, 37 rooms, 40 mics, 33 clubs**,
+six-week board **31/19/24/23/14/7**. The 6 warnings are the pre-existing ones
+(three retired poster records, the 14-day freshness list, the week-6 horizon
+gap at 7 picks, and the St. Marks venue mix).
+
+**The nine untracked posters and the regenerated `candidates/` feeds were
+deliberately left uncommitted.** They belong to the stranded 11:00 edition job,
+which also never wrote the picks, the `POSTER-SOURCES.json` records or the
+January venue records that those files are meant to illustrate. Committing the
+artwork alone would put files on the site that no pick references, with no
+provenance record. That job's findings still need a proper edit; landing them
+is not this job's job.
+
+### One of those orphans landed properly, as a complete unit
+
+The resized HR poster was not left orphaned: it was the one file in that batch
+whose show could be verified end to end, so it was landed as the **whole unit**
+it is meant to be - pick, provenance record and artwork together, which is what
+the repo's own rule requires (every piece of artwork needs a record in
+`POSTER-SOURCES.json`, and every pick needs a file that resolves).
+
+**HR Will See You Now** - Caveat, 21A Clinton St, Lower East Side, Friday
+January 22, 2027, 9:30 PM, doors 9:00 PM, **$24.41 incl. fees** ($30 at the
+door). Ula Mikus, Aram Martinez, Peter Stewart and Luke Strathmann.
+
+Every value came from Caveat's own surfaces, not from the API alone:
+
+- **Caveat's listings API** (`caveat.nyc/api/events/listings`, read today)
+  gave the slug `hr-will-see-you-now-2027-01-22`, doors 9:00 PM, start 9:30 PM,
+  end 11:00 PM, advance $20 / $24.41 with fees, door $30, livestream $10, and
+  the seven-day early bird.
+- **The show page, read in the browser**, prints "FRI, JAN 22 · 9:30 PM",
+  "Doors 9:00 PM · In-person and livestream" and "From $24.41 incl. fees",
+  and names all four performers.
+- **Eventbrite's ticket-information endpoint** for event `2005167152932` came
+  back `salesStatus: on_sale`, `isSoldOut: false`, minimum $24.41, maximum
+  $30.08, sales ending 2027-01-22 23:30 local - so the show is on sale and the
+  all-in price range matches the room's own page.
+
+The **end time was cross-checked against the board's own convention**: nine
+existing Caveat picks were compared field by field between `picks.json` and the
+listings API, and **all nine matched exactly** on start and end time. That is
+what makes `ends_at` 11:00 PM and `end_time_confirmed: true` safe to print
+rather than an end-of-day guess.
+
+The **blurb answers "why this one"** - the show's own hook is that the audience
+plays along with a panel of comedians giving deliberately terrible HR advice,
+and the lineup includes someone who spent 18 years in real HR and runs a
+200K-follower workplace meme page. It sells the show on its own facts, knocks
+no other show, and claims no scarcity. No held-out name is involved.
+
+`npm test` passes: **121 picks, 37 rooms, 40 mics, 33 clubs**, six-week board
+**31/19/24/23/14/8** - week 6 went from 7 picks to **8**, so the horizon
+warning is gone. The 5 remaining warnings are the pre-existing ones (three
+retired poster records, the 14-day freshness list, and the St. Marks venue
+mix).
+
+**The other eight untracked posters were left alone.** Two pairs are byte-identical
+duplicates (`funny-people-uesc-2027-01-21` == `-2027-01-22`, and
+`late-night-uesc-2027-01-22` == `-2027-01-23`, same sha256), which is a
+symptom of that job's fetch loop reusing one image for several dates rather
+than four real flyers. Those picks were never written, and Upper East Side
+Comedy Club's own listing and Eventbrite disagree on whether its Jan 21-23
+shows are on sale, so they need a real edit rather than a commit. They stay
+untracked, and the new 25 MiB guard means they are safe to leave there: even if
+the nightly Action picks them up, none of them can break the deploy.

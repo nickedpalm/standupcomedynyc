@@ -133,6 +133,18 @@ try {
   fail(`POSTER-SOURCES.json: ${err.message}`);
 }
 
+// Cloudflare Pages refuses to deploy a single asset over 25 MiB, so an oversized
+// poster breaks the whole build. Check every shipped file, not just posters.
+const PAGES_MAX_ASSET_BYTES = 25 * 1024 * 1024;
+const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
+  const full = path.join(dir, e.name);
+  return e.isDirectory() ? walk(full) : [full];
+});
+walk(web).forEach((file) => {
+  const size = fs.statSync(file).size;
+  if (size > PAGES_MAX_ASSET_BYTES) fail(`asset over the Cloudflare Pages 25 MiB limit (${(size / 1048576).toFixed(1)} MiB): ${path.relative(web, file)}`);
+});
+
 // Freshness: the board must never run dry or go stale.
 const today = new Date().toISOString().slice(0, 10);
 const upcoming = picks.filter((r) => Date.parse(r.ends_at) > Date.now());
