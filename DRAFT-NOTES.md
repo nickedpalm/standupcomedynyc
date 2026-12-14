@@ -6164,3 +6164,71 @@ and lists the same two; the caption's first line is "Monday night. Two good
 bets." and its rundown lists both blurbs whole. Caption proof-read with
 `--dry-run`. Cards read back with `vision_analyze`: clean, no literal escapes,
 no overlap, no cut-off text.
+
+## 2026-12-14 (20:30 UTC) — Instagram story: frame live, the post did not go up (day 31)
+
+**Frame: live. Post: failed.** The Meta token has been dead since 2026-11-14
+07:51 PST, now **day 31**.
+
+`npm run ig-card -- --story` rendered `web/assets/ig/story-2026-12-14.jpg`
+(1080x1920, 620493 bytes) with **2 rows** and no overflow line:
+$3 Monday Night StandUp Show (St. Marks Comedy Club, East Village, 7:30pm) and
+A TRUE YORK COMEDY EXPERIENCE (St. Marks Comedy Club, East Village, 9:30pm).
+Both are St. Marks, so the frame reads as one house twice — that is the board's
+own shape tonight, not a card bug. Ralph Barbosa at the Bell House (10pm) is
+`sold_out`, so he stays on the board with his Sold out tag and off the frame.
+
+`npm test` passed at 122 picks (5 pre-existing warnings: 3 retired-artwork,
+freshness, venue mix). The frame was committed and pushed as "IG story for
+tonight" (`70af6b55`), and after the 90-second wait the URL returned **200
+`image/jpeg`** three times running. The frame was read back with
+`vision_analyze`: the TONIGHT badge, the date line, both rows and the footer
+pill are legible, no overlap, no literal escapes.
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Monday, 14-Dec-26 12:33:06 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username` on
+`graph.instagram.com` returns HTTP 400, `OAuthException` code **190**, the same
+expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the same
+184-char value and the file's mtime is still 2026-09-20, so no new token has
+landed. `POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last
+post 2026-11-12), so there is **no "IG post log" commit and no empty commit to
+force**. The feed is **31 days dark**.
+
+**Frame and caption agree at two.** The caption from `--dry-run` opens
+"Monday night. Two good bets." and lists the same two shows, each blurb whole,
+no double-escaped unicode. Both come from `selectStory()`, so the 2026-12-05
+count-drift bug did not recur.
+
+**The 19:00 run did reach its publish step**, so this run does not owe the
+carousel: that run's own log (`cron/output/6b022737c542/2026-12-14_19-15-40.md`)
+records the attempted publish and the identical expiry. One publish per kind was
+attempted today; neither wrote anything.
+
+**The 11:00 edition's stranded work was landed first.** The edition died at its
+tool cap with a dirty tree, so the 09:15 nightly (`git add -A`) would have
+swept its work in under "Nightly: rotate expired picks". It landed as its own
+commit (`2eb59056`, "Candidates: refresh lead feeds, heat signals and the
+research plan") — the seven refreshed lead feeds, heat signals, research cache
+and plan, and the regenerated content calendar. The refreshed feeds were
+scanned for credentials first: the only matches were show copy containing the
+word "Secret" (UESC's "SECRET LINEUP"), no tokens or keys.
+
+**Eight untracked poster files were moved out of `web/`, not shipped.** The
+edition fetched Caveat and UESC artwork for January shows it never got to
+write into `picks.json`, so no pick references those files and no
+`POSTER-SOURCES.json` record exists for them — shipping them would put
+uncredited, unsourced images in the public repo. They were moved into the
+already-gitignored `candidates/tmp/posters-2027-01/` so the next edition can
+attach them to real picks. Two of the four UESC files are byte-identical
+duplicates of their siblings (`funny-people-uesc-2027-01-21` and `-22` share
+one md5; `late-night-uesc-2027-01-22` and `-23` share another), which is
+another reason not to ship them blind: the room's "flyers" are performer photos
+with no printed date, so they are not per-show artwork.
+
+The tree is clean now, so the nightly sweep has nothing of ours to take.
