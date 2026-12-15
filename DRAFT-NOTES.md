@@ -6292,3 +6292,81 @@ since landed properly with their picks and `POSTER-SOURCES.json` records, and
 the largest asset under `web/` is 10.4 MiB - safely under the Cloudflare
 Pages 25 MiB limit that `scripts/check.js` now guards. The live site serves
 **122 picks** and answers 200 on the homepage and on `data/picks.json`.
+
+## 2026-12-15 (14:00 UTC) — Instagram comment and message check: 0 comments, 0 replies; DMs unverifiable (day 32)
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent, nothing left for
+Nick.** The Meta token is still dead - expired 2026-11-14 07:51:47 PST, now
+**day 32** - so both API reads failed and printed their fallback messages
+instead of a list: `npm run ig-comments -- --list` and `npm run ig-messages
+-- --list`. The token was confirmed dead at the API level, not just at the
+script level: `GET /v23.0/me?fields=id,username` on `graph.instagram.com`
+returns HTTP 400, `OAuthException` code **190**, "Session has expired on
+Saturday, 14-Nov-26 07:51:47 PST. The current time is Tuesday, 15-Dec-26
+06:00:55 PST." The token file `/opt/data/profiles/comedy/.env` is unchanged
+(mtime 2026-09-20 14:49:09, mode 600), and there is still no `.env` in the
+repo, so **no new token has landed**.
+
+The comment side was then proven logged out three ways, every one against a
+positive control:
+
+- **In-page count sweep** (`fastbatch_1215a.js`) over all 57 shortcodes read
+  straight out of `POSTED-IG.json` (never hand-typed):
+  `checked=57 nonzero=0 badOg=0 dateMismatches=0`. Every response carried a
+  real `og:description`, so no bad shortcode slipped in and read as a zero.
+  NASA control `DfahZrMjAqq` read **950** before the sweep and **950** after
+  it, in the same page context.
+- **Local Playwright rendered sweep** (`sweep_1215a.js`):
+  `checked=57 nonzero=0 limited=1 errors=0`, control **950 comments / 11
+  extracted rows** before and after. All 57 posts render "No comments yet."
+  with `comment_count` 0, and **0** comment rows were extracted from any post.
+- **MCP browser, independent third read**: the newest post `Dfp8nl3gMT6`
+  (Nov 12) renders "No comments yet." with `comment_count` 0; the Nov 4 post
+  `DfVK817G-gr` still carries **"Comments on this post have been limited."** -
+  confirmed in the rendered DOM, and again invisible to the `fetch()` count
+  sweep. A limitation is a different fact from an empty thread, so it is
+  reported as a limitation, not a plain zero.
+
+**Grid diff clean.** `/standupcomedynyc/embed/` reports **57 posts**, matching
+the 57 carousel entries in the log. The 10-post rail on the permalink page
+returns 10 codes and **every one is in our log** (0 unknown). The newest post
+on the account is still `Dfp8nl3gMT6` (Nov 12) - the feed is **33 days dark**,
+since the Meta token died and the 19:00 and 20:30 jobs have been unable to
+publish since. `POSTED-IG.json` stands at **112 entries** (57 carousels, 55
+stories), last post 2026-11-12.
+
+**DM side: unverifiable, not empty.** `/direct/inbox/` was re-checked this run
+and still redirects to the Instagram login wall (HTTP 302 to
+`/accounts/login/?next=...`), and there is no public DM endpoint. The token is
+confirmed dead at the API level. The last good API read was **2026-11-14
+14:00 UTC** (0 conversations, 0 waiting on us). Nothing has been readable
+since, so no thread was answered and none was passed to Nick.
+
+`IG-REPLIES.json` is unchanged (`[]`) - no replies were sent, so there is no
+"IG replies" commit to make and no Telegram message under the rule that Nick
+only hears from this job when something was sent or left for him.
+
+**The 11:00 edition's stranded candidate feeds were landed.** The edition run
+died at its tool cap again (its own output file
+`cron/output/175fe3898d3f/2026-12-15_11-17-45.md` records it) and left four
+tracked candidate files dirty. The 09:15 nightly Action runs `git add -A`, so
+they would have shipped tomorrow under "Nightly: rotate expired picks" with
+no record of what they were. They were checked before landing: no credentials
+in them (the only matches for "secret" are show copy - UESC's "SECRET LINEUP",
+"Secret Pour", "Secret Comedy Tonight"), **0 held-out names** in any of the
+three lead feeds, and `candidates/` is never copied into `dist/` by the
+build, so this is editor-only data with no site surface. The regenerated
+`content-calendar.md` is the build's own output, so it lands with them.
+
+**Repo state: no deploy risk.** `git ls-files --others --exclude-standard` is
+empty, so there is nothing untracked for the nightly Action to sweep up. The
+largest asset under `web/` is 10.4 MiB - safely under the Cloudflare Pages
+25 MiB limit that `scripts/check.js` guards. `npm test` passes: `check: ok
+(119 picks, sitemap 8 pages, 24 scripts)` with 6 pre-existing warnings (3
+retired POSTER-SOURCES records, 54 stale `verified_at` picks, horizon week 6
+= 7, `links.json` `updated` still 2026-11-30). The live site answers 200 on
+the homepage and on `data/picks.json` (119 picks).
+
+**One thing only Nick can do, unchanged:** drop a fresh `IG_ACCESS_TOKEN` into
+`/opt/data/profiles/comedy/.env`. That unblocks the DM inbox and the 19:00
+and 20:30 posts - the account has been dark since Nov 12.
