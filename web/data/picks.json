@@ -1,81 +1,5 @@
 [
  {
-  "id": "monday-night-comedy-st-marks-2026-12-14",
-  "title": "$3 Monday Night StandUp Show",
-  "date": "2026-12-14",
-  "starts_at": "2026-12-14T19:30:00-05:00",
-  "ends_at": "2026-12-14T21:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "7:30pm · doors 7pm",
-  "venue": "St. Marks Comedy Club",
-  "neighborhood": "East Village",
-  "price_amount": 3,
-  "price_label": "$3 (fees included)",
-  "ticket_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2026-12-14-65c16414",
-  "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2026-12-14-65c16414",
-  "verified_at": "2026-12-14",
-  "description": "Three dollars gets you the seat; the room's two-drink minimum is the rest of the bill, and the set runs ninety minutes in the East Village brick room.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2026-12-14",
-  "verification_note": "Re-read the club's own show page on December 14. The checkout prints 1 x Ticket $1.00, Service Fee $2.00, Total $3.00, with free popcorn included; the page gives 7:30pm to 9:00pm, a two-drink minimum and ages 18+. The old blurb called this the cheapest seat on the whole board, which is not true - the board lists free shows - so it now sells the price, the room and the ninety minutes instead."
- },
- {
-  "id": "a-true-york-st-marks-2026-12-14",
-  "title": "A TRUE YORK COMEDY EXPERIENCE",
-  "date": "2026-12-14",
-  "starts_at": "2026-12-14T21:30:00-05:00",
-  "ends_at": "2026-12-14T23:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "9:30pm · doors 9pm",
-  "venue": "St. Marks Comedy Club",
-  "neighborhood": "East Village",
-  "price_amount": 15,
-  "price_label": "$15 incl. fees (ticket $13 + service $2)",
-  "ticket_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-14-4833e7a9",
-  "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-14-4833e7a9",
-  "verified_at": "2026-12-14",
-  "description": "Eight comics by 9:30 in the East Village brick room, Danny and Alexis Carabano among them, and the set done by eleven.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2026-12-14",
-  "verification_note": "The club's own show page for Monday December 14 gives 9:30pm with doors 9pm and an 11:00pm end, and the checkout prints 1 x Ticket $13.00 plus Service Fee $2.00 for a $15.00 total with free popcorn, two-drink minimum, ages 18+. The lineup listed on the page is Mariel O'Reilly, Sienna Hubert-Ross, Danny Carabano, Macy Kwok, Alexis Carabano, Jake Domanski, Reuben Egan and Riley Flanagan. This show was missing from the board; the other A TRUE YORK dates in December are all on it."
- },
- {
-  "id": "ralph-barbosa-bell-house-2026-12-14",
-  "title": "Ralph Barbosa",
-  "date": "2026-12-14",
-  "starts_at": "2026-12-14T22:00:00-05:00",
-  "ends_at": "2026-12-14T23:30:00-05:00",
-  "end_time_confirmed": false,
-  "time_label": "10pm · doors 9:30pm",
-  "venue": "The Bell House",
-  "neighborhood": "Gowanus",
-  "price_amount": null,
-  "price_label": "See ticket page for price",
-  "ticket_url": "https://www.ticketmaster.com/ralph-barbosa-brooklyn-new-york-12-14-2026/event/3000654D4AEFDADC",
-  "source_url": "https://www.livenation.com/event/1AdZZ_fGkg1DWlj/ralph-barbosa",
-  "verified_at": "2026-11-21",
-  "description": "The late show: Barbosa headlines the Bell House at 10pm, doors at 9:30 — the second set, after the 7:30 goes.",
-  "tier": "special",
-  "featured": false,
-  "poster": {
-   "src": "/assets/posters/ralph-barbosa-bell-house-2026-12-14.jpg",
-   "width": 2048,
-   "height": 1152,
-   "source_url": "https://www.livenation.com/event/1AdZZ_fGkg1DWlj/ralph-barbosa",
-   "credit": "Artwork: The Bell House / Live Nation",
-   "alt": "Ralph Barbosa in a baseball cap against a teal backdrop - promotional artwork.",
-   "kind": "undated official show artwork"
-  },
-  "demand": "sold_out",
-  "demand_checked": "2026-12-14"
- },
- {
   "id": "double-edged-paula-j-leon-mario-pisano-nycc-2026-12-15",
   "title": "Double Edged: Paula J. Leon and Mario Pisano",
   "date": "2026-12-15",
@@ -95,7 +19,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "how-nick-stole-christmas-bell-house-2026-12-15",
@@ -125,7 +49,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "not-ripe-bananas-wscc-2026-12-15",
@@ -155,7 +79,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own show page gives Tuesday December 15 at 8pm for Not Ripe Bananas and prints the end time, 9:30pm, so end_time_confirmed is true. The show's copy says 'no cover and no drink or food minimum', but the room's own checkout for this date prints 'Requirements: 2 item minimum per person' - the copy and the checkout disagree, so the price label records the checkout's minimum and the show copy is left as the show's own words in the blurb."
  },
  {
@@ -186,7 +110,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "down-bad-comedy-show-st-marks-2026-12-16",
@@ -208,7 +132,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "good-eggs-nycc-2026-12-16",
@@ -238,7 +162,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "son-of-a-gun-comedy-st-marks-2026-12-17",
@@ -268,7 +192,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "dont-stop-im-about-to-jazz-bell-house-2026-12-17",
@@ -298,7 +222,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "queerlesque-jmv-club-cumming-2026-12-17",
@@ -328,7 +252,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "tight-pants-comedy-show-st-marks-2026-12-17",
@@ -350,7 +274,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "landline-comedy-wild-east-2026-12-17",
@@ -380,7 +304,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The Landline Eventbrite listing gives Thursday December 17, doors 8pm, show 8:30pm to 10pm, free with a reserved spot entering you in a drawing for a free drink. Chris Barnes, Sam Evans, Salma Zaky, Hannah Jones, Erik Bergstrom and Vernon Payne are on the bill. The end time is on the listing, so end_time_confirmed is true."
  },
  {
@@ -411,7 +335,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "dont-tell-mama-dec-18-2026",
@@ -441,7 +365,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The Eventbrite page gives 7pm show, 6:15pm doors, 2 hours, 18+, a $25 ticket plus a $20 two-drink minimum, and says the room is cash only for food and drink. The room's own show page for the same date says $25 presale, $30 at the door, seating at 6:30pm, no late entries, and a showroom that is not wheelchair accessible. All-in price from the ticket-information endpoint: $28.52."
  },
  {
@@ -473,7 +397,7 @@
    "alt": "A comedian on stage with a microphone, the room’s image for the December 18 FUNNY PEOPLE show at Upper East Side Comedy Club.",
    "kind": "performer photo from the room’s own listing"
   },
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "two-birds-megan-striff-cave-ruckus-club-cumming-2026-12-18",
@@ -503,7 +427,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "friday-night-laughs-st-marks-2026-12-18",
@@ -525,7 +449,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "friday-night-comedy-uesc-2026-12-18",
@@ -556,7 +480,7 @@
    "alt": "A comic at the microphone in front of the room’s backdrop, the room’s image for the December 18 late show at Upper East Side Comedy Club.",
    "kind": "performer photo from the room’s own listing"
   },
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "late-night-speakeasy-comedy-show-st-marks-2026-12-18",
@@ -578,7 +502,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "am-i-the-asshole-st-marks-2026-12-19",
@@ -600,7 +524,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "outta-pocket-comedy-st-marks-2026-12-19",
@@ -630,7 +554,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "golden-hour-fest-littlefield-2026-12-19",
@@ -652,7 +576,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "martin-urbano-union-hall-2026-12-19",
@@ -674,7 +598,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "stand-up-comedy-nyc-top-comedians-upper-east-side-2026-12-19",
@@ -696,7 +620,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own shows page gives Saturday December 19, doors 7:30pm, show 8pm, 21+, and names Michael Brigante, Dan St Germain, James Patrick and Allie Mae. The Eventbrite listing confirms the 8pm to 10pm run and all sales final. The listing's ticket classes are all-in prices: $12, $17.52 and $22.83."
  },
  {
@@ -719,7 +643,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "laughing-buddha-comedy-nycc-2026-12-20",
@@ -749,7 +673,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "down-bad-comedy-show-st-marks-2026-12-20",
@@ -771,7 +695,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "carmen-and-fiends-bell-house-2026-12-20",
@@ -793,7 +717,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The Bell House's own December calendar lists Carmen & Fiends at 7pm on Dec 20. The Live Nation mirror of the Ticketmaster page confirms the date, the 7pm showtime, the 6pm door time and the lineup of Carmen Christopher only; the ticket page lists a $30 to $31 price range. The only artwork Eventbrite and Ticketmaster publish for this show is Carmen Christopher's headshot, so there is no flyer to attach."
  },
  {
@@ -816,7 +740,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "sunday-funday-st-marks-2026-12-20",
@@ -838,7 +762,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "good-eggs-nycc-uws-2026-12-21",
@@ -868,7 +792,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own event page gives Monday December 21, 7:30 PM, at the Upper West Side location, and prints $30.85 general admission ($25 + $5.85 fee), $41.72 premium seating and $117.82 premium for three, with a $20-item minimum per person in the showroom, ages 16+, NY tax and 18% gratuity extra, and all sales final. The page describes the show as presented by Mark Normand, Gary Vider and Matt Ruby, who often perform in the lineup, and quotes Time Out NY calling it one of the best weekly shows in the city. The page prints no end time, so ends_at is an estimate."
  },
  {
@@ -891,7 +815,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "a-true-york-st-marks-2026-12-21",
@@ -913,7 +837,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "a-true-york-st-marks-2026-12-22",
@@ -935,7 +859,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club’s own show page confirms A TRUE YORK COMEDY EXPERIENCE on Tuesday December 22 at 7:30pm, doors 7pm, at 12 St Marks Place."
  },
  {
@@ -966,7 +890,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own show page gives Tuesday December 22 at 8pm and prints the end time, 9:30pm. The show's copy says 'no cover and no drink or food minimum', but the room's own checkout for this date prints 'Requirements: 2 item minimum per person' - the copy and the checkout disagree, so the price label records the checkout's minimum."
  },
  {
@@ -997,7 +921,7 @@
    "kind": "performer photo from the event page"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own event page gives Tuesday December 22, 8:00 PM, at the East Village location, and prints $30.85 general admission ($25 + $5.85 fee), $41.72 premium seating and a $13.45 college discount with a valid ID, with a $20-item minimum per person in the showroom, ages 16+, NY tax and 18% gratuity extra, and all sales final. The page describes Nice Try as the brainchild of Michael Kosta, where professional comics try out new material in front of a live audience for the first time ever. The page prints no end time, so ends_at is an estimate."
  },
  {
@@ -1028,7 +952,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "pizzazz-gary-gulman-union-hall-2026-12-23",
@@ -1058,7 +982,7 @@
    "kind": "dated event flyer"
   },
   "demand": "sold_out",
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "Re-read the Eventbrite page today: Pizzazz with Gary Gulman, Wednesday December 23, 7pm doors, 7:30pm show, 1 hour 30 minutes, 21+, no refunds. All-in price from Eventbrite's ticket-information endpoint: $19.26."
  },
  {
@@ -1081,7 +1005,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "aruba-ray-xmas-eve-nycc-2026-12-24",
@@ -1111,7 +1035,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "hobocop-grisly-pear-2026-12-24",
@@ -1133,7 +1057,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "a-very-jewdy-christmas-nycc-2026-12-24",
@@ -1163,7 +1087,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "kosher-chinese-st-marks-2026-12-25",
@@ -1185,7 +1109,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "prime-time-comedy-show-st-marks-2026-12-26",
@@ -1207,7 +1131,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "primetime-comedy-show-grisly-pear-2026-12-26",
@@ -1229,7 +1153,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "stand-up-comedy-nyc-top-comedians-upper-east-side-2026-12-26",
@@ -1259,7 +1183,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own shows page gives Saturday December 26, doors 7:30pm, show 8pm, 21+, and names Michael Brigante, Dan St Germain, James Patrick and Allie Mae. The Eventbrite listing confirms the 8pm to 10pm run and all sales final. The listing's ticket classes are all-in prices: $12, $17.52 and $22.83."
  },
  {
@@ -1290,7 +1214,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own shows page gives Saturday December 26, doors 9:30pm, show 10pm, 21+, and names Michael Brigante, Dan St Germain, James Patrick and Allie Mae. The Eventbrite listing confirms the 10pm to 11:30pm run and all sales final. The listing's ticket classes are all-in prices: $12, $17.52 and $18.33."
  },
  {
@@ -1313,7 +1237,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "sunday-late-comedy-show-st-marks-2026-12-27",
@@ -1335,7 +1259,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "famous-last-words-union-hall-2026-12-28",
@@ -1365,7 +1289,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "Re-read the Eventbrite page today: Famous Last Words, Monday December 28, 7:30pm to 9pm, still live. The listing carries no ticket tiers, so the price stays as the board has it."
  },
  {
@@ -1396,7 +1320,7 @@
    "kind": "performer photo from the event page"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "not-ripe-bananas-wscc-2026-12-29",
@@ -1426,7 +1350,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own show page gives Tuesday December 29 at 8pm and prints the end time, 9:30pm. The show's copy says 'no cover and no drink or food minimum', but the room's own checkout for this date prints 'Requirements: 2 item minimum per person' - the copy and the checkout disagree, so the price label records the checkout's minimum."
  },
  {
@@ -1449,7 +1373,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "poster": null
  },
  {
@@ -1480,7 +1404,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "stand-up-comedy-deluxe-punching-bag-2026-12-30",
@@ -1510,7 +1434,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "down-bad-comedy-st-marks-2026-12-30",
@@ -1532,7 +1456,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "8pm-comedy-show-grisly-pear-2026-12-30",
@@ -1554,7 +1478,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "wednesday-favs-wscc-2026-12-30",
@@ -1584,7 +1508,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own show page gives Wednesday December 30 at 8pm for Wednesday Favs and prints the end time, 9:30pm, so end_time_confirmed is true. The page states a two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without."
  },
  {
@@ -1607,7 +1531,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "nye-pregame-comedy-show-st-marks-2026-12-31",
@@ -1629,7 +1553,7 @@
   "featured": false,
   "poster": null,
   "demand": "going_fast",
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "pregame-littlefield-2026-12-31",
@@ -1660,7 +1584,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "best-year-ever-union-hall-2026-12-31",
@@ -1691,7 +1615,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "nye-comedy-show-grisly-pear-2026-12-31",
@@ -1721,7 +1645,7 @@
    "kind": "venue photo"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "stand-up-comedy-nyc-nycs-best-weekly-thursday-show-2026-12-31",
@@ -1743,7 +1667,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own shows page gives Thursday December 31, doors 7:30pm, show 8pm, 21+, and names Harrison Greenbaum, Michael Good, Yvette Segan and Sam Rubinoff. The Eventbrite listing confirms the 8pm to 10pm run and all sales final. The listing's ticket classes are all-in prices: $12, $17.52 and $22.83."
  },
  {
@@ -1766,7 +1690,7 @@
   "featured": false,
   "poster": null,
   "demand": "going_fast",
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "nye-countdown-st-marks-2026-12-31",
@@ -1796,7 +1720,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "6pm-comedy-show-grisly-pear-2027-01-01",
@@ -1818,7 +1742,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "immigrant-jam-caveat-2027-01-01",
@@ -1847,8 +1771,8 @@
    "alt": "Immigrant Jam promotional artwork for Caveat, Friday January 1, 2027.",
    "kind": "dated event flyer"
   },
-  "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand": "sold_out",
+  "demand_checked": "2026-12-15",
   "verification_note": "Caveat's own show page for Fri Jan 1 gives doors 6:30pm, show 7:00pm, 21+, no drink minimum, and the three prices: $18.76 early bird until Dec 25, $24.41 standard, $25 at the door. The page gives the end time, 8:30pm, so end_time_confirmed is true."
  },
  {
@@ -1880,7 +1804,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "tj-turns-38-littlefield-2027-01-02",
@@ -1910,7 +1834,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "un-topical-comedy-caveat-2027-01-02",
@@ -1941,7 +1865,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "mira-im-just-sayin-eastville-2027-01-03",
@@ -1972,7 +1896,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "freshly-squeezed-eastville-2027-01-03",
@@ -2003,7 +1927,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "8pm-comedy-show-grisly-pear-2027-01-04",
@@ -2025,7 +1949,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The venue’s own event page gives Monday January 4 at 8pm, the Greenwich Village location at 107 MacDougal St, $10 plus a $2.37 fee, 21+ with ID and a two-item minimum. It prints no end time, so ends_at is an estimate."
  },
  {
@@ -2049,7 +1973,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "grisly-pear-8pm-2027-01-05",
@@ -2072,7 +1996,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "yurie-collins-nycc-2027-01-06",
@@ -2102,7 +2026,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The New York Comedy Club Upper West Side event page gives Wednesday January 6 at 7pm, $30.85 GA with fees and $47.15 premium seating, 16+, a $20 per-person minimum in the showroom, and all sales final. The room's own page says the Monsters of Tokyo US tour sold out multiple cities and that this is her first-ever US solo headlining tour. It prints no end time, so ends_at is an estimate."
  },
  {
@@ -2134,7 +2058,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "gavin-matts-failure-union-hall-2027-01-06",
@@ -2165,7 +2089,7 @@
    "kind": "performer photo from the event page"
   },
   "demand": "sold_out",
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "joey-avery-sesh-2027-01-07",
@@ -2187,7 +2111,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "poster": {
    "src": "/assets/posters/joey-avery-sesh-2027-01-07.jpg",
    "width": 1000,
@@ -2218,7 +2142,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists UpDating on Thursday January 7 at 7:30 PM with the Ticketmaster event page linked. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "hobocop-grisly-pear-2027-01-07",
@@ -2240,7 +2164,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The venue’s own event page gives Thursday January 7 at 8pm, the Greenwich Village location, $20 plus a $3.24 fee, 21+ with ID and a two-item minimum, and names Candyce Cook. It prints no end time, so ends_at is an estimate."
  },
  {
@@ -2271,7 +2195,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "6pm-comedy-show-grisly-pear-2027-01-08",
@@ -2293,7 +2217,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The venue’s own event page gives Friday January 8 at 6pm, the Greenwich Village location at 107 MacDougal St, $10 plus a $2.37 fee, 21+ with ID and a two-item minimum. It prints no end time, so ends_at is an estimate."
  },
  {
@@ -2324,7 +2248,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "50-first-jokes-bell-house-2027-01-08",
@@ -2346,7 +2270,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "poster": {
    "src": "/assets/posters/50-first-jokes-bell-house-2027-01-08.jpg",
    "width": 1152,
@@ -2385,7 +2309,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "ocean-hates-you-forrest-shaw-caveat-2027-01-09",
@@ -2416,7 +2340,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "john-f-odonnell-special-taping-bell-house-2027-01-09",
@@ -2438,7 +2362,7 @@
   "tier": "special",
   "featured": false,
   "demand": "going_fast",
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "poster": {
    "src": "/assets/posters/john-f-odonnell-special-taping-bell-house-2027-01-09.jpg",
    "width": 1152,
@@ -2478,7 +2402,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "when-you-know-you-know-eliana-kwartler-caveat-2027-01-09",
@@ -2509,7 +2433,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "the-dirty-30-bell-house-2027-01-09",
@@ -2531,7 +2455,7 @@
   "tier": "special",
   "featured": false,
   "demand": "going_fast",
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "poster": {
    "src": "/assets/posters/the-dirty-30-bell-house-2027-01-09.jpg",
    "width": 1152,
@@ -2570,7 +2494,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "comedia-criolla-nycc-2027-01-10",
@@ -2593,7 +2517,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "50-first-jokes-bell-house-2027-01-10",
@@ -2615,7 +2539,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "poster": {
    "src": "/assets/posters/50-first-jokes-bell-house-2027-01-10.jpg",
    "width": 1152,
@@ -2646,7 +2570,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "chelsea-peretti-back-to-work-bell-house-2027-01-11",
@@ -2668,7 +2592,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "poster": {
    "src": "/assets/posters/chelsea-peretti-back-to-work-bell-house-2027-01-11.jpg",
    "width": 2048,
@@ -2700,7 +2624,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "the-jewish-dating-game-caveat-2027-01-12",
@@ -2730,7 +2654,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "stand-up-on-the-spot-nycc-east-village-2027-01-12",
@@ -2760,7 +2684,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The club's own event page gives Tuesday January 12, 2027, 10:30 PM, at the East Village location, and prints $34.13 general admission ($25 + $9.13 fee) and $45 premium seating, with a $20-item minimum per person in the showroom, ages 16+, NY tax and 18% gratuity extra, and all sales final. The page names Jeremiah Watkins as the featured comic and says the show was recently named by GQ Magazine as one of the five funniest nights in America. The poster for the show says no prepared material and that the comics create stand-up on the spot off audience suggestions. The page prints no end time, so ends_at is an estimate."
  },
  {
@@ -2791,7 +2715,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "abby-govindan-pushing-30-bell-house-2027-01-14",
@@ -2813,7 +2737,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists Abby Govindan: Pushing 30 on Thursday January 14 at 7:30 PM with the Ticketmaster event page linked. The door time of 6:30pm and the 21-and-over rule come from the show's ticket listing. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "alyce-chan-nycc-upper-west-side-2027-01-14",
@@ -2835,7 +2759,7 @@
   "featured": false,
   "verification_note": "The club's own January calendar lists Alyce Chan at the Upper West Side on Thursday January 14 at 7:30 PM. The December 8 Upper West Side date for the same comic is on the board and sold out. The price sits behind the club's ticket page, so it stays unknown.",
   "demand": "sold_out",
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "after-work-comedy-show-st-marks-2027-01-15",
@@ -2856,7 +2780,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "wait-wait-comedy-grab-bag-alzo-slade-bell-house-2027-01-15",
@@ -2878,7 +2802,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade! on Friday January 15 at 7:30 PM with the Ticketmaster event page linked. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "plain-slice-comedy-fort-hamilton-2027-01-15",
@@ -2909,7 +2833,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "Re-verified 2026-12-11 on the distillery's own event page: \"Plain Slice Comedy / Friday, January 15, 2027 / 7:30 PM / 9:30 PM\", with \"Cocktail Hr @ 6:00 / Doors open @ 7:00 / Show Starts @ 7:30\" and an RSVP link. The room's upcoming-events list carries the same date and the 7:30 PM start. The recurring record for the series already carries the third-Friday cadence and the same cocktail-hour/doors/show times, and its Nov 20 instance carried the same times."
  },
  {
@@ -2941,7 +2865,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "Re-verified 2026-12-11. The club's own show page gives \"Saturday, January 16, 2027 · 4:00 PM - 5:30 PM\", the two-item minimum, the 16+ with a guardian / 18+ without age policy, doors 45 minutes before the first show, and the host credit \"Hosted By Iris Bahr Featuring Comics, Singers Storytellers and Special Guest Speakers\". The ticket page (Tixologi, the room's ticketing partner) lists one General Admission tier at $28.10 including $3.10 in fees, plus a two-item minimum, 16+, no refunds or exchanges and not wheelchair accessible."
  },
  {
@@ -2963,7 +2887,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "down-bad-comedy-show-st-marks-2027-01-17",
@@ -2984,7 +2908,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "freshly-squeezed-eastville-2027-01-17",
@@ -3014,7 +2938,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "The room's own show page (Eastville show id 16974) gives Sunday January 17 2027, 7:00 PM, Eastville Comedy Club, 487 Atlantic Ave, and the room's public shows API gives start 2027-01-17T19:00:00 and end 20:30:00 with isSoldOut false. The room's page and API both name the hosts as Zahid Dewji and Mycal Dede and the lineup as Myke Dede and Zahid Dewji. The ticket page on Tixologi (event 16974) reads 7:00 PM with doors at 6:30 PM, General Admission $12.12 including $2.12 fees. The room states a two-drink minimum at all shows. The artwork is the same undated Freshly Squeezed graphic the room uses for every date in the run, so it carries no calendar date."
  },
  {
@@ -3036,7 +2960,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "Re-read the club's own show page on December 14: 7:30pm to 9:00pm, doors 6:30pm, checkout 1 x Ticket $1.00 plus Service Fee $2.00 for a $3.00 total with free popcorn, two-drink minimum, ages 18+. The old blurb called it the cheapest ticket we list, which the board contradicts - several upcoming picks are free - so it now sells what the page prints."
  },
  {
@@ -3068,7 +2992,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "not-ripe-bananas-wscc-2027-01-19",
@@ -3099,7 +3023,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "mom-nights-out-wscc-2027-01-20",
@@ -3130,7 +3054,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
   },
   "demand": null,
-  "demand_checked": "2026-12-14",
+  "demand_checked": "2026-12-15",
   "verification_note": "Re-verified 2026-12-11. The club's own show page gives \"Wednesday, January 20, 2027 · 7:00 PM - 8:30 PM\" with the five names Casey Balsham, Dena Blizzard, Liz Glazer, Felicia Madison and Frenchie Ferenczi, the two-item minimum, the 16+ with a guardian / 18+ without age policy, and doors 45 minutes before the first show. The ticket page (Tixologi, the room's ticketing partner) lists General Admission at $28.10 including $3.10 in fees, plus party bundles of four at $17.60 and eight at $14.97, a two-item minimum, 16+, no refunds or exchanges, and not wheelchair accessible."
  },
  {
@@ -3153,7 +3077,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists Two Dykes and a Mic: Soaking Wet Tour on Thursday January 21 at 7:30 PM with the Ticketmaster event page linked. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "the-liva-experiment-union-hall-2027-01-21",
@@ -3184,7 +3108,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "late-night-stand-up-nyc-upper-east-side-2027-01-22",
@@ -3214,8 +3138,8 @@
    "alt": "Flyer for Late Night Stand-Up NYC on the Upper East Side, Friday January 22, 2027 at 10pm.",
    "kind": "dated event flyer"
   },
-  "demand": "sold_out",
-  "demand_checked": "2026-12-14"
+  "demand": null,
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "peter-and-friends-st-marks-2027-02-06",
@@ -3245,7 +3169,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "tony-dabas-st-marks-2027-02-21",
@@ -3267,7 +3191,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  },
  {
   "id": "hr-will-see-you-now-caveat-2027-01-22",
@@ -3297,6 +3221,6 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-14"
+  "demand_checked": "2026-12-15"
  }
 ]
