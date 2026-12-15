@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-14T11:02:03.947Z",
+ "retrieved_at": "2026-12-15T11:02:07.553Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -100,158 +100,6 @@
   }
  ],
  "events": [
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "And Scene",
-   "date": "2026-12-14",
-   "time": "7pm",
-   "starts_at": "2026-12-14T19:00:00-05:00",
-   "ends_at": "2026-12-14T20:05:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 18.76,
-   "url": "https://www.eventbrite.com/e/and-scene-tickets-1999419492525",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192403913%2F207096185123%2F1%2Foriginal.20260901-185838?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=02686a3f1125d3efa4418c462e0c4470",
-   "description": "Actors are given a scene & learn their lines, improvisers are given nothing & must make it work.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Littlefield",
-   "neighborhood": "Gowanus",
-   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
-   "title": "NIME: New Interfaces for Musical Expression",
-   "date": "2026-12-14",
-   "time": "7pm",
-   "starts_at": "2026-12-14T19:00:00-05:00",
-   "ends_at": "2026-12-14",
-   "location_name": "littlefield",
-   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
-   "price_from": 0,
-   "url": "https://www.eventbrite.com/e/nime-new-interfaces-for-musical-expression-tickets-2005656584836",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198939257%2F3019219475971%2F1%2Foriginal.20261130-201540?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C1%2C1274%2C637&s=9e62e1d9d88dba0157faa52aa6a0d84e",
-   "description": "Performers will play a series of newly invented instruments that reimagine the creation and performance of digital and analog music.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Club Cumming",
-   "neighborhood": "East Village",
-   "organizer": "https://www.eventbrite.com/o/33126418015",
-   "title": "Attention Deficit Disorder Cabaret",
-   "date": "2026-12-14",
-   "time": "7pm",
-   "starts_at": "2026-12-14T19:00:00-05:00",
-   "ends_at": "2026-12-14T20:00:00-05:00",
-   "location_name": "Club Cumming",
-   "location_address": "505 East 6th Street, New York, NY 10009, New York",
-   "price_from": 23.18,
-   "url": "https://www.eventbrite.com/e/attention-deficit-disorder-cabaret-tickets-2004566807282",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197564107%2F533246917959%2F1%2Foriginal.20261109-030939?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.518&fp-y=0.858&s=69b48004be557d6b6296205296ca4ccc",
-   "description": "Attention Deficit Disorder Cabaret / Monday, December 14th / 7pm / 21+",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Untitled New Miss Claus Musical",
-   "date": "2026-12-14",
-   "time": "7:30pm",
-   "starts_at": "2026-12-14T19:30:00-05:00",
-   "ends_at": "2026-12-14T21:00:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 19.26,
-   "url": "https://www.eventbrite.com/e/untitled-new-miss-claus-musical-tickets-2003625071525",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196134250%2F2330790970943%2F1%2Foriginal.20261019-205004?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4567b1aefe34ab59d1441ee71f8b4466",
-   "description": "Untitled New Miss Claus Musical - Monday, December 14 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "Paul Mecurio!",
-   "date": "2026-12-14",
-   "time": "8pm",
-   "starts_at": "2026-12-14T20:00:00-05:00",
-   "ends_at": "2026-12-14",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 25.71,
-   "url": "https://www.eventbrite.com/e/paul-mecurio-tickets-2005160539150",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198413324%2F136153380524%2F1%2Foriginal.20261120-194239?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9f44184101b48018969ad71295fef940",
-   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "Melting Point Comedy",
-   "date": "2026-12-14",
-   "time": "8pm",
-   "starts_at": "2026-12-14T20:00:00-05:00",
-   "ends_at": "2026-12-14T22:00:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 12.51,
-   "url": "https://www.eventbrite.com/e/melting-point-comedy-tickets-2004870551790",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194763438%2F369144123539%2F1%2Foriginal.20260930-204448?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=f97ab47bee87f1feae9af1674479ccce",
-   "description": "Enjoy some of the cities most outspoken and genuinely hilarious comedians at Flophouse!",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "Jo March Madness",
-   "date": "2026-12-14",
-   "time": "9:30pm",
-   "starts_at": "2026-12-14T21:30:00-05:00",
-   "ends_at": "2026-12-14T23:00:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 18.76,
-   "url": "https://www.eventbrite.com/e/jo-march-madness-tickets-2003204368190",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195446704%2F207096185123%2F1%2Foriginal.20261009-132124?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C4000%2C2000&s=54e1f8d43606b078c5251e3c1bdb6e1b",
-   "description": "Welcome to the bracket where YOU decide the winner - join our host, Ben Langhorst, on a gay fantasia of mentally ill proportions.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Untitled New Miss Claus Musical (second show added)",
-   "date": "2026-12-14",
-   "time": "10pm",
-   "starts_at": "2026-12-14T22:00:00-05:00",
-   "ends_at": "2026-12-14T23:30:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 19.26,
-   "url": "https://www.eventbrite.com/e/untitled-new-miss-claus-musical-second-show-added-tickets-2004605309443",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197619580%2F282041210522%2F1%2Foriginal.20261109-192008?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b57f79e36084229e487f0e99961b713c",
-   "description": "Untitled New Miss Claus Musical - Monday, December 14 - 9:30pm Doors / 10:00pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
   {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
@@ -569,7 +417,7 @@
    "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
    "price_from": 12.51,
    "url": "https://www.eventbrite.com/e/subtle-asian-comedy-tickets-2004870556805",
-   "image": null,
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199806854%2F369144123539%2F1%2Foriginal.20261215-032837?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=5ccc53f25d07b95227604c0a2d2c750d",
    "description": "A comedy show hosted by Subtle Asian Mixers.",
    "venue_name_matches": false,
    "already_a_pick": false,
@@ -934,7 +782,7 @@
    "description": "A stand up comedy show featuring some of the city’s best comedians just in time to warm up for the holiday season!",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -991,7 +839,7 @@
    "description": "A live drinking game show.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Flop House Comedy",
@@ -1010,7 +858,7 @@
    "description": "Flop House Comedy Club, Williamsburg · 9:30pm - 11pm · 362 Grand St, Brooklyn",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -1051,6 +899,25 @@
    "seen_before": true
   },
   {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "After Hours at Flop House | Late-Night Stand-Up Comedy in Williamsburg",
+   "date": "2026-12-18",
+   "time": "11pm",
+   "starts_at": "2026-12-18T23:00:00-05:00",
+   "ends_at": "2026-12-19T00:30:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 12.51,
+   "url": "https://www.eventbrite.com/e/after-hours-at-flop-house-late-night-stand-up-comedy-in-williamsburg-tickets-2004997561680",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188127831%2F369144123539%2F1%2Foriginal.20260703-005757?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=efc24b9c480b9a31029113fc5f7d9f88",
+   "description": "Flop House Comedy Club, Williamsburg · 11:00pm–[12:30am] · 362 Grand St, Brooklyn Rapid-fire, late-night, only $10, Surprise lineup.",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Upper East Side Comedy Club",
    "neighborhood": "Upper East Side",
    "organizer": "https://www.eventbrite.com/o/121391640642",
@@ -1067,7 +934,7 @@
    "description": "Featuring NYC's best working comics — SECRET LINEUP. Credits across Netflix, HBO, Comedy Central, Just For Laughs, Kill Tony, Don't Tell Com",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -1086,7 +953,7 @@
    "description": "Caveat plays D&D the only way we know how: WITH SCIENCE!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -1105,7 +972,7 @@
    "description": "Comedy meets catharsis in this personalized adventure that literally fights your figurative demons.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -1124,7 +991,7 @@
    "description": "A funny and fearless live late-night show that dismantles the media in real time: One headline, scandal, and conspiracy at a time.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1203,6 +1070,25 @@
    "seen_before": true
   },
   {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "Catbaret! NYC’s Cat-Themed Variety Show: Meowy Xmas & Happy Hanukkats",
+   "date": "2026-12-19",
+   "time": "9:30pm",
+   "starts_at": "2026-12-19T21:30:00-05:00",
+   "ends_at": "2026-12-19T23:30:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 24.41,
+   "url": "https://www.eventbrite.com/e/catbaret-nycs-cat-themed-variety-show-meowy-xmas-happy-hanukkats-tickets-1968865330203",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197373554%2F207096185123%2F1%2Foriginal.20261105-194233?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=2ac6ae5efaea126d7238167a61dede21",
+   "description": "Meow! Calling all cat lovers—join us for a purr-fect variety show!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Union Hall",
    "neighborhood": "Park Slope",
    "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
@@ -1219,7 +1105,7 @@
    "description": "Crank That: a Comedy Show - Saturday, December 19 - 9:30pm Doors / 10:00pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1314,6 +1200,25 @@
    "description": "Featuring NYC's best working comics — SECRET LINEUP. Credits across Netflix, HBO, Comedy Central, Just For Laughs, Kill Tony, Don't Tell Com",
    "venue_name_matches": true,
    "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "Ruined",
+   "date": "2026-12-20",
+   "time": "2:30pm",
+   "starts_at": "2026-12-20T14:30:00-05:00",
+   "ends_at": "2026-12-20T16:00:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 24.41,
+   "url": "https://www.eventbrite.com/e/ruined-tickets-2004808016746",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197907679%2F207096185123%2F1%2Foriginal.20261113-094756?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2400%2C1200&s=41cd6061937be91ee31add174a593e3f",
+   "description": "Join Halle Kiefer and Alison Leiby for a live episode of the hit podcast, Ruined!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
    "seen_before": false
   },
   {
@@ -1352,7 +1257,7 @@
    "description": "Good God - Sunday, December 20 - 7:00pm Doors / 7:30pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Comic Strip Live",
@@ -1372,6 +1277,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Frankenstein's Baby",
+   "date": "2026-12-21",
+   "time": "7:30pm",
+   "starts_at": "2026-12-21T19:30:00-05:00",
+   "ends_at": "2026-12-21T21:00:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 15.92,
+   "url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2005097374222",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198341093%2F282041210522%2F1%2Foriginal.20261119-185419?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7338f20fa07acc696bc982bf53df8e14",
+   "description": "Frankenstein’s Baby - Monday, December 21 - 7:00pm Doors / 7:30pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Comic Strip Live",
@@ -1429,6 +1353,25 @@
    "venue_name_matches": false,
    "already_a_pick": true,
    "seen_before": true
+  },
+  {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Pizzazz with Gary Gulman",
+   "date": "2026-12-23",
+   "time": "7:30pm",
+   "starts_at": "2026-12-23T19:30:00-05:00",
+   "ends_at": "2026-12-23T21:00:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 19.26,
+   "url": "https://www.eventbrite.com/e/pizzazz-with-gary-gulman-tickets-2004157228220",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F454979339%2F282041210522%2F1%2Foriginal.20230226-185050?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=3378eaacf9c57b888e2be5a5f99e37a4",
+   "description": "Pizzazz with Gary Gulman - Wednesday, December 23 - 7:00pm Doors / 7:30pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": true,
+   "seen_before": false
   },
   {
    "venue": "Club Cumming",
@@ -1504,6 +1447,25 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "Harrison Greenbaum, Mike Yard, Nick Griffin!",
+   "date": "2026-12-25",
+   "time": "8pm",
+   "starts_at": "2026-12-25T20:00:00-05:00",
+   "ends_at": "2026-12-25",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 25.71,
+   "url": "https://www.eventbrite.com/e/harrison-greenbaum-mike-yard-nick-griffin-tickets-2005162151974",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414784%2F136153380524%2F1%2Foriginal.20261120-200922?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.491&fp-y=0.169&s=58a8b1f76323daba156a43b14a20fa6c",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
+   "venue_name_matches": true,
+   "already_a_pick": false,
    "seen_before": false
   },
   {
@@ -1561,7 +1523,7 @@
    "description": "Featuring NYC's top working comics with credits from Netflix, HBO, Comedy Central, Don't Tell Comedy, Jimmy Kimmel Live, Jimmy Fallon, Just",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1580,7 +1542,7 @@
    "description": "Featuring NYC's top working comics with credits from Netflix, HBO, Comedy Central, Don't Tell Comedy, Jimmy Kimmel Live, Jimmy Fallon, Just",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1618,7 +1580,7 @@
    "description": "Featuring NYC's best working comics — SECRET LINEUP. Credits across Netflix, HBO, Comedy Central, Just For Laughs, Kill Tony, Don't Tell Com",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1694,7 +1656,7 @@
    "description": "The Sloppy Boys are a LA-based party rock band comprising Mike Hanford, Jeff Dutton, & Tim Kalpakis from the comedy group The Birthday Boys.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -1714,6 +1676,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Littlefield",
+   "neighborhood": "Gowanus",
+   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
+   "title": "Pregame: A NYE Comedy Show Before Your Other Plans",
+   "date": "2026-12-31",
+   "time": "7pm",
+   "starts_at": "2026-12-31T19:00:00-05:00",
+   "ends_at": "2026-12-31",
+   "location_name": "littlefield",
+   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
+   "price_from": 29.5,
+   "url": "https://www.eventbrite.com/e/pregame-a-nye-comedy-show-before-your-other-plans-tickets-2004623271167",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197645650%2F3019219475971%2F1%2Foriginal.20261110-010702?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a13b9a75a5e2b20294bdce851ec4664b",
+   "description": "Josh Sharp & Friends ring in 2027 early with a stacked New Year’s Eve comedy show, wrapped by 9pm so you can make your other plans.",
+   "venue_name_matches": true,
+   "already_a_pick": true,
+   "seen_before": false
   },
   {
    "venue": "Don't Tell Mama",

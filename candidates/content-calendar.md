@@ -13,7 +13,7 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula J. Leon, Mario Pisano.
 
-## Week 1: Dec 15 to Dec 21 — 32 picks — 16 without artwork · 51 Eventbrite leads not yet reviewed
+## Week 1: Dec 15 to Dec 21 — 32 picks — 16 without artwork · 55 Eventbrite leads not yet reviewed
 
 - Tue Dec 15 7:30pm — **Double Edged: Paula J. Leon and Mario Pisano** at New York Comedy Club (Upper West Side) · NO ARTWORK
 - Tue Dec 15 7:30pm — **How Nick Stole Christmas: A Christmas Comedy Cabaret** at The Bell House
@@ -58,7 +58,7 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
   - Tue Dec 15 9:30pm — Story-oke: Sing and Tell at Caveat · from $18.76 · has artwork
   - Tue Dec 15 9:30pm — CROWD WORKIN COMEDY SHOW at Flop House Comedy · from $12.51 · has artwork
 
-## Week 2: Dec 22 to Dec 28 — 17 picks — 8 without artwork · 9 Eventbrite leads not yet reviewed
+## Week 2: Dec 22 to Dec 28 — 17 picks — 8 without artwork · 10 Eventbrite leads not yet reviewed
 
 - Tue Dec 22 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Tue Dec 22 8pm — **Not Ripe Bananas** at West Side Comedy Club
@@ -84,9 +84,9 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
   - Wed Dec 23 8pm — Tom Van Horn, Jason Choi, Jordan Rock, Vanessa Hollingshead, Mike Yard, +! at Comic Strip Live · from $25.71 · has artwork
   - Thu Dec 24 7:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
   - Thu Dec 24 9:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, Mike Yard! at Comic Strip Live · from $25.71 · has artwork
+  - Fri Dec 25 8pm — Harrison Greenbaum, Mike Yard, Nick Griffin! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
   - Sat Dec 26 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
-  - Sat Dec 26 11pm — Dancehall Forever at Littlefield · from $0 · has artwork
 
 ## Week 3: Dec 29 to Jan 4 — 24 picks — 9 without artwork · 3 Eventbrite leads not yet reviewed
 
