@@ -6370,3 +6370,50 @@ the homepage and on `data/picks.json` (119 picks).
 **One thing only Nick can do, unchanged:** drop a fresh `IG_ACCESS_TOKEN` into
 `/opt/data/profiles/comedy/.env`. That unblocks the DM inbox and the 19:00
 and 20:30 posts - the account has been dark since Nov 12.
+
+## 2026-12-15 — five ticketed shows tonight were missing from the board
+
+Found while verifying the 20:30 story frame. The 19:00 carousel run had
+already found four of them; reading the rooms' own pages for the story turned
+up a fifth. All five are added to `picks.json` with `verified_at: 2026-12-15`,
+and the two West Side open mics that were also missing are in
+`open-mics.json` (see RECURRING-INTAKE.md).
+
+**New York Comedy Club East Village (85 E 4th St)**
+- **Secret Headliner**, 6:00 PM. $32.48 GA incl. fees ($25 + $7.48), $43.35
+  premium. The lineup is secret by design; the page's own copy lists past
+  secret headliners (Andrew Schulz, Chris Distefano, Phil Hanley and others).
+- **Nice Try ft: Emma Willmann, Todd Barry, Eeland Stribling, Liz Barrett,
+  Gibran Saleem**, 8:00 PM. $30.85 GA incl. fees ($25 + $5.85), $41.72
+  premium, $13.45 college with ID. Kosta's weekly try-out show.
+- **Brendan Sagalow, Kevin Dombrowski, Carolina Montesquieu, Chris Scopo**,
+  10:30 PM. $19.98 GA incl. fees ($15 + $4.98), $25.41 premium, $13.45
+  college with ID.
+
+**New York Comedy Club Upper West Side (236 W 78th St)**
+- **Double Edged: Lissa Lenis and Riley Lassin**, 9:45 PM. $28.68 GA incl.
+  fees ($25 + $3.68), $39.55 premium. The GA tier printed "only 1 left!" when
+  the page was read.
+
+**St. Marks Comedy Club (12 St Marks Pl)**
+- **The Gong Show - Hosted by Robert Punchur**, doors 9:00 PM, show 9:30 PM.
+  $10 fees included on the calendar card; the show page says tickets from $8,
+  which is the same $8 ticket plus $2 service this show was listed at on
+  December 8. The page's own event data gives a 9:30 PM - 11:00 PM window, so
+  `end_time_confirmed` is true. Two-drink minimum per person, 18+.
+
+Every NYCC page also prints the club's $20 showroom minimum per person plus
+NY tax and 18% gratuity, and ages 16+. Jessica Kirson's two Midtown sets tonight
+(7:00 PM and 9:30 PM) are both sold out with a waitlist only, so they stay off
+the board.
+
+With these five added the board carries **eight shows with tickets tonight**:
+6pm Secret Headliner, 7:30 Double Edged (Paula J. Leon / Mario Pisano), 7:30
+How Nick Stole Christmas at the Bell House, 8pm Not Ripe Bananas, 8pm Nice Try,
+9:30 The Gong Show, 9:45 Double Edged (Lissa Lenis / Riley Lassin), 10:30
+Sagalow and friends.
+
+The 19:00 carousel cards were rendered before this fix, so they were
+re-rendered after it: the cover now reads "7 SHOWS WORTH YOUR TUESDAY" and the
+story frame lists 5 rows plus "+ 3 MORE TONIGHT" for the same 8 shows. The
+frame and the caption are built from the same list, so they agree.

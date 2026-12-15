@@ -13,11 +13,16 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula J. Leon, Mario Pisano.
 
-## Week 1: Dec 15 to Dec 21 — 32 picks — 16 without artwork · 55 Eventbrite leads not yet reviewed
+## Week 1: Dec 15 to Dec 21 — 37 picks — 21 without artwork · 55 Eventbrite leads not yet reviewed
 
+- Tue Dec 15 6pm — **Secret Headliner** at New York Comedy Club (East Village) · NO ARTWORK
 - Tue Dec 15 7:30pm — **Double Edged: Paula J. Leon and Mario Pisano** at New York Comedy Club (Upper West Side) · NO ARTWORK
 - Tue Dec 15 7:30pm — **How Nick Stole Christmas: A Christmas Comedy Cabaret** at The Bell House
 - Tue Dec 15 8pm — **Not Ripe Bananas** at West Side Comedy Club
+- Tue Dec 15 8pm — **Nice Try ft: Emma Willmann, Todd Barry, Eeland Stribling, Liz Barrett, Gibran Saleem** at New York Comedy Club (East Village) · NO ARTWORK
+- Tue Dec 15 9:30pm · doors 9pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club · NO ARTWORK
+- Tue Dec 15 9:45pm — **Double Edged: Lissa Lenis and Riley Lassin** at New York Comedy Club (Upper West Side) · NO ARTWORK
+- Tue Dec 15 10:30pm — **Brendan Sagalow, Kevin Dombrowski, Carolina Montesquieu, Chris Scopo** at New York Comedy Club (East Village) · NO ARTWORK
 - Wed Dec 16 7pm — **Stand-Up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 16 7:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Wed Dec 16 8pm — **Good Eggs Presented by Mark Normand, Gary Vider, Matt Ruby** at New York Comedy Club (East Village)

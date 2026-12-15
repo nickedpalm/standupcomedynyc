@@ -1174,3 +1174,34 @@ sketch shows rather than a fixed paid stand-up showcase.
 **One registry fix:** the PIT's venue row pointed at `thepitcomedy.com`, which
 does not resolve. The theater's own domain is **thepit-nyc.com**, and both the
 site and the calendar now point there.
+
+## West Side Comedy Club open mics — 2026-12-15
+
+The club's own **Open Mics** page (`westsidecomedyclub.com/open-mics`) lists three
+mics running today, Tuesday December 15, and none of them were on the board.
+Two are added to `open-mics.json`; the third is a Zoom mic, which is not a room
+in New York and is not listed.
+
+- **In Person Open Mic with Brett Singer & Esther Chen**, 4:30 PM - 5:30 PM.
+  Comics register in advance on the club's own open-mic page, and the audience
+  buys tickets at the same link. Two-item minimum (food or drink) with the full
+  dinner menu available, 16+ with a guardian or 18+ without, doors 45 minutes
+  before the first show. The page also lists an In Person Open Mic with Reuben
+  Wolf on Saturday December 19 at 3:00 PM, so the cadence is Tuesdays and
+  Fridays rather than one night.
+- **We Wear Pink LGBTQIA+ Women's Mic**, 6:00 PM - 7:30 PM. Same signup and
+  two-item minimum. The club's own card says clean comedy only, no refunds or
+  exchanges, spaces limited to 10 comedians, and that comics must arrive on
+  time and stay for the whole mic. Listed as a recurring Tuesday at 6pm; the
+  club's page only proves the December 15 date, so the weekday comes from that
+  page and the repeat is worth a recheck when the next date is published.
+- Not listed: **Zoom Hosted by Kelly Zemnickis**, 3:00 PM, free, join waitlist.
+  A remote mic is not a room in New York, so it stays out of the board.
+
+Both new records carry `verified_at: 2026-12-15` and the club's own open-mics
+page as `source_url`. The `address` field matches `venues.json` ("201 W 75th St,
+Manhattan") because `scripts/check.js` compares the two.
+
+**Not Ripe Bananas** at West Side Comedy Club was previously held out here
+because the calendar page returned no readable content to the fetcher. It was
+read today from the club's own show page and is on the board for Tuesday 8pm.
