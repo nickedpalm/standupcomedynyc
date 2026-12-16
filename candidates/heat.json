@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:26:30.763Z",
+ "generated_at": "2026-12-16T09:21:04.310Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -148,22 +148,6 @@
    ]
   },
   {
-   "id": "not-ripe-bananas-wscc-2026-12-15",
-   "title": "Not Ripe Bananas",
-   "venue": "West Side Comedy Club",
-   "date": "2026-12-15",
-   "heat": 10,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Not Ripe Bananas",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "4 listings this month"
-   ]
-  },
-  {
    "id": "not-ripe-bananas-wscc-2026-12-22",
    "title": "Not Ripe Bananas",
    "venue": "West Side Comedy Club",
@@ -176,7 +160,7 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": [
-    "4 listings this month"
+    "3 listings this month"
    ]
   },
   {
@@ -192,7 +176,7 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": [
-    "4 listings this month"
+    "3 listings this month"
    ]
   },
   {
@@ -207,13 +191,13 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11952,
-    "views_prior_30d": 13727,
-    "change": -13
+    "views_30d": 11826,
+    "views_prior_30d": 13675,
+    "change": -14
    },
    "reddit": null,
    "reasons": [
-    "Wikipedia: 398 views a day"
+    "Wikipedia: 394 views a day"
    ]
   },
   {
@@ -229,36 +213,8 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": [
-    "4 listings this month"
+    "3 listings this month"
    ]
-  },
-  {
-   "id": "double-edged-paula-j-leon-mario-pisano-nycc-2026-12-15",
-   "title": "Double Edged: Paula J. Leon and Mario Pisano",
-   "venue": "New York Comedy Club (Upper West Side)",
-   "date": "2026-12-15",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Double Edged",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "how-nick-stole-christmas-bell-house-2026-12-15",
-   "title": "How Nick Stole Christmas: A Christmas Comedy Cabaret",
-   "venue": "The Bell House",
-   "date": "2026-12-15",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "stand-up-comedy-deluxe-punching-bag-2026-12-16",
