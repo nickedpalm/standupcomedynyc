@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "handle": "@standupcomedynyc",
  "tagline": "The neighborhood bulletin for NYC stand-up. Tonight's picks first, then the rest of the board.",
  "links": [
@@ -18,6 +18,15 @@
    "url": "/subscribe.html",
    "kind": "site",
    "pinned": true
+  },
+  {
+   "id": "van-halem-special-taping",
+   "label": "Jonathan van Halem records his first special",
+   "note": "Union Hall, Sun Jan 24 - live taping, 21+, no refunds",
+   "url": "https://www.eventbrite.com/e/jonathan-van-halem-special-taping-late-show-tickets-2005099279922",
+   "kind": "external",
+   "starts": "2027-01-10",
+   "ends": "2027-01-24"
   },
   {
    "id": "open-mics",
