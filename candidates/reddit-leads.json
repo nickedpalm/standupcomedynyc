@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-15T11:02:30.881Z",
+ "retrieved_at": "2026-12-16T11:03:23.409Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,6 +27,100 @@
  ],
  "leads": [
   {
+   "id": "1ylur4p",
+   "date": "2026-12-15",
+   "subreddit": "nycevents",
+   "title": "R Line Comedy show Bay Ridge Bklyn",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ylur4p/r_line_comedy_show_bay_ridge_bklyn/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [
+    "https://www.eventbrite.com/e/cheers-beers-tickets-2005238883480?aff=ebdsshcopyurl&amp;utm-campaign=social&amp;utm-content=attendeeshare&amp;utm-medium=discovery&amp;utm-term=&amp;utm-share-source=mobile-search-results"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Reserve your free ticket on eventbrite. link below https://www.eventbrite.com/e/cheers-beers-tickets-2005238883480?aff=ebdsshcopyurl&amp;utm-campaign=social&amp;utm-content=attendeeshare&amp;utm-medium=discovery&amp;utm-term=&amp;utm-share-source=mobile-search-results"
+  },
+  {
+   "id": "1ylt6nm",
+   "date": "2026-12-15",
+   "subreddit": "nycevents",
+   "title": "Mark Normand and Kevin Ryan",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ylt6nm/mark_normand_and_kevin_ryan/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [
+    "https://www.eventbrite.com/e/comedy-show-with-mark-normand-caitlin-peluffo-kevin-ryan-and-more-tickets-2005742550963?aff=oddtdtcreator"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Hey folks, I’m a comic and independent producer here in NYC. We’ve got Mark Normand on a show we’re putting together and would genuinely love to fill the room with his fans. Figured I’d throw this up here rather than spend more money feeding the Instagram algorithm. If anyone’s i"
+  },
+  {
+   "id": "1ylqqkn",
+   "date": "2026-12-15",
+   "subreddit": "nycevents",
+   "title": "Interactive Comedy Show Tomorrow at Brooklyn Improv!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ylqqkn/interactive_comedy_show_tomorrow_at_brooklyn/",
+   "venues_mentioned": [
+    "Brooklyn Improv"
+   ],
+   "when_mentioned": "Wednesday 12/16",
+   "time_mentioned": "7:30pm",
+   "links": [
+    "https://www.ticketweb.com/event/ask-comedians-anything-ft-jessie-brooklyn-improv-the-main-room-tickets/15057213?theme=bkimp&amp;utm\\_source=ig&amp;utm\\_medium=social&amp;utm\\_content=link\\_in\\_bio&amp;fbclid=PAdGRleAVtnDNleHRuA2FlbQIxMQBwZG9mAmZkaWQWUSmdyqME5hT4m5HCVSyNfWjzqp95BnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp7Yy\\_KH4Aea1814o84JEaqYTNL\\_KftSNRLdn4Z4up3OqDAmnSmxMhN\\_3SeQn\\_aem\\_G-YGyY5XmPsOlO4myqG0LA",
+    "https://www.ticketweb.com/event/ask-comedians-anything-ft-jessie-brooklyn-improv-the-main-room-tickets/15057213?theme=bkimp&amp;utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAdGRleAVtnDNleHRuA2FlbQIxMQBwZG9mAmZkaWQWUSmdyqME5hT4m5HCVSyNfWjzqp95BnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp7Yy_KH4Aea1814o84JEaqYTNL_KftSNRLdn4Z4up3OqDAmnSmxMhN_3SeQn_aem_G-YGyY5XmPsOlO4myqG0LA"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Don’t know if Santa is real? Not sure what to get your parents? The Ask Comedians Anything Holidays Show is Wednesday 12/16! ❄️ Get ready to ask YOUR favorite comedians (Jessie Lee from Netflix, Ahamed Weinberg from HBO, Darius Dinkins, Charlie Bardey &amp; Wilson Pelton) LIVE at"
+  },
+  {
+   "id": "1ylt7vh",
+   "date": "2026-12-15",
+   "subreddit": "nycComedy",
+   "title": "Mark Normand tomorrow with Kevin Ryan",
+   "score": 0,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1ylt7vh/mark_normand_tomorrow_with_kevin_ryan/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Hey folks, I’m a comic and independent producer here in NYC. We’ve got Mark Normand on a show we’re putting together and would genuinely love to fill the room with his fans. Figured I’d throw this up here rather than spend more money feeding the Instagram algorithm. If anyone’s i"
+  },
+  {
+   "id": "1ylqqxd",
+   "date": "2026-12-15",
+   "subreddit": "nycComedy",
+   "title": "Interactive Comedy Show Tomorrow at Brooklyn Improv!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1ylqqxd/interactive_comedy_show_tomorrow_at_brooklyn/",
+   "venues_mentioned": [
+    "Brooklyn Improv"
+   ],
+   "when_mentioned": "Wednesday 12/16",
+   "time_mentioned": "7:30pm",
+   "links": [
+    "https://www.ticketweb.com/event/ask-comedians-anything-ft-jessie-brooklyn-improv-the-main-room-tickets/15057213?theme=bkimp&amp;utm\\_source=ig&amp;utm\\_medium=social&amp;utm\\_content=link\\_in\\_bio&amp;fbclid=PAdGRleAVtnDNleHRuA2FlbQIxMQBwZG9mAmZkaWQWUSmdyqME5hT4m5HCVSyNfWjzqp95BnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp7Yy\\_KH4Aea1814o84JEaqYTNL\\_KftSNRLdn4Z4up3OqDAmnSmxMhN\\_3SeQn\\_aem\\_G-YGyY5XmPsOlO4myqG0LA",
+    "https://www.ticketweb.com/event/ask-comedians-anything-ft-jessie-brooklyn-improv-the-main-room-tickets/15057213?theme=bkimp&amp;utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAdGRleAVtnDNleHRuA2FlbQIxMQBwZG9mAmZkaWQWUSmdyqME5hT4m5HCVSyNfWjzqp95BnNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp7Yy_KH4Aea1814o84JEaqYTNL_KftSNRLdn4Z4up3OqDAmnSmxMhN_3SeQn_aem_G-YGyY5XmPsOlO4myqG0LA"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Don’t know if Santa is real? Not sure what to get your parents? The Ask Comedians Anything Holidays Show is Wednesday 12/16! ❄️ Get ready to ask YOUR favorite comedians (Jessie Lee from Netflix, Ahamed Weinberg from HBO, Darius Dinkins, Charlie Bardey &amp; Wilson Pelton) LIVE at"
+  },
+  {
    "id": "1yl58to",
    "date": "2026-12-15",
    "subreddit": "Bushwick",
@@ -41,8 +135,26 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "It's a really easy thing to find on Eventbrite. I can't put the link here. (I think you can.)"
+  },
+  {
+   "id": "1ylivfg",
+   "date": "2026-12-15",
+   "subreddit": "Greenpoint",
+   "title": "live music at greenpoint comedy club tonight",
+   "score": 4,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/Greenpoint/comments/1ylivfg/live_music_at_greenpoint_comedy_club_tonight/",
+   "venues_mentioned": [
+    "Greenpoint Comedy Club"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "tonite at 7:30, $10. local bands Bad Parking, Feral Teen, Pinko, and Dracula and his band the Draculas playing! "
   },
   {
    "id": "1ykv8cv",
@@ -61,7 +173,7 @@
     "https://westsidecomedyclub.com/shows/funy-new-talent-showcase-16341"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "New York! My husband Danny Mason is performing at West Side Comedy Club on Saturday. He is traveling from St. Louis to be part of the FUNY New Talent Showcase alongside rising comics and club regulars. He is required to bring 4 people, you just have to buy a ticket and mention hi"
   },
   {
@@ -125,7 +237,7 @@
     "https://www.tiktok.com/@rebeccatkaplan/video/7447572337731357982?lang=en"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Well some people do believe me because you see it's packed sometimes but not every time which requires me to keep posting for now. This is basically a party where people tell jokes. The WEEKLY shows in my basement aren't free because they're bad. They free because making a minima"
   },
   {
@@ -141,7 +253,7 @@
    "time_mentioned": null,
    "links": [],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -149,7 +261,7 @@
    "date": "2026-12-14",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 50,
+   "score": 52,
    "comments": 22,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ykb4wj/things_to_do_in_bushwick_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -181,7 +293,7 @@
    "time_mentioned": null,
    "links": [],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Get your ugly holiday sweater out for the hottest holiday show in New York City. Ugly Flamingos close out the year with a holiday extravaganza on December 19, with a fantastic night of stand-up, clown, and music. Whoever has the best Ugly Sweater gets a free pitcher of Beer!"
   },
   {
@@ -189,7 +301,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Bret Raybould Headlines Bibblebash this week on the Bed Stuy / Bushwick border 12/15 at 7pm (Halsey J area). Free Show. Really it's free! Why won't anyone believe me?! Not even drinks sold. Buy whatever at the deli across the street. Bring whatever as long as it doesn't smoke inside. Yes! No meth.",
-   "score": 1,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykzgfi/bret_raybould_headlines_bibblebash_this_week_on/",
    "venues_mentioned": [
@@ -204,7 +316,7 @@
     "https://www.instagram.com/p/DXRqiJJjbFp/"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "The WEEKLY Tuesday 7pm shows in my basement aren't free because they're bad. They free because making a minimal amount of money makes this a business which creates all sorts of headaches with the City and taxes. Stone walls. Hardwood beam ceilings. Chandeliers. Original art. Lit "
   },
   {
@@ -212,7 +324,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Free Poetry , Literary and Performance Open Mic 630pm tonight!",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykpcbo/free_poetry_literary_and_performance_open_mic/",
    "venues_mentioned": [],
@@ -222,7 +334,7 @@
     "https://tinycupboardgames.com/poetry-open-mic"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Calling all poets, writers, performers, devoted journalers, undefinable creatives, yappers, and everyone in between! Do you have a poem hiding in a notebook or notes app? Something you want to get off your chest? A story that is asking for an audience? A letter you never sent? A "
   },
   {
@@ -288,7 +400,7 @@
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "New Comedy Show and Open Mic in Bayside, Queens",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjvr5k/new_comedy_show_and_open_mic_in_bayside_queens/",
    "venues_mentioned": [],
@@ -340,7 +452,7 @@
    "date": "2026-12-13",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 12,
+   "score": 14,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1yk1oz2/things_to_do_in_astoria_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -414,7 +526,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 24,
+   "score": 27,
    "comments": 2,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -702,7 +814,7 @@
    "date": "2026-12-10",
    "subreddit": "lowereastside",
    "title": "Comedy Show Inside a Ludlow St GYM THIS SATURDAY 12/12!",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yhkr3f/comedy_show_inside_a_ludlow_st_gym_this_saturday/",
    "venues_mentioned": [],
@@ -738,7 +850,7 @@
    "date": "2026-12-10",
    "subreddit": "parkslope",
    "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 4,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/parkslope/comments/1yhppd7/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
    "venues_mentioned": [],
@@ -826,8 +938,8 @@
    "date": "2026-12-09",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/9-12/16",
-   "score": 10,
-   "comments": 4,
+   "score": 11,
+   "comments": 5,
    "url": "https://www.reddit.com/r/crownheights/comments/1ygzfyb/crown_heights_events_thread_1291216/",
    "venues_mentioned": [
     "The Corner Store",
@@ -993,7 +1105,7 @@
    "date": "2026-12-06",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 28,
+   "score": 26,
    "comments": 6,
    "url": "https://www.reddit.com/r/astoria/comments/1yejy53/things_to_do_in_astoria_this_week_mon_dec_7_sun/",
    "venues_mentioned": [
@@ -1015,7 +1127,7 @@
    "date": "2026-12-06",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 31,
+   "score": 32,
    "comments": 4,
    "url": "https://www.reddit.com/r/crownheights/comments/1yejwqw/things_to_do_in_crown_heights_this_week_mon_dec_7/",
    "venues_mentioned": [
@@ -1039,7 +1151,7 @@
    "date": "2026-12-06",
    "subreddit": "crownheights",
    "title": "TONIGHT! Free Comedy @ Bar Bayeux!",
-   "score": 1,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yegkrg/tonight_free_comedy_bar_bayeux/",
    "venues_mentioned": [
@@ -1059,7 +1171,7 @@
    "date": "2026-12-06",
    "subreddit": "eastvillage",
    "title": "Things to do in the East Village this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 20,
+   "score": 21,
    "comments": 3,
    "url": "https://www.reddit.com/r/eastvillage/comments/1yek21f/things_to_do_in_the_east_village_this_week_mon/",
    "venues_mentioned": [
@@ -1398,7 +1510,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/2-12/9",
-   "score": 15,
+   "score": 14,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1ybdble/crown_heights_events_thread_122129/",
    "venues_mentioned": [
@@ -1422,7 +1534,7 @@
    "date": "2026-12-02",
    "subreddit": "crownheights",
    "title": "I am hosting/producing our last standup comedy showcase of the year at The Salon on Kingston next Wednesday! (Details in comments)",
-   "score": 3,
+   "score": 5,
    "comments": 1,
    "url": "https://www.reddit.com/r/crownheights/comments/1yb3a98/i_am_hostingproducing_our_last_standup_comedy/",
    "venues_mentioned": [
@@ -1452,140 +1564,6 @@
    "free": false,
    "new_since_last_run": false,
    "excerpt": ""
-  },
-  {
-   "id": "1yahf5a",
-   "date": "2026-12-01",
-   "subreddit": "nycevents",
-   "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yahf5a/nostalgias_lets_watch_a_movie_presents_black/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.instagram.com/sissythatfist/",
-    "https://www.youtube.com/watch?v=XGFJdvQw65o",
-    "https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg [**Sissy Fist Productions** ](https://www.instagram.com/sissythatfist/)**presents** ***Nostalgia’s “Let’s Watch a Movie”***—a campy collision"
-  },
-  {
-   "id": "1yagzrj",
-   "date": "2026-12-01",
-   "subreddit": "nycevents",
-   "title": "Comedy Show: Saturday, December 19th @ 9 PM",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yagzrj/comedy_show_saturday_december_19th_9_pm/",
-   "venues_mentioned": [],
-   "when_mentioned": "Saturday, December 19th @ 9 PM ",
-   "time_mentioned": "9 PM",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yah5mm",
-   "date": "2026-12-01",
-   "subreddit": "nycComedy",
-   "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1yah5mm/nostalgias_lets_watch_a_movie_presents_black/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.instagram.com/sissythatfist/",
-    "https://www.youtube.com/watch?v=XGFJdvQw65o",
-    "https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg [**Sissy Fist Productions** ](https://www.instagram.com/sissythatfist/)**presents** ***Nostalgia’s “Let’s Watch a Movie”***—a campy collision"
-  },
-  {
-   "id": "1yahgaa",
-   "date": "2026-12-01",
-   "subreddit": "williamsburg",
-   "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/williamsburg/comments/1yahgaa/nostalgias_lets_watch_a_movie_presents_black/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.instagram.com/sissythatfist/",
-    "https://www.youtube.com/watch?v=XGFJdvQw65o",
-    "https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg [**Sissy Fist Productions** ](https://www.instagram.com/sissythatfist/)**presents** ***Nostalgia’s “Let’s Watch a Movie”***—a campy collision"
-  },
-  {
-   "id": "1ya8b2y",
-   "date": "2026-12-01",
-   "subreddit": "Bushwick",
-   "title": "wild card comedy at alphaville is free every tuesday, 8:30",
-   "score": 7,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1ya8b2y/wild_card_comedy_at_alphaville_is_free_every/",
-   "venues_mentioned": [
-    "Alphaville"
-   ],
-   "when_mentioned": "tuesday, 8:30 standup showcase with drop-in gue",
-   "time_mentioned": null,
-   "links": [
-    "https://dice.fm/event/6b0cf6098bcb220001be69b9"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "standup showcase with drop-in guests, 140 wilson ave. dice lists it as free, doors at 8:30. decent way to make a tuesday not feel like a tuesday. [https://dice.fm/event/6b0cf6098bcb220001be69b9](https://dice.fm/event/6b0cf6098bcb220001be69b9)"
-  },
-  {
-   "id": "1yahp99",
-   "date": "2026-12-01",
-   "subreddit": "Brooklyn",
-   "title": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg",
-   "score": 6,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Brooklyn/comments/1yahp99/nostalgias_lets_watch_a_movie_presents_black/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.instagram.com/sissythatfist/",
-    "https://www.youtube.com/watch?v=XGFJdvQw65o",
-    "https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "\"Nostalgia's Let's Watch a Movie\" Presents: Black Christmas (2006) - with GIANMARCO SORESI - December 14th at Nitehawk Cinema Williamsburg [**Sissy Fist Productions** ](https://www.instagram.com/sissythatfist/)**presents** ***Nostalgia’s “Let’s Watch a Movie”***—a campy collision"
-  },
-  {
-   "id": "1yaeipp",
-   "date": "2026-12-01",
-   "subreddit": "crownheights",
-   "title": "Crown Heights Comedy Night this Friday! Come see what at least several people have been talking about!",
-   "score": 5,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/crownheights/comments/1yaeipp/crown_heights_comedy_night_this_friday_come_see/",
-   "venues_mentioned": [],
-   "when_mentioned": "Friday",
-   "time_mentioned": null,
-   "links": [
-    "https://partiful.com/e/L1jIBVNbh4RLdHZqc9ZM"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Last month was a ton of fun, so let's keep the party going! This is a totally free show with good people, fine chairs, and a cooler of (usually) Modelos. Hope to see some folks there! Feel free to RSVP: [https://partiful.com/e/L1jIBVNbh4RLdHZqc9ZM](https://partiful.com/e/L1jIBVNb"
   }
  ]
 }

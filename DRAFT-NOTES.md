@@ -6417,3 +6417,73 @@ The 19:00 carousel cards were rendered before this fix, so they were
 re-rendered after it: the cover now reads "7 SHOWS WORTH YOUR TUESDAY" and the
 story frame lists 5 rows plus "+ 3 MORE TONIGHT" for the same 8 shows. The
 frame and the caption are built from the same list, so they agree.
+
+## 2026-12-16 (14:15 UTC) — Instagram comment check: 0 comments, 0 replies; DMs unverifiable (day 32). Board: 4 stranded picks landed
+
+**Comments: 0 unanswered across all 57 posts. 0 replies sent, nothing left for
+Nick.** The Meta token is still dead - expired 2026-11-14 07:51:47 PST, now
+**day 32** - so both API reads printed their fallback messages instead of a
+list. Confirmed dead at the API level: `GET /v23.0/me?fields=id,username` on
+`graph.instagram.com` returns HTTP 400, `OAuthException` code **190**. The
+token file `/opt/data/profiles/comedy/.env` is unchanged (mtime 2026-09-20), so
+no new token has landed.
+
+The comment side was proven logged out three ways, each against a positive
+control:
+
+- **In-page count sweep** (`fastbatch_1216.js`) over all 57 shortcodes read
+  straight out of `POSTED-IG.json`, never hand-typed:
+  `checked=57 nonzero=0 badOg=0 dateMismatches=0`. Every response carried a
+  real `og:description`, so no bad shortcode slipped in and read as a zero.
+  NASA control `DfahZrMjAqq` read **950** before the sweep and **950** after.
+- **Local Playwright rendered sweep** (`sweep_1216.js`):
+  `checked=57 nonzero=0 limited=1 errors=0`, control **950 comments / 11
+  rows** before and after. All 57 posts rendered "No comments yet." and the
+  extractor pulled **0 rows** from every one of them.
+- **Browser third read**: the newest post `Dfp8nl3gMT6` (Nov 12) renders "No
+  comments yet.", and the Nov 4 post `DfVK817G-gr` still carries **"Comments on
+  this post have been limited."** - reported as a limitation, not a plain zero.
+
+**Grid diff clean.** `/embed/` reports 57 posts = 57 logged carousels; the
+10-post rail returns 10 codes, all in our log. The feed is **34 days dark**,
+last post Nov 12.
+
+**DMs: unverifiable, not empty.** `/direct/inbox/` redirects to the login wall
+and there is no public DM endpoint. Last good API read was 2026-11-14 14:00
+UTC. Nothing answered, nothing passed on. `IG-REPLIES.json` stays `[]`, so
+there is no "IG replies" commit to make - I did not force an empty one.
+
+### The 11:00 edition job died again, and this time it left verified picks unshipped
+
+The 11:00 run hit its tool-call ceiling before committing anything. It left
+three tracked candidate files dirty - and the 09:15 nightly Action runs
+`git add -A`, so they would have shipped tomorrow morning under "Nightly:
+rotate expired picks" with no record of what they were. It also left four
+**fully sourced picks** verified but unwritten, and week 6 (Jan 20-26) sitting
+at 5 picks against a target of 8.
+
+Checked before landing the feeds: no credentials (the only keyword hits are
+show copy containing "secret"), **0 held-out names** across all three lead
+feeds, and `candidates/` is never copied into `dist/`, so it has no site
+surface. Landed as a plain candidate refresh.
+
+The four stranded picks were **re-verified from scratch today** before they
+went on the board - none of the sibling's numbers were taken on trust:
+
+| Pick | When / where | Price | Source opened |
+|---|---|---|---|
+| **Jonathan van Halem Special Taping** | Sun Jan 24, 7:30pm (doors 7), Union Hall · 90min | $19.26 advance incl. fees, on sale, not sold out | Eventbrite JSON-LD + ticket-information endpoint (`organizationId=17899496497`: `salesStatus on_sale`, `isSoldOut false`, sales end 2027-01-25) |
+| **Friday Shows — Dara Jemmott & Leighann Lord** | Fri Jan 22, 8pm (doors 7:30), West Side Comedy Club · 2-item min, 16+/18+, not wheelchair accessible | $28.10 incl. $3.10 fees; 4-pack $20.22; 8-pack $14.45 | westsidecomedyclub.com/shows/friday-shows-17288 + the Tixologi checkout read in the browser |
+| **A Self-Watering Plant — Ginny Hogan** | Sat Jan 23, 1:30pm (doors 1), Caveat · 75min | $18.76 early bird incl. fees; $24.41 standard; $20 at the door | Caveat listings API (`google_start_time` / `google_end_time`) + the show page in the browser |
+| **Congrats On Not Killing Yourself! — Krystyna Hutchinson** | Sat Jan 23, 7pm (doors 6:30), Caveat · 75min | $18.76 incl. fees; $20 at the door | Caveat listings API + the show page in the browser |
+
+Both Caveat flyers came off the room's own S3 and were checked byte for byte
+against the CDN (`sha256` matches on both, and the two files have **different**
+hashes, so no image was reused across dates). Read with vision: both are
+legible and show-specific.
+
+**Board: 116 -> 120 picks.** Week 6 (Jan 20-26) went from 5 picks to 9, which
+clears the horizon warning. The six-week spread is now 32/17/23/24/13/9.
+`npm test` passes: `check: ok (120 picks, sitemap 8 pages, 24 scripts)`, 5
+warnings, all pre-existing (4 retired poster records, 59 stale `verified_at`
+picks).

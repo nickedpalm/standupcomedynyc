@@ -6023,5 +6023,35 @@
   "sha256": "fe348b527d54c70fc3babf81a51baeeaea6fe231ac0b302910abc15d40566ed6",
   "reuse_status": "Official promotional artwork from the show’s own listing; no separate reuse license identified. Site display with credit only.",
   "format_note": "Resized from the room’s own 6000x3375 png (28,037,743 bytes) to 2000x1125 on 2026-12-14: the original is over the Cloudflare Pages 25 MiB per-asset limit and would have broken the deploy. The room’s flyer is unchanged."
+ },
+ {
+  "event_id": "a-self-watering-plant-caveat-2027-01-23",
+  "src": "/assets/posters/a-self-watering-plant-caveat-2027-01-23.jpg",
+  "width": 1920,
+  "height": 1080,
+  "source_url": "https://caveat.nyc/events/a-self-watering-plant-2027-01-23",
+  "credit": "Artwork: Caveat",
+  "alt": "A Self-Watering Plant — Caveat, NYC, 1:30 PM, January 23, 2027. Flyer art of a woman in a purple top holding a potted plant against a blue background.",
+  "kind": "dated event flyer",
+  "original_image_url": "https://caveat-web.s3.us-east-1.amazonaws.com/showposting/3a68d94f-239d-4cbc-8cbc-637b0cd55d79_20261201_103225_self-watering-plant-16x9-v2.jpg",
+  "retrieved_at": "2026-12-16",
+  "bytes": 686161,
+  "sha256": "e8d7d7eba6c12c0eb8ffc305b8fcf08f6decd263c818e8794fa33dbf3ef26855",
+  "reuse_status": "Official promotional artwork from the room's own listing; no separate reuse license identified. Site display with credit only."
+ },
+ {
+  "event_id": "congrats-on-not-killing-yourself-caveat-2027-01-23",
+  "src": "/assets/posters/congrats-on-not-killing-yourself-caveat-2027-01-23.jpg",
+  "width": 1890,
+  "height": 1063,
+  "source_url": "https://caveat.nyc/events/congrats-on-not-killing-yourself-2027-01-23",
+  "credit": "Artwork: Caveat",
+  "alt": "Congrats On Not Killing Yourself! — Caveat, NYC, 7:00 PM, January 23, 2027. Flyer art with yellow balloon lettering and a woman holding balloon strings against a pink background.",
+  "kind": "dated event flyer",
+  "original_image_url": "https://caveat-web.s3.us-east-1.amazonaws.com/showposting/recwkipLbrudyjrbJ_20260625_163423_0d1ba319-93d7-4fb6-aaaf-3ae346d20fe2.jpg",
+  "retrieved_at": "2026-12-16",
+  "bytes": 599721,
+  "sha256": "8dbd7da675f94fa440c525777349aa1f3b8bbe4fa42489258a7800d5b550a2a7",
+  "reuse_status": "Official promotional artwork from the room's own listing; no separate reuse license identified. Site display with credit only."
  }
 ]
