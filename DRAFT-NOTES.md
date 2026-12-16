@@ -6487,3 +6487,13 @@ clears the horizon warning. The six-week spread is now 32/17/23/24/13/9.
 `npm test` passes: `check: ok (120 picks, sitemap 8 pages, 24 scripts)`, 5
 warnings, all pre-existing (4 retired poster records, 59 stale `verified_at`
 picks).
+
+**Link in bio.** Jonathan van Halem records his first ever stand-up special at
+Union Hall on Sun Jan 24, so the bio page now carries a dated entry for it
+(`van-halem-special-taping`, Jan 10 - Jan 24) that appears and disappears on
+its own. `links.json` is now 7 entries and `updated` is bumped to 2026-12-16.
+`npm test` passes: `check: ok (120 picks, sitemap 8 pages, 24 scripts)`, 5
+warnings, all pre-existing (4 retired poster records, 59 stale `verified_at`
+picks). Live site verified after both pushes: 120 picks on `data/picks.json`
+with the git and live ID sets identical, 7 links on `data/links.json`, both
+new Caveat flyers serve 200 at their asset paths, homepage 200.
