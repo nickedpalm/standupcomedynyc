@@ -6497,3 +6497,54 @@ warnings, all pre-existing (4 retired poster records, 59 stale `verified_at`
 picks). Live site verified after both pushes: 120 picks on `data/picks.json`
 with the git and live ID sets identical, 7 links on `data/links.json`, both
 new Caveat flyers serve 200 at their asset paths, homepage 200.
+
+## 2026-12-17 - the 20:30 story run recovered the 19:00 run's stranded board work
+
+The 19:00 carousel run died at its tool cap before it wrote anything, so its work was
+still in the tree: 41 new picks from the 11:00 edition, six corrected St. Marks prices,
+and 22 fetched flyers. The story run picked that up and finished it.
+
+**One dead show came off the board.** `sunday-funday-st-marks-2026-12-20` — the club's
+own page for `sunday-funday-2026-12-20-f0eab2e3` returns **HTTP 410**, "Show not found /
+This show is no longer available". The Kickback Comedy Show holds that 7:30pm slot and is
+live, so both were on the board at once.
+
+**Seven of tonight's shows were missing. Two went on the board**, each read on the room's
+own page and priced from Eventbrite's ticket-information endpoint today:
+
+- **Caitlin Cook: Mooreeffoc**, Union Hall, 7:30pm, $19.26 incl. fees. Union Hall's
+  calendar lists "Dec 17 Caitlin Cook: Mooreeffoc" with A.J. Holmes named; Eventbrite
+  2005970737475 is on_sale, isSoldOut false, 29 sold.
+- **Science Tonight! - Nuclear Santa**, Caveat, 9:30pm, $24.41 incl. fees. Caveat's What's
+  On page lists it under TODAY with a TICKETS button; Eventbrite 2004659792403 is on_sale,
+  isSoldOut false, 23 sold.
+
+**Five verified shows stayed off the board, and the reason is the caption, not the shows.**
+`scripts/check.js` fails the build if the *story* caption — every show with tickets, no
+house cap — cannot fit Instagram's 2,200-character limit without dropping a blurb. Every
+one of the 127 subsets of the seven candidates was measured against the real board with
+its artwork credits, under two copy lengths. Two additions is the ceiling; three always
+drops at least one blurb. The held-back five, all verified today and all on sale:
+
+- **Facts Machine: Science Comedy & Trivia!**, Caveat, 7pm, $24.41 (early bird sold out).
+- **A Christmas Carol & The Nightmare Before Christmas Entirely From Memory**,
+  Littlefield, 8pm, $14.86.
+- **Stand-Up Comedy NYC** (the Upper East Side Thursday show), 8pm, $22.83.
+- **For The Record**, Flop House, 8pm, $17.85.
+- **Fabrizio Copano is building something**, Flop House, 9:30pm, $17.85.
+
+They go on the board the next time the caption has room, and the Fact Machine flyer is
+already published with a provenance record so it is not re-fetched.
+
+**Artwork.** Four flyers read by eye today and given records: the Facts Machine flyer
+(**dated event flyer** — it prints "THURSDAY, DECEMBER 17th | 7pm at Caveat"), the
+Science Tonight! card, the Subtle Asian Comedy card and the Friendship Comedy Night card
+(all **undated official show artwork**), and the Comic Strip collage. The credits name the
+room ("Artwork: Caveat (via the Eventbrite listing)"), matching the repo's existing wording
+for those rooms — the caption groups Eventbrite credits by room, so two shows in one room
+print one credit and the long show-name form cost the caption 67 characters it did not
+have. None is marked `reuse: granted`, so none goes on an Instagram card.
+
+Board 158 -> 159 picks. `npm test` passes: `check: ok (159 picks, sitemap 8 pages, 24
+scripts)`, 7 warnings, all pre-existing except the one naming the Facts Machine artwork
+whose show is held off tonight's board.

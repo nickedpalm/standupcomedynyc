@@ -315,3 +315,26 @@ labelled a dated event flyer:
   reason the blurb now describes the format instead of the room.
 
 None is marked `reuse: granted`, so none goes on an Instagram card.
+
+## 2026-12-17 - five flyers read by eye for the 20:30 story run
+
+Each file was opened and read before it was attached, and each is credited to the room,
+matching the repo's existing wording for Caveat, Flop House and Comic Strip.
+
+- `facts-machine-caveat-2026-12-17.jpg` - 2000x1125, 855,611 bytes. "THE MYRRH THE
+  MERRIER" over a green galaxy, reading "join us for science comedy & trivia at our
+  SCIENCE HOLIDAY PARTY, THURSDAY, DECEMBER 17th | 7pm at Caveat". **Dated event flyer.**
+  The show is verified with tickets but is held off tonight's board because the story
+  caption has no room for a thirteenth show.
+- `science-tonight-nuclear-santa-caveat-2026-12-17.png` - 2122x1186, 2,893,548 bytes.
+  "Science TONIGHT! NUCLEAR SANTA - SEASONAL SCIENCE COMEDY" on a gold holiday card.
+  **Undated official show artwork.**
+- `subtle-asian-comedy-flop-house-2026-12-17.jpg` - 940x557, 102,451 bytes. A chrome
+  vintage microphone on a hot pink starburst. **Undated official show artwork.**
+- `friendship-comedy-night-flop-house-2026-12-17.jpg` - 940x470, 66,407 bytes. Three
+  cartoon faces in yellow, pink and blue on teal. **Undated official show artwork.**
+- `tom-van-horn-connor-obrien-kyle-mara-comic-strip-2026-12-17.jpg` - 940x1063, 89,378
+  bytes. A portrait collage of the seven billed comics in black and white. **Undated
+  official show artwork.**
+
+None is marked `reuse: granted`, so none goes on an Instagram card.
