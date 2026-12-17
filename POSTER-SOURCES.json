@@ -1609,7 +1609,7 @@
  },
  {
   "event_id": "good-eggs-nycc-2026-12-16",
-  "src": "/assets/posters/good-eggs-nycc-2026-12-16.jpg",
+  "src": "/assets/posters/archive/good-eggs-nycc-2026-12-16.jpg",
   "width": 978,
   "height": 660,
   "source_url": "https://newyorkcomedyclub.com/events/good-eggs-presented-by-mark-normand-gary-vider-matt-ruby-2026-12-09200000-1",
@@ -1620,7 +1620,8 @@
   "retrieved_at": "2026-11-08",
   "bytes": 34429,
   "sha256": "e990563765eef47d9210005e263fe8407304f1b7da5cd072b6c76a976dfac768",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only.",
+  "archived": true
  },
  {
   "event_id": "good-god-union-hall-2026-09-20",
@@ -5829,7 +5830,7 @@
  },
  {
   "event_id": "stand-up-comedy-deluxe-punching-bag-2026-12-16",
-  "src": "/assets/posters/stand-up-comedy-deluxe-punching-bag-2026-12-16.jpg",
+  "src": "/assets/posters/archive/stand-up-comedy-deluxe-punching-bag-2026-12-16.jpg",
   "width": 940,
   "height": 940,
   "source_url": "https://www.eventbrite.com/e/stand-up-comedy-deluxe-tickets-2005161341550",
@@ -5840,7 +5841,8 @@
   "retrieved_at": "2026-12-05",
   "bytes": 115672,
   "sha256": "76398992704ed39f3a6825890cf0283b6622ead935cb43ef2ae18a5d7a0f0104",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only.",
+  "archived": true
  },
  {
   "event_id": "stand-up-comedy-deluxe-punching-bag-2026-12-23",

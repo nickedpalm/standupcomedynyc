@@ -1,4 +1,4 @@
-# Content calendar — generated 2026-12-16
+# Content calendar — generated 2026-12-17
 
 Six weeks ahead from the board. Regenerated on every build; edit the data, not this file.
 
@@ -13,11 +13,8 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula J. Leon, Mario Pisano.
 
-## Week 1: Dec 16 to Dec 22 — 32 picks — 16 without artwork · 52 Eventbrite leads not yet reviewed
+## Week 1: Dec 17 to Dec 23 — 32 picks — 16 without artwork · 47 Eventbrite leads not yet reviewed
 
-- Wed Dec 16 7pm — **Stand-Up Comedy Deluxe** at Punching Bag Comedy
-- Wed Dec 16 7:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Wed Dec 16 8pm — **Good Eggs Presented by Mark Normand, Gary Vider, Matt Ruby** at New York Comedy Club (East Village)
 - Thu Dec 17 6:30pm · doors 6pm — **Son of a Gun Comedy: Live at St. Marks** at St. Marks Comedy Club
 - Thu Dec 17 7:30pm — **Don't Stop I'm About to Jazz** at The Bell House
 - Thu Dec 17 8pm · doors 7:30pm — **JMV Presents: QUEERLESQUE** at Club Cumming
@@ -47,22 +44,22 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Tue Dec 22 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Tue Dec 22 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Tue Dec 22 8pm — **Nice Try** at New York Comedy Club (East Village)
-
-  Leads to review:
-  - Wed Dec 16 7pm — Barefooting Through The Snow with Tom Hearn at Club Cumming · from $17.85 · has artwork
-  - Wed Dec 16 7:30pm — Invisible Architecture: An Evening of Comedy with Charlie Flynn at Union Hall · from $15.92 · has artwork
-  - Wed Dec 16 8pm — The Christmas Song Parody Competition at Littlefield · from $11.79 · has artwork
-  - Wed Dec 16 8pm — New Faces Show! at Comic Strip Live · from $24.68 · has artwork
-  - Wed Dec 16 8pm — If Found Please Call: A Stand-Up Comedy Show at Flop House Comedy · from $17.85 · has artwork
-  - Wed Dec 16 9pm — Barefooting Through The Snow with Tom Hearn (Late Show) at Club Cumming · from $17.85 · has artwork
-  - Wed Dec 16 9:30pm — Sorry We're Here: A Sketch Show at Caveat · from $18.76 · has artwork
-  - Thu Dec 17 6pm — Subtle Asian Comedy at Flop House Comedy · from $12.51 · has artwork
-
-## Week 2: Dec 23 to Dec 29 — 17 picks — 8 without artwork · 10 Eventbrite leads not yet reviewed
-
 - Wed Dec 23 7pm — **Stand-Up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 23 7:30pm · doors 7pm — **Pizzazz with Gary Gulman** at Union Hall · SOLD OUT · heat 100
 - Wed Dec 23 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
+
+  Leads to review:
+  - Thu Dec 17 6pm — Subtle Asian Comedy at Flop House Comedy · from $12.51 · has artwork
+  - Thu Dec 17 7pm — Facts Machine: Science Comedy & Trivia! at Caveat · from $18.76 · has artwork
+  - Thu Dec 17 7pm — Friendship Comedy Night at Flop House Comedy · from $17.85 · has artwork
+  - Thu Dec 17 7:30pm — Caitlin Cook: Mooreeffoc at Union Hall · from $19.26 · has artwork
+  - Thu Dec 17 8pm — A Christmas Carol & The Nightmare Before Christmas Entirely From Memory at Littlefield · from $14.86 · has artwork
+  - Thu Dec 17 8pm — Tom Van Horn, Connor OBrien, Kyle Mara, Michele Balan, Joe Matarese, & more at Comic Strip Live · from $25.71 · has artwork
+  - Thu Dec 17 8pm — Fabrizio Copano is building something at Flop House Comedy · from $17.85 · has artwork
+  - Thu Dec 17 8pm — For The Record at Flop House Comedy · from $17.85 · has artwork
+
+## Week 2: Dec 24 to Dec 30 — 20 picks — 10 without artwork · 11 Eventbrite leads not yet reviewed
+
 - Thu Dec 24 7pm — **Aruba Ray the Red Nosed Reindeer: Xmas Eve Stand-Up for All** at New York Comedy Club (East Village)
 - Thu Dec 24 8pm — **Hobocop** at The Grisly Pear · NO ARTWORK
 - Thu Dec 24 8:30pm — **A Very Jewdy Christmas** at New York Comedy Club (Upper West Side)
@@ -77,25 +74,25 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Tue Dec 29 7:30pm · doors 7pm — **PRETTY MAJOR Hosted by Jay Jurden** at Union Hall
 - Tue Dec 29 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Tue Dec 29 8pm · doors 7pm — **PERU FLORES: HANDLE WITH CARE** at Littlefield · NO ARTWORK
-
-  Leads to review:
-  - Wed Dec 23 7:30pm — Review Mode with Carson Olshansky at Club Cumming · from $17.85 · has artwork
-  - Wed Dec 23 8pm — Tom Van Horn, Jason Choi, Jordan Rock, Vanessa Hollingshead, Mike Yard, +! at Comic Strip Live · from $25.71 · has artwork
-  - Thu Dec 24 7:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
-  - Thu Dec 24 9:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, Mike Yard! at Comic Strip Live · from $25.71 · has artwork
-  - Fri Dec 25 8pm — Harrison Greenbaum, Mike Yard, Nick Griffin! at Comic Strip Live · from $25.71 · has artwork
-  - Sat Dec 26 7:30pm — HaHaHolidays Comedy Show: Get Your Last Laugh of the Year! at The Mvmnt Studio · from $0 · has artwork
-  - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
-  - Sat Dec 26 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
-
-## Week 3: Dec 30 to Jan 5 — 23 picks — 10 without artwork · 4 Eventbrite leads not yet reviewed
-
 - Wed Dec 30 7pm · doors 6:30pm — **Grace Bahler's Braided** at Club Cumming
 - Wed Dec 30 7pm — **Stand-up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 30 7:30pm · doors 7pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Wed Dec 30 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Wed Dec 30 8pm — **Wednesday Favs** at West Side Comedy Club
 - Wed Dec 30 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
+
+  Leads to review:
+  - Thu Dec 24 7:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
+  - Thu Dec 24 9:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, Mike Yard! at Comic Strip Live · from $25.71 · has artwork
+  - Fri Dec 25 8pm — Harrison Greenbaum, Mike Yard, Nick Griffin! at Comic Strip Live · from $25.71 · has artwork
+  - Sat Dec 26 7:30pm — HaHaHolidays Comedy Show: Get Your Last Laugh of the Year! at The Mvmnt Studio · from $0 · has artwork
+  - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
+  - Sat Dec 26 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
+  - Sat Dec 26 11pm — Littlefield: Dancehall Forever at Littlefield · from $0 · has artwork
+  - Sat Dec 26 11:59pm — Funny People Live Presents: MIDNIGHT MADNESS | Secret Lineup Late-Night Stand-Up at UESC at Upper East Side Comedy Club · from $13 · has artwork
+
+## Week 3: Dec 31 to Jan 6 — 20 picks — 7 without artwork · 2 Eventbrite leads not yet reviewed
+
 - Thu Dec 31 6:30pm · doors 6pm — **NYE PREGAME COMEDY SHOW** at St. Marks Comedy Club · NO ARTWORK · going fast · heat 25
 - Thu Dec 31 7pm · doors 6pm — **Pregame: A NYE Comedy Show Before Your Other Plans** at Littlefield
 - Thu Dec 31 7:30pm · doors 7pm — **Best Year Ever** at Union Hall
@@ -113,18 +110,16 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Mon Jan 4 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
 - Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
-
-  Leads to review:
-  - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
-  - Wed Dec 30 8pm — THE SLOPPY BOYS at Littlefield · from $26.42 · has artwork
-  - Wed Dec 30 9pm — Is This Gay? (with Evan Lazarus & Erik Martini) at Club Cumming · from $17.85 · has artwork
-  - Sat Jan 2 7pm — Feel The News Comedy at Friends and Lovers · from $12.51 · has artwork
-
-## Week 4: Jan 6 to Jan 12 — 24 picks — 6 without artwork · 3 Eventbrite leads not yet reviewed
-
 - Wed Jan 6 7pm — **Yurie Collins: People Different** at New York Comedy Club (Upper West Side)
 - Wed Jan 6 7:30pm · doors 7pm — **Cold Plunge with Kurt Braunohler** at Union Hall
 - Wed Jan 6 10pm · doors 9:30pm — **Gavin Matts: (failure)** at Union Hall · SOLD OUT · heat 100
+
+  Leads to review:
+  - Sat Jan 2 7pm — Feel The News Comedy at Friends and Lovers · from $12.51 · has artwork
+  - Wed Jan 6 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
+
+## Week 4: Jan 7 to Jan 13 — 22 picks — 6 without artwork · 3 Eventbrite leads not yet reviewed
+
 - Thu Jan 7 7:30pm — **Joey Avery** at Sesh Comedy
 - Thu Jan 7 7:30pm — **UpDating** at The Bell House · NO ARTWORK
 - Thu Jan 7 8pm — **Hobocop** at The Grisly Pear · NO ARTWORK
@@ -146,15 +141,15 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Tue Jan 12 7pm — **Jessica Kirson Live in New York** at New York Comedy Club (Midtown) · NO ARTWORK
 - Tue Jan 12 7pm · doors 6:30pm — **The Jewish Dating Game!** at Caveat
 - Tue Jan 12 10:30pm — **Stand-Up On The Spot** at New York Comedy Club (East Village)
+- Wed Jan 13 7pm · doors 6:30pm — **Peer Revue** at Caveat
 
   Leads to review:
-  - Wed Jan 6 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
   - Fri Jan 8 7pm — Boyz In The Woods Comedy at Friends and Lovers · from $14.64 · has artwork
   - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $28.52 · has artwork
+  - Wed Jan 13 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
-## Week 5: Jan 13 to Jan 19 — 13 picks — 7 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 5: Jan 14 to Jan 20 — 13 picks — 7 without artwork · 1 Eventbrite lead not yet reviewed
 
-- Wed Jan 13 7pm · doors 6:30pm — **Peer Revue** at Caveat
 - Thu Jan 14 7:30pm · doors 6:30pm — **Abby Govindan: Pushing 30** at The Bell House · NO ARTWORK
 - Thu Jan 14 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · NO ARTWORK · SOLD OUT · heat 100
 - Fri Jan 15 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -167,13 +162,13 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Tue Jan 19 7:30pm · doors 7pm — **BAGWORK with Ontonio Kareem** at Union Hall
 - Tue Jan 19 8pm — **Not Ripe Bananas** at West Side Comedy Club
+- Wed Jan 20 7pm · doors 6:15pm — **Mom Nights Out** at West Side Comedy Club
 
   Leads to review:
-  - Wed Jan 13 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
+  - Wed Jan 20 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
-## Week 6: Jan 20 to Jan 26 — 9 picks — 3 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 6: Jan 21 to Jan 27 — 8 picks — 3 without artwork · 1 Eventbrite lead not yet reviewed
 
-- Wed Jan 20 7pm · doors 6:15pm — **Mom Nights Out** at West Side Comedy Club
 - Thu Jan 21 7:30pm — **Two Dykes and a Mic: Soaking Wet Tour** at The Bell House · NO ARTWORK
 - Thu Jan 21 7:30pm · doors 7pm — **The Liva Experiment** at Union Hall
 - Fri Jan 22 8pm · doors 7:30pm — **Friday Shows — Dara Jemmott & Leighann Lord** at West Side Comedy Club · NO ARTWORK
@@ -184,5 +179,5 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Sun Jan 24 7:30pm · doors 7pm — **Jonathan van Halem Special Taping** at Union Hall · NO ARTWORK
 
   Leads to review:
-  - Wed Jan 20 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
+  - Wed Jan 27 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
