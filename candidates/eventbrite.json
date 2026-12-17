@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-16T11:02:59.187Z",
+ "retrieved_at": "2026-12-17T11:05:31.616Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -100,158 +100,6 @@
   }
  ],
  "events": [
-  {
-   "venue": "Punching Bag Comedy",
-   "neighborhood": "Downtown Brooklyn",
-   "organizer": "https://www.eventbrite.com/o/18649365089",
-   "title": "Stand-up Comedy Deluxe",
-   "date": "2026-12-16",
-   "time": "7pm",
-   "starts_at": "2026-12-16T19:00:00-05:00",
-   "ends_at": "2026-12-16T20:00:00-05:00",
-   "location_name": "O'Keefe's Bar & Grill",
-   "location_address": "62 Court Street, Brooklyn, NY 11201, Brooklyn",
-   "price_from": 7.16,
-   "url": "https://www.eventbrite.com/e/stand-up-comedy-deluxe-tickets-2005161341550",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178519407%2F211729034638%2F1%2Foriginal.20260226-154000?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.901&fp-y=0.018&s=10a9881fd41c94f5c357b24999ff0b7e",
-   "description": "Clean your schedule and grab a drink for a high-energy night of non-stop laughs. Brooklyn's best up-and coming comedians live on stage!",
-   "venue_name_matches": false,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Club Cumming",
-   "neighborhood": "East Village",
-   "organizer": "https://www.eventbrite.com/o/33126418015",
-   "title": "Barefooting Through The Snow with Tom Hearn",
-   "date": "2026-12-16",
-   "time": "7pm",
-   "starts_at": "2026-12-16T19:00:00-05:00",
-   "ends_at": "2026-12-16T20:30:00-05:00",
-   "location_name": "Club Cumming",
-   "location_address": "505 East 6th Street, New York, NY 10009, New York",
-   "price_from": 17.85,
-   "url": "https://www.eventbrite.com/e/barefooting-through-the-snow-with-tom-hearn-tickets-2004200163641",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197043537%2F533246917959%2F1%2Foriginal.20261101-230939?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f2cc54346854e41bbae944c2e92a9efb",
-   "description": "Barefooting Through The Snow with Tom Hearn / Wednesday, December 16th / 7pm / 21+",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Invisible Architecture: An Evening of Comedy with Charlie Flynn",
-   "date": "2026-12-16",
-   "time": "7:30pm",
-   "starts_at": "2026-12-16T19:30:00-05:00",
-   "ends_at": "2026-12-16T21:00:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 15.92,
-   "url": "https://www.eventbrite.com/e/invisible-architecture-an-evening-of-comedy-with-charlie-flynn-tickets-2005803961644",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199486554%2F282041210522%2F1%2Foriginal.20261209-153443?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f865889ed65ad85ef93a28858328c12f",
-   "description": "Invisible Architecture: An Evening of Comedy with Charlie Flynn - Wednesday, December 16 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Littlefield",
-   "neighborhood": "Gowanus",
-   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
-   "title": "The Christmas Song Parody Competition",
-   "date": "2026-12-16",
-   "time": "8pm",
-   "starts_at": "2026-12-16T20:00:00-05:00",
-   "ends_at": "2026-12-16",
-   "location_name": "littlefield",
-   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
-   "price_from": 11.79,
-   "url": "https://www.eventbrite.com/e/the-christmas-song-parody-competition-tickets-2004902868450",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198100707%2F3019219475971%2F1%2Foriginal.20261116-193923?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0b769d36526df6ed30015156075e82d6",
-   "description": "Comedians compete to write the greatest Christmas Song Parody of all time!",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "New Faces Show!",
-   "date": "2026-12-16",
-   "time": "8pm",
-   "starts_at": "2026-12-16T20:00:00-05:00",
-   "ends_at": "2026-12-16T22:00:00-05:00",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 24.68,
-   "url": "https://www.eventbrite.com/e/new-faces-show-tickets-2006900583670",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199876794%2F136153380524%2F1%2Foriginal.20261216-014545?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=36973dbef2c8a34f1dc1c7589f8cdad6",
-   "description": "Manhattan Comedy School New Faces Show!",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": false
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "If Found Please Call: A Stand-Up Comedy Show",
-   "date": "2026-12-16",
-   "time": "8pm",
-   "starts_at": "2026-12-16T20:00:00-05:00",
-   "ends_at": "2026-12-16T21:30:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 17.85,
-   "url": "https://www.eventbrite.com/e/if-found-please-call-a-stand-up-comedy-show-tickets-2003782541522",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187890451%2F369144123539%2F1%2Foriginal.20260630-014328?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=80f076bba6a01edb60044f4805a2a08e",
-   "description": "A showcase of some of the best comedians New York City has to offer.",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Club Cumming",
-   "neighborhood": "East Village",
-   "organizer": "https://www.eventbrite.com/o/33126418015",
-   "title": "Barefooting Through The Snow with Tom Hearn (Late Show)",
-   "date": "2026-12-16",
-   "time": "9pm",
-   "starts_at": "2026-12-16T21:00:00-05:00",
-   "ends_at": "2026-12-16T22:30:00-05:00",
-   "location_name": "Club Cumming",
-   "location_address": "505 East 6th Street, New York, NY 10009, New York",
-   "price_from": 17.85,
-   "url": "https://www.eventbrite.com/e/barefooting-through-the-snow-with-tom-hearn-late-show-tickets-2004735215997",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197043537%2F533246917959%2F1%2Foriginal.20261101-230939?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f2cc54346854e41bbae944c2e92a9efb",
-   "description": "Barefooting Through The Snow with Tom Hearn / Wednesday, December 16th / 9pm / 21+",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "Sorry We're Here: A Sketch Show",
-   "date": "2026-12-16",
-   "time": "9:30pm",
-   "starts_at": "2026-12-16T21:30:00-05:00",
-   "ends_at": "2026-12-16T23:00:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 18.76,
-   "url": "https://www.eventbrite.com/e/sorry-were-here-a-sketch-show-tickets-2003436909728",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198851683%2F207096185123%2F1%2Foriginal.20261129-052056?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1260%2C630&s=58bbb2c377ddc25ad48666b59522e339",
-   "description": "Sorry We're Here presents an original sketch comedy show",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
   {
    "venue": "Flop House Comedy",
    "neighborhood": "Williamsburg",
@@ -858,7 +706,7 @@
    "description": "A variety show hosted by Jess Cohen and Oliva Flood-Wylie featuring NYC's best comics",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Flop House Comedy",
@@ -877,7 +725,7 @@
    "description": "Blonde comics and Blonde adjacent. Theme show",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -935,6 +783,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg",
+   "date": "2026-12-19",
+   "time": "8pm",
+   "starts_at": "2026-12-19T20:00:00-05:00",
+   "ends_at": "2026-12-19T21:30:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 23.18,
+   "url": "https://www.eventbrite.com/e/the-prime-time-show-at-flop-house-stand-up-comedy-in-williamsburg-tickets-2005066342405",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187518617%2F369144123539%2F1%2Foriginal.20260623-215446?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=780d61f872cdd2a2005a2a97a4b9ca57",
+   "description": "Flop House Comedy Club, Williamsburg · 8:00–9:30pm · 362 Grand St, Brooklyn",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1124,7 +991,7 @@
    "description": "What if RM hosted a very special holiday presentation?",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1162,7 +1029,7 @@
    "description": "Puppets Come Home presents an evening of spectacular Winter-themed puppetry!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -1409,6 +1276,25 @@
    "description": "Get your last laugh of 2026! Bring the family in town or escape them for a night. Pay-what-you-can stand-up comedy in Flatbush, Brooklyn.",
    "venue_name_matches": false,
    "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "Tom Van Horn, Subhah Agarwal, Connor O'Brien, Nick Tilleli, & Mike Yard!",
+   "date": "2026-12-26",
+   "time": "8pm",
+   "starts_at": "2026-12-26T20:00:00-05:00",
+   "ends_at": "2026-12-26",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 25.71,
+   "url": "https://www.eventbrite.com/e/tom-van-horn-subhah-agarwal-connor-obrien-nick-tilleli-mike-yard-tickets-2005162157992",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414831%2F136153380524%2F1%2Foriginal.20261120-201009?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.616&fp-y=0.293&s=a14628150761d2d8a8d9a53af91e5ba8",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
+   "venue_name_matches": true,
+   "already_a_pick": false,
    "seen_before": false
   },
   {
@@ -1504,7 +1390,7 @@
    "description": "This is a party for Dancehall lovers, bringing together the energy, music and dances behind the movement. 90% Dancehall 10% everything else.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1542,7 +1428,7 @@
    "description": "Famous Last Words - Monday, December 28 - 7:00pm Doors / 7:30pm Show",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -1561,7 +1447,7 @@
    "description": "PRETTY MAJOR - Tuesday, December 29 - 7:00pm Doors / 7:30pm Show",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1621,6 +1507,25 @@
    "seen_before": true
   },
   {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Gone Fishing with Wally Baram and Vikrant Sunderlal",
+   "date": "2026-12-30",
+   "time": "7:30pm",
+   "starts_at": "2026-12-30T19:30:00-05:00",
+   "ends_at": "2026-12-30T21:00:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 15.92,
+   "url": "https://www.eventbrite.com/e/gone-fishing-with-wally-baram-and-vikrant-sunderlal-tickets-2006511205028",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171968304%2F282041210522%2F1%2Foriginal.20251129-185841?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ba5a4872320425223e09e8c73e682108",
+   "description": "Gone Fishing with Wally Baram and Vikrant Sunderlal - Wednesday, December 30 - 7:00pm Doors / 7:30pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Littlefield",
    "neighborhood": "Gowanus",
    "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
@@ -1678,6 +1583,44 @@
    "seen_before": true
   },
   {
+   "venue": "Club Cumming",
+   "neighborhood": "East Village",
+   "organizer": "https://www.eventbrite.com/o/33126418015",
+   "title": "Club Cumming NYE Spectacular!",
+   "date": "2026-12-31",
+   "time": "8pm",
+   "starts_at": "2026-12-31T20:00:00-05:00",
+   "ends_at": "2027-01-01",
+   "location_name": "Club Cumming",
+   "location_address": "505 East 6th Street, New York, NY 10009, New York",
+   "price_from": 23.18,
+   "url": "https://www.eventbrite.com/e/club-cumming-nye-spectacular-tickets-2006951944291",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199914391%2F533246917959%2F1%2Foriginal.20261216-164445?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.497&fp-y=0.019&s=cc0465851d8bc13ee08f220c39baa991",
+   "description": "Club Cumming NYE Spectacular! / Thursday, December 31st / 9pm / 21+",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
+   "venue": "Littlefield",
+   "neighborhood": "Gowanus",
+   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
+   "title": "New Year's Eve 2027 Countdown Party With Music By Donwill @PARKLIFE",
+   "date": "2026-12-31",
+   "time": "9pm",
+   "starts_at": "2026-12-31T21:00:00-05:00",
+   "ends_at": "2027-01-01",
+   "location_name": "Parklife",
+   "location_address": "636 Degraw Street, Brooklyn, NY 11217, Brooklyn",
+   "price_from": 11.79,
+   "url": "https://www.eventbrite.com/e/new-years-eve-2027-countdown-party-with-music-by-donwill-parklife-tickets-2006099570819",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199375986%2F3019219475971%2F1%2Foriginal.20261208-002401?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4e357cbfbc79498d8adcb6cabb5e49c0",
+   "description": "2027 is upon us, and what better way to end the year than dancing with complete strangers and a few brilliant comedians?",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Friends and Lovers",
    "neighborhood": "Crown Heights",
    "organizer": "https://www.eventbrite.com/o/10023790784",
@@ -1694,7 +1637,7 @@
    "description": "Join us every first Sat. for Feel the News, a variety comedy show, hosted by Marcela Onyango that also tells you how to feel about the news",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -1713,7 +1656,7 @@
    "description": "Gorge Night with Jake Cornell / Wednesday, January 6th / 7pm / 21+",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Friends and Lovers",
@@ -1732,7 +1675,7 @@
    "description": "Hosts Tawanda Gona, Jeff Wright, & Joshua Stokes are back to bring you Boyz in the Woods, a live comedy showcase every second Friday!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Don't Tell Mama",
@@ -1770,7 +1713,7 @@
    "description": "Gorge Night with Jake Cornell / Wednesday, January 13th / 7pm / 21+",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -1789,7 +1732,7 @@
    "description": "Gorge Night with Jake Cornell / Wednesday, January 20th / 7pm / 21+",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -1808,7 +1751,7 @@
    "description": "Gorge Night with Jake Cornell / Wednesday, January 27th / 7pm / 21+",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   }
  ],
  "errors": []
