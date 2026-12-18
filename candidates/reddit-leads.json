@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-17T11:05:56.965Z",
+ "retrieved_at": "2026-12-18T11:02:41.091Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,11 +27,107 @@
  ],
  "leads": [
   {
+   "id": "1yn8k2y",
+   "date": "2026-12-17",
+   "subreddit": "nycevents",
+   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yn8k2y/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
+   "venues_mentioned": [],
+   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
+   "time_mentioned": "7PM",
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1yndb1n",
+   "date": "2026-12-17",
+   "subreddit": "williamsburg",
+   "title": "FREE Comedy Show @ Word Bookstore TONIGHT 8PM! Herman Melville Presents",
+   "score": 0,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/williamsburg/comments/1yndb1n/free_comedy_show_word_bookstore_tonight_8pm/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": "8PM",
+   "links": [],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "New York City's funniest comedians in the basement of a bookstore Plus there's FREE Peter Pan Donuts 🤯 Herman Melville has nothing to do with this comedy show, he died a long time ago. But LizaBanks Campagna, Joe Nunnink, Kevin Casey White are alive and they're excited to bring "
+  },
+  {
+   "id": "1yn8kcs",
+   "date": "2026-12-17",
+   "subreddit": "lowereastside",
+   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
+   "score": 2,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/lowereastside/comments/1yn8kcs/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
+   "venues_mentioned": [],
+   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
+   "time_mentioned": "7PM",
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1yn8kjt",
+   "date": "2026-12-17",
+   "subreddit": "parkslope",
+   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
+   "score": 0,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/parkslope/comments/1yn8kjt/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
+   "venues_mentioned": [],
+   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
+   "time_mentioned": "7PM",
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1ynd8nh",
+   "date": "2026-12-17",
+   "subreddit": "Greenpoint",
+   "title": "FREE Comedy Show @ Word Bookstore TONIGHT 8PM! Herman Melville Presents",
+   "score": 4,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/Greenpoint/comments/1ynd8nh/free_comedy_show_word_bookstore_tonight_8pm/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": "8PM",
+   "links": [],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "New York City's funniest comedians in the basement of a bookstore Plus there's FREE Peter Pan Donuts 🤯 Herman Melville has nothing to do with this comedy show, he died a long time ago. But LizaBanks Campagna, Joe Nunnink, Kevin Casey White are alive and they're excited to bring "
+  },
+  {
+   "id": "1yn8lhy",
+   "date": "2026-12-17",
+   "subreddit": "Greenpoint",
+   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
+   "score": 0,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/Greenpoint/comments/1yn8lhy/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
+   "venues_mentioned": [],
+   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
+   "time_mentioned": "7PM",
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
    "id": "1ymqium",
    "date": "2026-12-17",
    "subreddit": "Greenpoint",
    "title": "Local Comedy 12/17",
-   "score": 2,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ymqium/local_comedy_1217/",
    "venues_mentioned": [
@@ -41,7 +137,7 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Fellow Greenpointers! My cohost Django Gold and I are comedians who put on a hilarious monthly comedy show at Greenpoint Comedy Club. The lineup for our show tomorrow night is fantastic and the club is great if you haven’t gotten to check it out yet. See you around the neighborho"
   },
   {
@@ -61,7 +157,7 @@
     "https://www.eventbrite.com/e/stand-up-comedy-deluxe-tickets-2005161883170|"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "One hour of stand-up in a 25-seat room at O'Keefe's Bar &amp; Grill, 62 Court St, Brooklyn. Danny Metz, Rachel Lenihan, Chris Bias, Tiz Irie. Tickets: [https://www.eventbrite.com/e/stand-up-comedy-deluxe-tickets-2005161883170|](https://www.eventbrite.com/e/stand-up-comedy-deluxe-"
   },
   {
@@ -79,7 +175,7 @@
     "https://www.eventbrite.com/e/landline-comedy-at-wild-east-brewing-tickets-2003269838012?aff=oddtdtcreator&amp;keep_tld=true"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "The last Landline Comedy of 2026 is happening on 12/17! Sick line-up with comics you've seen on Colbert, Comedy Central, PBS, and more! Cruise by Wild East Brewing in Brooklyn for a night of laughs, friends, beers, and glory! The show is free but if you [RSVP here](https://www.ev"
   },
   {
@@ -97,7 +193,7 @@
    "time_mentioned": "8 pm",
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Tomorrow night! December 17, 2026 Starr Bar Show 7-8 pm, Mixer 8-9 pm A 4-star comedy show and post-show mixer designed to save human connection!! Lt. Love’s Boot Camp (for Lonely People like You) is a comedy show and social experience starring futuristic soldier, Lt. Love Hotty "
   },
   {
@@ -105,7 +201,7 @@
    "date": "2026-12-16",
    "subreddit": "nycComedy",
    "title": "TOMORROW 12/17! LT. LOVE TAKES STARR BAR!",
-   "score": 1,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1ymd6vu/tomorrow_1217_lt_love_takes_starr_bar/",
    "venues_mentioned": [
@@ -117,7 +213,7 @@
     "https://www.eventbrite.com/e/lt-loves-boot-camp-for-lonely-people-like-you-tickets-2004525296121?aff=oddtdtcreator"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Tomorrow night! December 17, 2026 Starr Bar Show 7-8 pm, Mixer 8-9 pm TIX: [https://www.eventbrite.com/e/lt-loves-boot-camp-for-lonely-people-like-you-tickets-2004525296121?aff=oddtdtcreator](https://www.eventbrite.com/e/lt-loves-boot-camp-for-lonely-people-like-you-tickets-20045"
   },
   {
@@ -125,7 +221,7 @@
    "date": "2026-12-16",
    "subreddit": "Bushwick",
    "title": "Free Philosophy Discussion tonight 630pm in bushwick on Plato's Republic",
-   "score": 7,
+   "score": 9,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ymau6r/free_philosophy_discussion_tonight_630pm_in/",
    "venues_mentioned": [
@@ -137,7 +233,7 @@
     "https://tinycupboardgames.com/philosophers-salon"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Lecture and discussion on Plato's republic at The Tiny Cupboard , 10 Cooper Street Brooklyn. Either in comedy club or game bar at 630pm-8pm. RSVP here: [https://tinycupboardgames.com/philosophers-salon](https://tinycupboardgames.com/philosophers-salon) Last we discussed the good "
   },
   {
@@ -145,7 +241,7 @@
    "date": "2026-12-16",
    "subreddit": "Brooklyn",
    "title": "White Elephant Comedy Show In Park Slope!",
-   "score": 1,
+   "score": 0,
    "comments": 0,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1ymh0hr/white_elephant_comedy_show_in_park_slope/",
    "venues_mentioned": [],
@@ -155,7 +251,7 @@
     "https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "A white-elephant gift-exchange comedy show! [FREE TICKETS HERE](https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554) A come"
   },
   {
@@ -173,7 +269,7 @@
     "https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "A white-elephant gift-exchange comedy show! [FREE TICKETS HERE](https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554) A come"
   },
   {
@@ -191,7 +287,7 @@
     "https://www.eventbrite.com/e/landline-comedy-at-wild-east-brewing-tickets-2003269838012?aff=oddtdtcreator&amp;keep_tld=true"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "We've got a free comedy show Thursday 12/17 at Wild East Brewing on Sackett Street! Super stacked line up, tasty beers, and the best hangs to close out 2026! [RSVP here](https://www.eventbrite.com/e/landline-comedy-at-wild-east-brewing-tickets-2003269838012?aff=oddtdtcreator&amp;"
   },
   {
@@ -311,7 +407,7 @@
    "date": "2026-12-15",
    "subreddit": "Greenpoint",
    "title": "live music at greenpoint comedy club tonight",
-   "score": 5,
+   "score": 4,
    "comments": 1,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ylivfg/live_music_at_greenpoint_comedy_club_tonight/",
    "venues_mentioned": [
@@ -329,8 +425,8 @@
    "date": "2026-12-14",
    "subreddit": "nycevents",
    "title": "Husband performing at West Side Comedy Club this Saturday!",
-   "score": 2,
-   "comments": 0,
+   "score": 3,
+   "comments": 1,
    "url": "https://www.reddit.com/r/nycevents/comments/1ykv8cv/husband_performing_at_west_side_comedy_club_this/",
    "venues_mentioned": [
     "West Side Comedy Club"
@@ -367,7 +463,7 @@
    "date": "2026-12-14",
    "subreddit": "williamsburg",
    "title": "Things to do in Williamsburg this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 8,
+   "score": 9,
    "comments": 0,
    "url": "https://www.reddit.com/r/williamsburg/comments/1ykb8qq/things_to_do_in_williamsburg_this_week_mon_dec_14/",
    "venues_mentioned": [
@@ -429,8 +525,8 @@
    "date": "2026-12-14",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 52,
-   "comments": 22,
+   "score": 54,
+   "comments": 23,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ykb4wj/things_to_do_in_bushwick_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
     "Starr Bar",
@@ -584,7 +680,7 @@
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "Untopical Comedy",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjmmnt/untopical_comedy/",
    "venues_mentioned": [
@@ -694,8 +790,8 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 29,
-   "comments": 2,
+   "score": 31,
+   "comments": 3,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
     "Bar Bayeux",
@@ -717,7 +813,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "TONIGHT! Free Comedy at Bar Bayeux",
-   "score": 7,
+   "score": 8,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk218x/tonight_free_comedy_at_bar_bayeux/",
    "venues_mentioned": [
@@ -1000,7 +1096,7 @@
    "date": "2026-12-10",
    "subreddit": "AskNYC",
    "title": "How to Dispose of Popcorn Machine?",
-   "score": 25,
+   "score": 27,
    "comments": 24,
    "url": "https://www.reddit.com/r/AskNYC/comments/1yhm7ew/how_to_dispose_of_popcorn_machine/",
    "venues_mentioned": [],
@@ -1018,7 +1114,7 @@
    "date": "2026-12-10",
    "subreddit": "parkslope",
    "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/parkslope/comments/1yhppd7/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
    "venues_mentioned": [],
@@ -1106,7 +1202,7 @@
    "date": "2026-12-09",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/9-12/16",
-   "score": 12,
+   "score": 11,
    "comments": 5,
    "url": "https://www.reddit.com/r/crownheights/comments/1ygzfyb/crown_heights_events_thread_1291216/",
    "venues_mentioned": [
@@ -1273,7 +1369,7 @@
    "date": "2026-12-06",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 26,
+   "score": 27,
    "comments": 6,
    "url": "https://www.reddit.com/r/astoria/comments/1yejy53/things_to_do_in_astoria_this_week_mon_dec_7_sun/",
    "venues_mentioned": [
@@ -1319,7 +1415,7 @@
    "date": "2026-12-06",
    "subreddit": "crownheights",
    "title": "TONIGHT! Free Comedy @ Bar Bayeux!",
-   "score": 3,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yegkrg/tonight_free_comedy_bar_bayeux/",
    "venues_mentioned": [
@@ -1339,7 +1435,7 @@
    "date": "2026-12-06",
    "subreddit": "eastvillage",
    "title": "Things to do in the East Village this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 20,
+   "score": 21,
    "comments": 3,
    "url": "https://www.reddit.com/r/eastvillage/comments/1yek21f/things_to_do_in_the_east_village_this_week_mon/",
    "venues_mentioned": [
@@ -1356,150 +1452,6 @@
    "free": true,
    "new_since_last_run": false,
    "excerpt": "Hi East Village! Webster Hall has Jalen Ngonda on Tuesday and Shakey Graves on Wednesday. Kim David Smith brings his Weimar-style Christmas to Club Cumming and Lebert Bethune is at Anthology in person on Friday. Add anything I missed in the comments! *More at* [*NYC Fun Events*]("
-  },
-  {
-   "id": "1ycf9ht",
-   "date": "2026-12-04",
-   "subreddit": "nycComedy",
-   "title": "Dec 17 is our 7th show on 7th St. To help us celebrate, 7th St. Burger is giving free burgers to our audience! The lineup includes comics from Don't Tell Comedy, Netflix, Kevin Hart’s Funny AF, The Late Late Show w/James Corden, and Comedy Central + a one-in-35 chance of free drinks -$15",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1ycf9ht/dec_17_is_our_7th_show_on_7th_st_to_help_us/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "http://onein35.com"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Four tix left. Hope you can come check it out. Always a fun time. [onein35.com](http://onein35.com)"
-  },
-  {
-   "id": "1yc43vy",
-   "date": "2026-12-03",
-   "subreddit": "nycevents",
-   "title": "Dec 17 is our 7th show on 7th St. To help us celebrate, 7th St. Burger is giving free burgers to our audience! The lineup includes comics from Don't Tell Comedy, Netflix, Kevin Hart’s Funny AF, The Late Late Show w/James Corden, and Comedy Central + a one-in-35 chance of free drinks - $15",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yc43vy/dec_17_is_our_7th_show_on_7th_st_to_help_us/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1ybxjr6",
-   "date": "2026-12-03",
-   "subreddit": "nycevents",
-   "title": "bk comedy show!!",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1ybxjr6/bk_comedy_show/",
-   "venues_mentioned": [],
-   "when_mentioned": "Sunday plans? Jenny Hagel from Late Night with",
-   "time_mentioned": null,
-   "links": [
-    "https://www.eventbrite.com/e/jenny-alex-try-new-jokes-tickets-2003625757577"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Need chill Sunday plans? Jenny Hagel from Late Night with Seth Meyers, plus a ton of other comedians **(Alex Kumin, Sydnee Washington, Emil Wakim, Zach Zimmerman, Charles McBee,** and **Isabel Hagen)** are performing and it'll be a hoooot \\- tickets on Eventbrite, but they're onl"
-  },
-  {
-   "id": "1ybwlef",
-   "date": "2026-12-03",
-   "subreddit": "nycComedy",
-   "title": "The 2 Man, a live dating comedy show, Mon Dec 7 9pm at Broadway Comedy Club",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1ybwlef/the_2_man_a_live_dating_comedy_show_mon_dec_7_9pm/",
-   "venues_mentioned": [
-    "Broadway Comedy Club"
-   ],
-   "when_mentioned": "monday dec 7 at 9 at Broadway Comedy Club (318",
-   "time_mentioned": "9pm",
-   "links": [
-    "https://partiful.com/e/Ver4EV3IA5or8cihhMJ6"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "hey, i'm one of the producers of The 2 Man. its a live dating show thing where two single friends meet another pair of single friends onstage and the audience gets in on it. pilot episode is monday dec 7 at 9 at Broadway Comedy Club (318 w 53rd). two drink minimum, water counts. "
-  },
-  {
-   "id": "1yc3xo5",
-   "date": "2026-12-03",
-   "subreddit": "lowereastside",
-   "title": "Dec 17 is our 7th show on 7th St. To help us celebrate, 7th St. Burger is giving free burgers to our audience! The lineup includes comics from Don't Tell Comedy, Netflix, Kevin Hart’s Funny AF, The Late Late Show w/James Corden, and Comedy Central + a one-in-35 chance of free drinks : )",
-   "score": 0,
-   "comments": 1,
-   "url": "https://www.reddit.com/r/lowereastside/comments/1yc3xo5/dec_17_is_our_7th_show_on_7th_st_to_help_us/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "http://onein35.com"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Four tix left for this one. Hope to see you there. Comedian bios and tix at [onein35.com](http://onein35.com)"
-  },
-  {
-   "id": "1yc3wf6",
-   "date": "2026-12-03",
-   "subreddit": "Bushwick",
-   "title": "COMEDY TONIGHT at HART BAR",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1yc3wf6/comedy_tonight_at_hart_bar/",
-   "venues_mentioned": [
-    "Hart Bar"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "GIMME COMEDY is a freewheeling stand up show hosted by Kevin O’Brien featuring comics from Subway Takes, Comedy Central, Netflix, and more. No Cover and great drink deals! Lineup Raj Suresh Ali O’Neil Shalewa Sharpe Andrew Polk Julianna Dudley"
-  },
-  {
-   "id": "1yc3wnk",
-   "date": "2026-12-03",
-   "subreddit": "BedStuy",
-   "title": "COMEDY TONIGHT at HART BAR",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/BedStuy/comments/1yc3wnk/comedy_tonight_at_hart_bar/",
-   "venues_mentioned": [
-    "Hart Bar"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yc3x5n",
-   "date": "2026-12-03",
-   "subreddit": "ridgewood",
-   "title": "COMEDY TONIGHT at HART BAR",
-   "score": 0,
-   "comments": 2,
-   "url": "https://www.reddit.com/r/ridgewood/comments/1yc3x5n/comedy_tonight_at_hart_bar/",
-   "venues_mentioned": [
-    "Hart Bar"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
   }
  ]
 }

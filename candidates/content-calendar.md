@@ -68,13 +68,13 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
   - Fri Dec 18 7pm — Best Christmas Ever! at Caveat · from $24.41 · has artwork
   - Fri Dec 18 7:30pm — Morir Soñando: Holiday Live Podcast & Comedy Show at Littlefield · from $11.79 · has artwork
   - Fri Dec 18 7:30pm — Holmes Street at Union Hall · from $15.92 · has artwork
-  - Fri Dec 18 8pm — Sheba Mason, Jason Salmon, Kerri Louise, Craig Gass, Mick Thomas at Comic Strip Live · from $25.71 · has artwork
   - Fri Dec 18 8pm — The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
   - Fri Dec 18 8pm — We Outside Presents: An Ugly Christmas Comedy Show at Flop House Comedy · from $12.51
   - Fri Dec 18 9:30pm — Drunk Planet Earth at Caveat · from $0 · has artwork
   - Fri Dec 18 9:30pm — The Late Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
+  - Fri Dec 18 10pm — TRIPLET AUDITIONS with Annabel and Sabina Meschke at Union Hall · from $15.92 · has artwork
 
-## Week 2: Dec 25 to Dec 31 — 40 picks — 28 without artwork · 9 Eventbrite leads not yet reviewed
+## Week 2: Dec 25 to Dec 31 — 40 picks — 28 without artwork · 13 Eventbrite leads not yet reviewed
 
 - Fri Dec 25 6:30pm · doors 6pm — **Kosher Chinese – A Christmas Comedy Show!** at St. Marks Comedy Club · NO ARTWORK
 - Fri Dec 25 8pm — **Harrison Greenbaum, Mike Yard, Nick Griffin** at Comic Strip Live · NO ARTWORK
@@ -118,14 +118,14 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Thu Dec 31 10:30pm · doors 10pm — **NYE Countdown & Champagne Toast Comedy & AfterParty** at St. Marks Comedy Club
 
   Leads to review:
-  - Fri Dec 25 8pm — Harrison Greenbaum, Mike Yard, Nick Griffin! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 26 7:30pm — HaHaHolidays Comedy Show: Get Your Last Laugh of the Year! at The Mvmnt Studio · from $0 · has artwork
+  - Sat Dec 26 8pm — Tom Van Horn, Subhah Agarwal, Connor O'Brien, Nick Tilleli, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
   - Sat Dec 26 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
+  - Sat Dec 26 10:30pm — Tom Van Horn, Subhah Agarwal, Connor O'Brien, Nick Tilleli, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 26 11pm — Littlefield: Dancehall Forever at Littlefield · from $0 · has artwork
   - Sat Dec 26 11:59pm — Funny People Live Presents: MIDNIGHT MADNESS | Secret Lineup Late-Night Stand-Up at UESC at Upper East Side Comedy Club · from $13 · has artwork
   - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
-  - Wed Dec 30 8pm — THE SLOPPY BOYS at Littlefield · from $26.42 · has artwork
 
 ## Week 3: Jan 1 to Jan 7 — 17 picks — 6 without artwork · 2 Eventbrite leads not yet reviewed
 
@@ -198,7 +198,7 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
   Leads to review:
   - Wed Jan 20 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
-## Week 6: Jan 22 to Jan 28 — 7 picks — only 7 picks; target 8 · 3 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 6: Jan 22 to Jan 28 — 7 picks — only 7 picks; target 8 · 3 without artwork
 
 - Fri Jan 22 8pm · doors 7:30pm — **Friday Shows — Dara Jemmott & Leighann Lord** at West Side Comedy Club · NO ARTWORK
 - Fri Jan 22 9:30pm · doors 9pm — **HR Will See You Now** at Caveat
@@ -207,7 +207,4 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Sat Jan 23 7pm · doors 6:30pm — **Congrats On Not Killing Yourself!** at Caveat
 - Sun Jan 24 7:30pm · doors 7pm — **Jonathan van Halem Special Taping** at Union Hall · NO ARTWORK
 - Wed Jan 27 7pm — **Gorge Night with Jake Cornell** at Club Cumming · NO ARTWORK
-
-  Leads to review:
-  - Wed Jan 27 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
