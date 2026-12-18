@@ -6548,3 +6548,54 @@ have. None is marked `reuse: granted`, so none goes on an Instagram card.
 Board 158 -> 159 picks. `npm test` passes: `check: ok (159 picks, sitemap 8 pages, 24
 scripts)`, 7 warnings, all pre-existing except the one naming the Facts Machine artwork
 whose show is held off tonight's board.
+
+## 2026-12-18 (19:00 UTC) — Instagram carousel: 7 cards live, the post did not go up (day 34)
+
+**Cards: live. Post: failed.** The Meta token has been dead since 2026-11-14
+07:51 PST, now **day 34**.
+
+`npm run ig-card -- --tonight --photo` rendered **7 cards** — the cover plus six
+picks. `npm test` passed at 147 picks (`check: ok (147 picks, sitemap 8 pages, 24
+scripts)`, 8 warnings, all pre-existing). The cards were committed and pushed as
+"IG cards for tonight" (`c620ee1f`) and all seven URLs returned **200
+`image/jpeg`** after the 90-second wait.
+
+**Tonight's board had 8 picks; the carousel carries 6, and both counts agree.**
+Two drops, both correct:
+
+- **Two Birds with Megan Striff-Cave & The Ruckus** (Club Cumming, 8pm) is
+  `sold_out` with no walk-up note, so it stays on the board with its Sold out
+  tag and out of the Tonight set, as the rules require.
+- **Late Night Speakeasy Comedy Show** (St. Marks, 10:30pm) is the third St.
+  Marks show of the night, and `selectTonight` caps each house at two. The
+  cover says "6 SHOWS WORTH YOUR FRIDAY" and the caption's first line says
+  "6 good bets" — the two counts agree, as the skill requires.
+
+Every card was read back with vision before publishing: the wordmark chip sits
+on clean black and chops no flyer text; the two paper cards (Sheba Mason at
+Comic Strip, Friday Night Laughs at St. Marks) and the three photo cards
+(Don't Tell Mama, FUNNY PEOPLE, Friday Night Comedy) carry no literal escape
+sequences and no truncated titles.
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Friday, 18-Dec-26 11:04:01 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username` on
+`graph.instagram.com` returns **HTTP 401**, `OAuthException` code **190**, the same
+expiry stamp. `GET /v23.0/{userId}/media?limit=3` also returns 401, so the feed
+cannot be read either — the feed is **36 days dark**. The refresh path
+(`npm run ig-post -- --refresh-token`) fails with the same error, because the
+refresh call needs the dead token to authenticate.
+
+`POSTED-IG.json` is byte-identical to HEAD at **112 entries** (last post
+2026-11-12), so there is **no "IG post log" commit and no empty commit to
+force**. The token in `/opt/data/profiles/comedy/.env` is still the same
+184-char string as the environment variable — no new token has landed.
+
+**Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env`.** Nothing else on this box can fix it — there
+is no app id, no app secret, and no second token.
