@@ -1062,7 +1062,7 @@
  },
  {
   "event_id": "dont-stop-im-about-to-jazz-bell-house-2026-12-17",
-  "src": "/assets/posters/dont-stop-im-about-to-jazz-bell-house-2026-12-17.jpg",
+  "src": "/assets/posters/archive/dont-stop-im-about-to-jazz-bell-house-2026-12-17.jpg",
   "width": 2048,
   "height": 1152,
   "source_url": "https://www.livenation.com/event/16dZZ_4a8G7D1QW/dont-stop-im-about-to-jazz",
@@ -1073,7 +1073,8 @@
   "retrieved_at": "2026-11-06",
   "reuse_status": "Official promotional artwork from the show's Live Nation / Ticketmaster listing; no separate reuse license identified. Site display with credit only.",
   "bytes": 162670,
-  "sha256": "ee86f20d1562541b605ab039718139b6b2c3bab368e1274dfade6e6f37f3687d"
+  "sha256": "ee86f20d1562541b605ab039718139b6b2c3bab368e1274dfade6e6f37f3687d",
+  "archived": true
  },
  {
   "event_id": "double-edged-hanes-zaky-nycc-2026-11-10",
@@ -4711,7 +4712,7 @@
  },
  {
   "event_id": "landline-comedy-wild-east-2026-12-17",
-  "src": "/assets/posters/landline-comedy-wild-east-2026-12-17.jpg",
+  "src": "/assets/posters/archive/landline-comedy-wild-east-2026-12-17.jpg",
   "width": 3024,
   "height": 4032,
   "source_url": "https://www.eventbrite.com/e/landline-comedy-at-wild-east-brewing-tickets-2003269838012",
@@ -4722,7 +4723,8 @@
   "retrieved_at": "2026-11-24",
   "bytes": 626608,
   "sha256": "0432dd86fa0440f248ae619705131a5cdb150d5af4b0150bd56005b4d0f89aef",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "thanksgiving-potluck-bushwick-2026-11-26",
@@ -5689,7 +5691,7 @@
  },
  {
   "event_id": "queerlesque-jmv-club-cumming-2026-12-17",
-  "src": "/assets/posters/queerlesque-club-cumming-2026-12-17.jpg",
+  "src": "/assets/posters/archive/queerlesque-club-cumming-2026-12-17.jpg",
   "width": 1080,
   "height": 1350,
   "source_url": "https://clubcummingnyc.com/schedule/2026/12/17/jmv-presents-queerlesque",
@@ -5701,7 +5703,8 @@
   "bytes": 409016,
   "sha256": "0653aaf898cfbbead7702e03278049349bb1280f26eb7bed627f03435e82a3a3",
   "reuse_status": "Official promotional artwork from the room's own listing; no separate reuse license identified. Site display with credit only.",
-  "format_note": "The room's own file is a PNG; it was converted to JPEG for the site."
+  "format_note": "The room's own file is a PNG; it was converted to JPEG for the site.",
+  "archived": true
  },
  {
   "event_id": "grace-bahlers-braided-club-cumming-2026-12-30",
@@ -5721,7 +5724,7 @@
  },
  {
   "event_id": "one-in-35-whiskey-cellar-2026-12-17",
-  "src": "/assets/posters/one-in-35-whiskey-cellar-2026-12-17.jpg",
+  "src": "/assets/posters/archive/one-in-35-whiskey-cellar-2026-12-17.jpg",
   "width": 1880,
   "height": 940,
   "source_url": "https://www.eventbrite.com/e/one-in-35-stand-up-comedy-with-a-one-in-35-chance-your-drinks-are-on-us-tickets-1988657075847",
@@ -5733,11 +5736,12 @@
   "bytes": 252582,
   "sha256": "a300872c7e50e44caab17287b5e71bc36ecec47c56925827b854b66f27832c9f",
   "reuse_status": "Official promotional artwork from the show's own listing; no separate reuse license identified. Site display with credit only.",
-  "format_note": "The listing serves the flyer as a PNG; it was converted to JPEG for the site."
+  "format_note": "The listing serves the flyer as a PNG; it was converted to JPEG for the site.",
+  "archived": true
  },
  {
   "event_id": "son-of-a-gun-comedy-st-marks-2026-12-17",
-  "src": "/assets/posters/son-of-a-gun-comedy-st-marks-2026-12-17.webp",
+  "src": "/assets/posters/archive/son-of-a-gun-comedy-st-marks-2026-12-17.webp",
   "width": 1880,
   "height": 940,
   "source_url": "https://www.stmarkscomedy.com/shows/son-of-a-gun-comedy-live-at-st-marks-2026-12-17-2357d17c",
@@ -5748,7 +5752,8 @@
   "retrieved_at": "2026-12-05",
   "bytes": 331844,
   "sha256": "532b82832d65455fc9678bd7c256ec53889d914be81c2573ab130b66136a126b",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only.",
+  "archived": true
  },
  {
   "event_id": "outta-pocket-comedy-st-marks-2026-12-19",
@@ -6058,7 +6063,7 @@
  },
  {
   "event_id": "science-tonight-nuclear-santa-caveat-2026-12-17",
-  "src": "/assets/posters/science-tonight-nuclear-santa-caveat-2026-12-17.png",
+  "src": "/assets/posters/archive/science-tonight-nuclear-santa-caveat-2026-12-17.png",
   "width": 2122,
   "height": 1186,
   "source_url": "https://www.eventbrite.com/e/science-tonight-nuclear-santa-tickets-2004659792403",
@@ -6069,11 +6074,12 @@
   "retrieved_at": "2026-12-17",
   "bytes": 2893548,
   "sha256": "ecaa86775dfd70e57cf3a03d01eb8ef8fac896506764d4e9cb9f6b93684598fd",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "subtle-asian-comedy-flop-house-2026-12-17",
-  "src": "/assets/posters/subtle-asian-comedy-flop-house-2026-12-17.jpg",
+  "src": "/assets/posters/archive/subtle-asian-comedy-flop-house-2026-12-17.jpg",
   "width": 940,
   "height": 557,
   "source_url": "https://www.eventbrite.com/e/subtle-asian-comedy-tickets-2004870556805",
@@ -6084,11 +6090,12 @@
   "retrieved_at": "2026-12-17",
   "bytes": 102451,
   "sha256": "223f5e4c4283b486996ffc43a64fa441a2cd82b58c9ffe62eec6ab45d955f152",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "friendship-comedy-night-flop-house-2026-12-17",
-  "src": "/assets/posters/friendship-comedy-night-flop-house-2026-12-17.jpg",
+  "src": "/assets/posters/archive/friendship-comedy-night-flop-house-2026-12-17.jpg",
   "width": 940,
   "height": 470,
   "source_url": "https://www.eventbrite.com/e/friendship-comedy-night-tickets-2005413480705",
@@ -6099,11 +6106,12 @@
   "retrieved_at": "2026-12-17",
   "bytes": 66407,
   "sha256": "8bbc521d93e143d31bd413e9c976599be823677b7c4e732e0c254b57600521a6",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "tom-van-horn-connor-obrien-kyle-mara-comic-strip-2026-12-17",
-  "src": "/assets/posters/tom-van-horn-connor-obrien-kyle-mara-comic-strip-2026-12-17.jpg",
+  "src": "/assets/posters/archive/tom-van-horn-connor-obrien-kyle-mara-comic-strip-2026-12-17.jpg",
   "width": 940,
   "height": 1063,
   "source_url": "https://www.eventbrite.com/e/tom-van-horn-connor-obrien-kyle-mara-michele-balan-joe-matarese-more-tickets-2005161105845",
@@ -6114,7 +6122,8 @@
   "retrieved_at": "2026-12-17",
   "bytes": 89378,
   "sha256": "85b4fe0466323f10a8cae7e93d4fdc573c81d97d04eb09b4df751778b0c2203e",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "facts-machine-caveat-2026-12-17",
