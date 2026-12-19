@@ -6665,3 +6665,44 @@ listing's JSON-LD still says 12.00 for Dec 19, and the page still renders "From
 $12" in the browser. Only the ticket-information endpoint's
 `availableMinimumTicketPrice` (22.83) reflects that the early-bird class has
 actually closed. The stale number is in the page's own structured data.
+
+## 2026-12-19 — 20:30 IG story run
+
+**The story frame shipped live; the publish failed on the same expiry, exactly
+once (day 35):**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Saturday, 19-Dec-26 12:35:11 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
+against `graph.instagram.com` returns HTTP 400, `OAuthException` code 190, the
+same expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the
+same 184-char `IGAAZC…` string, `.env` mtime still 2026-09-20, 14 lines — no
+new token has landed. `POSTED-IG.json` stayed byte-identical to HEAD at 112
+entries (last post 2026-11-12), so **no "IG post log" commit and no empty
+commit forced**. The feed is **37 days dark**.
+
+**What shipped:** `web/assets/ig/story-2026-12-19.jpg` (1080x1920, 279721
+bytes), rendered, `npm test` passed at 139 picks, committed as `63ee8f7f` "IG
+story for tonight" together with the `ig-card.js` headline fix, pushed. After
+90s the URL returned 200 `image/jpeg`, **byte-identical to the local render**
+(sha256 `5d5e7394…`).
+
+**The frame's own count: 5 rows + "+ 4 more tonight", of 9 on the board.**
+4:30 Am I the Asshole? · 6pm Crafty Girls · 6:30 Outta Pocket · 7:30 Golden Hour
+Fest · 7:30 Martin Urbano. The story uses `selectStory()` (every show with
+tickets, no house cap) and the story caption uses the same set — 9 shows, 2,186
+characters, under the 2,200 limit, no blurb dropped. The `caption over 2200
+chars at blurb cap 180` line is the known false alarm.
+
+**One rendering bug found and fixed by reading the frame back.** The gold
+"TONIGHT" chip landed on the St. Marks flyer's own title and chopped the word
+"POCKET" mid-letter — the same class as the 2026-11-28 Devon Walker chip
+collision, on the story frame instead of a photo card. A darker `.photo:after`
+gradient did **not** clear it; the fix is an opaque band of its own behind the
+headline block (`.shead` background plus a `::before` that bleeds the band up
+and out to the frame edges with a short gradient at its top edge). The chip now
+sits on clean black and no flyer word is half-covered. This is in
+`scripts/ig-card.js`; the rules are in the skill's
+`references/ig-card-rendering.md`.
