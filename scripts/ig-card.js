@@ -193,10 +193,21 @@ function storyCard(day, list) {
   // The frame holds five rows. On a bigger night it must say so, or the reader thinks
   // five shows is the whole list (seen 2026-11-08 and 2026-11-12).
   const more = list.length > 5 ? `<div class="smore">+ ${list.length - 5} more tonight</div>` : '';
-  return `${base}<style>html,body{height:1920px}.photo{background-position:center 25%}.photo:after{background:linear-gradient(180deg,#000000a6 0%,#00000040 12%,#00000059 24%,#00000080 40%,#000000d0 55%,#000000f4 68%,#000000fa 100%)}
+  // The headline block sits where a poster's own big type usually is. Seen 2026-12-19:
+  // the gold "TONIGHT" chip landed on the St. Marks flyer's "POCKET" and chopped the word
+  // mid-letter. The band under the headline is now near-opaque, so our type sits on clean
+  // black and the flyer's own title is masked rather than half-covered.
+  return `${base}<style>html,body{height:1920px}.photo{background-position:center 25%}.photo:after{background:linear-gradient(180deg,#000000a6 0%,#00000040 12%,#00000059 20%,#000000f0 27%,#000000f2 40%,#000000d0 55%,#000000f4 68%,#000000fa 100%)}
 .sw{position:relative;height:100%;display:flex;flex-direction:column;padding:170px 64px 210px;color:#fff}
 .sw .lock{align-self:center}
-.shead{margin-top:auto;font:700 108px/1 Oswald;text-transform:uppercase;letter-spacing:.01em}.shead i{font-style:normal;display:inline-block;background:#f6c343;color:#2a1408;padding:10px 26px 14px}.shead small{display:block;font:500 40px/1.2 Oswald;letter-spacing:.2em;color:#f6c343;margin:14px 0 26px;text-transform:uppercase}
+/* The headline block sits where a poster's own big type usually is. Seen 2026-12-19:
+   the gold "TONIGHT" chip landed on the St. Marks flyer's "POCKET" and chopped the word
+   mid-letter, twice over (a darker photo gradient alone did not clear it). The headline
+   now carries its own opaque band, so our type never shares pixels with the flyer's. */
+.shead{position:relative;margin-top:auto;background:#08060a;padding:26px 0 22px;box-shadow:0 -18px 26px 14px #08060a;font:700 108px/1 Oswald;text-transform:uppercase;letter-spacing:.01em}
+.shead::before{content:'';position:absolute;left:-64px;right:-64px;top:-210px;bottom:-30px;background:linear-gradient(180deg,#08060a00 0%,#08060acc 7%,#08060af7 15%,#08060a 26%);z-index:0}
+.shead i,.shead small{position:relative;z-index:1}
+.shead i{font-style:normal;display:inline-block;background:#f6c343;color:#2a1408;padding:10px 26px 14px}.shead small{display:block;font:500 40px/1.2 Oswald;letter-spacing:.2em;color:#f6c343;margin:14px 0 26px;text-transform:uppercase}
 .srow{display:flex;gap:26px;align-items:flex-start;padding:20px 0;border-top:2px solid #ffffff33}.srow b{font:700 54px/1 Oswald;color:#f6c343;min-width:150px;text-shadow:0 2px 6px #000c}.srow strong{display:block;font:700 54px/1 Oswald;text-transform:uppercase;letter-spacing:.01em;text-shadow:0 2px 6px #000c}.srow span{display:block;font:30px/1.3 Arial,sans-serif;color:#e6d8b8;margin-top:8px;text-shadow:0 2px 6px #000c}
 .smore{margin-top:26px;font:700 36px/1 Oswald;letter-spacing:.1em;text-transform:uppercase;color:#f6c343;text-shadow:0 2px 6px #000c}
 .spill{margin-top:34px;align-self:flex-start;border:3px solid #fff;font:700 30px/1 Oswald;letter-spacing:.12em;text-transform:uppercase;padding:18px 28px;border-radius:50px}
