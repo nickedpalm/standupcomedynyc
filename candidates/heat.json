@@ -1,23 +1,7 @@
 {
- "generated_at": "2026-12-18T09:21:34.917Z",
+ "generated_at": "2026-12-19T09:21:06.333Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
-  {
-   "id": "two-birds-megan-striff-cave-ruckus-club-cumming-2026-12-18",
-   "title": "Two Birds with Megan Striff-Cave & The Ruckus",
-   "venue": "Club Cumming",
-   "date": "2026-12-18",
-   "heat": 100,
-   "demand": "sold_out",
-   "availability": "SoldOut",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "sold out on the ticket page"
-   ]
-  },
   {
    "id": "pizzazz-gary-gulman-union-hall-2026-12-23",
    "title": "Pizzazz with Gary Gulman",
@@ -80,23 +64,6 @@
    "reddit": null,
    "reasons": [
     "sold out on the ticket page"
-   ]
-  },
-  {
-   "id": "funny-people-uesc-2026-12-18",
-   "title": "FUNNY PEOPLE Live | Stand-Up Comedy on the Upper East Side",
-   "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-18",
-   "heat": 25,
-   "demand": "going_fast",
-   "availability": "InStock",
-   "second_show": true,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available",
-    "a second show the same night at the same room"
    ]
   },
   {
@@ -164,6 +131,23 @@
    ]
   },
   {
+   "id": "nick-tilleli-comic-strip-2026-12-21",
+   "title": "Nick Tilleli",
+   "venue": "Comic Strip Live",
+   "date": "2026-12-21",
+   "heat": 10,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Nick Tilleli",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available",
+    "4 listings this month"
+   ]
+  },
+  {
    "id": "not-ripe-bananas-wscc-2026-12-22",
    "title": "Not Ripe Bananas",
    "venue": "West Side Comedy Club",
@@ -191,9 +175,9 @@
    "performer": "Dan Naturman",
    "wikipedia": {
     "title": "Dan Naturman",
-    "views_30d": 294,
-    "views_prior_30d": 247,
-    "change": 19
+    "views_30d": 308,
+    "views_prior_30d": 248,
+    "change": 24
    },
    "reddit": null,
    "reasons": [
@@ -229,13 +213,13 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11563,
-    "views_prior_30d": 13624,
+    "views_30d": 11462,
+    "views_prior_30d": 13509,
     "change": -15
    },
    "reddit": null,
    "reasons": [
-    "Wikipedia: 385 views a day"
+    "Wikipedia: 382 views a day"
    ]
   },
   {
@@ -253,96 +237,6 @@
    "reasons": [
     "3 listings this month"
    ]
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-18",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-18",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "dont-tell-mama-dec-18-2026",
-   "title": "Comedy Night at Don't Tell Mama",
-   "venue": "Don't Tell Mama",
-   "date": "2026-12-18",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "sheba-mason-jason-salmon-kerri-louise-comic-strip-2026-12-18",
-   "title": "Sheba Mason, Jason Salmon, Kerri Louise, Craig Gass, & Mick Thomas",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-18",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "friday-night-laughs-st-marks-2026-12-18",
-   "title": "Friday Night Laughs Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-18",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "friday-night-comedy-uesc-2026-12-18",
-   "title": "Friday Night Comedy | Late Night Stand-Up on the Upper East Side",
-   "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-18",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "late-night-speakeasy-comedy-show-st-marks-2026-12-18",
-   "title": "Late Night Speakeasy Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-18",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "am-i-the-asshole-st-marks-2026-12-19",
@@ -637,22 +531,6 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
-  },
-  {
-   "id": "nick-tilleli-comic-strip-2026-12-21",
-   "title": "Nick Tilleli",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-21",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Nick Tilleli",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
   },
   {
    "id": "a-true-york-st-marks-2026-12-21",
