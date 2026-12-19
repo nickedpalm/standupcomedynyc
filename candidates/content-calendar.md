@@ -13,7 +13,7 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula J. Leon, Mario Pisano.
 
-## Week 1: Dec 19 to Dec 25 — 44 picks — 35 without artwork · 27 Eventbrite leads not yet reviewed
+## Week 1: Dec 19 to Dec 25 — 44 picks — 35 without artwork · 32 Eventbrite leads not yet reviewed
 
 - Sat Dec 19 4:30pm · doors 4pm — **Am I the asshole? Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 19 6pm — **Crafty Girls Comedy** at Flop House Comedy · NO ARTWORK
@@ -70,7 +70,7 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
   - Sat Dec 19 9:30pm — Catbaret! NYC’s Cat-Themed Variety Show: Meowy Xmas & Happy Hanukkats at Caveat · from $24.41 · has artwork
   - Sat Dec 19 9:30pm — The Late Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $7.18 · has artwork
 
-## Week 2: Dec 26 to Jan 1 — 38 picks — 25 without artwork · 13 Eventbrite leads not yet reviewed
+## Week 2: Dec 26 to Jan 1 — 38 picks — 25 without artwork · 16 Eventbrite leads not yet reviewed
 
 - Sat Dec 26 4:30pm · doors 4pm — **Prime Time Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 26 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
@@ -119,9 +119,9 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
   - Sat Dec 26 10:30pm — Tom Van Horn, Subhah Agarwal, Connor O'Brien, Nick Tilleli, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
   - Sat Dec 26 11pm — Littlefield: Dancehall Forever at Littlefield · from $0 · has artwork
   - Sat Dec 26 11:59pm — Funny People Live Presents: MIDNIGHT MADNESS | Secret Lineup Late-Night Stand-Up at UESC at Upper East Side Comedy Club · from $13 · has artwork
-  - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
+  - Tue Dec 29 7pm — Like A Good Neighbor: Jake Alexander at Caveat · from $24.41 · has artwork
 
-## Week 3: Jan 2 to Jan 8 — 19 picks — 6 without artwork · 3 Eventbrite leads not yet reviewed
+## Week 3: Jan 2 to Jan 8 — 19 picks — 6 without artwork · 5 Eventbrite leads not yet reviewed
 
 - Sat Jan 2 7pm · doors 6:30pm — **Tom D's Big New York Show** at Caveat
 - Sat Jan 2 8pm · doors 7pm — **TJ turns 38!** at Littlefield
@@ -145,6 +145,8 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 
   Leads to review:
   - Sat Jan 2 7pm — Feel The News Comedy at Friends and Lovers · from $12.51 · has artwork
+  - Sat Jan 2 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
+  - Sat Jan 2 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
   - Wed Jan 6 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
   - Fri Jan 8 7pm — Boyz In The Woods Comedy at Friends and Lovers · from $14.64 · has artwork
 

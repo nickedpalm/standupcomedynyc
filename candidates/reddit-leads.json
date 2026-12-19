@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-18T11:02:41.091Z",
+ "retrieved_at": "2026-12-19T11:02:33.283Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,6 +27,112 @@
  ],
  "leads": [
   {
+   "id": "1yob0r5",
+   "date": "2026-12-19",
+   "subreddit": "nycevents",
+   "title": "Comedy Show 12/27 @ QED",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yob0r5/comedy_show_1227_qed/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "If you got the Winter Blues because you don’t know what to do with yourself in that strange time period between Christmas and New Year’s, come hang with us and get these laughs at QED in Astoria with some of the funniest comedians NYC has to offer! Host: •Annam Choudhry Performer"
+  },
+  {
+   "id": "1yob193",
+   "date": "2026-12-19",
+   "subreddit": "nycComedy",
+   "title": "Comedy Show 12/27 @ QED",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1yob193/comedy_show_1227_qed/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "If you got the Winter Blues because you don’t know what to do with yourself in that strange time period between Christmas and New Year’s, come hang with us and get these laughs at QED in Astoria!! Host: •Annam Choudhry Performers: •Niccolo Aeed •Tocarra Elise •Danish Maqbool •Col"
+  },
+  {
+   "id": "1yoaxuj",
+   "date": "2026-12-19",
+   "subreddit": "astoria",
+   "title": "Comedy Show 12/27 @ QED",
+   "score": 6,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/astoria/comments/1yoaxuj/comedy_show_1227_qed/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [
+    "https://qedastoria.com/products/the-period-between-xmas-and-new-years-where-no-one-knows-what-day-or-time-it-is-comedy-show"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "[Come laugh and enjoy some hot drinks!](https://qedastoria.com/products/the-period-between-xmas-and-new-years-where-no-one-knows-what-day-or-time-it-is-comedy-show)"
+  },
+  {
+   "id": "1yocusr",
+   "date": "2026-12-19",
+   "subreddit": "Brooklyn",
+   "title": "Anyone left the Jacqueline Novak show at the Bell House feeling disappointed?",
+   "score": 8,
+   "comments": 9,
+   "url": "https://www.reddit.com/r/Brooklyn/comments/1yocusr/anyone_left_the_jacqueline_novak_show_at_the_bell/",
+   "venues_mentioned": [
+    "The Bell House"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "I just left Jacqueline Novak’s comedy show at the Bell House and feel incredibly disappointed. I get that maybe I’m more traditional when it comes to comedy, but a lot of it felt half-baked, made up on the spot, and the disservice to the audience. I know it’s gauche to try and to"
+  },
+  {
+   "id": "1ynwdok",
+   "date": "2026-12-18",
+   "subreddit": "nycevents",
+   "title": "Drag poetry show Sunday in Ridgewood",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ynwdok/drag_poetry_show_sunday_in_ridgewood/",
+   "venues_mentioned": [],
+   "when_mentioned": "Sunday in Ridgewood Verse4Verse is New York's ",
+   "time_mentioned": "7:00pm",
+   "links": [
+    "http://www.PoisonOak.NYC",
+    "https://www.eventbrite.com/e/santa-skipped-my-house-drag-poetry-holidays-tickets-2005606649478"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Verse4Verse is New York's only drag poetry show! A Verse4Verse evening has original poetry, drag performances, comedy, and audience games. This month is a celebration of winter Holidays-- especially for folks who Santa forgot. ;) Verse4Verse is hosted by Poison Oak (she/her). Poi"
+  },
+  {
+   "id": "1ynwcof",
+   "date": "2026-12-18",
+   "subreddit": "ridgewood",
+   "title": "Drag poetry show Sunday in Ridgewood",
+   "score": 0,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/ridgewood/comments/1ynwcof/drag_poetry_show_sunday_in_ridgewood/",
+   "venues_mentioned": [],
+   "when_mentioned": "Sunday in Ridgewood Verse4Verse is New York's ",
+   "time_mentioned": "7:00pm",
+   "links": [
+    "http://www.PoisonOak.NYC",
+    "https://www.eventbrite.com/e/santa-skipped-my-house-drag-poetry-holidays-tickets-2005606649478"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Verse4Verse is New York's only drag poetry show! A Verse4Verse evening has original poetry, drag performances, comedy, and audience games. This month is a celebration of winter Holidays-- especially for folks who Santa forgot. ;) Verse4Verse is hosted by Poison Oak (she/her). Poi"
+  },
+  {
    "id": "1yn8k2y",
    "date": "2026-12-17",
    "subreddit": "nycevents",
@@ -39,7 +145,7 @@
    "time_mentioned": "7PM",
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -47,7 +153,7 @@
    "date": "2026-12-17",
    "subreddit": "williamsburg",
    "title": "FREE Comedy Show @ Word Bookstore TONIGHT 8PM! Herman Melville Presents",
-   "score": 0,
+   "score": 1,
    "comments": 0,
    "url": "https://www.reddit.com/r/williamsburg/comments/1yndb1n/free_comedy_show_word_bookstore_tonight_8pm/",
    "venues_mentioned": [],
@@ -55,7 +161,7 @@
    "time_mentioned": "8PM",
    "links": [],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "New York City's funniest comedians in the basement of a bookstore Plus there's FREE Peter Pan Donuts 🤯 Herman Melville has nothing to do with this comedy show, he died a long time ago. But LizaBanks Campagna, Joe Nunnink, Kevin Casey White are alive and they're excited to bring "
   },
   {
@@ -71,7 +177,7 @@
    "time_mentioned": "7PM",
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -87,7 +193,7 @@
    "time_mentioned": "7PM",
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -103,7 +209,7 @@
    "time_mentioned": "8PM",
    "links": [],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "New York City's funniest comedians in the basement of a bookstore Plus there's FREE Peter Pan Donuts 🤯 Herman Melville has nothing to do with this comedy show, he died a long time ago. But LizaBanks Campagna, Joe Nunnink, Kevin Casey White are alive and they're excited to bring "
   },
   {
@@ -119,7 +225,7 @@
    "time_mentioned": "7PM",
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -425,7 +531,7 @@
    "date": "2026-12-14",
    "subreddit": "nycevents",
    "title": "Husband performing at West Side Comedy Club this Saturday!",
-   "score": 3,
+   "score": 4,
    "comments": 1,
    "url": "https://www.reddit.com/r/nycevents/comments/1ykv8cv/husband_performing_at_west_side_comedy_club_this/",
    "venues_mentioned": [
@@ -463,7 +569,7 @@
    "date": "2026-12-14",
    "subreddit": "williamsburg",
    "title": "Things to do in Williamsburg this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 9,
+   "score": 10,
    "comments": 0,
    "url": "https://www.reddit.com/r/williamsburg/comments/1ykb8qq/things_to_do_in_williamsburg_this_week_mon_dec_14/",
    "venues_mentioned": [
@@ -565,7 +671,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Bret Raybould Headlines Bibblebash this week on the Bed Stuy / Bushwick border 12/15 at 7pm (Halsey J area). Free Show. Really it's free! Why won't anyone believe me?! Not even drinks sold. Buy whatever at the deli across the street. Bring whatever as long as it doesn't smoke inside. Yes! No meth.",
-   "score": 2,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykzgfi/bret_raybould_headlines_bibblebash_this_week_on/",
    "venues_mentioned": [
@@ -588,7 +694,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Free Poetry , Literary and Performance Open Mic 630pm tonight!",
-   "score": 5,
+   "score": 6,
    "comments": 0,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykpcbo/free_poetry_literary_and_performance_open_mic/",
    "venues_mentioned": [],
@@ -664,7 +770,7 @@
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "New Comedy Show and Open Mic in Bayside, Queens",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjvr5k/new_comedy_show_and_open_mic_in_bayside_queens/",
    "venues_mentioned": [],
@@ -716,7 +822,7 @@
    "date": "2026-12-13",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 14,
+   "score": 15,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1yk1oz2/things_to_do_in_astoria_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -790,7 +896,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 31,
+   "score": 32,
    "comments": 3,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -813,7 +919,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "TONIGHT! Free Comedy at Bar Bayeux",
-   "score": 8,
+   "score": 7,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk218x/tonight_free_comedy_at_bar_bayeux/",
    "venues_mentioned": [
@@ -1078,7 +1184,7 @@
    "date": "2026-12-10",
    "subreddit": "lowereastside",
    "title": "Comedy Show Inside a Ludlow St GYM THIS SATURDAY 12/12!",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yhkr3f/comedy_show_inside_a_ludlow_st_gym_this_saturday/",
    "venues_mentioned": [],
@@ -1096,7 +1202,7 @@
    "date": "2026-12-10",
    "subreddit": "AskNYC",
    "title": "How to Dispose of Popcorn Machine?",
-   "score": 27,
+   "score": 26,
    "comments": 24,
    "url": "https://www.reddit.com/r/AskNYC/comments/1yhm7ew/how_to_dispose_of_popcorn_machine/",
    "venues_mentioned": [],
@@ -1114,7 +1220,7 @@
    "date": "2026-12-10",
    "subreddit": "parkslope",
    "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 4,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/parkslope/comments/1yhppd7/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
    "venues_mentioned": [],
@@ -1202,7 +1308,7 @@
    "date": "2026-12-09",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/9-12/16",
-   "score": 11,
+   "score": 12,
    "comments": 5,
    "url": "https://www.reddit.com/r/crownheights/comments/1ygzfyb/crown_heights_events_thread_1291216/",
    "venues_mentioned": [
@@ -1369,7 +1475,7 @@
    "date": "2026-12-06",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 27,
+   "score": 26,
    "comments": 6,
    "url": "https://www.reddit.com/r/astoria/comments/1yejy53/things_to_do_in_astoria_this_week_mon_dec_7_sun/",
    "venues_mentioned": [
@@ -1391,7 +1497,7 @@
    "date": "2026-12-06",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 7 – Sun Dec 13, 2026",
-   "score": 33,
+   "score": 34,
    "comments": 4,
    "url": "https://www.reddit.com/r/crownheights/comments/1yejwqw/things_to_do_in_crown_heights_this_week_mon_dec_7/",
    "venues_mentioned": [
@@ -1415,7 +1521,7 @@
    "date": "2026-12-06",
    "subreddit": "crownheights",
    "title": "TONIGHT! Free Comedy @ Bar Bayeux!",
-   "score": 2,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yegkrg/tonight_free_comedy_bar_bayeux/",
    "venues_mentioned": [
