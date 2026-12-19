@@ -13,9 +13,8 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula J. Leon, Mario Pisano.
 
-## Week 1: Dec 19 to Dec 25 — 44 picks — 35 without artwork · 32 Eventbrite leads not yet reviewed
+## Week 1: Dec 19 to Dec 25 — 43 picks — 34 without artwork · 32 Eventbrite leads not yet reviewed
 
-- Sat Dec 19 4:30pm · doors 4pm — **Am I the asshole? Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 19 6pm — **Crafty Girls Comedy** at Flop House Comedy · NO ARTWORK
 - Sat Dec 19 6:30pm · doors 6pm — **Outta Pocket Comedy Show** at St. Marks Comedy Club
 - Sat Dec 19 7:30pm · doors 6:30pm — **Golden Hour Fest hosted by Charlene Kaye** at Littlefield · NO ARTWORK
@@ -195,10 +194,24 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
   Leads to review:
   - Wed Jan 20 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
-## Week 6: Jan 23 to Jan 29 — 4 picks — only 4 picks; target 8 · 2 without artwork
+## Week 6: Jan 23 to Jan 29 — 18 picks — 8 without artwork
 
 - Sat Jan 23 1:30pm · doors 1pm — **A Self-Watering Plant** at Caveat
+- Sat Jan 23 6:30pm · doors 5:30pm — **St Marks Saturdays Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Jan 23 7pm · doors 6:30pm — **Congrats On Not Killing Yourself!** at Caveat
+- Sat Jan 23 9:30pm · doors 9pm — **Drunk Planet Earth** at Caveat
+- Sun Jan 24 2:30pm · doors 2pm — **Impossible New York Stories** at Caveat
+- Sun Jan 24 5pm · doors 4:30pm — **DYKE-POCALYPSE: a musical by Lesbian Boyband Sweet Princes** at Caveat
 - Sun Jan 24 7:30pm · doors 7pm — **Jonathan van Halem Special Taping** at Union Hall · NO ARTWORK
+- Mon Jan 25 7pm · doors 6:30pm — **Cliff Hanger** at Caveat
+- Mon Jan 25 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Tue Jan 26 7pm · doors 6:30pm — **The Critical Thinking Club** at Caveat
+- Tue Jan 26 9:30pm · doors 8:30pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club · NO ARTWORK
 - Wed Jan 27 7pm — **Gorge Night with Jake Cornell** at Club Cumming · NO ARTWORK
+- Wed Jan 27 7pm · doors 6:30pm — **Science Tonight! - Microscope Vs Telescope** at Caveat
+- Thu Jan 28 8:30pm · doors 8pm — **IRL Comedy Show** at St. Marks Comedy Club
+- Fri Jan 29 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Fri Jan 29 8:30pm · doors 7:30pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Fri Jan 29 9:30pm · doors 9pm — **Deep Cuts** at Caveat
+- Fri Jan 29 10:30pm · doors 9:30pm — **Late Night Speakeasy Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 
