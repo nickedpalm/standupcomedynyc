@@ -6599,3 +6599,69 @@ force**. The token in `/opt/data/profiles/comedy/.env` is still the same
 **Still needed from Nick: a fresh `IG_ACCESS_TOKEN` in
 `/opt/data/profiles/comedy/.env`.** Nothing else on this box can fix it — there
 is no app id, no app secret, and no second token.
+
+## 2026-12-19 — 19:00 IG carousel run
+
+**The publish failed on the same expiry, exactly once (day 35):**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Saturday, 19-Dec-26 11:20:51 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username` on
+`graph.instagram.com` returns **HTTP 400**, `OAuthException` code **190**, the same
+expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the same
+184-char `IGAA…` string and the file's mtime is still 2026-09-20 — **no new token
+has landed**. `POSTED-IG.json` stayed byte-identical to HEAD at **112 entries**
+(last post 2026-11-12), so there is **no "IG post log" commit and no empty
+commit to force**. The feed is **37 days dark**.
+
+**What shipped:** 8 cards (cover + 7 picks) rendered with
+`npm run ig-card -- --tonight --photo`, `npm test` passed at 139 picks,
+committed and pushed as "IG cards for tonight" (`3f1d5ba4`). After the 90-second
+wait, **all 8 card URLs return 200 `image/jpeg` byte-identical to the local
+renders**.
+
+**Cover and caption agree at 7.** The cover reads "7 SHOWS WORTH YOUR SATURDAY"
+and stacks 5 names plus "+2 MORE"; the caption's first line is "Saturday night.
+7 good bets." and lists the same 7. The board holds 9 picks tonight; the
+carousel is 7 because `selectTonight` caps each house at two shows, and St. Marks
+carries three (Am I the asshole? 4:30pm, Outta Pocket 6:30pm, Speakeasy 8:30pm)
+— the cap dropped Speakeasy Saturday Night.
+
+**Four copy errors on tonight's board were found by reading the rooms' own pages
+and fixed before the cards went out.** `check.js` catches describe-only copy and
+unearned scarcity claims, never a wrong fact.
+
+1. **The UESC 8pm blurb named the wrong night's bill.** It read "Dan St
+   Germain, Michael Brigante, James Patrick and Allie Mae" — that is the
+   **December 26** lineup, copied from the sibling pick. Tonight's own Eventbrite
+   listing (event 2004491857104) bills the Dec 19 8pm show as **Zach McGovern
+   (MTV), Danny Polishchuk (The Boyscast), Jules Balluffi (NYCF) and Daniel
+   Dellano (Netflix Funny AF)**. Rewritten with tonight's names.
+2. **That same pick's price was stale.** The $12 and $15 early-bird tiers are
+   gone for Dec 19: the live ticket-information endpoint reports
+   `availableMinimum = availableMaximum = $22.83` for this date and
+   `hasEarlyBirdTickets: false` (the same $12 tier is still open on Dec 26).
+   `price_amount` moved 12 → 22.83 and the label now reads
+   "$22.83 incl. fees ($20 online, $25 at the door)".
+3. **A false "cheapest" claim on the Flop House card.** Crafty Girls Comedy was
+   billed as "the cheapest door on the whole Williamsburg strip that night", but
+   the same room's Late Show at 9:30pm lists **from $7.18** tonight. Rewritten
+   around the real fact — it ends at 7:30pm, so the night is still open.
+4. **A false "last Saturday show of the year" claim on the CRANK THAT card.**
+   Union Hall's own calendar has nothing on Dec 26, but St. Marks and UESC both
+   run shows that night, so the claim is now scoped to Union Hall.
+
+Two smaller ones: Outta Pocket was described as "the middle of the Saturday
+afternoon" when it starts at 6:30pm (now uses its real 8pm end), and Golden Hour
+said the night "raises money for" the Palestinian Children's Relief Fund when
+the listing names it as **this year's beneficiary**. Martin Urbano's door price
+was dropped — no page read today prints one for this date.
+
+**The UESC price is the trap worth remembering:** Eventbrite's `lowPrice` on the
+listing's JSON-LD still says 12.00 for Dec 19, and the page still renders "From
+$12" in the browser. Only the ticket-information endpoint's
+`availableMinimumTicketPrice` (22.83) reflects that the early-bird class has
+actually closed. The stale number is in the page's own structured data.
