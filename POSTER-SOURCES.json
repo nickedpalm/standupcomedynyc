@@ -5761,7 +5761,7 @@
  },
  {
   "event_id": "outta-pocket-comedy-st-marks-2026-12-19",
-  "src": "/assets/posters/outta-pocket-comedy-st-marks-2026-12-19.png",
+  "src": "/assets/posters/archive/outta-pocket-comedy-st-marks-2026-12-19.png",
   "width": 1122,
   "height": 1402,
   "source_url": "https://www.stmarkscomedy.com/shows/outta-pocket-comedy-show-2026-12-19-c1272d3c",
@@ -5772,7 +5772,8 @@
   "retrieved_at": "2026-12-05",
   "bytes": 2057542,
   "sha256": "546184783699fa28ac7ad62e2973f5a59ac8b7bcc862d8e231049dfb0053d7ae",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Local review draft only.",
+  "archived": true
  },
  {
   "event_id": "nye-countdown-st-marks-2026-12-31",

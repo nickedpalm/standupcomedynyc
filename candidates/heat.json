@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:21:06.333Z",
+ "generated_at": "2026-12-20T09:20:46.340Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -48,6 +48,28 @@
    "reddit": null,
    "reasons": [
     "sold out on the ticket page"
+   ]
+  },
+  {
+   "id": "jessica-kirson-nycc-2027-01-12",
+   "title": "Jessica Kirson Live in New York",
+   "venue": "New York Comedy Club (Midtown)",
+   "date": "2027-01-12",
+   "heat": 100,
+   "demand": "sold_out",
+   "availability": "SoldOut",
+   "second_show": false,
+   "performer": "Jessica Kirson",
+   "wikipedia": {
+    "title": "Jessica Kirson",
+    "views_30d": 11385,
+    "views_prior_30d": 13397,
+    "change": -15
+   },
+   "reddit": null,
+   "reasons": [
+    "sold out on the ticket page",
+    "Wikipedia: 380 views a day"
    ]
   },
   {
@@ -175,9 +197,9 @@
    "performer": "Dan Naturman",
    "wikipedia": {
     "title": "Dan Naturman",
-    "views_30d": 308,
-    "views_prior_30d": 248,
-    "change": 24
+    "views_30d": 292,
+    "views_prior_30d": 259,
+    "change": 13
    },
    "reddit": null,
    "reasons": [
@@ -202,27 +224,6 @@
    ]
   },
   {
-   "id": "jessica-kirson-nycc-2027-01-12",
-   "title": "Jessica Kirson Live in New York",
-   "venue": "New York Comedy Club (Midtown)",
-   "date": "2027-01-12",
-   "heat": 10,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Jessica Kirson",
-   "wikipedia": {
-    "title": "Jessica Kirson",
-    "views_30d": 11462,
-    "views_prior_30d": 13509,
-    "change": -15
-   },
-   "reddit": null,
-   "reasons": [
-    "Wikipedia: 382 views a day"
-   ]
-  },
-  {
    "id": "not-ripe-bananas-wscc-2027-01-19",
    "title": "Not Ripe Bananas",
    "venue": "West Side Comedy Club",
@@ -237,142 +238,6 @@
    "reasons": [
     "3 listings this month"
    ]
-  },
-  {
-   "id": "am-i-the-asshole-st-marks-2026-12-19",
-   "title": "Am I the asshole? Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "crafty-girls-comedy-flop-house-2026-12-19",
-   "title": "Crafty Girls Comedy",
-   "venue": "Flop House Comedy",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "outta-pocket-comedy-st-marks-2026-12-19",
-   "title": "Outta Pocket Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "golden-hour-fest-littlefield-2026-12-19",
-   "title": "Golden Hour Fest hosted by Charlene Kaye",
-   "venue": "Littlefield",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "martin-urbano-union-hall-2026-12-19",
-   "title": "Martin Urbano",
-   "venue": "Union Hall",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Martin Urbano",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "stand-up-comedy-nyc-top-comedians-upper-east-side-2026-12-19",
-   "title": "Stand-Up Comedy NYC | Top Comedians on the Upper East Side",
-   "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "speakeasy-saturday-night-st-marks-2026-12-19",
-   "title": "Speakeasy Saturday Night",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "crank-that-comedy-show-union-hall-2026-12-19",
-   "title": "CRANK THAT Comedy Show",
-   "venue": "Union Hall",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "saturday-late-night-comedy-st-marks-2026-12-19",
-   "title": "Saturday Late Night Comedy",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-19",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "laughing-buddha-comedy-nycc-2026-12-20",
@@ -2065,6 +1930,216 @@
    "title": "Tony Dabas (Tony D Comedy Tour)",
    "venue": "St. Marks Comedy Club",
    "date": "2027-02-21",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "drunk-planet-earth-caveat-2027-01-23",
+   "title": "Drunk Planet Earth",
+   "venue": "Caveat",
+   "date": "2027-01-23",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Drunk Planet Earth",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "impossible-new-york-stories-caveat-2027-01-24",
+   "title": "Impossible New York Stories",
+   "venue": "Caveat",
+   "date": "2027-01-24",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "dyke-pocalypse-sweet-princes-caveat-2027-01-24",
+   "title": "DYKE-POCALYPSE: a musical by Lesbian Boyband Sweet Princes",
+   "venue": "Caveat",
+   "date": "2027-01-24",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "cliff-hanger-caveat-2027-01-25",
+   "title": "Cliff Hanger",
+   "venue": "Caveat",
+   "date": "2027-01-25",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Cliff Hanger",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "critical-thinking-club-caveat-2027-01-26",
+   "title": "The Critical Thinking Club",
+   "venue": "Caveat",
+   "date": "2027-01-26",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "science-tonight-microscope-vs-telescope-caveat-2027-01-27",
+   "title": "Science Tonight! - Microscope Vs Telescope",
+   "venue": "Caveat",
+   "date": "2027-01-27",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "deep-cuts-caveat-2027-01-29",
+   "title": "Deep Cuts",
+   "venue": "Caveat",
+   "date": "2027-01-29",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Deep Cuts",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "st-marks-saturdays-comedy-show-st-marks-2027-01-23",
+   "title": "St Marks Saturdays Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-23",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "3-monday-night-standup-st-marks-2027-01-25",
+   "title": "$3 Monday Night StandUp Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-25",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "gong-show-robert-punchur-st-marks-2027-01-26",
+   "title": "The Gong Show - Hosted by Robert Punchur",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-26",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "irl-comedy-show-st-marks-2027-01-28",
+   "title": "IRL Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-28",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "after-work-comedy-show-st-marks-2027-01-29",
+   "title": "After Work Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-29",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-night-laughs-st-marks-2027-01-29",
+   "title": "Friday Night Laughs Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-29",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "late-night-speakeasy-st-marks-2027-01-29",
+   "title": "Late Night Speakeasy Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-29",
    "heat": 0,
    "demand": null,
    "availability": null,
