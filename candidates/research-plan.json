@@ -1,165 +1,137 @@
 {
- "generated_at": "2026-12-14T11:22:35.229Z",
- "performers_considered": 21,
+ "generated_at": "2026-12-20T23:13:38.574Z",
+ "performers_considered": 11,
  "shortlist": [
-  {
-   "name": "Ralph Barbosa",
-   "priority": 135
-  },
   {
    "name": "Gavin Matts",
    "priority": 105
+  },
+  {
+   "name": "Jessica Kirson",
+   "priority": 100
   },
   {
    "name": "Alyce Chan",
    "priority": 100
   },
   {
-   "name": "Paula J. Leon",
-   "priority": 30
+   "name": "Nick Tilleli",
+   "priority": 40
   },
   {
-   "name": "Mario Pisano",
-   "priority": 30
+   "name": "Dan Naturman",
+   "priority": 25
   },
   {
-   "name": "Jo March Madness",
-   "priority": 20
+   "name": "Yurie Collins",
+   "priority": 5
   },
   {
-   "name": "Charlie Bardey",
-   "priority": 20
+   "name": "Joey Avery",
+   "priority": 5
+  },
+  {
+   "name": "Zach Schiffman",
+   "priority": 5
+  },
+  {
+   "name": "Abby Govindan",
+   "priority": 0
   },
   {
    "name": "Sing",
-   "priority": 20
-  },
-  {
-   "name": "Tell",
-   "priority": 20
-  },
-  {
-   "name": "Caitlin Cook",
-   "priority": 20
+   "priority": -10
   }
  ],
  "run": [
   {
-   "name": "Paula J. Leon",
-   "priority": 30,
+   "name": "Nick Tilleli",
+   "priority": 40,
    "next": {
-    "id": "double-edged-paula-j-leon-mario-pisano-nycc-2026-12-15",
-    "date": "2026-12-15",
-    "venue": "New York Comedy Club (Upper West Side)",
+    "id": "nick-tilleli-comic-strip-2026-12-21",
+    "date": "2026-12-21",
+    "venue": "Comic Strip Live",
     "days": 1,
     "featured": false,
     "poster": false,
     "demand": null
    },
-   "cheap_signals": [],
+   "cheap_signals": [
+    "tickets available",
+    "4 listings this month"
+   ],
    "reason": "show within 3 days and not yet decided"
   },
   {
-   "name": "Mario Pisano",
-   "priority": 30,
+   "name": "Dan Naturman",
+   "priority": 25,
    "next": {
-    "id": "double-edged-paula-j-leon-mario-pisano-nycc-2026-12-15",
-    "date": "2026-12-15",
-    "venue": "New York Comedy Club (Upper West Side)",
-    "days": 1,
+    "id": "dan-naturman-comic-strip-2026-12-28",
+    "date": "2026-12-28",
+    "venue": "Comic Strip Live",
+    "days": 8,
     "featured": false,
     "poster": false,
     "demand": null
    },
+   "cheap_signals": [
+    "tickets available",
+    "5 listings this month"
+   ],
+   "reason": "in the decision window and not yet decided"
+  },
+  {
+   "name": "Yurie Collins",
+   "priority": 5,
+   "next": {
+    "id": "yurie-collins-nycc-2027-01-06",
+    "date": "2027-01-06",
+    "venue": "New York Comedy Club (Upper West Side)",
+    "days": 17,
+    "featured": false,
+    "poster": true,
+    "demand": null
+   },
    "cheap_signals": [],
-   "reason": "show within 3 days and not yet decided"
+   "reason": "filled to the minimum of 5"
   },
   {
-   "name": "Jo March Madness",
-   "priority": 20,
+   "name": "Joey Avery",
+   "priority": 5,
    "next": {
-    "id": null,
-    "date": "2026-12-14",
-    "venue": "Caveat",
-    "days": 0,
-    "lead": true
+    "id": "joey-avery-sesh-2027-01-07",
+    "date": "2027-01-07",
+    "venue": "Sesh Comedy",
+    "days": 18,
+    "featured": false,
+    "poster": true,
+    "demand": null
    },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "show within 3 days and not yet decided"
-  },
-  {
-   "name": "Charlie Bardey",
-   "priority": 20,
-   "next": {
-    "id": null,
-    "date": "2026-12-15",
-    "venue": "Union Hall",
-    "days": 1,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "show within 3 days and not yet decided"
-  },
-  {
-   "name": "Sing",
-   "priority": 20,
-   "next": {
-    "id": null,
-    "date": "2026-12-15",
-    "venue": "Caveat",
-    "days": 1,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "show within 3 days and not yet decided"
-  },
-  {
-   "name": "Tell",
-   "priority": 20,
-   "next": {
-    "id": null,
-    "date": "2026-12-15",
-    "venue": "Caveat",
-    "days": 1,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "show within 3 days and not yet decided"
-  },
-  {
-   "name": "Caitlin Cook",
-   "priority": 20,
-   "next": {
-    "id": null,
-    "date": "2026-12-17",
-    "venue": "Union Hall",
-    "days": 3,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "show within 3 days and not yet decided"
+   "cheap_signals": [],
+   "reason": "filled to the minimum of 5"
   }
  ],
- "reuse": [],
- "skip": [
+ "reuse": [
   {
-   "name": "Ralph Barbosa",
-   "priority": 135,
-   "reason": "already sold out; research cannot change the call"
-  },
+   "name": "Sing",
+   "priority": -10,
+   "cached": {
+    "at": "2026-12-14T11:34:39.541Z",
+    "age_days": 6.5,
+    "fresh": true,
+    "note": "No usable results; 'Sing' is a fragment of the show title Story-oke: Sing and Tell, not a performer."
+   }
+  }
+ ],
+ "skip": [
   {
    "name": "Gavin Matts",
    "priority": 105,
+   "reason": "already sold out; research cannot change the call"
+  },
+  {
+   "name": "Jessica Kirson",
+   "priority": 100,
    "reason": "already sold out; research cannot change the call"
   },
   {
@@ -168,65 +140,25 @@
    "reason": "already sold out; research cannot change the call"
   },
   {
-   "name": "Martin Urbano",
-   "priority": 15,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Jessica Kirson",
-   "priority": 10,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Grace Bahler's Braided",
+   "name": "Zach Schiffman",
    "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Yurie Collins",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Joey Avery",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Afternoon Delight",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Mom Nights Out",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Holmes Street",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Reggae Rewind",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
+   "reason": "next show in 13 days, outside the 10-day window"
   },
   {
    "name": "Abby Govindan",
    "priority": 0,
-   "reason": "outside the top 10 by cheap ranking"
+   "reason": "next show in 25 days, outside the 10-day window"
   },
   {
-   "name": "Dancehall Forever",
+   "name": "Tell",
    "priority": -10,
    "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 126000,
- "estimate_basis": "9000 tokens per last30days run, 14 runs avoided out of 21",
+ "estimated_tokens_saved": 63000,
+ "estimate_basis": "9000 tokens per last30days run, 7 runs avoided out of 11",
  "no_recent_data": [
-  "Paula J. Leon",
-  "Mario Pisano"
+  "Yurie Collins",
+  "Joey Avery"
  ]
 }
