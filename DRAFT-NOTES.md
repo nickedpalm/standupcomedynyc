@@ -6753,3 +6753,35 @@ new picks. Landed as its own commit `10f5ee19` "Edition 2026-12-21: 6 new picks
 (Dec 26 - Jan 6), 6 posters, price-label and alt-text fixes", pushed in the same push
 as the cards. The stranded edition was landed **before** the cards were rendered, per
 the skill's rule — the board had to be correct before the carousel was built from it.
+
+## 2026-12-21 (20:30 UTC) — Instagram story: frame live, the story did not post (day 37)
+
+**The frame shipped and is live; the publish died on the same expiry, exactly once (day 37).**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Monday, 21-Dec-26 12:32:52 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
+against `graph.instagram.com` returns HTTP 400, `OAuthException` code 190, the same
+expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the same 184-char
+`IGAAZC…` string, mtime still 2026-09-20 14:49:09, mode 600 — no new token has
+landed. `POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (last post
+2026-11-12), so **no "IG post log" commit and no empty commit forced**. The feed is
+**39 days dark**. The publish was attempted exactly once and was not retried.
+
+**What shipped:** `npm run ig-card -- --story` rendered the story frame
+(`web/assets/ig/story-2026-12-21.jpg`, 1080x1920, 233254 bytes). `npm test` passed
+at 143 picks, committed as `d51e95ea` "IG story for tonight", pushed. After 90s the
+frame URL returned **200 `image/jpeg`**, sha256 `b040063c6c92b376…` **byte-identical**
+to the local render. Read back with `vision_analyze`: no literal `\u` escapes, no
+chopped flyer type, the headline band reads clean.
+
+**Tonight's board had 6 picks with tickets and the frame lists all 6.** Good Eggs
+(NYCC UWS, 7:30) · $3 Monday Night Standup (St. Marks, 7:30) · Frankenstein's Baby
+(Union Hall, 7:30) · R&B Karaoke and Comedy hosted by Monifah and Jamie Roberts
+(Comedy In Harlem, 8pm) · Nick Tilleli (Comic Strip, 8pm) · A True York Comedy
+Experience (St. Marks, 9:30). The frame prints 5 rows plus "+ 1 MORE TONIGHT", which
+is the story's own count of 6 — the same six the carousel carried at 19:00. The live
+`data/picks.json` was re-read after the deploy and lists the same six shows at the
+same times, none of them sold out.
