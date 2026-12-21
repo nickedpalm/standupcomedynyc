@@ -2444,7 +2444,7 @@
  },
  {
   "event_id": "laughing-buddha-comedy-nycc-2026-12-20",
-  "src": "/assets/posters/laughing-buddha-comedy-nycc-2026-12-20.png",
+  "src": "/assets/posters/archive/laughing-buddha-comedy-nycc-2026-12-20.png",
   "width": 1040,
   "height": 660,
   "source_url": "https://newyorkcomedyclub.com/events/laughing-buddha-comedy-2026-12-20160000",
@@ -2455,7 +2455,8 @@
   "retrieved_at": "2026-11-15",
   "bytes": 123808,
   "sha256": "47e60948ab5b306fb8bf11f2bdce195b0754e2f3b54be07a33582793ed9f28e1",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "laughmasters-caveat-2026-11-20",

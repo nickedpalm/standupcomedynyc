@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:20:46.340Z",
+ "generated_at": "2026-12-21T09:25:10.017Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -62,14 +62,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11385,
-    "views_prior_30d": 13397,
-    "change": -15
+    "views_30d": 10974,
+    "views_prior_30d": 13395,
+    "change": -18
    },
    "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 380 views a day"
+    "Wikipedia: 366 views a day"
    ]
   },
   {
@@ -197,9 +197,9 @@
    "performer": "Dan Naturman",
    "wikipedia": {
     "title": "Dan Naturman",
-    "views_30d": 292,
+    "views_30d": 284,
     "views_prior_30d": 259,
-    "change": 13
+    "change": 10
    },
    "reddit": null,
    "reasons": [
@@ -238,106 +238,6 @@
    "reasons": [
     "3 listings this month"
    ]
-  },
-  {
-   "id": "laughing-buddha-comedy-nycc-2026-12-20",
-   "title": "Laughing Buddha Comedy",
-   "venue": "New York Comedy Club (Upper West Side)",
-   "date": "2026-12-20",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "down-bad-comedy-show-st-marks-2026-12-20",
-   "title": "Down Bad Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-20",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "carmen-and-fiends-bell-house-2026-12-20",
-   "title": "Carmen & Fiends",
-   "venue": "The Bell House",
-   "date": "2026-12-20",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "mixtape-comedy-show-gotham-2026-12-20",
-   "title": "Mixtape Comedy Show",
-   "venue": "Gotham Comedy Club",
-   "date": "2026-12-20",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "the-kickback-comedy-show-st-marks-2026-12-20",
-   "title": "The Kickback Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-20",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "good-god-union-hall-2026-12-20",
-   "title": "Good God",
-   "venue": "Union Hall",
-   "date": "2026-12-20",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Good God",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "sunday-late-comedy-show-st-marks-2026-12-20",
-   "title": "Sunday Late Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-20",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "good-eggs-nycc-uws-2026-12-21",

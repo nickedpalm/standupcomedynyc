@@ -1,4 +1,4 @@
-# Content calendar — generated 2026-12-20
+# Content calendar — generated 2026-12-21
 
 Six weeks ahead from the board. Regenerated on every build; edit the data, not this file.
 
@@ -13,15 +13,8 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula J. Leon, Mario Pisano.
 
-## Week 1: Dec 20 to Dec 26 — 42 picks — 32 without artwork · 25 Eventbrite leads not yet reviewed
+## Week 1: Dec 21 to Dec 27 — 40 picks — 31 without artwork · 17 Eventbrite leads not yet reviewed
 
-- Sun Dec 20 4pm — **Laughing Buddha Comedy** at New York Comedy Club (Upper West Side)
-- Sun Dec 20 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Sun Dec 20 7pm · doors 6pm — **Carmen & Fiends** at The Bell House · NO ARTWORK
-- Sun Dec 20 7pm · doors 6:15pm — **Mixtape Comedy Show** at Gotham Comedy Club · NO ARTWORK
-- Sun Dec 20 7:30pm · doors 7pm — **The Kickback Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Sun Dec 20 7:30pm · doors 7pm — **Good God** at Union Hall · NO ARTWORK
-- Sun Dec 20 9:30pm · doors 9pm — **Sunday Late Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Mon Dec 21 7:30pm — **Good Eggs Presented by Mark Normand, Gary Vider, Matt Ruby** at New York Comedy Club (Upper West Side)
 - Mon Dec 21 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Mon Dec 21 7:30pm · doors 7pm — **Frankenstein’s Baby** at Union Hall · NO ARTWORK
@@ -57,24 +50,24 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Sat Dec 26 8:30pm · doors 8pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 26 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club
 - Sat Dec 26 10:30pm · doors 10pm — **Saturday Late Night Comedy** at St. Marks Comedy Club · NO ARTWORK
-
-  Leads to review:
-  - Sun Dec 20 2:30pm — Ruined at Caveat · from $24.41 · has artwork
-  - Sun Dec 20 5pm — The Power Joker: A Robert Moses Holiday Spectacular at Caveat · from $21.32 · has artwork
-  - Sun Dec 20 6:30pm — Clocked Off at Flop House Comedy · from $17.85 · has artwork
-  - Sun Dec 20 7pm — LPR Presents: The Slackers at Littlefield · from $0 · has artwork
-  - Sun Dec 20 7:30pm — Puppets Come Home presents: Winter Spectacular! at Caveat · from $24.41 · has artwork
-  - Sun Dec 20 8pm — DF Sweedler, Howard Feller, Subhah Agarwal, Dan Naturman, & more! at Comic Strip Live · from $25.71 · has artwork
-  - Sun Dec 20 8pm — Trappin Like This Comedy Show at Flop House Comedy · from $17.85 · has artwork
-  - Sun Dec 20 8pm — The Sus One at Flop House Comedy · from $12.51 · has artwork
-
-## Week 2: Dec 27 to Jan 2 — 34 picks — 20 without artwork · 12 Eventbrite leads not yet reviewed
-
 - Sun Dec 27 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sun Dec 27 7:30pm · doors 7pm — **Sunday Funday Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sun Dec 27 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Sun Dec 27 8pm — **Tom Van Horn, Marla Schultz, Harrison Greenbaum, & Kareem Green** at Comic Strip Live · NO ARTWORK
 - Sun Dec 27 9:30pm · doors 9pm — **Sunday Late Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+
+  Leads to review:
+  - Mon Dec 21 7pm — NYC Pun Off - Holiday Edition at Caveat · from $24.41 · has artwork
+  - Mon Dec 21 9:30pm — The Debate Show! at Caveat · from $22.87 · has artwork
+  - Tue Dec 22 7pm — STRANGEGIRLZZ sing Tween B!tches at Caveat · from $24.41 · has artwork
+  - Tue Dec 22 8pm — Good Comics at Flop House Comedy · from $17.85 · has artwork
+  - Tue Dec 22 9:30pm — Freedumb Show's Holiday Spectacular at Caveat · from $18.76 · has artwork
+  - Thu Dec 24 7:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
+  - Thu Dec 24 9:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, Mike Yard! at Comic Strip Live · from $25.71 · has artwork
+  - Fri Dec 25 8pm — The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $7.18 · has artwork
+
+## Week 2: Dec 28 to Jan 3 — 31 picks — 15 without artwork · 12 Eventbrite leads not yet reviewed
+
 - Mon Dec 28 7:30pm · doors 7pm — **Famous Last Words** at Union Hall
 - Mon Dec 28 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Mon Dec 28 8pm — **Dan Naturman** at Comic Strip Live · NO ARTWORK
@@ -104,6 +97,8 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Sat Jan 2 7pm · doors 6:30pm — **Tom D's Big New York Show** at Caveat
 - Sat Jan 2 8pm · doors 7pm — **TJ turns 38!** at Littlefield
 - Sat Jan 2 9:30pm · doors 9pm — **A Night of Un-Topical Comedy** at Caveat
+- Sun Jan 3 4:30pm · doors 4pm — **Mira, I'm Just Sayin'** at Eastville Comedy Club
+- Sun Jan 3 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Myke Dede** at Eastville Comedy Club
 
   Leads to review:
   - Tue Dec 29 7pm — Like A Good Neighbor: Jake Alexander at Caveat · from $24.41 · has artwork
@@ -115,10 +110,8 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
   - Thu Dec 31 8pm — Club Cumming NYE Spectacular! at Club Cumming · from $23.18 · has artwork
   - Thu Dec 31 9pm — New Year's Eve 2027 Countdown Party With Music By Donwill @PARKLIFE at Littlefield · from $11.79 · has artwork
 
-## Week 3: Jan 3 to Jan 9 — 21 picks — 6 without artwork · 3 Eventbrite leads not yet reviewed
+## Week 3: Jan 4 to Jan 10 — 23 picks — 8 without artwork · 3 Eventbrite leads not yet reviewed
 
-- Sun Jan 3 4:30pm · doors 4pm — **Mira, I'm Just Sayin'** at Eastville Comedy Club
-- Sun Jan 3 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Myke Dede** at Eastville Comedy Club
 - Mon Jan 4 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
 - Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
@@ -138,18 +131,18 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Sat Jan 9 9:30pm — **Secret Comedy Show - Long Island City (BYOB)** at Cozy Art Land
 - Sat Jan 9 9:30pm · doors 9pm — **When You Know, You Know: A Solo Show by Eliana Kwartler** at Caveat
 - Sat Jan 9 10pm — **50FJ FEST: THE DIRTY 30!** at The Bell House · going fast · heat 25
+- Sun Jan 10 5pm · doors 4:30pm — **PhD&D** at Caveat
+- Sun Jan 10 6:30pm — **Comedia Criolla (En Español)** at New York Comedy Club (Upper West Side) · NO ARTWORK
+- Sun Jan 10 7pm — **50 First Jokes Fest: 20th Annual "50 First Jokes" #2** at The Bell House
+- Sun Jan 10 7pm · doors 6:45pm — **Improv Night** at Grove 34 · NO ARTWORK
 
   Leads to review:
   - Wed Jan 6 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
   - Fri Jan 8 7pm — Boyz In The Woods Comedy at Friends and Lovers · from $14.64 · has artwork
   - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $28.52 · has artwork
 
-## Week 4: Jan 10 to Jan 16 — 16 picks — 8 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 4: Jan 11 to Jan 17 — 14 picks — 7 without artwork · 1 Eventbrite lead not yet reviewed
 
-- Sun Jan 10 5pm · doors 4:30pm — **PhD&D** at Caveat
-- Sun Jan 10 6:30pm — **Comedia Criolla (En Español)** at New York Comedy Club (Upper West Side) · NO ARTWORK
-- Sun Jan 10 7pm — **50 First Jokes Fest: 20th Annual "50 First Jokes" #2** at The Bell House
-- Sun Jan 10 7pm · doors 6:45pm — **Improv Night** at Grove 34 · NO ARTWORK
 - Mon Jan 11 7:30pm — **BACK TO WORK (IN PROGRESS) Chelsea Peretti Live** at The Bell House
 - Tue Jan 12 7pm — **Jessica Kirson Live in New York** at New York Comedy Club (Midtown) · NO ARTWORK · SOLD OUT · heat 100
 - Tue Jan 12 7pm · doors 6:30pm — **The Jewish Dating Game!** at Caveat
@@ -162,14 +155,14 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Fri Jan 15 7:30pm · doors 7pm · cocktail hour 6pm — **Plain Slice Comedy** at Fort Hamilton Distillery & Tasting Room
 - Sat Jan 16 4pm · doors 3:15pm — **Afternoon Delight** at West Side Comedy Club
 - Sat Jan 16 8:30pm · doors 7:30pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
+- Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Sun Jan 17 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 
   Leads to review:
   - Wed Jan 13 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
-## Week 5: Jan 17 to Jan 23 — 15 picks — 5 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 5: Jan 18 to Jan 24 — 16 picks — 5 without artwork · 1 Eventbrite lead not yet reviewed
 
-- Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Sun Jan 17 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 - Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Tue Jan 19 7:30pm · doors 7pm — **BAGWORK with Ontonio Kareem** at Union Hall
 - Tue Jan 19 8pm — **Not Ripe Bananas** at West Side Comedy Club
@@ -183,15 +176,15 @@ Ranked 21; run 7, reuse 0, skip 14; ~126,000 tokens saved. No recent data: Paula
 - Sat Jan 23 6:30pm · doors 5:30pm — **St Marks Saturdays Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Jan 23 7pm · doors 6:30pm — **Congrats On Not Killing Yourself!** at Caveat
 - Sat Jan 23 9:30pm · doors 9pm — **Drunk Planet Earth** at Caveat
+- Sun Jan 24 2:30pm · doors 2pm — **Impossible New York Stories** at Caveat
+- Sun Jan 24 5pm · doors 4:30pm — **DYKE-POCALYPSE: a musical by Lesbian Boyband Sweet Princes** at Caveat
+- Sun Jan 24 7:30pm · doors 7pm — **Jonathan van Halem Special Taping** at Union Hall · NO ARTWORK
 
   Leads to review:
   - Wed Jan 20 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
-## Week 6: Jan 24 to Jan 30 — 14 picks — 7 without artwork
+## Week 6: Jan 25 to Jan 31 — 11 picks — 6 without artwork · nothing in Brooklyn
 
-- Sun Jan 24 2:30pm · doors 2pm — **Impossible New York Stories** at Caveat
-- Sun Jan 24 5pm · doors 4:30pm — **DYKE-POCALYPSE: a musical by Lesbian Boyband Sweet Princes** at Caveat
-- Sun Jan 24 7:30pm · doors 7pm — **Jonathan van Halem Special Taping** at Union Hall · NO ARTWORK
 - Mon Jan 25 7pm · doors 6:30pm — **Cliff Hanger** at Caveat
 - Mon Jan 25 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Tue Jan 26 7pm · doors 6:30pm — **The Critical Thinking Club** at Caveat
