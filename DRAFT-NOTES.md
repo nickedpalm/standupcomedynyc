@@ -6706,3 +6706,50 @@ and out to the frame edges with a short gradient at its top edge). The chip now
 sits on clean black and no flyer word is half-covered. This is in
 `scripts/ig-card.js`; the rules are in the skill's
 `references/ig-card-rendering.md`.
+
+## 2026-12-21 (19:00 UTC) — Instagram carousel: 7 cards live, the post did not go up (day 37)
+
+**The cards shipped; the publish died on the same expiry, exactly once (day 37).**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Monday, 21-Dec-26 11:06:17 PST.
+```
+
+Confirmed independently at the API level first: `GET /v23.0/me?fields=id,username`
+against `graph.instagram.com` returns HTTP 400, `OAuthException` code 190, the same
+expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the same
+184-char `IGAAZC…` string, `.env` mtime still 2026-09-20 14:49:09, mode 600 — no new
+token has landed. `POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (last
+post 2026-11-12), so **no "IG post log" commit and no empty commit forced**. The feed
+is **38 days dark**. The publish was attempted exactly once and was not retried.
+
+**What shipped:** `npm run ig-card -- --tonight --photo` rendered the cover plus six
+pick cards (7 files). `npm test` passed at 143 picks, committed as `d2a76253` "IG
+cards for tonight", pushed. After 90s, **all 7 URLs return 200 `image/jpeg`**, each
+byte-count matching the local render. Every card was read back with `vision_analyze`:
+the cover is a full-bleed photo with the gold "TONIGHT" chip on clean black, no
+chopped flyer type, no literal `\u` escape sequences on any card.
+
+**Tonight's board had 6 picks and the carousel carries all 6 — both counts agree.**
+Good Eggs (NYCC UWS, 7:30) · $3 Monday Night Standup (St. Marks, 7:30) ·
+Frankenstein's Baby (Union Hall, 7:30) · R&B Karaoke and Comedy hosted by Monifah
+and Jamie Roberts (Comedy In Harlem, 8pm) · Nick Tilleli (Comic Strip, 8pm) · A True
+York Comedy Experience (St. Marks, 9:30). The live `data/picks.json` was re-read
+after the deploy and lists the same six shows at the same times.
+
+Caption's first line: **"Monday night. 6 good bets."**
+
+**The 11:00 edition job died at its tool cap again and its work was stranded in the
+index.** The cron execution log shows `Turn ended: reason=max_iterations_reached(120/120)`.
+Its output was: 6 new picks (Dec 26 - Jan 6), 6 new poster files, 6 `POSTER-SOURCES.json`
+records, a `research-plan.js` show-title regex fix, and refreshed candidate feeds —
+**all staged but never committed**. Left alone, the 09:15 nightly Action's `git add -A`
+would have published it tomorrow under "Nightly: rotate expired picks" with no record
+of what it was. It was checked before landing: `npm test` passed at 143 picks; every
+new poster file is a real JPEG/PNG with a sha256 matching its `POSTER-SOURCES.json`
+record and a byte-count match (17 records checked, all OK); `candidates/` is never
+copied into `dist/` so it has no site surface; and no held-out names appear in the
+new picks. Landed as its own commit `10f5ee19` "Edition 2026-12-21: 6 new picks
+(Dec 26 - Jan 6), 6 posters, price-label and alt-text fixes", pushed in the same push
+as the cards. The stranded edition was landed **before** the cards were rendered, per
+the skill's rule — the board had to be correct before the carousel was built from it.
