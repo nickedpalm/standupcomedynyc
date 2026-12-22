@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-21T11:03:10.171Z",
+ "retrieved_at": "2026-12-22T11:03:09.995Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,6 +27,62 @@
  ],
  "leads": [
   {
+   "id": "1yqnej3",
+   "date": "2026-12-22",
+   "subreddit": "nycComedy",
+   "title": "Satire Class At TNT in NYC",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1yqnej3/satire_class_at_tnt_in_nyc/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "Good satire is hard to find these days. ​Too often theaters that are owned by private equity or venture capitalists are unwilling to allow their talent to really take on corporate power and expose its hypocrisy. ​Satire is not a hot take. ​it is not an opinion. ​It is using humor"
+  },
+  {
+   "id": "1yqfbgm",
+   "date": "2026-12-21",
+   "subreddit": "nycevents",
+   "title": "skip the small talk in manhattan and brooklyn - events for 2 weeks!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yqfbgm/skip_the_small_talk_in_manhattan_and_brooklyn/",
+   "venues_mentioned": [],
+   "when_mentioned": "saturday-december-26-2026](https://www",
+   "time_mentioned": null,
+   "links": [
+    "https://www.skipthesmalltalk.com/store/friendship-comedy-night-at-flop-house-comedy-club-east-village-saturday-december-26-2026",
+    "https://www.skipthesmalltalk.com/store/millennial-speed-dating-monogamous-monday-december-28-2026",
+    "https://www.skipthesmalltalk.com/store/skip-the-small-talk-night-at-threes-brewing-greenpoint-wednesday-january-6-2027"
+   ],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": "We’re ambling through the winter toward the New Year, and what better energy to enter 2027 with than the resolution to make new friends and connections with Skip the Small Talk! We have structured conversation events in Manhattan and Brooklyn in the next couple of weeks. You rota"
+  },
+  {
+   "id": "1yqggsz",
+   "date": "2026-12-21",
+   "subreddit": "nycComedy",
+   "title": "Free Monday comedy show (Frantic) at The Stand tonight (12/21), 9pm",
+   "score": 2,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1yqggsz/free_monday_comedy_show_frantic_at_the_stand/",
+   "venues_mentioned": [
+    "The Stand"
+   ],
+   "when_mentioned": "Monday comedy show (Frantic) at The Stand toni",
+   "time_mentioned": "9pm",
+   "links": [
+    "https://thestandnyc.com/shows/show/14362/2026-12-21-210000-frantic-free-show"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "The Stand (116 E 16th St) is running its Monday night free show, Frantic, upstairs tonight at 9pm. Aaron Berg is on the bill with club regulars and surprise drop-ins. Free entry, 21+ (or 16+ with a guardian), and they ask you to check in 30 minutes early at the front to hold a se"
+  },
+  {
    "id": "1ypt1va",
    "date": "2026-12-21",
    "subreddit": "nycComedy",
@@ -43,7 +99,7 @@
     "https://www.brooklyncc.com/show-schedule/facultylounge-12-20"
    ],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "brooklyn comedy collective is running faculty lounge tonight at eris mainstage (167 graham ave), doors 8:15pm and show 8:30-9:45pm, 21+. shalewa sharpe hosts with faculty and alumni sets, 35 seats first come first served then standing room, price TBA on the listing. [https://www."
   },
   {
@@ -51,7 +107,7 @@
    "date": "2026-12-21",
    "subreddit": "longislandcity",
    "title": "free stand-up comedy at the local ny tonight (sun 12/20), 8:30pm",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/longislandcity/comments/1ypswln/free_standup_comedy_at_the_local_ny_tonight_sun/",
    "venues_mentioned": [
@@ -63,7 +119,7 @@
     "https://www.eventbrite.com/e/the-comedy-dungeon-show-tickets-1992903816964"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "the comedy dungeon show is on tonight at the local ny (13-02 44th ave) at 8:30pm, free entry with comics working out new material. good excuse to leave the apartment without getting on the 7 train. [https://www.eventbrite.com/e/the-comedy-dungeon-show-tickets-1992903816964](https"
   },
   {
@@ -71,7 +127,7 @@
    "date": "2026-12-20",
    "subreddit": "williamsburg",
    "title": "Things to do in Williamsburg this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 13,
+   "score": 16,
    "comments": 2,
    "url": "https://www.reddit.com/r/williamsburg/comments/1yppb0f/things_to_do_in_williamsburg_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -86,7 +142,7 @@
     "https://pools.events/event/TBC5d7k5/istvan-szots-program-3-holiday-traditions/"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hi Williamsburg! Holiday week highlights around the neighborhood include Rev. Vince Anderson &amp; The Love Choir's free Christmas blowout at Union Pool, Dead Bowl featuring Stanley Jordan at Brooklyn Bowl, Kato Sake Works' KFC Christmas Eve party, and holiday screenings at Niteh"
   },
   {
@@ -94,7 +150,7 @@
    "date": "2026-12-20",
    "subreddit": "lowereastside",
    "title": "Things to do on the Lower East Side this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 8,
+   "score": 10,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yppslx/things_to_do_on_the_lower_east_side_this_week_mon/",
    "venues_mentioned": [
@@ -110,7 +166,7 @@
     "https://caveat.nyc/events/nyc-pun-off-holiday-edition-2026-12-21"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hi Lower East Side! This holiday week brings the Wau Wau Sisters' unwrapped holiday show at The Slipper Room, the holiday edition of the NYC Pun Off and Pretty Much It Live at Caveat, and the free Nothing Happens Film Fest at Pianos. Add anything I missed in the comments! *See [a"
   },
   {
@@ -118,7 +174,7 @@
    "date": "2026-12-20",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 27,
+   "score": 36,
    "comments": 6,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ypol55/things_to_do_in_bushwick_this_week_mon_dec_21_sun/",
    "venues_mentioned": [
@@ -135,7 +191,7 @@
     "https://ornithologyjazzclub.com/brooklyn-bushwick-williamsburg-ornithology-jazz-club-events"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hi Bushwick! This week has Mike Servito playing all night at Bossa Nova on Tuesday, an adults-only Christmas Eve skate at Xanadu, the Comedy Lottery at Bushwick Comedy Club and Disco Tehran's end-of-year party at Elsewhere. Add anything I missed in the comments! *See [all Bushwic"
   },
   {
@@ -162,31 +218,11 @@
    "excerpt": "Bibblebash (pictured above) is a not for profit DIY comedy speakeasy in the basement of a townhouse off the Halsey J. No alcohol or other drinks are sold so bring your own from the deli across the street. 7pm. Doors 6:30. Last show of 2026 and you never know when these sort of th"
   },
   {
-   "id": "1ypoats",
-   "date": "2026-12-20",
-   "subreddit": "astoria",
-   "title": "Things to do in Astoria this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 12,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/astoria/comments/1ypoats/things_to_do_in_astoria_this_week_mon_dec_21_sun/",
-   "venues_mentioned": [],
-   "when_mentioned": "MONDAY, DEC 21 * [**Open Mic**](https://qedast",
-   "time_mentioned": "6PM",
-   "links": [
-    "https://www.nycfunevents.com/neighborhoods/astoria/",
-    "https://qedastoria.com/products/open-mic-free-monday-mic?event=2026-12-21T18:00:00",
-    "https://thedittybar.com/astoria-the-ditty-monthly-events"
-   ],
-   "free": true,
-   "new_since_last_run": true,
-   "excerpt": "Hi Astoria! This week's standouts are a free solstice-night drawing session at the Noguchi Museum, adult cookie decorating at QED, and two Christmas films at the Museum of the Moving Image: *The Muppet Christmas Carol* uncut and *Eyes Wide Shut*. Add anything I missed in the comm"
-  },
-  {
    "id": "1yppz9x",
    "date": "2026-12-20",
    "subreddit": "parkslope",
    "title": "Things to do in Park Slope this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 11,
+   "score": 13,
    "comments": 1,
    "url": "https://www.reddit.com/r/parkslope/comments/1yppz9x/things_to_do_in_park_slope_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -201,7 +237,7 @@
     "https://www.meetup.com/bkwomenswritinggroup/events/316558417/"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hi Park Slope! Holiday week brings a free *Gremlins* screening at the Central Library, Akiko Pavolka's record release and Matt Darriau's Christmas Eve set at Barbès, plus a benefit show at Young Ethel's and a Kwanzaa celebration at MoCADA to close out the weekend. Add anything I "
   },
   {
@@ -209,8 +245,8 @@
    "date": "2026-12-20",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 12,
-   "comments": 5,
+   "score": 15,
+   "comments": 6,
    "url": "https://www.reddit.com/r/crownheights/comments/1yppfvf/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
     "Acoustik Garden Lounge",
@@ -225,7 +261,7 @@
     "https://www.barbayeux.com/jazz/ddgdt9jhczp92g6-xgmms-pysle-xblyn-zwweg-wj87p-74a5n-sjtmd-66sx6-lrwsl"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hi Crown Heights! This week has Garvin Blake's steel pan Christmas at Bar Bayeux, Kwanzaa at the Brooklyn Children's Museum, a qawwali night with the Saami Brothers and three nights of \"Farewell to 2026\" shows at Barzakh Café. Add anything I missed in the comments! ## 📅 MONDAY, "
   },
   {
@@ -233,7 +269,7 @@
    "date": "2026-12-20",
    "subreddit": "BedStuy",
    "title": "Things to do in Bed-Stuy this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 8,
+   "score": 17,
    "comments": 0,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ypo5zf/things_to_do_in_bedstuy_this_week_mon_dec_21_sun/",
    "venues_mentioned": [
@@ -248,7 +284,7 @@
     "https://dice.fm/event/6b234ac8ac6e4900013572b6"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hi Bed-Stuy! Highlights this week include pianist Shai Maestro's Guesthouse Quartet and Itai Kriss &amp; Telavana at Bar LunÀtico, Christmas Eve's LALAPAJEWZA at C'mon Everybody, and the free CHRISTMAS R!OT holiday party at Wonderville. Add anything I missed in the comments! *See"
   },
   {
@@ -256,8 +292,8 @@
    "date": "2026-12-20",
    "subreddit": "ridgewood",
    "title": "Things to do in Ridgewood this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 19,
-   "comments": 2,
+   "score": 25,
+   "comments": 3,
    "url": "https://www.reddit.com/r/ridgewood/comments/1ypofav/things_to_do_in_ridgewood_this_week_mon_dec_21/",
    "venues_mentioned": [
     "BK Made Comedy",
@@ -271,7 +307,7 @@
     "https://dice.fm/event/6b248037b29dcb0001762776"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hi Ridgewood! This holiday week brings a Lynchian noir-jazz night at The Red Pavilion, Galcher Lustwerk playing all night at Nowadays, Disco Tehran's end-of-year party at Elsewhere, and a five-act Prom Nite bill at Trans-Pecos. Add anything I missed in the comments! *See [all Rid"
   },
   {
@@ -343,7 +379,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Stand Up Comedies in Astoria recs",
-   "score": 3,
+   "score": 4,
    "comments": 3,
    "url": "https://www.reddit.com/r/astoria/comments/1yozn3e/stand_up_comedies_in_astoria_recs/",
    "venues_mentioned": [],
@@ -359,8 +395,8 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Champions Pizza",
-   "score": 122,
-   "comments": 15,
+   "score": 130,
+   "comments": 16,
    "url": "https://www.reddit.com/r/astoria/comments/1yoxgvd/champions_pizza/",
    "venues_mentioned": [],
    "when_mentioned": "Friday at 7:30 and check out grove34",
@@ -375,7 +411,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Comedy Show 12/27 @ QED",
-   "score": 11,
+   "score": 12,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1yoaxuj/comedy_show_1227_qed/",
    "venues_mentioned": [],
@@ -393,7 +429,7 @@
    "date": "2026-12-19",
    "subreddit": "Brooklyn",
    "title": "Anyone left the Jacqueline Novak show at the Bell House feeling disappointed?",
-   "score": 30,
+   "score": 29,
    "comments": 31,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yocusr/anyone_left_the_jacqueline_novak_show_at_the_bell/",
    "venues_mentioned": [
@@ -411,7 +447,7 @@
    "date": "2026-12-19",
    "subreddit": "parkslope",
    "title": "surf music extravaganza at young ethel's tonight (sat 12/19), 9pm to midnight, cover TBA",
-   "score": 2,
+   "score": 4,
    "comments": 2,
    "url": "https://www.reddit.com/r/parkslope/comments/1yorehk/surf_music_extravaganza_at_young_ethels_tonight/",
    "venues_mentioned": [
@@ -565,7 +601,7 @@
    "date": "2026-12-17",
    "subreddit": "Greenpoint",
    "title": "Local Comedy 12/17",
-   "score": 2,
+   "score": 3,
    "comments": 0,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ymqium/local_comedy_1217/",
    "venues_mentioned": [
@@ -845,7 +881,7 @@
    "date": "2026-12-15",
    "subreddit": "Greenpoint",
    "title": "live music at greenpoint comedy club tonight",
-   "score": 3,
+   "score": 4,
    "comments": 1,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ylivfg/live_music_at_greenpoint_comedy_club_tonight/",
    "venues_mentioned": [
@@ -863,7 +899,7 @@
    "date": "2026-12-14",
    "subreddit": "nycevents",
    "title": "Husband performing at West Side Comedy Club this Saturday!",
-   "score": 5,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/nycevents/comments/1ykv8cv/husband_performing_at_west_side_comedy_club_this/",
    "venues_mentioned": [
@@ -901,7 +937,7 @@
    "date": "2026-12-14",
    "subreddit": "williamsburg",
    "title": "Things to do in Williamsburg this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 9,
+   "score": 8,
    "comments": 0,
    "url": "https://www.reddit.com/r/williamsburg/comments/1ykb8qq/things_to_do_in_williamsburg_this_week_mon_dec_14/",
    "venues_mentioned": [
@@ -963,7 +999,7 @@
    "date": "2026-12-14",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 56,
+   "score": 51,
    "comments": 23,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ykb4wj/things_to_do_in_bushwick_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -1003,7 +1039,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Bret Raybould Headlines Bibblebash this week on the Bed Stuy / Bushwick border 12/15 at 7pm (Halsey J area). Free Show. Really it's free! Why won't anyone believe me?! Not even drinks sold. Buy whatever at the deli across the street. Bring whatever as long as it doesn't smoke inside. Yes! No meth.",
-   "score": 3,
+   "score": 2,
    "comments": 1,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykzgfi/bret_raybould_headlines_bibblebash_this_week_on/",
    "venues_mentioned": [
@@ -1026,7 +1062,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Free Poetry , Literary and Performance Open Mic 630pm tonight!",
-   "score": 6,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykpcbo/free_poetry_literary_and_performance_open_mic/",
    "venues_mentioned": [],
@@ -1118,7 +1154,7 @@
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "Untopical Comedy",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjmmnt/untopical_comedy/",
    "venues_mentioned": [
@@ -1154,7 +1190,7 @@
    "date": "2026-12-13",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 16,
+   "score": 14,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1yk1oz2/things_to_do_in_astoria_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -1228,7 +1264,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 31,
+   "score": 34,
    "comments": 5,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -1516,7 +1552,7 @@
    "date": "2026-12-10",
    "subreddit": "lowereastside",
    "title": "Comedy Show Inside a Ludlow St GYM THIS SATURDAY 12/12!",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yhkr3f/comedy_show_inside_a_ludlow_st_gym_this_saturday/",
    "venues_mentioned": [],
@@ -1552,7 +1588,7 @@
    "date": "2026-12-10",
    "subreddit": "parkslope",
    "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 3,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/parkslope/comments/1yhppd7/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
    "venues_mentioned": [],
@@ -1640,7 +1676,7 @@
    "date": "2026-12-09",
    "subreddit": "crownheights",
    "title": "Crown Heights Events Thread 12/9-12/16",
-   "score": 11,
+   "score": 12,
    "comments": 5,
    "url": "https://www.reddit.com/r/crownheights/comments/1ygzfyb/crown_heights_events_thread_1291216/",
    "venues_mentioned": [
@@ -1714,65 +1750,6 @@
    "free": false,
    "new_since_last_run": false,
    "excerpt": "Looking for a place to read / listen to others read poetry. Any open mic nights around here? Or close by? "
-  },
-  {
-   "id": "1yfdr53",
-   "date": "2026-12-07",
-   "subreddit": "nycevents",
-   "title": "skip the small talk events (friending and dating), brooklyn/manhattan, prices vary",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yfdr53/skip_the_small_talk_events_friending_and_dating/",
-   "venues_mentioned": [],
-   "when_mentioned": "wednesday-december-9-2026](https://www",
-   "time_mentioned": null,
-   "links": [
-    "https://www.skipthesmalltalk.com/store/skip-the-small-talk-night-at-threes-brewing-greenpoint-wednesday-december-9-2026",
-    "https://www.skipthesmalltalk.com/store/millennial-speed-dating-monogamous-thursday-december-10-2026",
-    "https://www.skipthesmalltalk.com/store/skip-the-small-talk-night-at-mccarren-parkhouse-monday-december-14-2026"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "As we get closer to the end of the year, take the opportunity to make real connections through Skip the Small Talk. It’s a comfy, supportive, fun way to meet new people! We have events in both Brooklyn and Manhattan this month. You rotate through short conversations with prompts "
-  },
-  {
-   "id": "1yfc8e0",
-   "date": "2026-12-07",
-   "subreddit": "nycevents",
-   "title": "12/10 Comedy special taping - raunchy standup about late-life autism diagnosis. PLG Brooklyn - $10 / 9 pm free w/ code REDDIT",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yfc8e0/1210_comedy_special_taping_raunchy_standup_about/",
-   "venues_mentioned": [],
-   "when_mentioned": "Thursday in Brooklyn",
-   "time_mentioned": "9 pm",
-   "links": [
-    "https://www.eventbrite.com/e/rebecca-kaplan-how-to-act-normal-special-taping-tickets-1998388285156?aff=oddtdtcreator",
-    "https://www.eventbrite.com/e/rebecca-kaplan-how-to-act-normal-special-taping-tickets-1985331918211?aff=erelpanelorg"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hi Reddit - I would love to see you at my special taping this Thursday in Brooklyn. It's at 7 and 9 pm in PLG. Use code REDDIT for free tickets to the [9 pm taping](https://www.eventbrite.com/e/rebecca-kaplan-how-to-act-normal-special-taping-tickets-1998388285156?aff=oddtdtcreato"
-  },
-  {
-   "id": "1yf4zr7",
-   "date": "2026-12-07",
-   "subreddit": "Bushwick",
-   "title": "Free Poetry Open Mic tonight",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1yf4zr7/free_poetry_open_mic_tonight/",
-   "venues_mentioned": [
-    "The Tiny Cupboard"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://tinycupboardgames.com/poetry-open-mic"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Come perform tonight 630pm (free just support the bar) @ the tiny cupboard in the comedy club. Hosted by Grace Caiazza. Grace is an artist whose work interrogates the perceptual, political, and epistemological possibilities of collective acts of looking. She received her master's"
   }
  ]
 }

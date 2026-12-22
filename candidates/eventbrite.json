@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-21T11:02:43.962Z",
+ "retrieved_at": "2026-12-22T11:02:48.930Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -100,82 +100,6 @@
   }
  ],
  "events": [
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "NYC Pun Off - Holiday Edition",
-   "date": "2026-12-21",
-   "time": "7pm",
-   "starts_at": "2026-12-21T19:00:00-05:00",
-   "ends_at": "2026-12-21T20:30:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 24.41,
-   "url": "https://www.eventbrite.com/e/nyc-pun-off-holiday-edition-tickets-2004676670887",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197710107%2F207096185123%2F1%2Foriginal.20261110-194132?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C6804%2C3402&s=58c7de8b682e7141c088a21638530b3d",
-   "description": "Punslingers clash in a battle of wits and wordplay for the honor (?) of being New York's top Punster at Pun Intended, The NYC Pun Off",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Frankenstein's Baby",
-   "date": "2026-12-21",
-   "time": "7:30pm",
-   "starts_at": "2026-12-21T19:30:00-05:00",
-   "ends_at": "2026-12-21T21:00:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 15.92,
-   "url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2005097374222",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199871682%2F2330790970943%2F1%2Foriginal.20261215-235734?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b88d427192d18125e7219aa26e223d83",
-   "description": "Frankenstein’s Baby - Monday, December 21 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "Nick Tilleli!",
-   "date": "2026-12-21",
-   "time": "8pm",
-   "starts_at": "2026-12-21T20:00:00-05:00",
-   "ends_at": "2026-12-21",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 25.71,
-   "url": "https://www.eventbrite.com/e/nick-tilleli-tickets-2005162086779",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414536%2F136153380524%2F1%2Foriginal.20261120-200455?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6f15d72e39f26a31744e5dee75150935",
-   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "The Debate Show!",
-   "date": "2026-12-21",
-   "time": "9:30pm",
-   "starts_at": "2026-12-21T21:30:00-05:00",
-   "ends_at": "2026-12-21T22:50:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 22.87,
-   "url": "https://www.eventbrite.com/e/the-debate-show-tickets-2003877835549",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196540910%2F207096185123%2F1%2Foriginal.20261025-152737?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1650%2C825&s=e3d87f373ca5460bc3b2a93cb15774a5",
-   "description": "The Debate Show! A nerdy pop culture spectacular. Celebrate the holidays!",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
   {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
@@ -801,7 +725,7 @@
    "description": "Your time is near the missions clear! Phish returns to MSG for NYE & we are celebrating early with your favorite jammy comics",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -839,7 +763,7 @@
    "description": "Your time is near the missions clear! Phish returns to MSG for the NYE run and we are starting it off early with your favorite jammy comics",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -878,6 +802,25 @@
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
+  },
+  {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "Attention Deficit",
+   "date": "2026-12-29",
+   "time": "8pm",
+   "starts_at": "2026-12-29T20:00:00-05:00",
+   "ends_at": "2026-12-29T21:30:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 12.51,
+   "url": "https://www.eventbrite.com/e/attention-deficit-tickets-2006064282270",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187712820%2F369144123539%2F1%2Foriginal.20260626-142823?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=36b7dfa2851165db16bbc257397eccf9",
+   "description": "Attention Deficit is a variety comedy show that features standup, improv, sketch and more! Local art is displayed in lobby b4/after showtime",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Punching Bag Comedy",
@@ -972,7 +915,7 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -1049,6 +992,25 @@
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
+  },
+  {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "Ruperto Vanderpool, Carla Oakerson, Connor O'Brien, Sean Donnelly, & more!",
+   "date": "2026-12-31",
+   "time": "8pm",
+   "starts_at": "2026-12-31T20:00:00-05:00",
+   "ends_at": "2026-12-31",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 72.18,
+   "url": "https://www.eventbrite.com/e/ruperto-vanderpool-carla-oakerson-connor-obrien-sean-donnelly-more-tickets-2002831542057",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198418753%2F136153380524%2F1%2Foriginal.20261120-210711?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.605&fp-y=0.267&s=3a6f16ae39a36e4df931115667d16881",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1203,6 +1165,25 @@
    "seen_before": true
   },
   {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Hot Gossip with Jonathan van Halem",
+   "date": "2027-01-01",
+   "time": "10pm",
+   "starts_at": "2027-01-01T22:00:00-05:00",
+   "ends_at": "2027-01-01T23:30:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 15.92,
+   "url": "https://www.eventbrite.com/e/hot-gossip-with-jonathan-van-halem-tickets-2007685002889",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200236752%2F282041210522%2F1%2Foriginal.20261221-225430?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6ab5220368a73e6db1730e8f584169ff",
+   "description": "Hot Gossip with Jonathan van Halem - Friday, January 1 - 9:30pm Doors / 10:00pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
    "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
@@ -1219,7 +1200,7 @@
    "description": "Join Miss. Frizzle, Bus, Lizzy, and the students as they save field trips in America!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -1238,7 +1219,7 @@
    "description": "A tour of NYC featuring history, comedians, trivia, and special guests.",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Friends and Lovers",
@@ -1317,6 +1298,25 @@
    "seen_before": true
   },
   {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "A Night of Un-Topical Comedy",
+   "date": "2027-01-02",
+   "time": "9:30pm",
+   "starts_at": "2027-01-02T21:30:00-05:00",
+   "ends_at": "2027-01-02T23:00:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 18.76,
+   "url": "https://www.eventbrite.com/e/a-night-of-un-topical-comedy-tickets-2004967279104",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198185875%2F207096185123%2F1%2Foriginal.20261117-192638?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=28c0949fe4a94c6d18dfb470f05d83d5",
+   "description": "See outdated topical comedy, performed for the very last time featuring comedians from Colbert, Fallon, Cracked and more",
+   "venue_name_matches": true,
+   "already_a_pick": true,
+   "seen_before": false
+  },
+  {
    "venue": "Upper East Side Comedy Club",
    "neighborhood": "Upper East Side",
    "organizer": "https://www.eventbrite.com/o/121391640642",
@@ -1355,6 +1355,25 @@
    "seen_before": true
   },
   {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "A Confessional Of A Recovering Catholic: The Musical",
+   "date": "2027-01-03",
+   "time": "2:30pm",
+   "starts_at": "2027-01-03T14:30:00-05:00",
+   "ends_at": "2027-01-03T16:30:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 18.76,
+   "url": "https://www.eventbrite.com/e/a-confessional-of-a-recovering-catholic-the-musical-tickets-2005407235024",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198622155%2F207096185123%2F1%2Foriginal.20261124-170431?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2700%2C1350&s=0cecf0801373ea39bba2de65ea679eed",
+   "description": "How does a good Catholic girl navigate sex, abortion, career, eating disorders, or… actually talking about feelings?",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Union Hall",
    "neighborhood": "Park Slope",
    "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
@@ -1369,6 +1388,25 @@
    "url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2006340986901",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198341093%2F282041210522%2F1%2Foriginal.20261119-185419?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7338f20fa07acc696bc982bf53df8e14",
    "description": "Frankenstein’s Baby - Monday, January 4 - 7:00pm Doors / 7:30pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "The New York Groove Live!",
+   "date": "2027-01-05",
+   "time": "7pm",
+   "starts_at": "2027-01-05T19:00:00-05:00",
+   "ends_at": "2027-01-05T20:30:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21A Clinton St, New York, NY 10002, New York",
+   "price_from": 18.76,
+   "url": "https://www.eventbrite.com/e/the-new-york-groove-live-tickets-2005737477789",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199033365%2F207096185123%2F1%2Foriginal.20261202-015529?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=7e9b3a63bb1ef0ddbf34bbdaf92d4986",
+   "description": "A live show about how to be a better New Yorker, from the journalists behind The New York Groove",
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": false
@@ -1472,7 +1510,7 @@
    "venue": "Littlefield",
    "neighborhood": "Gowanus",
    "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
-   "title": "The Occasionalists Present: BOWIE-OKE Live Band Karaoke",
+   "title": "Littlefield: The Occasionalists Present: BOWIE-OKE Live Band Karaoke",
    "date": "2027-01-08",
    "time": "7:30pm",
    "starts_at": "2027-01-08T19:30:00-05:00",
@@ -1480,12 +1518,12 @@
    "location_name": "littlefield",
    "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
    "price_from": 18.71,
-   "url": "https://www.eventbrite.com/e/the-occasionalists-present-bowie-oke-live-band-karaoke-tickets-2005162085776",
+   "url": "https://www.eventbrite.com/e/littlefield-the-occasionalists-present-bowie-oke-live-band-karaoke-tickets-2005162085776",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198417348%2F3019219475971%2F1%2Foriginal.20261120-204553?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=68f28c8ab9c563267548a7240ff2cd43",
    "description": "Spend the evening singing your favorite Bowie tunes with a live band!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": true
+   "seen_before": false
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1545,6 +1583,25 @@
    "seen_before": true
   },
   {
+   "venue": "Friends and Lovers",
+   "neighborhood": "Crown Heights",
+   "organizer": "https://www.eventbrite.com/o/10023790784",
+   "title": "SHAKE!: DJ Monk-One x DJ Prestige",
+   "date": "2027-01-09",
+   "time": "10pm",
+   "starts_at": "2027-01-09T22:00:00-05:00",
+   "ends_at": "2027-01-10T04:00:00-05:00",
+   "location_name": "Friends and Lovers",
+   "location_address": "641 Classon Avenue, Brooklyn, NY 11238, Brooklyn",
+   "price_from": 7.18,
+   "url": "https://www.eventbrite.com/e/shake-dj-monk-one-x-dj-prestige-tickets-2007682888565",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195215006%2F2328850250333%2F1%2Foriginal.20261006-193707?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.482&fp-y=0.988&s=3db47eb3c905f4ca3bbba1f963209cd5",
+   "description": "Sat, Jan 9th, our longest running all vinyl dance party, SHAKE!, is back! Nothing but NYC heat, start to finish!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Club Cumming",
    "neighborhood": "East Village",
    "organizer": "https://www.eventbrite.com/o/33126418015",
@@ -1562,6 +1619,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Friends and Lovers",
+   "neighborhood": "Crown Heights",
+   "organizer": "https://www.eventbrite.com/o/10023790784",
+   "title": "Awkward Sex...And The City",
+   "date": "2027-01-15",
+   "time": "7pm",
+   "starts_at": "2027-01-15T19:00:00-05:00",
+   "ends_at": "2027-01-15T21:30:00-05:00",
+   "location_name": "Friends and Lovers",
+   "location_address": "641 Classon Avenue, Brooklyn, NY 11238, Brooklyn",
+   "price_from": 12.51,
+   "url": "https://www.eventbrite.com/e/awkward-sexand-the-city-tickets-2007607311512",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192712154%2F2328850250333%2F1%2Foriginal.20260904-193724?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a3db68e74254cc5864acc8460f5d45d6",
+   "description": "Awkward Sex is exactly what it sounds like: comics reliving intimate tales about their sex life and breaking barriers about sex and dating.",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Club Cumming",

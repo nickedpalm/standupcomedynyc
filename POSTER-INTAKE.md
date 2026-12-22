@@ -338,3 +338,56 @@ matching the repo's existing wording for Caveat, Flop House and Comic Strip.
   official show artwork.**
 
 None is marked `reuse: granted`, so none goes on an Instagram card.
+
+## 2026-12-22 — Artwork provenance corrected on live posters (IG comment-check run)
+
+The previous run of the Instagram comment check found artwork-provenance errors on
+posters that were already published and flagged them without fixing them. Every
+image below was read with vision on 2026-12-22, and each listing was re-opened to
+confirm the source page and the date it carries. Nothing below is a new pick; these
+are corrections to how the shipped art is described.
+
+**Friendship Comedy Night (Tipsy Village, Dec 26; Flop House, Dec 17)** — the
+registry and the Dec 17 archive row described "three cartoon faces in yellow, pink
+and blue on a teal background". The shipped file is the listing's own photo of the
+room: warm string lights overhead, audience heads in the foreground, no printed text
+(PSNR 43.4 dB against the live Eventbrite `og:image` for both dates, which are
+byte-identical to each other). Alt, kind and credit now say venue photo.
+
+**Stand-Up Comedy Deluxe (Punching Bag, Dec 16 / 23 / 30)** — a performer on stage
+holding a microphone under red light, with no printed date anywhere in the frame, so
+"dated event flyer" was wrong. Kind is now `performer photo from the event page`.
+The registry's `source_url` pointed at the Dec 16 listing for all three dates; each
+record now carries its own listing (Dec 23 `...-2005161883170`, Dec 30
+`...-2005159454907`), each confirmed by its own JSON-LD `startDate` and `InStock`.
+
+**Demetri Martin (Bell House, Dec 4 / Dec 5 / Dec 5 late)** — the tour art is a
+textless portrait against a ridged wall, so "dated event flyer" was wrong; the kind
+is now `performer photo from the event page`. The Dec 4 archive row also pointed at
+`/assets/posters/demetri-martin-bell-house-2026-12-04.jpg`, a path that died when
+the rotate job moved the file into `/archive/`; that row now points at the file that
+is actually on disk.
+
+**The Stand, Oct 28 (Mark Normand)** — the file is a photo of the comic in a black
+leather jacket in front of the club's lit sign, not a printed flyer. Kind and alt
+corrected in the registry and the archive row.
+
+**Not Ripe Bananas, Dec 22** — the registry pointed at show page 9279, which is the
+**Dec 29** date; 9278 is Dec 22. Fixed, and confirmed by reading the date off each
+page.
+
+**Grisly Pear NYE (Dec 31)** — the board's poster `source_url` pointed at the raw
+`.jpg`; the club's show page is now the source, which is what a reader should land on.
+
+**Four archive rows in 2026-10** (Raising Hell, FRANTIC!, Mark Normand, Comedians
+in Costumes) carried no `poster.kind` at all; all four have one now.
+
+**Ten live posters still carried `reuse_status: "Local review draft only"`** while
+being displayed on the site. All ten now read "Site display with credit only" —
+still not `reuse: granted`, so none of them goes on an Instagram card. The site
+never shipped a file with no provenance record; this only brought the wording in
+line with what is actually published.
+
+Reuse status is display-with-credit for all of it. None is marked `reuse: granted`,
+so none goes on an Instagram card. `npm test` passes with the same 7 warnings as
+before the change.

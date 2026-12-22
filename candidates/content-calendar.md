@@ -67,7 +67,7 @@ Ranked 11; run 4, reuse 1, skip 6; ~63,000 tokens saved. No recent data: Yurie C
   - Fri Dec 25 9:30pm — The Late Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
   - Fri Dec 25 11pm — After Hours at Flop House | Late-Night Stand-Up Comedy in Williamsburg at Flop House Comedy · from $12.51 · has artwork
 
-## Week 2: Dec 29 to Jan 4 — 30 picks — 13 without artwork · 19 Eventbrite leads not yet reviewed
+## Week 2: Dec 29 to Jan 4 — 30 picks — 13 without artwork · 23 Eventbrite leads not yet reviewed
 
 - Tue Dec 29 7:30pm · doors 7pm — **PRETTY MAJOR Hosted by Jay Jurden** at Union Hall
 - Tue Dec 29 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
@@ -104,13 +104,13 @@ Ranked 11; run 4, reuse 1, skip 6; ~63,000 tokens saved. No recent data: Yurie C
   - Tue Dec 29 7pm — Like A Good Neighbor: Jake Alexander at Caveat · from $24.41 · has artwork
   - Tue Dec 29 7pm — Phish Night Zero at Flop House Comedy · from $17.85 · has artwork
   - Tue Dec 29 7:30pm — Phish Night Zero at Flop House Comedy · from $17.85
+  - Tue Dec 29 8pm — Attention Deficit at Flop House Comedy · from $12.51 · has artwork
   - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
   - Wed Dec 30 7:30pm — Gone Fishing with Wally Baram and Vikrant Sunderlal at Union Hall · from $15.92 · has artwork
   - Wed Dec 30 8pm — THE SLOPPY BOYS at Littlefield · from $26.42 · has artwork
   - Wed Dec 30 9pm — Is This Gay? (with Evan Lazarus & Erik Martini) at Club Cumming · from $17.85 · has artwork
-  - Thu Dec 31 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
 
-## Week 3: Jan 5 to Jan 11 — 24 picks — 7 without artwork · 8 Eventbrite leads not yet reviewed
+## Week 3: Jan 5 to Jan 11 — 24 picks — 7 without artwork · 10 Eventbrite leads not yet reviewed
 
 - Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
 - Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
@@ -138,16 +138,16 @@ Ranked 11; run 4, reuse 1, skip 6; ~63,000 tokens saved. No recent data: Yurie C
 - Mon Jan 11 7:30pm — **BACK TO WORK (IN PROGRESS) Chelsea Peretti Live** at The Bell House
 
   Leads to review:
+  - Tue Jan 5 7pm — The New York Groove Live! at Caveat · from $18.76 · has artwork
   - Wed Jan 6 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
   - Thu Jan 7 7pm — Breakdancers VS Comedians at Littlefield · from $24.36 · has artwork
   - Thu Jan 7 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
   - Fri Jan 8 7pm — Boyz In The Woods Comedy at Friends and Lovers · from $14.64 · has artwork
-  - Fri Jan 8 7:30pm — The Occasionalists Present: BOWIE-OKE Live Band Karaoke at Littlefield · from $18.71 · has artwork
+  - Fri Jan 8 7:30pm — Littlefield: The Occasionalists Present: BOWIE-OKE Live Band Karaoke at Littlefield · from $18.71 · has artwork
   - Fri Jan 8 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Friday Stand-Up on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
   - Fri Jan 8 10pm — Wham! Bam! Thank You Ma'am! A Bowie Dance Party! at Littlefield · from $9.73 · has artwork
-  - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $28.52 · has artwork
 
-## Week 4: Jan 12 to Jan 18 — 14 picks — 8 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 4: Jan 12 to Jan 18 — 14 picks — 8 without artwork · 2 Eventbrite leads not yet reviewed
 
 - Tue Jan 12 7pm — **Jessica Kirson Live in New York** at New York Comedy Club (Midtown) · NO ARTWORK · SOLD OUT · heat 100
 - Tue Jan 12 7pm · doors 6:30pm — **The Jewish Dating Game!** at Caveat
@@ -166,6 +166,7 @@ Ranked 11; run 4, reuse 1, skip 6; ~63,000 tokens saved. No recent data: Yurie C
 
   Leads to review:
   - Wed Jan 13 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
+  - Fri Jan 15 7pm — Awkward Sex...And The City at Friends and Lovers · from $12.51 · has artwork
 
 ## Week 5: Jan 19 to Jan 25 — 17 picks — 5 without artwork · 1 Eventbrite lead not yet reviewed
 
