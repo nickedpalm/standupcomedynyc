@@ -6840,3 +6840,39 @@ own weekly flyer, reused across the 12-15 / 12-22 / 12-29 records — it carries
 show name and no calendar date, so the card's own "TONIGHT · 8PM" band is what
 carries tonight's date, not the flyer. Nothing in the artwork contradicts the
 pick.
+
+## 2026-12-22 (20:30 UTC) — Instagram story: frame live, the story did not post (day 38)
+
+**The frame shipped and is live; the publish died on the same expiry, exactly once (day 38).**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Tuesday, 22-Dec-26 12:33:04 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
+against `graph.instagram.com` returns HTTP 400, `OAuthException` code 190, the same
+expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the same 184-char
+`IGAAZC…` string, mtime still 2026-09-20 14:49:09, mode 600 — no new token has
+landed. `POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (last post
+2026-11-12), so **no "IG post log" commit and no empty commit forced**. The feed is
+**40 days dark**. The publish was attempted exactly once and was not retried.
+
+**What shipped:** `npm run ig-card -- --story` rendered the story frame
+(`web/assets/ig/story-2026-12-22.jpg`, 1080x1920, 264890 bytes, sha256
+`84f20d8b167afea064f747eb7063e6c5ec7122ee4b646cde6d67695fcd915700`). `npm test`
+passed at 137 picks (check: ok, 7 warnings — all pre-existing), committed as
+`da732eaf` "IG story for tonight", pushed. `git add -A --dry-run` before the commit
+showed only that one JPG. After 90s the frame URL returned **200 `image/jpeg`**,
+sha256 byte-identical to the local render.
+
+Read back with `vision_analyze`: the frame is clean — no literal `\u` escapes, no
+clipped type, no overlapping bands; five rows, each with its time, room and
+neighborhood, and the credit line "Artwork: New York Comedy Club" in the footer.
+
+**Tonight's board had 5 picks with tickets and the frame lists all 5**, the same
+five the 19:00 carousel carried: A True York Comedy Experience (St. Marks, 7:30) ·
+Not Ripe Bananas (West Side Comedy Club, 8pm) · Nice Try (New York Comedy Club
+East Village, 8pm) · Barry Weintraub, Harrison Greenbaum, Alli Breen, Mike Yard,
+Marla Schultz and JJ Ramirez (Comic Strip Live, 8pm) · The Gong Show hosted by
+Robert Punchur (St. Marks, 9:30). The live `web/data/picks.json` was re-read after
+the deploy and lists exactly those five for 2026-12-22, none sold out.
