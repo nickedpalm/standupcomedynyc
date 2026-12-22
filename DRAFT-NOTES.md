@@ -6785,3 +6785,58 @@ Experience (St. Marks, 9:30). The frame prints 5 rows plus "+ 1 MORE TONIGHT", w
 is the story's own count of 6 — the same six the carousel carried at 19:00. The live
 `data/picks.json` was re-read after the deploy and lists the same six shows at the
 same times, none of them sold out.
+
+## 2026-12-22 (19:00 UTC) — Instagram carousel: 6 photo cards live, the post did not go up (day 38)
+
+**The cards shipped and are live; the publish died on the same expiry, exactly once (day 38).**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Tuesday, 22-Dec-26 11:03:54 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
+against `graph.instagram.com` returns HTTP 400, `OAuthException` code 190, the same
+expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the same 184-char
+`IGAAZC…` string, mtime still 2026-09-20 14:49:09, mode 600 — no new token has
+landed. `POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (last post
+2026-11-12), so **no "IG post log" commit and no empty commit forced**. The feed is
+**40 days dark**. The publish was attempted exactly once and was not retried.
+
+**What shipped:** `npm run ig-card -- --tonight --photo` rendered the photo-first
+cards — 6 files in `web/assets/ig/`, all dated 2026-12-22:
+
+| card | bytes | sha256 (first 12) |
+|---|---|---|
+| `tonight-2026-12-22.jpg` | 228640 | `7f32c31a4f2a` |
+| `a-true-york-st-marks-2026-12-22.jpg` | — | `54e90bc429e4` |
+| `not-ripe-bananas-wscc-2026-12-22.jpg` | — | `52f764c7bc57` |
+| `nice-try-nycc-east-village-2026-12-22.jpg` | — | `47342ded1caa` |
+| `barry-weintraub-harrison-greenbaum-comic-strip-2026-12-22.jpg` | — | `8e8faed87ce8` |
+| `the-gong-show-st-marks-2026-12-22.jpg` | — | `cc87500fa456` |
+
+`npm test` passed (check: ok, 137 picks, 7 warnings — all pre-existing), committed
+as `d10cb09e` "IG cards for tonight", pushed. `git add -A --dry-run` before the
+commit showed only those 6 JPGs — no scratch files. After 90s every card URL
+returned **200 `image/jpeg`**, and the live cover sha256 is **byte-identical** to the
+local render.
+
+Read back with `vision_analyze`: cover and all five pick cards are clean — no
+literal `\u` escapes, no clipped type, no overlapping bands. The cover and the
+Not Ripe Bananas card run full-bleed official artwork (NYCC's Michael Kosta photo
+and the West Side Comedy Club flyer) with the credit line in the caption, per the
+`--photo` rule; the three picks with no artwork (A True York, Barry Weintraub,
+The Gong Show) fell back to the paper template automatically, as designed.
+
+**Tonight's board had 5 picks with tickets, and the carousel carries all 5:**
+A True York Comedy Experience (St. Marks, 7:30) · Not Ripe Bananas (West Side
+Comedy Club, 8pm, free) · Nice Try (New York Comedy Club, 8pm) · Barry Weintraub,
+Harrison Greenbaum, Alli Breen, Mike Yard, Marla Schultz and JJ Ramirez (Comic
+Strip Live, 8pm) · The Gong Show hosted by Robert Punchur (St. Marks, 9:30). The
+cover reads "5 SHOWS WORTH YOUR TUESDAY" and lists exactly those five at their
+right times; the caption's first line is "Tuesday night. 5 good bets."
+
+One content note for the record: the Not Ripe Bananas pick's artwork is the club's
+own weekly flyer, reused across the 12-15 / 12-22 / 12-29 records — it carries the
+show name and no calendar date, so the card's own "TONIGHT · 8PM" band is what
+carries tonight's date, not the flyer. Nothing in the artwork contradicts the
+pick.
