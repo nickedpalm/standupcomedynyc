@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T23:13:38.574Z",
- "performers_considered": 11,
+ "generated_at": "2026-12-23T11:05:47.382Z",
+ "performers_considered": 12,
  "shortlist": [
   {
    "name": "Gavin Matts",
@@ -15,12 +15,12 @@
    "priority": 100
   },
   {
-   "name": "Nick Tilleli",
-   "priority": 40
-  },
-  {
    "name": "Dan Naturman",
    "priority": 25
+  },
+  {
+   "name": "Zach Schiffman",
+   "priority": 20
   },
   {
    "name": "Yurie Collins",
@@ -31,27 +31,27 @@
    "priority": 5
   },
   {
-   "name": "Zach Schiffman",
+   "name": "Dancehall Forever",
    "priority": 5
   },
   {
-   "name": "Abby Govindan",
-   "priority": 0
+   "name": "Attention Deficit",
+   "priority": 5
   },
   {
    "name": "Sing",
-   "priority": -10
+   "priority": 5
   }
  ],
  "run": [
   {
-   "name": "Nick Tilleli",
-   "priority": 40,
+   "name": "Dan Naturman",
+   "priority": 25,
    "next": {
-    "id": "nick-tilleli-comic-strip-2026-12-21",
-    "date": "2026-12-21",
+    "id": "dan-naturman-comic-strip-2026-12-28",
+    "date": "2026-12-28",
     "venue": "Comic Strip Live",
-    "days": 1,
+    "days": 5,
     "featured": false,
     "poster": false,
     "demand": null
@@ -60,69 +60,70 @@
     "tickets available",
     "4 listings this month"
    ],
-   "reason": "show within 3 days and not yet decided"
+   "reason": "in the decision window and not yet decided"
   },
   {
-   "name": "Dan Naturman",
-   "priority": 25,
+   "name": "Zach Schiffman",
+   "priority": 20,
    "next": {
-    "id": "dan-naturman-comic-strip-2026-12-28",
-    "date": "2026-12-28",
-    "venue": "Comic Strip Live",
-    "days": 8,
+    "id": "zach-schiffman-flight-risk-union-hall-2027-01-02",
+    "date": "2027-01-02",
+    "venue": "Union Hall",
+    "days": 10,
     "featured": false,
-    "poster": false,
+    "poster": true,
     "demand": null
    },
+   "cheap_signals": [],
+   "reason": "in the decision window and not yet decided"
+  },
+  {
+   "name": "Dancehall Forever",
+   "priority": 5,
+   "next": {
+    "id": null,
+    "date": "2026-12-27",
+    "venue": "Littlefield",
+    "days": 4,
+    "lead": true
+   },
    "cheap_signals": [
-    "tickets available",
-    "5 listings this month"
+    "Eventbrite lead only"
    ],
    "reason": "in the decision window and not yet decided"
   },
   {
-   "name": "Yurie Collins",
+   "name": "Attention Deficit",
    "priority": 5,
    "next": {
-    "id": "yurie-collins-nycc-2027-01-06",
-    "date": "2027-01-06",
-    "venue": "New York Comedy Club (Upper West Side)",
-    "days": 17,
-    "featured": false,
-    "poster": true,
-    "demand": null
+    "id": null,
+    "date": "2026-12-29",
+    "venue": "Flop House Comedy",
+    "days": 6,
+    "lead": true
    },
-   "cheap_signals": [],
-   "reason": "filled to the minimum of 5"
+   "cheap_signals": [
+    "Eventbrite lead only"
+   ],
+   "reason": "in the decision window and not yet decided"
   },
   {
-   "name": "Joey Avery",
+   "name": "Sing",
    "priority": 5,
    "next": {
-    "id": "joey-avery-sesh-2027-01-07",
-    "date": "2027-01-07",
-    "venue": "Sesh Comedy",
-    "days": 18,
-    "featured": false,
-    "poster": true,
-    "demand": null
+    "id": null,
+    "date": "2027-01-01",
+    "venue": "Caveat",
+    "days": 9,
+    "lead": true
    },
-   "cheap_signals": [],
-   "reason": "filled to the minimum of 5"
+   "cheap_signals": [
+    "Eventbrite lead only"
+   ],
+   "reason": "in the decision window and not yet decided"
   }
  ],
- "reuse": [
-  {
-   "name": "Sing",
-   "priority": -10,
-   "cached": {
-    "at": "2026-12-14T11:34:39.541Z",
-    "age_days": 6.5,
-    "fresh": true,
-    "note": "No usable results; 'Sing' is a fragment of the show title Story-oke: Sing and Tell, not a performer."
-   }
-  }
- ],
+ "reuse": [],
  "skip": [
   {
    "name": "Gavin Matts",
@@ -140,25 +141,29 @@
    "reason": "already sold out; research cannot change the call"
   },
   {
-   "name": "Zach Schiffman",
+   "name": "Yurie Collins",
    "priority": 5,
-   "reason": "next show in 13 days, outside the 10-day window"
+   "reason": "next show in 14 days, outside the 10-day window"
+  },
+  {
+   "name": "Joey Avery",
+   "priority": 5,
+   "reason": "next show in 15 days, outside the 10-day window"
+  },
+  {
+   "name": "Tell",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
   },
   {
    "name": "Abby Govindan",
    "priority": 0,
-   "reason": "next show in 25 days, outside the 10-day window"
-  },
-  {
-   "name": "Tell",
-   "priority": -10,
    "reason": "outside the top 10 by cheap ranking"
   }
  ],
  "estimated_tokens_saved": 63000,
- "estimate_basis": "9000 tokens per last30days run, 7 runs avoided out of 11",
+ "estimate_basis": "9000 tokens per last30days run, 7 runs avoided out of 12",
  "no_recent_data": [
-  "Yurie Collins",
-  "Joey Avery"
+  "Zach Schiffman"
  ]
 }

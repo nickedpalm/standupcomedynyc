@@ -620,3 +620,26 @@ Generated from `npm run heat` + `npm run research-plan` (last30days for the four
 ## Demand tags read today
 - **Sold out:** Demetri Martin: Standup Comedy for Christmas (The Bell House, Dec 4 and Dec 5), ISMO: Live! (Brooklyn Improv, Dec 4), Alyce Chan (New York Comedy Club Upper West Side, Dec 8), Gavin Matts: (failure) (Union Hall, Dec 9), Ralph Barbosa (The Bell House, Dec 14), Gavin Matts: (failure) (Union Hall, Jan 6).
 - **Going fast:** the second Demetri Martin show and the second Ruperto Vanderpool show at the Comic Strip (same night, same room), John F. O'Donnell's special taping and THE DIRTY 30! at The Bell House.
+
+# Heat notes — 2026-12-23
+
+Generated from `npm run heat` + `npm run research-plan` (last30days for the five names under `run`; no reusable caches this cycle).
+
+## Rankings
+- 12 performers ranked from static data
+- Run 5, reuse 0, skip 7
+- ~63,000 tokens saved from the research-plan
+
+## Run notes
+- **Dan Naturman** (Comic Strip Live, Dec 28): no usable recent data — Reddit came back HTTP 404 and Hacker News' one story was a Dan Murphy data breach, not the comedian. His Monday rests on the club's own event page, which names him as the headliner.
+- **Zach Schiffman** (Union Hall, Jan 2): nothing at all — Reddit 404ed and Hacker News returned zero stories for the name, so his Flight Risk date rests on the room's own calendar.
+- **Dancehall Forever** (Caveat, Jan 3): nothing at all — Reddit 404ed and Hacker News returned zero stories. The show was held regardless: it is a dance party, not a comedy show.
+- **Sing** (Caveat, Jan 8): nothing usable — Reddit 404ed and Hacker News returned zero stories for the name, so the date rests on the room's own listing.
+- **Attention Deficit** (Caveat, Jan 9): false positives only — every Hacker News hit was about attention in machine learning, not the showcase. The date rests on the room's own listing.
+
+## Ranked on schedule alone (no recent data)
+- **Zach Schiffman** (above). Ranked on schedule alone: the search returned nothing at all, so his Union Hall date rests on the room's calendar, not on buzz. The other four names above also came back with no usable data, so all five of today's shows rest on their venue's own listing.
+
+## Demand tags read today
+- **Sold out:** Pizzazz with Gary Gulman (Union Hall, Dec 23), A Very Jewdy Christmas (New York Comedy Club Upper West Side, Dec 24), Immigrant Jam (Caveat, Jan 1), Gavin Matts: (failure) (Union Hall, Jan 6), Jessica Kirson Live in New York (New York Comedy Club Midtown, Jan 12), Alyce Chan (New York Comedy Club Upper West Side, Jan 14).
+- **Going fast:** both NYE PREGAME COMEDY SHOW sets (St. Marks Comedy Club, Dec 31), John F. O'Donnell's special taping and THE DIRTY 30! (The Bell House, Jan 9).

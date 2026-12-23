@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-22T11:02:48.930Z",
+ "retrieved_at": "2026-12-23T11:01:29.093Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -101,82 +101,6 @@
  ],
  "events": [
   {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "STRANGEGIRLZZ sing Tween B!tches",
-   "date": "2026-12-22",
-   "time": "7pm",
-   "starts_at": "2026-12-22T19:00:00-05:00",
-   "ends_at": "2026-12-22T19:55:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 24.41,
-   "url": "https://www.eventbrite.com/e/strangegirlzz-sing-tween-btches-tickets-2005169222121",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199800015%2F207096185123%2F1%2Foriginal.20261215-004300?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1672%2C836&s=d58af9831671358aeae643da576d4548",
-   "description": "Happy Holidays B!tches! We’ve collected the fetchest characters from the best parts of tweenhood to ring in the season for you.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "Barry Weintraub, Harrison Greenbaum, Alli Breen, Mike Yard, Marla Schultz,+",
-   "date": "2026-12-22",
-   "time": "8pm",
-   "starts_at": "2026-12-22T20:00:00-05:00",
-   "ends_at": "2026-12-22",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 25.71,
-   "url": "https://www.eventbrite.com/e/barry-weintraub-harrison-greenbaum-alli-breen-mike-yard-marla-schultz-tickets-2005162122887",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414612%2F136153380524%2F1%2Foriginal.20261120-200611?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9f0be6bfe2a9bf904c62d4ca71e434db",
-   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "Good Comics",
-   "date": "2026-12-22",
-   "time": "8pm",
-   "starts_at": "2026-12-22T20:00:00-05:00",
-   "ends_at": "2026-12-22T21:30:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 17.85,
-   "url": "https://www.eventbrite.com/e/good-comics-tickets-2004467419009",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199876443%2F369144123539%2F1%2Foriginal.20261216-013616?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=2fcdb3b3762779e63a0a00219401460a",
-   "description": "A night of NYC’s best stand-up comics delivering sharp jokes, big laughs, and amazing performances.",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Caveat",
-   "neighborhood": "Lower East Side",
-   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
-   "title": "Freedumb Show's Holiday Spectacular",
-   "date": "2026-12-22",
-   "time": "9:30pm",
-   "starts_at": "2026-12-22T21:30:00-05:00",
-   "ends_at": "2026-12-22T23:00:00-05:00",
-   "location_name": "Caveat",
-   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
-   "price_from": 18.76,
-   "url": "https://www.eventbrite.com/e/freedumb-shows-holiday-spectacular-tickets-2004821202184",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197931108%2F207096185123%2F1%2Foriginal.20261113-170946?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1882%2C941&s=59e640be775a34c722d7cb1c24d7f60c",
-   "description": "The Late Show with Stephen Colbert did eight holiday cartoon specials until Skydance put them on the naughty list permanently.",
-   "venue_name_matches": true,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
    "venue": "Punching Bag Comedy",
    "neighborhood": "Downtown Brooklyn",
    "organizer": "https://www.eventbrite.com/o/18649365089",
@@ -210,25 +134,6 @@
    "url": "https://www.eventbrite.com/e/pizzazz-with-gary-gulman-tickets-2004157228220",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F454979339%2F282041210522%2F1%2Foriginal.20230226-185050?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=3378eaacf9c57b888e2be5a5f99e37a4",
    "description": "Pizzazz with Gary Gulman - Wednesday, December 23 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Club Cumming",
-   "neighborhood": "East Village",
-   "organizer": "https://www.eventbrite.com/o/33126418015",
-   "title": "Review Mode with Carson Olshansky",
-   "date": "2026-12-23",
-   "time": "7:30pm",
-   "starts_at": "2026-12-23T19:30:00-05:00",
-   "ends_at": "2026-12-23T21:00:00-05:00",
-   "location_name": "Club Cumming",
-   "location_address": "505 East 6th Street, New York, NY 10009, New York",
-   "price_from": 17.85,
-   "url": "https://www.eventbrite.com/e/review-mode-with-carson-olshansky-tickets-2006358824253",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199523361%2F533246917959%2F1%2Foriginal.20261210-011518?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.083&s=4bfdd25ebc7bdb55050f20e616a38ec1",
-   "description": "Review Mode with Carson Olshansky / Wednesday, December 23rd / 7:30pm / 21+",
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
@@ -455,8 +360,8 @@
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 12,
    "url": "https://www.eventbrite.com/e/funny-people-live-presents-stand-up-comedy-nyc-top-comedians-on-the-upper-east-side-tickets-2004491879170",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196190662%2F156982928809%2F1%2Foriginal.20261020-143144?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2d1f0eeadfc137a60ba04f99b0dea5d9",
-   "description": "Featuring Michael Brigante (Comedy Cellar), Dan St Germain (Conan), James Patrick (Laughing Buddha), Allie Mae (NYCF) & More!",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200260208%2F156982928809%2F1%2Foriginal.20261222-105937?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fc136e14e655a850838d4d4696a358bd",
+   "description": "Featuring Bassam Shawl (Don't Tell Comedy, Subway Takes), Daniel Dellanno (Netflix Funny AF), Amanda Gail (SiriusXM) & Many More!",
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
@@ -652,6 +557,25 @@
    "seen_before": true
   },
   {
+   "venue": "Littlefield",
+   "neighborhood": "Gowanus",
+   "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
+   "title": "Dancehall Forever: Unruly Night",
+   "date": "2026-12-27",
+   "time": "11pm",
+   "starts_at": "2026-12-27T23:00:00-05:00",
+   "ends_at": "2026-12-28",
+   "location_name": "littlefield",
+   "location_address": "635 Sackett Street, Brooklyn, NY 11217, Brooklyn",
+   "price_from": 0,
+   "url": "https://www.eventbrite.com/e/dancehall-forever-unruly-night-tickets-2007691432119",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200244469%2F3019219475971%2F1%2Foriginal.20261222-020215?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ac4fe6cbe3653381797f8fae1308ce7b",
+   "description": "This is a party for Dancehall lovers, bringing together the energy, music and dances behind the movement.",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Union Hall",
    "neighborhood": "Park Slope",
    "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
@@ -820,6 +744,25 @@
    "description": "Attention Deficit is a variety comedy show that features standup, improv, sketch and more! Local art is displayed in lobby b4/after showtime",
    "venue_name_matches": false,
    "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "Unclean Comedy",
+   "date": "2026-12-29",
+   "time": "8pm",
+   "starts_at": "2026-12-29T20:00:00-05:00",
+   "ends_at": "2026-12-29T21:30:00-05:00",
+   "location_name": "61 Bergen Street",
+   "location_address": "61 Bergen Street, Brooklyn, NY 11201, Brooklyn",
+   "price_from": 12.51,
+   "url": "https://www.eventbrite.com/e/unclean-comedy-tickets-2006361800154",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199806801%2F369144123539%2F1%2Foriginal.20261215-032839?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=7f6b9504e2d18c9323515818767ee9c3",
+   "description": "A raunchy stand up showcase",
+   "venue_name_matches": false,
+   "already_a_pick": false,
    "seen_before": false
   },
   {
@@ -956,6 +899,25 @@
    "seen_before": true
   },
   {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Aparna Nancherla Is Trying…ONE MORE TIME THIS YEAR!!!",
+   "date": "2026-12-30",
+   "time": "10pm",
+   "starts_at": "2026-12-30T22:00:00-05:00",
+   "ends_at": "2026-12-30T23:30:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 15.92,
+   "url": "https://www.eventbrite.com/e/aparna-nancherla-is-tryingone-more-time-this-year-tickets-2007712809058",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200275185%2F282041210522%2F1%2Foriginal.20261222-173926?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b81b262771a22192d327f64d5ec83765",
+   "description": "Aparna Nancherla - Wednesday, December 30 - 9:30pm Doors / 10:00pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Littlefield",
    "neighborhood": "Gowanus",
    "organizer": "https://www.eventbrite.com/o/littlefield-18046024060",
@@ -1010,7 +972,7 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1108,6 +1070,25 @@
    "seen_before": true
   },
   {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "Ruperto Vanderpool, Carla Oakerson, Connor O'Brien, Sean Donnelly, & more!",
+   "date": "2026-12-31",
+   "time": "10:15pm",
+   "starts_at": "2026-12-31T22:15:00-05:00",
+   "ends_at": "2027-01-01",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 118.65,
+   "url": "https://www.eventbrite.com/e/ruperto-vanderpool-carla-oakerson-connor-obrien-sean-donnelly-more-tickets-2005163429796",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198415263%2F136153380524%2F1%2Foriginal.20261120-201645?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.593&fp-y=0.21&s=32f1063a5d0ff833764dce5d4df3fa00",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
    "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
@@ -1181,7 +1162,7 @@
    "description": "Hot Gossip with Jonathan van Halem - Friday, January 1 - 9:30pm Doors / 10:00pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -1314,7 +1295,7 @@
    "description": "See outdated topical comedy, performed for the very last time featuring comedians from Colbert, Fallon, Cracked and more",
    "venue_name_matches": true,
    "already_a_pick": true,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1371,25 +1352,6 @@
    "description": "How does a good Catholic girl navigate sex, abortion, career, eating disorders, or… actually talking about feelings?",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Frankenstein's Baby",
-   "date": "2027-01-04",
-   "time": "7:30pm",
-   "starts_at": "2027-01-04T19:30:00-05:00",
-   "ends_at": "2027-01-04T21:00:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 15.92,
-   "url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2006340986901",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198341093%2F282041210522%2F1%2Foriginal.20261119-185419?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7338f20fa07acc696bc982bf53df8e14",
-   "description": "Frankenstein’s Baby - Monday, January 4 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": false,
    "seen_before": true
   },
   {
@@ -1407,6 +1369,25 @@
    "url": "https://www.eventbrite.com/e/the-new-york-groove-live-tickets-2005737477789",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199033365%2F207096185123%2F1%2Foriginal.20261202-015529?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=7e9b3a63bb1ef0ddbf34bbdaf92d4986",
    "description": "A live show about how to be a better New Yorker, from the journalists behind The New York Groove",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": true
+  },
+  {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "Charlotte & CJ Fight to the Death",
+   "date": "2027-01-06",
+   "time": "7pm",
+   "starts_at": "2027-01-06T19:00:00-05:00",
+   "ends_at": "2027-01-06T20:00:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 18.76,
+   "url": "https://www.eventbrite.com/e/charlotte-cj-fight-to-the-death-tickets-2005478179220",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198693815%2F207096185123%2F1%2Foriginal.20261125-172212?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=94eb8609707ef89c30094ef9a0cd760b",
+   "description": "Two best friends created the greatest variety show ever. Now, one must die.",
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": false
@@ -1448,6 +1429,25 @@
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
+  },
+  {
+   "venue": "Caveat",
+   "neighborhood": "Lower East Side",
+   "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
+   "title": "Hollywood Love Story: The Original Nepo Baby Saves the World",
+   "date": "2027-01-07",
+   "time": "7pm",
+   "starts_at": "2027-01-07T19:00:00-05:00",
+   "ends_at": "2027-01-07T21:00:00-05:00",
+   "location_name": "Caveat",
+   "location_address": "21 A Clinton Street, New York, NY 10002, New York",
+   "price_from": 24.41,
+   "url": "https://www.eventbrite.com/e/hollywood-love-story-the-original-nepo-baby-saves-the-world-tickets-2007690647773",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200278943%2F3023296367835%2F1%2Foriginal.20261222-190703?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.467&s=71333cff3dea9a94d928ce67bc43a24c",
+   "description": "Can movies and celebrity culture be repurposed to nurture a better world? Professor John leans into his lineage to promote social justice.",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Littlefield",
@@ -1523,7 +1523,7 @@
    "description": "Spend the evening singing your favorite Bowie tunes with a live band!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1599,7 +1599,7 @@
    "description": "Sat, Jan 9th, our longest running all vinyl dance party, SHAKE!, is back! Nothing but NYC heat, start to finish!",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -1621,6 +1621,25 @@
    "seen_before": true
   },
   {
+   "venue": "Club Cumming",
+   "neighborhood": "East Village",
+   "organizer": "https://www.eventbrite.com/o/33126418015",
+   "title": "Review Mode with Carson Olshansky",
+   "date": "2027-01-13",
+   "time": "9pm",
+   "starts_at": "2027-01-13T21:00:00-05:00",
+   "ends_at": "2027-01-13T23:00:00-05:00",
+   "location_name": "Club Cumming",
+   "location_address": "505 East 6th Street, New York, NY 10009, New York",
+   "price_from": 17.85,
+   "url": "https://www.eventbrite.com/e/review-mode-with-carson-olshansky-tickets-2006358824253",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199523361%2F533246917959%2F1%2Foriginal.20261210-011518?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.083&s=4bfdd25ebc7bdb55050f20e616a38ec1",
+   "description": "Review Mode with Carson Olshansky / Wednesday, January 13th / 9pm / 21+",
+   "venue_name_matches": true,
+   "already_a_pick": true,
+   "seen_before": true
+  },
+  {
    "venue": "Friends and Lovers",
    "neighborhood": "Crown Heights",
    "organizer": "https://www.eventbrite.com/o/10023790784",
@@ -1637,7 +1656,7 @@
    "description": "Awkward Sex is exactly what it sounds like: comics reliving intimate tales about their sex life and breaking barriers about sex and dating.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",

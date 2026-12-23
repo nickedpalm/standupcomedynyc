@@ -11,9 +11,9 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 11; run 4, reuse 1, skip 6; ~63,000 tokens saved. No recent data: Yurie Collins, Joey Avery.
+Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Schiffman.
 
-## Week 1: Dec 23 to Dec 29 — 42 picks — 30 without artwork · 19 Eventbrite leads not yet reviewed
+## Week 1: Dec 23 to Dec 29 — 42 picks — 30 without artwork · 21 Eventbrite leads not yet reviewed
 
 - Wed Dec 23 7pm — **Stand-Up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 23 7:30pm · doors 7pm — **Pizzazz with Gary Gulman** at Union Hall · SOLD OUT · heat 100
@@ -68,7 +68,7 @@ Ranked 11; run 4, reuse 1, skip 6; ~63,000 tokens saved. No recent data: Yurie C
   - Sat Dec 26 8pm — The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
   - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
 
-## Week 2: Dec 30 to Jan 5 — 26 picks — 11 without artwork · 20 Eventbrite leads not yet reviewed
+## Week 2: Dec 30 to Jan 5 — 26 picks — 11 without artwork · 21 Eventbrite leads not yet reviewed
 
 - Wed Dec 30 7pm · doors 6:30pm — **Grace Bahler's Braided** at Club Cumming
 - Wed Dec 30 7pm — **Stand-up Comedy Deluxe** at Punching Bag Comedy
@@ -102,12 +102,12 @@ Ranked 11; run 4, reuse 1, skip 6; ~63,000 tokens saved. No recent data: Yurie C
   - Wed Dec 30 7:30pm — Gone Fishing with Wally Baram and Vikrant Sunderlal at Union Hall · from $15.92 · has artwork
   - Wed Dec 30 8pm — THE SLOPPY BOYS at Littlefield · from $26.42 · has artwork
   - Wed Dec 30 9pm — Is This Gay? (with Evan Lazarus & Erik Martini) at Club Cumming · from $17.85 · has artwork
+  - Wed Dec 30 10pm — Aparna Nancherla Is Trying…ONE MORE TIME THIS YEAR!!! at Union Hall · from $15.92 · has artwork
   - Thu Dec 31 8pm — Ruperto Vanderpool, Carla Oakerson, Connor O'Brien, Sean Donnelly, & more! at Comic Strip Live · from $72.18 · has artwork
   - Thu Dec 31 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
   - Thu Dec 31 8pm — Club Cumming NYE Spectacular! at Club Cumming · from $23.18 · has artwork
-  - Thu Dec 31 9pm — In Bed by 1:00 at Caveat · from $79.47 · has artwork
 
-## Week 3: Jan 6 to Jan 12 — 25 picks — 6 without artwork · 9 Eventbrite leads not yet reviewed
+## Week 3: Jan 6 to Jan 12 — 25 picks — 6 without artwork · 11 Eventbrite leads not yet reviewed
 
 - Wed Jan 6 7pm — **Yurie Collins: People Different** at New York Comedy Club (Upper West Side)
 - Wed Jan 6 7:30pm · doors 7pm — **Cold Plunge with Kurt Braunohler** at Union Hall
@@ -136,14 +136,14 @@ Ranked 11; run 4, reuse 1, skip 6; ~63,000 tokens saved. No recent data: Yurie C
 - Tue Jan 12 10:30pm — **Stand-Up On The Spot** at New York Comedy Club (East Village)
 
   Leads to review:
+  - Wed Jan 6 7pm — Charlotte & CJ Fight to the Death at Caveat · from $18.76 · has artwork
   - Wed Jan 6 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
+  - Thu Jan 7 7pm — Hollywood Love Story: The Original Nepo Baby Saves the World at Caveat · from $24.41 · has artwork
   - Thu Jan 7 7pm — Breakdancers VS Comedians at Littlefield · from $24.36 · has artwork
   - Thu Jan 7 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
   - Fri Jan 8 7pm — Boyz In The Woods Comedy at Friends and Lovers · from $14.64 · has artwork
   - Fri Jan 8 7:30pm — Littlefield: The Occasionalists Present: BOWIE-OKE Live Band Karaoke at Littlefield · from $18.71 · has artwork
   - Fri Jan 8 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Friday Stand-Up on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
-  - Fri Jan 8 10pm — Wham! Bam! Thank You Ma'am! A Bowie Dance Party! at Littlefield · from $9.73 · has artwork
-  - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $28.52 · has artwork
 
 ## Week 4: Jan 13 to Jan 19 — 13 picks — 7 without artwork · 2 Eventbrite leads not yet reviewed
 

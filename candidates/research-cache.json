@@ -491,8 +491,8 @@
    "source": "last30days"
   },
   "Sing": {
-   "at": "2026-12-14T11:34:39.541Z",
-   "note": "No usable results; 'Sing' is a fragment of the show title Story-oke: Sing and Tell, not a performer.",
+   "at": "2026-12-23T14:06:05.263Z",
+   "note": "Nothing usable: Reddit 404ed and Hacker News returned zero stories for the name, so the Caveat Sing date rests on the room's own listing.",
    "source": "last30days"
   },
   "Tell": {
@@ -503,6 +503,26 @@
   "Caitlin Cook": {
    "at": "2026-12-14T11:34:39.611Z",
    "note": "No recent posts about Caitlin Cook; the results were unrelated threads with no dated evidence.",
+   "source": "last30days"
+  },
+  "Dan Naturman": {
+   "at": "2026-12-23T14:06:05.157Z",
+   "note": "No usable recent data: Reddit 404ed and Hacker News' single story was a Dan Murphy data breach, so his Comic Strip Monday rests on the room's own event page naming him headliner.",
+   "source": "last30days"
+  },
+  "Zach Schiffman": {
+   "at": "2026-12-23T14:06:05.196Z",
+   "note": "Nothing at all: Reddit 404ed and Hacker News returned zero stories for the name, so his Union Hall Flight Risk date rests on the room's own calendar.",
+   "source": "last30days"
+  },
+  "Dancehall Forever": {
+   "at": "2026-12-23T14:06:05.230Z",
+   "note": "Nothing at all: Reddit 404ed and Hacker News returned zero stories, so the show was held anyway - it is a dance party, not a comedy show.",
+   "source": "last30days"
+  },
+  "Attention Deficit": {
+   "at": "2026-12-23T14:06:05.289Z",
+   "note": "False positives only: Reddit 404ed and every Hacker News hit was about attention in machine learning, not the Caveat showcase, so it rests on the room's own listing.",
    "source": "last30days"
   }
  }
