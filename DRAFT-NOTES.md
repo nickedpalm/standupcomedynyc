@@ -6876,3 +6876,110 @@ East Village, 8pm) · Barry Weintraub, Harrison Greenbaum, Alli Breen, Mike Yard
 Marla Schultz and JJ Ramirez (Comic Strip Live, 8pm) · The Gong Show hosted by
 Robert Punchur (St. Marks, 9:30). The live `web/data/picks.json` was re-read after
 the deploy and lists exactly those five for 2026-12-22, none sold out.
+
+## 2026-12-23 (19:00 UTC) — Instagram carousel: 7 cards live, the post did not go up (day 39)
+
+**The cards shipped and are live; the publish died on the same expiry, exactly once (day 39).**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Wednesday, 23-Dec-26 11:05:33 PST.
+```
+
+Confirmed independently at the API level: `GET /v23.0/me?fields=id,username`
+against `graph.instagram.com` returns HTTP 400, `OAuthException` code 190, the same
+expiry stamp; the feed probe `GET /v23.0/{userId}/media` fails the same way. The
+token in `/opt/data/profiles/comedy/.env` is still the same expired `IGAAZC…`
+string — no new token has landed. `POSTED-IG.json` stayed byte-identical to HEAD
+at 112 entries (last post 2026-11-12), so **no "IG post log" commit and no empty
+commit forced**. The feed is **41 days dark**. The publish was attempted exactly
+once and was not retried.
+
+**What shipped:** `npm run ig-card -- --tonight --photo` rendered 7 cards
+(cover + 6 picks) into `web/assets/ig/`. `npm test` passed at 132 picks (check:
+ok, 9 warnings — all pre-existing: 6 stale POSTER-SOURCES records, freshness,
+horizon, venue mix). Committed as `5b265bd0` "IG cards for tonight", pushed.
+`git add -A --dry-run` before the commit showed only the seven card JPGs. After
+the 90-second wait **all 7 URLs return 200 `image/jpeg`**, each sha256
+byte-identical to the local render.
+
+Card bytes (sha256 prefix / size):
+- `tonight-2026-12-23.jpg` — `7dbf8c23…` / 223986
+- `stand-up-comedy-deluxe-punching-bag-2026-12-23.jpg` — `ba84dc43…` / 175857
+- `down-bad-comedy-show-st-marks-2026-12-23.jpg` — `935880b9…` / 217299
+- `review-mode-carson-olshansky-club-cumming-2026-12-23.jpg` — `77fc533a…` / 220192
+- `8pm-comedy-show-grisly-pear-2026-12-23.jpg` — `15f55c99…` / 232139
+- `tom-van-horn-jason-choi-jordan-rock-comic-strip-2026-12-23.jpg` — `fcf3ec47…` / 242109
+- `a-true-york-st-marks-2026-12-23.jpg` — `e3ecb35d…` / 214048
+
+**One photo-first card, six paper fallbacks.** Only Stand-Up Comedy Deluxe
+(Punching Bag) carries a poster, so it renders full-bleed with the credit
+"Artwork: Damon Millard / show organizer"; the cover uses that same artwork.
+The other five picks have no artwork and fall back to the paper card
+automatically. The cover reads **"6 SHOWS WORTH YOUR WEDNESDAY"** and lists
+five lines plus "+1 MORE" = 6.
+
+**Cover, caption and board all agree at 6.** The `--dry-run` caption's first
+line is **"Wednesday night. 6 good bets."** and its rundown lists the same six:
+Stand-Up Comedy Deluxe (Punching Bag, 7pm) · Down Bad Comedy Show (St. Marks,
+7:30) · Review Mode with Carson Olshansky (Club Cumming, 7:30) · 8PM Comedy
+Show at The Grisly Pear (Grisly Pear, 8pm) · Tom Van Horn, Jason Choi, Jordan
+Rock, Vanessa Hollingshead, Mike Yard & JJ Ramirez (Comic Strip Live, 8pm) ·
+A TRUE YORK COMEDY EXPERIENCE (St. Marks, 9:30).
+
+**Sold out stays off the carousel.** Pizzazz with Gary Gulman (Union Hall, 7:30)
+is `demand: sold_out` on the board, so it keeps its Sold out tag on the site
+board but leaves the Tonight set — it is not on the cover, not in the caption,
+and not a card. The board has 7 picks for 2026-12-23; the carousel carries the 6
+with tickets.
+
+**Every card read back with `vision_analyze`** — cover, the photo card and the
+paper cards all clean: no literal `\u` escapes, no clipped or truncated dek, no
+overlapping type. The card deks were also checked programmatically against
+`scripts/blurb.js`: all six render whole under the 180-char card cap (101–123
+chars), so no card carries a dangling fragment, and the caption's 240-char cap
+holds the full sentence for all six.
+
+**Two runs died at their tool caps today and left work in the tree; it was
+landed before the cards were rendered.** Both `cron_175fe3898d3f_20261223_110006`
+(the 11:00 edition) and `cron_cb46f031204e_20261223_140008` (the 14:00 job) hit
+`maximum number of tool-calling iterations` while their `end_reason` read
+`cron_complete`. Left alone, the 09:15 nightly Action's `git add -A` would have
+swept their work in under "Nightly: rotate expired picks", and would also have
+published ten uncredited poster files.
+
+Landed as two things:
+
+1. **The candidate feeds** (`badslava-ny.json`, `eventbrite.json`,
+   `reddit-leads.json`, `heat.json`, `heat-notes.md`, `research-cache.json`,
+   `research-plan.json`, `content-calendar.md`) plus the stranded
+   `candidates/heard-around-town-2026-12-21.md` draft — committed as `2d81a124`.
+   Scanned for credentials first: no tokens, keys or secrets; the only long
+   strings are show copy. `candidates/` is editor-only and never copied into
+   `dist/`, so it has no site surface. The heat data was cross-checked against
+   `web/data/picks.json`: 132 picks, 132 heat rows, **0 mismatches** on the
+   demand tags (6 sold out, 4 going fast, identical sets).
+2. **Ten poster files fetched by the dead edition run were moved OUT of `web/`**
+   into the already-gitignored `candidates/tmp/posters-2027-01/`, not committed.
+   No pick references them and no `POSTER-SOURCES.json` record exists for any of
+   them, so shipping them would put uncredited, unsourced images in the public
+   repo. Their Eventbrite source URLs were pulled out of the dead run's session
+   messages and are recorded here so the next edition can attach them to real
+   picks:
+   - `aparna-nancherla-is-trying-union-hall-2026-12-30.jpg` — eventbrite.com/e/aparna-nancherla-is-tryingone-more-time-this-year-tickets-2007712809058
+   - `dan-carney-and-friends-union-hall-2027-01-28.jpg` — eventbrite.com/e/dan-carney-and-friends-tickets-2005168351517
+   - `gary-simons-friends-union-hall-2027-01-30.jpg` — eventbrite.com/e/gary-simons-friends-tickets-2003831592234
+   - `gone-fishing-wally-baram-vikrant-sunderlal-union-hall-2026-12-30.jpg` — eventbrite.com/e/gone-fishing-with-wally-baram-and-vikrant-sunderlal-tickets-2006511205028
+   - `like-a-good-neighbor-jake-alexander-caveat-2026-12-29.jpg` — eventbrite.com/e/like-a-good-neighbor-jake-alexander-tickets-2004808095983
+   - `ru-anon-union-hall-2027-01-29-1930.jpg` — eventbrite.com/e/ru-anon-tickets-2006737707503
+   - `ru-anon-second-show-union-hall-2027-01-29-2200.jpg` — eventbrite.com/e/ru-anon-second-show-tickets-2006738467777
+   - `steve-martin-presents-union-hall-2027-01-31.jpg` — eventbrite.com/e/steve-martin-presents-with-andrew-dismukes-and-michael-good-tickets-2007590050885
+   - `unclean-comedy-talea-beer-co-2026-12-29.jpg` — eventbrite.com/e/unclean-comedy-tickets-2006361800154
+   - `freshly-squeezed-eastville-2027-01-31.jpg` — no Eventbrite URL recovered from the session messages; it is the Eastville room's own flyer for the Jan 31 date, and the board already carries `freshly-squeezed-eastville-2027-01-03` and `-2027-01-17` with their own posters.
+
+   **`md5sum` the batch before attaching any of it:** `ru-anon-union-hall-2027-01-29-1930.jpg`
+   and `ru-anon-second-show-union-hall-2027-01-29-2200.jpg` are byte-identical
+   (`9949a65d…`, 101422 bytes) — one flyer, two dates. The rest are distinct.
+
+**The live board was re-read after the deploy** and lists the same seven picks
+for 2026-12-23 at the same times, with `pizzazz-gary-gulman-union-hall-2026-12-23`
+the only `sold_out`.
