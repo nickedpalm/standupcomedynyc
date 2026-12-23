@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:22:26.657Z",
+ "generated_at": "2026-12-23T09:21:44.578Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -7,6 +7,22 @@
    "title": "Pizzazz with Gary Gulman",
    "venue": "Union Hall",
    "date": "2026-12-23",
+   "heat": 100,
+   "demand": "sold_out",
+   "availability": "SoldOut",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "sold out on the ticket page"
+   ]
+  },
+  {
+   "id": "a-very-jewdy-christmas-nycc-2026-12-24",
+   "title": "A Very Jewdy Christmas",
+   "venue": "New York Comedy Club (Upper West Side)",
+   "date": "2026-12-24",
    "heat": 100,
    "demand": "sold_out",
    "availability": "SoldOut",
@@ -62,14 +78,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11412,
-    "views_prior_30d": 13345,
-    "change": -14
+    "views_30d": 11493,
+    "views_prior_30d": 13155,
+    "change": -13
    },
    "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 380 views a day"
+    "Wikipedia: 383 views a day"
    ]
   },
   {
@@ -153,22 +169,6 @@
    ]
   },
   {
-   "id": "not-ripe-bananas-wscc-2026-12-22",
-   "title": "Not Ripe Bananas",
-   "venue": "West Side Comedy Club",
-   "date": "2026-12-22",
-   "heat": 10,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Not Ripe Bananas",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "3 listings this month"
-   ]
-  },
-  {
    "id": "dan-naturman-comic-strip-2026-12-28",
    "title": "Dan Naturman",
    "venue": "Comic Strip Live",
@@ -180,105 +180,15 @@
    "performer": "Dan Naturman",
    "wikipedia": {
     "title": "Dan Naturman",
-    "views_30d": 292,
-    "views_prior_30d": 267,
-    "change": 9
+    "views_30d": 305,
+    "views_prior_30d": 268,
+    "change": 14
    },
    "reddit": null,
    "reasons": [
     "tickets available",
     "4 listings this month"
    ]
-  },
-  {
-   "id": "not-ripe-bananas-wscc-2026-12-29",
-   "title": "Not Ripe Bananas",
-   "venue": "West Side Comedy Club",
-   "date": "2026-12-29",
-   "heat": 10,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Not Ripe Bananas",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "3 listings this month"
-   ]
-  },
-  {
-   "id": "not-ripe-bananas-wscc-2027-01-19",
-   "title": "Not Ripe Bananas",
-   "venue": "West Side Comedy Club",
-   "date": "2027-01-19",
-   "heat": 10,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Not Ripe Bananas",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "3 listings this month"
-   ]
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-22",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-22",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "nice-try-nycc-east-village-2026-12-22",
-   "title": "Nice Try",
-   "venue": "New York Comedy Club (East Village)",
-   "date": "2026-12-22",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Nice Try",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "barry-weintraub-harrison-greenbaum-comic-strip-2026-12-22",
-   "title": "Barry Weintraub, Harrison Greenbaum, Alli Breen, Mike Yard, Marla Schultz, & JJ Ramirez",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-22",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "the-gong-show-st-marks-2026-12-22",
-   "title": "The Gong Show - Hosted by Robert Punchur",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-22",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "stand-up-comedy-deluxe-punching-bag-2026-12-23",
@@ -402,20 +312,6 @@
    "id": "hobocop-grisly-pear-2026-12-24",
    "title": "Hobocop",
    "venue": "The Grisly Pear",
-   "date": "2026-12-24",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "a-very-jewdy-christmas-nycc-2026-12-24",
-   "title": "A Very Jewdy Christmas",
-   "venue": "New York Comedy Club (Upper West Side)",
    "date": "2026-12-24",
    "heat": 0,
    "demand": null,
@@ -756,6 +652,20 @@
    "availability": null,
    "second_show": false,
    "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "not-ripe-bananas-wscc-2026-12-29",
+   "title": "Not Ripe Bananas",
+   "venue": "West Side Comedy Club",
+   "date": "2026-12-29",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Not Ripe Bananas",
    "wikipedia": null,
    "reddit": null,
    "reasons": []
@@ -1571,6 +1481,20 @@
    "reasons": [
     "tickets available"
    ]
+  },
+  {
+   "id": "not-ripe-bananas-wscc-2027-01-19",
+   "title": "Not Ripe Bananas",
+   "venue": "West Side Comedy Club",
+   "date": "2027-01-19",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Not Ripe Bananas",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
   },
   {
    "id": "mom-nights-out-wscc-2027-01-20",
