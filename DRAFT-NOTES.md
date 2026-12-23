@@ -6983,3 +6983,59 @@ Landed as two things:
 **The live board was re-read after the deploy** and lists the same seven picks
 for 2026-12-23 at the same times, with `pizzazz-gary-gulman-union-hall-2026-12-23`
 the only `sold_out`.
+
+## 2026-12-23 (20:30 UTC) — Instagram story: frame live, the story did not post (day 39)
+
+**The frame shipped and is live; the publish died on the same expiry, exactly once (day 39).**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Wednesday, 23-Dec-26 12:33:09 PST.
+```
+
+Confirmed independently at the API level before touching the publish:
+`GET /v23.0/me?fields=id,username` against `graph.instagram.com` returns HTTP 400,
+`OAuthException` code 190, the same expiry stamp. The token in
+`/opt/data/profiles/comedy/.env` is still the same 184-char `IGAAZC…` string — no
+new token has landed. `POSTED-IG.json` stayed byte-identical to HEAD at 112
+entries (last post 2026-11-12), so **no "IG post log" commit and no empty commit
+forced**. The feed is **41 days dark**. The publish was attempted exactly once
+and was not retried.
+
+**What shipped:** `npm run ig-card -- --story` rendered the story frame
+(`web/assets/ig/story-2026-12-23.jpg`, 1080x1920, 259940 bytes, sha256
+`fb946c618f69bd35fadf32c22c43c1a1c615382df140208951b7c4ef5af7adfa`). `npm test`
+passed at 132 picks (check: ok, 9 warnings — all pre-existing: 6 stale
+POSTER-SOURCES records, freshness, horizon, venue mix). Committed as `4878f592`
+"IG story for tonight", pushed. `git add -A --dry-run` before the commit showed
+only that one JPG. After the 90-second wait the frame URL returned **200
+`image/jpeg`**, `content-length: 259940`, sha256 byte-identical to the local
+render.
+
+Read back with `vision_analyze`: the frame is clean — no literal `\u` escapes, no
+clipped type, no overlapping bands, no wrapped venue lines; the wordmark chip sits
+on clean black and obscures no flyer text. **Five rows** plus **"+ 1 MORE
+TONIGHT"**, the credit line "Artwork: Damon Millard / show organizer" in the
+footer.
+
+**Tonight's board had 6 picks with tickets and the frame lists all 6.** The
+story's own list is the itinerary (no house cap): Stand-Up Comedy Deluxe
+(Punching Bag, 7pm) · Down Bad Comedy Show (St. Marks, 7:30) · Review Mode with
+Carson Olshansky (Club Cumming, 7:30) · 8PM Comedy Show at the Grisly Pear
+Greenwich Village (The Grisly Pear, 8pm) · Tom Van Horn, Jason Choi, Jordan Rock,
+Vanessa Hollingshead, Mike Yard and JJ Ramirez (Comic Strip Live, 8pm) · A True
+York Comedy Experience (St. Marks, 9:30). `pizzazz-gary-gulman-union-hall-2026-12-23`
+is `sold_out` and stays on the board without appearing here.
+
+**Frame and caption agree at 6 (the runbook's key check).** The read-only
+`--dry-run` caption's first line is **"Wednesday night. 6 good bets."** and its
+rundown lists the same six shows in the same order. The caption measures about
+1.4K characters (newlines stripped), well under the 2,200 limit, with no blurb
+dropped.
+
+**The 19:00 carousel run had already done the carousel.** Its session
+(`cron_6b022737c542_20261223_190014`) rendered the 7 carousel cards, passed
+`npm test`, committed them as `5b265bd0` "IG cards for tonight", confirmed all 7
+URLs return 200 `image/jpeg`, and attempted the carousel publish exactly once —
+it failed on the same expiry, so the carousel is also not live. This story run
+therefore owed only the story publish, which it attempted once. Two separate
+publishes, two separate one-shot failures, same root cause.
