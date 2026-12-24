@@ -7039,3 +7039,64 @@ URLs return 200 `image/jpeg`, and attempted the carousel publish exactly once �
 it failed on the same expiry, so the carousel is also not live. This story run
 therefore owed only the story publish, which it attempted once. Two separate
 publishes, two separate one-shot failures, same root cause.
+
+## IG carousel cards for tonight — December 24, 2026 (19:00 run)
+
+**Five cards rendered and published; the Instagram carousel did not go up.**
+`npm run ig-card -- --tonight --photo` rendered the cover plus four pick cards
+(`tonight-2026-12-24`, `a-true-york-st-marks-2026-12-24`,
+`aruba-ray-xmas-eve-nycc-2026-12-24`, `hobocop-grisly-pear-2026-12-24`,
+`date-night-comedy-show-x2-st-marks-2026-12-24`), `npm test` passed at 124
+picks, and the cards were committed as `c70bdf47` "IG cards for tonight" and
+pushed. After 90 seconds all five URLs return 200 `image/jpeg`, each
+byte-identical to the local render.
+
+**The publish failed on the expired token (day 40).** Attempted exactly once,
+not retried:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Thursday, 24-Dec-26 11:10:43 PST.
+```
+
+Confirmed at the API level first (`GET /v23.0/me` returns HTTP 400,
+`OAuthException` code 190). `POSTED-IG.json` stayed byte-identical to HEAD at 112
+entries (last post 2026-11-12), so there was no "IG post log" commit and no empty
+commit to force. The feed is **42 days dark**. Only a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env` fixes this.
+
+**Counts agree.** The cover reads "4 SHOWS WORTH YOUR CHRISTMAS EVE" and the
+caption's first line reads "Thursday night. 4 good bets." — the same four, and
+the caption's rundown lists all four. The board has six picks tonight:
+`a-very-jewdy-christmas-nycc-2026-12-24` is `sold_out` and was dropped from
+the carousel automatically, and `late-night-speakeasy-comedy-show-st-marks-2026-12-24`
+is the second St. Marks show, dropped by the two-per-house cap. Both stay on the
+board.
+
+**Read back with `vision_analyze`.** The cover, the photo-first Aruba Ray card
+and the paper-fallback Hobocop card are clean: no literal escape sequences, no
+truncated deks, no washed-out venue line, and the price rides in the dek on the
+paper card. The card-cap scan found no blurb cut off between the 180-character
+card cap and the 240-character caption cap.
+
+**Stranded work landed first.** The 11:00 edition and the 14:00 comment job both
+died at their tool caps today, leaving an uncommitted correction set in the
+tree. It was verified independently before landing (`8c863ead`):
+
+- **Immigrant Jam (Caveat, Jan 1) was cancelled, not sold out.** Eventbrite's
+  JSON-LD reads `eventStatus: EventCancelled`, and Caveat's own page for that
+  slug renders "Show not found". The pick was dropped and its flyer moved to
+  `web/assets/posters/archive/`.
+- **Freshly Squeezed started at 6pm, not 7pm, on Jan 3 and Jan 17.** Eastville's
+  own embedded show data gives 18:00 for both (16972 and 16974) and its series
+  page confirms every other Sunday in the run at 19:00 from Jan 24 on.
+- **Freshly Squeezed alt text.** The flyer is orange and purple (not pink and
+  yellow) and names **Mycal Dede and Zahid Dewji** (not "Myke Dede"). The alt now
+  also records the line the flyer bakes in — "new jokes showcase every Sunday
+  at 7 PM" — which contradicts these two 6pm dates. The 14:00 run fixed the
+  colours and the names but not the baked-in time.
+
+**Still open for the next edition:** week 6 (Jan 28 – Feb 3) has 5 picks against
+an 8-pick floor, and the 14:00 run left seven verified week-6 candidates with
+source pages read (Caveat Jan 30 and Jan 31, Comic Strip Live Jan 29 through
+Jan 31, Gotham Feb 3) that are not yet written into `picks.json`.
