@@ -1,23 +1,7 @@
 {
- "generated_at": "2026-12-23T11:05:47.190Z",
+ "generated_at": "2026-12-24T09:20:43.706Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
-  {
-   "id": "pizzazz-gary-gulman-union-hall-2026-12-23",
-   "title": "Pizzazz with Gary Gulman",
-   "venue": "Union Hall",
-   "date": "2026-12-23",
-   "heat": 100,
-   "demand": "sold_out",
-   "availability": "SoldOut",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "sold out on the ticket page"
-   ]
-  },
   {
    "id": "a-very-jewdy-christmas-nycc-2026-12-24",
    "title": "A Very Jewdy Christmas",
@@ -45,14 +29,7 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Immigrant Jam",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -68,24 +45,9 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Gavin Matts",
-    "posts_30d": 1,
-    "upvotes": 19,
-    "comments": 7,
-    "subreddits": [
-     "StandUpComedy"
-    ],
-    "top": {
-     "title": "Gavin Matts - present",
-     "subreddit": "StandUpComedy",
-     "score": 19,
-     "url": "https://www.reddit.com/r/StandUpComedy/comments/1yp5yvv/gavin_matts_present/"
-    }
-   },
+   "reddit": null,
    "reasons": [
-    "sold out on the ticket page",
-    "Reddit: 1 post in 30 days, 19 upvotes (top: r/StandUpComedy)"
+    "sold out on the ticket page"
    ]
   },
   {
@@ -100,21 +62,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11493,
-    "views_prior_30d": 13155,
+    "views_30d": 11439,
+    "views_prior_30d": 13108,
     "change": -13
    },
-   "reddit": {
-    "phrase": "Jessica Kirson",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 383 views a day"
+    "Wikipedia: 381 views a day"
    ]
   },
   {
@@ -128,14 +83,7 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Alyce Chan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -216,112 +164,15 @@
    "performer": "Dan Naturman",
    "wikipedia": {
     "title": "Dan Naturman",
-    "views_30d": 305,
-    "views_prior_30d": 268,
-    "change": 14
+    "views_30d": 311,
+    "views_prior_30d": 266,
+    "change": 17
    },
-   "reddit": {
-    "phrase": "Dan Naturman",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available",
     "4 listings this month"
    ]
-  },
-  {
-   "id": "stand-up-comedy-deluxe-punching-bag-2026-12-23",
-   "title": "Stand-Up Comedy Deluxe",
-   "venue": "Punching Bag Comedy",
-   "date": "2026-12-23",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "down-bad-comedy-show-st-marks-2026-12-23",
-   "title": "Down Bad Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-23",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "review-mode-carson-olshansky-club-cumming-2026-12-23",
-   "title": "Review Mode with Carson Olshansky",
-   "venue": "Club Cumming",
-   "date": "2026-12-23",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "8pm-comedy-show-grisly-pear-2026-12-23",
-   "title": "8PM Comedy Show at The Grisly Pear Greenwich Village",
-   "venue": "The Grisly Pear",
-   "date": "2026-12-23",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "tom-van-horn-jason-choi-jordan-rock-comic-strip-2026-12-23",
-   "title": "Tom Van Horn, Jason Choi, Jordan Rock, Vanessa Hollingshead, Mike Yard, & JJ Ramirez",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-23",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-23",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-23",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "a-true-york-st-marks-2026-12-24",
@@ -636,14 +487,7 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Famous Last Words",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -717,14 +561,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -784,14 +621,7 @@
    "second_show": false,
    "performer": "Grace Bahler's Braided",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Grace Bahler's Braided",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -849,14 +679,7 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Wednesday Favs",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -916,14 +739,7 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Best Year Ever",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1115,14 +931,7 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Yurie Collins",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1152,14 +961,7 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Joey Avery",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1443,14 +1245,7 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Abby Govindan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1506,14 +1301,7 @@
    "second_show": false,
    "performer": "Afternoon Delight",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Afternoon Delight",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1599,14 +1387,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1620,14 +1401,7 @@
    "second_show": false,
    "performer": "Mom Nights Out",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Mom Nights Out",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1805,14 +1579,7 @@
    "second_show": false,
    "performer": "Drunk Planet Earth",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Drunk Planet Earth",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1860,14 +1627,7 @@
    "second_show": false,
    "performer": "Cliff Hanger",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Cliff Hanger",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1915,14 +1675,7 @@
    "second_show": false,
    "performer": "Deep Cuts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Deep Cuts",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -2052,14 +1805,7 @@
    "second_show": false,
    "performer": "Zach Schiffman",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Zach Schiffman",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]

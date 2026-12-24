@@ -3276,7 +3276,7 @@
  },
  {
   "event_id": "pizzazz-gary-gulman-union-hall-2026-12-23",
-  "src": "/assets/posters/pizzazz-gary-gulman-union-hall-2026-12-23.jpg",
+  "src": "/assets/posters/archive/pizzazz-gary-gulman-union-hall-2026-12-23.jpg",
   "width": 1880,
   "height": 940,
   "source_url": "https://www.eventbrite.com/e/pizzazz-with-gary-gulman-tickets-2004157228220",
@@ -3287,7 +3287,8 @@
   "retrieved_at": "2026-11-17",
   "reuse_status": "Official promotional artwork from the show's own public listing; no separate reuse license identified. Site display with credit only.",
   "bytes": 152721,
-  "sha256": "c9ea7310945fb6815a21b6ea4bf234bb99856a5981f5512e8c4d59d90e21d2c8"
+  "sha256": "c9ea7310945fb6815a21b6ea4bf234bb99856a5981f5512e8c4d59d90e21d2c8",
+  "archived": true
  },
  {
   "event_id": "pizzazz-with-gary-gulman-union-hall-2026-09-23",
@@ -5859,7 +5860,7 @@
  },
  {
   "event_id": "stand-up-comedy-deluxe-punching-bag-2026-12-23",
-  "src": "/assets/posters/stand-up-comedy-deluxe-punching-bag-2026-12-23.jpg",
+  "src": "/assets/posters/archive/stand-up-comedy-deluxe-punching-bag-2026-12-23.jpg",
   "width": 940,
   "height": 940,
   "source_url": "https://www.eventbrite.com/e/stand-up-comedy-deluxe-tickets-2005161883170",
@@ -5870,7 +5871,8 @@
   "retrieved_at": "2026-12-05",
   "bytes": 115672,
   "sha256": "76398992704ed39f3a6825890cf0283b6622ead935cb43ef2ae18a5d7a0f0104",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "stand-up-comedy-deluxe-punching-bag-2026-12-30",
