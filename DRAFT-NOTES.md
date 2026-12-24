@@ -7100,3 +7100,55 @@ tree. It was verified independently before landing (`8c863ead`):
 an 8-pick floor, and the 14:00 run left seven verified week-6 candidates with
 source pages read (Caveat Jan 30 and Jan 31, Comic Strip Live Jan 29 through
 Jan 31, Gotham Feb 3) that are not yet written into `picks.json`.
+
+## 2026-12-24 (20:30 UTC) — Instagram story: frame live, the story did not post (day 40)
+
+**The frame shipped and is live; the publish died on the same expiry, exactly once (day 40).**
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Thursday, 24-Dec-26 12:33:01 PST.
+```
+
+Confirmed at the API level before touching the publish: `GET /v23.0/me?fields=id,username`
+against `graph.instagram.com` returns HTTP 400, `OAuthException` code 190, the same
+expiry stamp. The token in `/opt/data/profiles/comedy/.env` is still the same 184-char
+string — no new token has landed. `POSTED-IG.json` stayed byte-identical to HEAD at
+112 entries (last post 2026-11-12), so **no "IG post log" commit and no empty commit
+forced**. The feed is **42 days dark**. The publish was attempted exactly once and
+was not retried.
+
+**What shipped:** `npm run ig-card -- --story` rendered the story frame
+(`web/assets/ig/story-2026-12-24.jpg`, 1080x1920, 305748 bytes, sha256
+`e2ec5c638e64cbdfc2d8ea2b8ecf333a89da65b5889b730b84a4a5c7a48064c1`). `npm test`
+passed at 124 picks (check: ok, 9 warnings — all pre-existing: 6 stale
+POSTER-SOURCES records, freshness, horizon, venue mix). Committed as `44eca655`
+"IG story for tonight", pushed. `git add -A --dry-run` before the commit showed
+only that one JPG. After the 90-second wait the frame URL returned **200
+`image/jpeg`**, 305748 bytes, md5 `f38755809f3a429a0268e0dabe733bd7` byte-identical
+to the local render.
+
+Read back with `vision_analyze`: the frame is clean — no literal `\u` escapes, no
+clipped type, no overlapping bands. **Five rows** under "TONIGHT / THURSDAY,
+DECEMBER 24": A True York Comedy Experience (St. Marks, 6:30) · Aruba Ray The Red
+Nosed Reindeer (NYCC, 7pm) · Hobocop (Grisly Pear, 8pm) · Date Night Comedy Show X2
+(St. Marks, 8:30) · Late Night Speakeasy Comedy Show (St. Marks, 10:30). Footer
+"FULL BOARD + TICKETS · STANDUPCOMEDYNYC.COM/LINKS" with the credit "Artwork: New
+York Comedy Club (from the show page)".
+
+**Tonight's board had 6 picks; the frame lists the 5 with tickets left.**
+`a-very-jewdy-christmas-nycc-2026-12-24` (NYCC Upper West Side, 8:30) is
+`sold_out`, so it stays on the board without appearing here. The story's list is the
+itinerary with no house cap, so unlike the 19:00 carousel (which dropped the second
+St. Marks show to the two-per-house cap) this frame keeps all three St. Marks rows.
+
+**Frame and caption agree at 5 (the runbook's key check).** The read-only
+`--dry-run` caption's first line is **"Thursday night. 5 good bets."** and its
+rundown lists the same five shows in the same order. The caption measures about
+1.2K characters, well under the 2,200 limit.
+
+**The 19:00 carousel run had already done the carousel.** Its session rendered the
+5 carousel cards, passed `npm test`, committed them as `c70bdf47` "IG cards for
+tonight", confirmed all 5 URLs return 200 `image/jpeg`, and attempted the carousel
+publish exactly once — it failed on the same expiry, so the carousel is also not
+live. This story run therefore owed only the story publish, which it attempted once.
+Two separate publishes, two separate one-shot failures, same root cause.
