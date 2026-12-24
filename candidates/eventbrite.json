@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-23T11:01:29.093Z",
+ "retrieved_at": "2026-12-24T11:02:02.898Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -100,63 +100,6 @@
   }
  ],
  "events": [
-  {
-   "venue": "Punching Bag Comedy",
-   "neighborhood": "Downtown Brooklyn",
-   "organizer": "https://www.eventbrite.com/o/18649365089",
-   "title": "Stand-Up Comedy Deluxe",
-   "date": "2026-12-23",
-   "time": "7pm",
-   "starts_at": "2026-12-23T19:00:00-05:00",
-   "ends_at": "2026-12-23T20:00:00-05:00",
-   "location_name": "O'Keefe's Bar & Grill",
-   "location_address": "62 Court Street, Brooklyn, NY 11201, Brooklyn",
-   "price_from": 7.16,
-   "url": "https://www.eventbrite.com/e/stand-up-comedy-deluxe-tickets-2005161883170",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1178519407%2F211729034638%2F1%2Foriginal.20260226-154000?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.901&fp-y=0.018&s=10a9881fd41c94f5c357b24999ff0b7e",
-   "description": "Clean your schedule and grab a drink for a high-energy night of non-stop laughs. Brooklyn's best up-and coming comedians live on stage!",
-   "venue_name_matches": false,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Union Hall",
-   "neighborhood": "Park Slope",
-   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
-   "title": "Pizzazz with Gary Gulman",
-   "date": "2026-12-23",
-   "time": "7:30pm",
-   "starts_at": "2026-12-23T19:30:00-05:00",
-   "ends_at": "2026-12-23T21:00:00-05:00",
-   "location_name": "Union Hall",
-   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
-   "price_from": 19.26,
-   "url": "https://www.eventbrite.com/e/pizzazz-with-gary-gulman-tickets-2004157228220",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F454979339%2F282041210522%2F1%2Foriginal.20230226-185050?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=3378eaacf9c57b888e2be5a5f99e37a4",
-   "description": "Pizzazz with Gary Gulman - Wednesday, December 23 - 7:00pm Doors / 7:30pm Show",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "Tom Van Horn, Jason Choi, Jordan Rock, Vanessa Hollingshead, Mike Yard, +!",
-   "date": "2026-12-23",
-   "time": "8pm",
-   "starts_at": "2026-12-23T20:00:00-05:00",
-   "ends_at": "2026-12-23",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 25.71,
-   "url": "https://www.eventbrite.com/e/tom-van-horn-jason-choi-jordan-rock-vanessa-hollingshead-mike-yard-tickets-2005162133920",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414661%2F136153380524%2F1%2Foriginal.20261120-200648?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fd7aaad12765a160d9a6fdb8fbae1ccf",
-   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
   {
    "venue": "Comic Strip Live",
    "neighborhood": "Upper East Side",
@@ -417,8 +360,8 @@
    "location_address": "206 E 67th St, New York, NY 10065, New York",
    "price_from": 12,
    "url": "https://www.eventbrite.com/e/funny-people-live-presents-late-night-stand-up-nyc-comedy-on-the-upper-east-side-tickets-2004491896221",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197443547%2F156982928809%2F1%2Foriginal.20260524-150505?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1121%2C632&s=bd7844f8eb35d484d3518b0130e8779a",
-   "description": "Featuring NYC's top working comics with credits from Netflix, HBO, Comedy Central, Don't Tell Comedy, Jimmy Kimmel Live, Jimmy Fallon, Just",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200321073%2F156982928809%2F1%2Foriginal.20261223-175238?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f4f6da2c0ab862725969bc1ff3091216",
+   "description": "Featuring James Mwaura (Don't Tell Comedy), Sam Rubinoff (Are You Garbage), Daniel Speiser (New York Comedy Club) & Many More!",
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
@@ -573,7 +516,7 @@
    "description": "This is a party for Dancehall lovers, bringing together the energy, music and dances behind the movement.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Union Hall",
@@ -763,7 +706,7 @@
    "description": "A raunchy stand up showcase",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Punching Bag Comedy",
@@ -915,7 +858,7 @@
    "description": "Aparna Nancherla - Wednesday, December 30 - 9:30pm Doors / 10:00pm Show",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1080,13 +1023,13 @@
    "ends_at": "2027-01-01",
    "location_name": "Comic Strip Live",
    "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 118.65,
+   "price_from": 101.23,
    "url": "https://www.eventbrite.com/e/ruperto-vanderpool-carla-oakerson-connor-obrien-sean-donnelly-more-tickets-2005163429796",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198415263%2F136153380524%2F1%2Foriginal.20261120-201645?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.593&fp-y=0.21&s=32f1063a5d0ff833764dce5d4df3fa00",
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Caveat",
@@ -1125,6 +1068,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "Tom Van Horn. Subhah Agarwal, Dan Naturman, Mike Yard, & Brian McFadden!",
+   "date": "2027-01-01",
+   "time": "8pm",
+   "starts_at": "2027-01-01T20:00:00-05:00",
+   "ends_at": "2027-01-01",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 25.71,
+   "url": "https://www.eventbrite.com/e/tom-van-horn-subhah-agarwal-dan-naturman-mike-yard-brian-mcfadden-tickets-2005945437803",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200175019%2F136153380524%2F1%2Foriginal.20261220-201800?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bb4e26995d0fbba5de6c00b19c229beb",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Caveat",
@@ -1355,6 +1317,25 @@
    "seen_before": true
   },
   {
+   "venue": "Union Hall",
+   "neighborhood": "Park Slope",
+   "organizer": "https://www.eventbrite.com/o/union-hall-17899496497",
+   "title": "Frankenstein's Baby",
+   "date": "2027-01-04",
+   "time": "7:30pm",
+   "starts_at": "2027-01-04T19:30:00-05:00",
+   "ends_at": "2027-01-04T21:00:00-05:00",
+   "location_name": "Union Hall",
+   "location_address": "702 Union St., Brooklyn, NY 11215, Brooklyn",
+   "price_from": 15.92,
+   "url": "https://www.eventbrite.com/e/frankensteins-baby-tickets-2006340986901",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198341093%2F282041210522%2F1%2Foriginal.20261119-185419?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7338f20fa07acc696bc982bf53df8e14",
+   "description": "Frankenstein’s Baby - Monday, January 4 - 7:00pm Doors / 7:30pm Show",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Caveat",
    "neighborhood": "Lower East Side",
    "organizer": "https://www.eventbrite.com/o/caveat-13580085802",
@@ -1390,7 +1371,7 @@
    "description": "Two best friends created the greatest variety show ever. Now, one must die.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Club Cumming",
@@ -1447,7 +1428,7 @@
    "description": "Can movies and celebrity culture be repurposed to nurture a better world? Professor John leans into his lineage to promote social justice.",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Littlefield",
@@ -1636,7 +1617,7 @@
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199523361%2F533246917959%2F1%2Foriginal.20261210-011518?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.507&fp-y=0.083&s=4bfdd25ebc7bdb55050f20e616a38ec1",
    "description": "Review Mode with Carson Olshansky / Wednesday, January 13th / 9pm / 21+",
    "venue_name_matches": true,
-   "already_a_pick": true,
+   "already_a_pick": false,
    "seen_before": true
   },
   {
@@ -1695,6 +1676,25 @@
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
+  },
+  {
+   "venue": "Club Cumming",
+   "neighborhood": "East Village",
+   "organizer": "https://www.eventbrite.com/o/33126418015",
+   "title": "Love, Sex & Magic: Comedy Variety Show",
+   "date": "2027-01-27",
+   "time": "9pm",
+   "starts_at": "2027-01-27T21:00:00-05:00",
+   "ends_at": "2027-01-27T22:30:00-05:00",
+   "location_name": "Club Cumming",
+   "location_address": "505 East 6th Street, New York, NY 10009, New York",
+   "price_from": 17.85,
+   "url": "https://www.eventbrite.com/e/love-sex-magic-comedy-variety-show-tickets-2007774757347",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200324019%2F533246917959%2F1%2Foriginal.20261223-185502?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.419&fp-y=0.173&s=964d9120bad826cda414c5779d846040",
+   "description": "Love, Sex & Magic: Comedy Variety Show / Wednesday, January 27th / 9:00pm / 21+",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   }
  ],
  "errors": []

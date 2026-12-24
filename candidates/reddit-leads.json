@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-23T11:01:50.026Z",
+ "retrieved_at": "2026-12-24T11:02:35.075Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,11 +27,49 @@
  ],
  "leads": [
   {
+   "id": "1yrvzpi",
+   "date": "2026-12-23",
+   "subreddit": "Bushwick",
+   "title": "Philosophy meetup tonight: The ethics of dating in the ghosting era",
+   "score": 8,
+   "comments": 3,
+   "url": "https://www.reddit.com/r/Bushwick/comments/1yrvzpi/philosophy_meetup_tonight_the_ethics_of_dating_in/",
+   "venues_mentioned": [
+    "The Tiny Cupboard"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": "8pm",
+   "links": [
+    "https://tinycupboardgames.com/philosophers-salon"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Tonight at 630pm-8pm; free to attend (support the bar and or food) . At the tiny cupboard, in either the game bar or comedy club based on turnout. RSVP here: [https://tinycupboardgames.com/philosophers-salon](https://tinycupboardgames.com/philosophers-salon) This week's topic is "
+  },
+  {
+   "id": "1yrjiar",
+   "date": "2026-12-23",
+   "subreddit": "astoria",
+   "title": "We're Astoria filmmakers who just made a Christmas heist movie during NYC's actual SantaCon",
+   "score": 35,
+   "comments": 5,
+   "url": "https://www.reddit.com/r/astoria/comments/1yrjiar/were_astoria_filmmakers_who_just_made_a_christmas/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [
+    "https://youtu.be/ZrH4Jl6BN9M"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hey neighbors! I'm a local filmmaker and founder of Rebel Lens Films, an independent production company based in Astoria, Queens. We just released our newest short film, SantaCONS, a dark Christmas comedy about three guys who decide to pull off a heist during SantaCon. We started"
+  },
+  {
    "id": "1yrbkx8",
    "date": "2026-12-22",
    "subreddit": "nycevents",
    "title": "FREE COMEDY SHOW in Sunnyside, Queens - TOMORROW December 23rd; FREE RSVP link below!",
-   "score": 1,
+   "score": 2,
    "comments": 1,
    "url": "https://www.reddit.com/r/nycevents/comments/1yrbkx8/free_comedy_show_in_sunnyside_queens_tomorrow/",
    "venues_mentioned": [],
@@ -39,7 +77,7 @@
    "time_mentioned": null,
    "links": [],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
   },
   {
@@ -73,7 +111,7 @@
     "https://www.eventbrite.com/e/1997094817359"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Jabberjaw Comedy is doing their Tuesday night stand-up show at Paulie Gee's Slice Shop (110 Franklin St) tonight at 8pm, free admission, about 90 minutes. Pizza and free stand-up on a Tuesday in December is hard to argue with. Details and RSVP: [https://www.eventbrite.com/e/19970"
   },
   {
@@ -161,7 +199,7 @@
    "date": "2026-12-20",
    "subreddit": "williamsburg",
    "title": "Things to do in Williamsburg this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 17,
+   "score": 18,
    "comments": 4,
    "url": "https://www.reddit.com/r/williamsburg/comments/1yppb0f/things_to_do_in_williamsburg_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -184,7 +222,7 @@
    "date": "2026-12-20",
    "subreddit": "lowereastside",
    "title": "Things to do on the Lower East Side this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 11,
+   "score": 13,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yppslx/things_to_do_on_the_lower_east_side_this_week_mon/",
    "venues_mentioned": [
@@ -208,8 +246,8 @@
    "date": "2026-12-20",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 37,
-   "comments": 10,
+   "score": 38,
+   "comments": 12,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ypol55/things_to_do_in_bushwick_this_week_mon_dec_21_sun/",
    "venues_mentioned": [
     "The Tiny Cupboard",
@@ -256,7 +294,7 @@
    "date": "2026-12-20",
    "subreddit": "parkslope",
    "title": "Things to do in Park Slope this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 17,
+   "score": 15,
    "comments": 2,
    "url": "https://www.reddit.com/r/parkslope/comments/1yppz9x/things_to_do_in_park_slope_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -279,7 +317,7 @@
    "date": "2026-12-20",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 15,
+   "score": 16,
    "comments": 6,
    "url": "https://www.reddit.com/r/crownheights/comments/1yppfvf/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -413,7 +451,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Stand Up Comedies in Astoria recs",
-   "score": 5,
+   "score": 3,
    "comments": 3,
    "url": "https://www.reddit.com/r/astoria/comments/1yozn3e/stand_up_comedies_in_astoria_recs/",
    "venues_mentioned": [],
@@ -429,7 +467,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Champions Pizza",
-   "score": 137,
+   "score": 136,
    "comments": 16,
    "url": "https://www.reddit.com/r/astoria/comments/1yoxgvd/champions_pizza/",
    "venues_mentioned": [],
@@ -445,7 +483,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Comedy Show 12/27 @ QED",
-   "score": 12,
+   "score": 13,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1yoaxuj/comedy_show_1227_qed/",
    "venues_mentioned": [],
@@ -463,8 +501,8 @@
    "date": "2026-12-19",
    "subreddit": "Brooklyn",
    "title": "Anyone left the Jacqueline Novak show at the Bell House feeling disappointed?",
-   "score": 27,
-   "comments": 31,
+   "score": 34,
+   "comments": 32,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yocusr/anyone_left_the_jacqueline_novak_show_at_the_bell/",
    "venues_mentioned": [
     "The Bell House"
@@ -481,7 +519,7 @@
    "date": "2026-12-19",
    "subreddit": "parkslope",
    "title": "surf music extravaganza at young ethel's tonight (sat 12/19), 9pm to midnight, cover TBA",
-   "score": 2,
+   "score": 3,
    "comments": 2,
    "url": "https://www.reddit.com/r/parkslope/comments/1yorehk/surf_music_extravaganza_at_young_ethels_tonight/",
    "venues_mentioned": [
@@ -933,7 +971,7 @@
    "date": "2026-12-14",
    "subreddit": "nycevents",
    "title": "Husband performing at West Side Comedy Club this Saturday!",
-   "score": 4,
+   "score": 5,
    "comments": 1,
    "url": "https://www.reddit.com/r/nycevents/comments/1ykv8cv/husband_performing_at_west_side_comedy_club_this/",
    "venues_mentioned": [
@@ -1033,7 +1071,7 @@
    "date": "2026-12-14",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 53,
+   "score": 52,
    "comments": 23,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ykb4wj/things_to_do_in_bushwick_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -1073,7 +1111,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Bret Raybould Headlines Bibblebash this week on the Bed Stuy / Bushwick border 12/15 at 7pm (Halsey J area). Free Show. Really it's free! Why won't anyone believe me?! Not even drinks sold. Buy whatever at the deli across the street. Bring whatever as long as it doesn't smoke inside. Yes! No meth.",
-   "score": 2,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykzgfi/bret_raybould_headlines_bibblebash_this_week_on/",
    "venues_mentioned": [
@@ -1172,7 +1210,7 @@
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "New Comedy Show and Open Mic in Bayside, Queens",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjvr5k/new_comedy_show_and_open_mic_in_bayside_queens/",
    "venues_mentioned": [],
@@ -1188,7 +1226,7 @@
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "Untopical Comedy",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjmmnt/untopical_comedy/",
    "venues_mentioned": [
@@ -1224,7 +1262,7 @@
    "date": "2026-12-13",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 14,
+   "score": 16,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1yk1oz2/things_to_do_in_astoria_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -1298,7 +1336,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 34,
+   "score": 30,
    "comments": 5,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -1588,7 +1626,7 @@
    "date": "2026-12-10",
    "subreddit": "AskNYC",
    "title": "How to Dispose of Popcorn Machine?",
-   "score": 26,
+   "score": 24,
    "comments": 24,
    "url": "https://www.reddit.com/r/AskNYC/comments/1yhm7ew/how_to_dispose_of_popcorn_machine/",
    "venues_mentioned": [],
@@ -1632,86 +1670,6 @@
    "free": false,
    "new_since_last_run": false,
    "excerpt": ""
-  },
-  {
-   "id": "1yh14wh",
-   "date": "2026-12-09",
-   "subreddit": "nycevents",
-   "title": "TONIGHT 🔥 Every Wednesday Night | Hidden Late-Night Comedy show in Williamsburg. Doors open at 10:30PM, $15. Use code \"REDDIT100\" for 100% off.",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yh14wh/tonight_every_wednesday_night_hidden_latenight/",
-   "venues_mentioned": [
-    "Kellogg's Diner"
-   ],
-   "when_mentioned": "Wednesday Night | Hidden Late-Night Comedy show i",
-   "time_mentioned": "10:30PM",
-   "links": [
-    "https://www.eventbrite.com/e/the-late-night-comedy-show-at-kelloggs-diner-tickets-2003776111289?aff=oddtdtcreator"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Late-night hidden comedy show in the back room of a diner. Featuring a brand new lineup of top-tier comedians every Wednesday! From Netflix, HBO, Comedy Central, Viral Tik-Toks and more. Order food and drinks before or during the show! The room has its own designated server. You'"
-  },
-  {
-   "id": "1ygvit9",
-   "date": "2026-12-09",
-   "subreddit": "lowereastside",
-   "title": "Cat-themed holiday variety show at Caveat on Clinton St, Sat 12/19",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/lowereastside/comments/1ygvit9/catthemed_holiday_variety_show_at_caveat_on/",
-   "venues_mentioned": [
-    "Caveat"
-   ],
-   "when_mentioned": "Saturday, December 19",
-   "time_mentioned": "9pm",
-   "links": [
-    "https://www.caveat.nyc/events/catbaret-nycs-cat-themed-variety-show-meowy-x-mas--happy-hanukkats-12-19-2026"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hi neighbors! I produce Catbaret, a cat-themed variety show that's been running in NYC since 2018 and has called Caveat on Clinton St home since 2024. Our holiday show is Saturday, December 19. The lineup is comedy from Marina Franklin and Blaire Postman, burlesque from Belladonn"
-  },
-  {
-   "id": "1ygph13",
-   "date": "2026-12-09",
-   "subreddit": "Bushwick",
-   "title": "Local poetry nights?",
-   "score": 2,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1ygph13/local_poetry_nights/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Looking for a place to read / listen to others read poetry. Any open mic nights around here? Or close by?"
-  },
-  {
-   "id": "1ygzfyb",
-   "date": "2026-12-09",
-   "subreddit": "crownheights",
-   "title": "Crown Heights Events Thread 12/9-12/16",
-   "score": 11,
-   "comments": 5,
-   "url": "https://www.reddit.com/r/crownheights/comments/1ygzfyb/crown_heights_events_thread_1291216/",
-   "venues_mentioned": [
-    "The Corner Store",
-    "Bar Bayeux",
-    "Salon on Kingston"
-   ],
-   "when_mentioned": "Sunday](https://www",
-   "time_mentioned": "9pm",
-   "links": [
-    "https://www.instagram.com/p/DeabuxENhml/",
-    "https://www.instagram.com/p/DgXqDUfO85k/",
-    "https://www.pickupline.dance/tickets?e=prod_VetZlY4zqOwUlZ"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Stay warm out there, lots of local holiday markets this weekend! As always, comment your suggestions and they'll be added to the roster *Wed 12/9* * 6-9pm - [Chess &amp; Cheers](https://www.instagram.com/p/DeabuxENhml/) @ The Corner Store, 753 Nostrand Ave * 6pm-12am - [Queer Ape"
   }
  ]
 }
