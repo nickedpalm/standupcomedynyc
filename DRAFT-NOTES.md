@@ -7221,3 +7221,46 @@ title card).
   be verified. Bushwick and BK Made publish only December dates.
 - 65 picks are still stale (last verified over 14 days ago) and St. Marks still holds
   19 of the next 7 days. Both need a freshness and mix pass, not more picks.
+
+## IG carousel cards for tonight — December 25, 2026 (19:00 run)
+
+**Four cards rendered and published; the Instagram carousel did not go up.**
+`npm run ig-card -- --tonight --photo` rendered the cover plus three pick cards
+(`tonight-2026-12-25`, `kosher-chinese-st-marks-2026-12-25`,
+`harrison-greenbaum-mike-yard-nick-griffin-comic-strip-2026-12-25`,
+`friday-night-laughs-st-marks-2026-12-25`), `npm test` passed at 125 picks, and
+the cards were committed as `49fc0b5c` "IG cards for tonight" and pushed. After 90
+seconds all four URLs return 200 `image/jpeg` (247KB / 236KB / 214KB / 217KB).
+
+**The publish failed on the expired token (day 41).** Attempted exactly once,
+not retried:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Friday, 25-Dec-26 11:02:43 PST.
+```
+
+Confirmed at the API level first (`GET /v23.0/me` returns HTTP 400,
+`OAuthException` code 190). The token refresh path was tried once as well
+(`npm run ig-post -- --refresh-token`) and returned the same expiry, so there is
+no refresh route left — only a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env` fixes this. `POSTED-IG.json` stayed
+byte-identical to HEAD at 112 entries (last post 2026-11-12), so there was no
+"IG post log" commit to make. The feed is **41 days dark**.
+
+**Counts agree.** The cover lists the three carousel shows and the caption's
+first line reads "Friday night. Three good bets." — the same three, and the
+caption's rundown lists all three. The board has four picks tonight:
+`late-night-speakeasy-comedy-show-st-marks-2026-12-25` is the second St. Marks
+show (10:30pm) and was dropped by the two-per-house cap. It stays on the board.
+
+**No artwork tonight, so the paper template is correct.** None of the four picks
+has a `poster`, and neither St. Marks Comedy Club nor Comic Strip Live has a
+`photo` in `venues.json`, so `heroImage()` returns null for all of them and the
+photo-first template falls back to the paper card. Read back with
+`vision_analyze`: the cover is a clean paper bulletin (kicker "TONIGHT · FRI,
+DEC 25", three shows stacked with times and venues, "standupcomedynyc.com" and
+"LINK IN BIO" in the footer) and the Friday Night Laughs card carries the
+$23.50 all-in price and the dek in full. No literal escape sequences, no
+truncated text, no overlap. No artwork credit line, correctly, because there is
+no artwork to credit.
