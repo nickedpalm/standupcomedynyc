@@ -1,39 +1,7 @@
 {
- "generated_at": "2026-12-24T09:20:43.706Z",
+ "generated_at": "2026-12-25T09:21:15.525Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
-  {
-   "id": "a-very-jewdy-christmas-nycc-2026-12-24",
-   "title": "A Very Jewdy Christmas",
-   "venue": "New York Comedy Club (Upper West Side)",
-   "date": "2026-12-24",
-   "heat": 100,
-   "demand": "sold_out",
-   "availability": "SoldOut",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "sold out on the ticket page"
-   ]
-  },
-  {
-   "id": "immigrant-jam-caveat-2027-01-01",
-   "title": "Immigrant Jam",
-   "venue": "Caveat",
-   "date": "2027-01-01",
-   "heat": 100,
-   "demand": "sold_out",
-   "availability": "SoldOut",
-   "second_show": false,
-   "performer": "Immigrant Jam",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "sold out on the ticket page"
-   ]
-  },
   {
    "id": "gavin-matts-failure-union-hall-2027-01-06",
    "title": "Gavin Matts: (failure)",
@@ -62,14 +30,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11439,
-    "views_prior_30d": 13108,
-    "change": -13
+    "views_30d": 11196,
+    "views_prior_30d": 13243,
+    "change": -15
    },
    "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 381 views a day"
+    "Wikipedia: 373 views a day"
    ]
   },
   {
@@ -164,85 +132,15 @@
    "performer": "Dan Naturman",
    "wikipedia": {
     "title": "Dan Naturman",
-    "views_30d": 311,
-    "views_prior_30d": 266,
-    "change": 17
+    "views_30d": 305,
+    "views_prior_30d": 271,
+    "change": 13
    },
    "reddit": null,
    "reasons": [
     "tickets available",
-    "4 listings this month"
+    "5 listings this month"
    ]
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-24",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-24",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "aruba-ray-xmas-eve-nycc-2026-12-24",
-   "title": "Aruba Ray the Red Nosed Reindeer: Xmas Eve Stand-Up for All",
-   "venue": "New York Comedy Club (East Village)",
-   "date": "2026-12-24",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "hobocop-grisly-pear-2026-12-24",
-   "title": "Hobocop",
-   "venue": "The Grisly Pear",
-   "date": "2026-12-24",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "date-night-comedy-show-x2-st-marks-2026-12-24",
-   "title": "Date Night Comedy Show x2",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-24",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "late-night-speakeasy-comedy-show-st-marks-2026-12-24",
-   "title": "Late Night Speakeasy Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-24",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "kosher-chinese-st-marks-2026-12-25",
@@ -866,7 +764,7 @@
   },
   {
    "id": "freshly-squeezed-eastville-2027-01-03",
-   "title": "Freshly Squeezed Hosted by Zahid Dewji & Myke Dede",
+   "title": "Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede",
    "venue": "Eastville Comedy Club",
    "date": "2027-01-03",
    "heat": 0,

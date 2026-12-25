@@ -1,4 +1,4 @@
-# Content calendar — generated 2026-12-24
+# Content calendar — generated 2026-12-25
 
 Six weeks ahead from the board. Regenerated on every build; edit the data, not this file.
 
@@ -13,14 +13,8 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Schiffman.
 
-## Week 1: Dec 24 to Dec 30 — 43 picks — 29 without artwork · 26 Eventbrite leads not yet reviewed
+## Week 1: Dec 25 to Dec 31 — 44 picks — 28 without artwork · 30 Eventbrite leads not yet reviewed
 
-- Thu Dec 24 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
-- Thu Dec 24 7pm — **Aruba Ray the Red Nosed Reindeer: Xmas Eve Stand-Up for All** at New York Comedy Club (East Village)
-- Thu Dec 24 8pm — **Hobocop** at The Grisly Pear · NO ARTWORK
-- Thu Dec 24 8:30pm — **A Very Jewdy Christmas** at New York Comedy Club (Upper West Side) · SOLD OUT · heat 100
-- Thu Dec 24 8:30pm · doors 8pm — **Date Night Comedy Show x2** at St. Marks Comedy Club · NO ARTWORK
-- Thu Dec 24 10:30pm · doors 10pm — **Late Night Speakeasy Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Fri Dec 25 6:30pm · doors 6pm — **Kosher Chinese – A Christmas Comedy Show!** at St. Marks Comedy Club · NO ARTWORK
 - Fri Dec 25 8pm — **Harrison Greenbaum, Mike Yard, Nick Griffin** at Comic Strip Live · NO ARTWORK
 - Fri Dec 25 8:30pm · doors 8pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -58,19 +52,6 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Wed Dec 30 8pm — **Sheba Mason, Jason Salmon, Vanessa Hollingshead, Jordan Rock, & more** at Comic Strip Live · NO ARTWORK
 - Wed Dec 30 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
 - Wed Dec 30 9:30pm · doors 9pm — **Merlesque: How an Adult Woman Became a Mermaid** at Caveat
-
-  Leads to review:
-  - Thu Dec 24 7:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
-  - Thu Dec 24 9:30pm — Kareem Green, Marla Schultz, Harrison Greenbaum, Mike Yard! at Comic Strip Live · from $25.71 · has artwork
-  - Fri Dec 25 8pm — The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $7.18 · has artwork
-  - Fri Dec 25 9:30pm — The Late Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
-  - Fri Dec 25 11pm — After Hours at Flop House | Late-Night Stand-Up Comedy in Williamsburg at Flop House Comedy · from $12.51 · has artwork
-  - Sat Dec 26 8pm — Tom Van Horn, Subhah Agarwal, Connor O'Brien, Nick Tilleli, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
-  - Sat Dec 26 8pm — The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
-  - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
-
-## Week 2: Dec 31 to Jan 6 — 21 picks — 7 without artwork · 20 Eventbrite leads not yet reviewed
-
 - Thu Dec 31 6:30pm · doors 6pm — **NYE PREGAME COMEDY SHOW** at St. Marks Comedy Club · NO ARTWORK · going fast · heat 25
 - Thu Dec 31 7pm · doors 6pm — **Pregame: A NYE Comedy Show Before Your Other Plans** at Littlefield
 - Thu Dec 31 7:30pm · doors 7pm — **Best Year Ever** at Union Hall
@@ -78,6 +59,19 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Thu Dec 31 8pm · doors 7:30pm — **Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show** at Upper East Side Comedy Club · NO ARTWORK
 - Thu Dec 31 8:30pm · doors 8pm — **NYE PREGAME COMEDY SHOW** at St. Marks Comedy Club · NO ARTWORK · going fast · heat 25
 - Thu Dec 31 10:30pm · doors 10pm — **NYE Countdown & Champagne Toast Comedy & AfterParty** at St. Marks Comedy Club
+
+  Leads to review:
+  - Fri Dec 25 8pm — The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $7.18 · has artwork
+  - Fri Dec 25 9:30pm — The Late Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
+  - Fri Dec 25 11pm — After Hours at Flop House | Late-Night Stand-Up Comedy in Williamsburg at Flop House Comedy · from $12.51 · has artwork
+  - Sat Dec 26 8pm — Tom Van Horn, Subhah Agarwal, Connor O'Brien, Nick Tilleli, & Mike Yard! at Comic Strip Live · from $25.71 · has artwork
+  - Sat Dec 26 8pm — The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $23.18 · has artwork
+  - Sat Dec 26 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
+  - Sat Dec 26 9:30pm — The Late Show at Flop House | Stand-Up Comedy in Williamsburg at Flop House Comedy · from $7.18 · has artwork
+  - Sat Dec 26 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
+
+## Week 2: Jan 1 to Jan 7 — 18 picks — 6 without artwork · 17 Eventbrite leads not yet reviewed
+
 - Fri Jan 1 6pm — **6PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Sat Jan 2 7pm · doors 6:30pm — **Tom D's Big New York Show** at Caveat
 - Sat Jan 2 7:30pm · doors 7pm — **Zach Schiffman: FLIGHT RISK** at Union Hall
@@ -92,23 +86,23 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Wed Jan 6 7:30pm · doors 7pm — **Cold Plunge with Kurt Braunohler** at Union Hall
 - Wed Jan 6 8pm · doors 7pm — **The Comedy, King! by Gabriel Gara Lonning** at Littlefield
 - Wed Jan 6 10pm · doors 9:30pm — **Gavin Matts: (failure)** at Union Hall · SOLD OUT · heat 100
-
-  Leads to review:
-  - Thu Dec 31 8pm — Ruperto Vanderpool, Carla Oakerson, Connor O'Brien, Sean Donnelly, & more! at Comic Strip Live · from $72.18 · has artwork
-  - Thu Dec 31 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
-  - Thu Dec 31 8pm — Club Cumming NYE Spectacular! at Club Cumming · from $23.18 · has artwork
-  - Thu Dec 31 9pm — In Bed by 1:00 at Caveat · from $79.47 · has artwork
-  - Thu Dec 31 9pm — New Year's Eve 2027 Countdown Party With Music By Donwill @PARKLIFE at Littlefield · from $11.79 · has artwork
-  - Thu Dec 31 10:15pm — Ruperto Vanderpool, Carla Oakerson, Connor O'Brien, Sean Donnelly, & more! at Comic Strip Live · from $101.23 · has artwork
-  - Fri Jan 1 7:30pm — Whiplash at Union Hall · from $15.92 · has artwork
-  - Fri Jan 1 8pm — Tom Van Horn. Subhah Agarwal, Dan Naturman, Mike Yard, & Brian McFadden! at Comic Strip Live · from $25.71 · has artwork
-
-## Week 3: Jan 7 to Jan 13 — 22 picks — 6 without artwork · 11 Eventbrite leads not yet reviewed
-
 - Thu Jan 7 7:30pm — **Joey Avery** at Sesh Comedy
 - Thu Jan 7 7:30pm — **UpDating** at The Bell House · NO ARTWORK
 - Thu Jan 7 8pm — **Hobocop** at The Grisly Pear · NO ARTWORK
 - Thu Jan 7 9:30pm · doors 9pm — **Do It Live with Chika** at Caveat
+
+  Leads to review:
+  - Fri Jan 1 7:30pm — Whiplash at Union Hall · from $15.92 · has artwork
+  - Fri Jan 1 8pm — Tom Van Horn. Subhah Agarwal, Dan Naturman, Mike Yard, & Brian McFadden! at Comic Strip Live · from $25.71 · has artwork
+  - Fri Jan 1 9:30pm — Story-Oke: Sing and Tell at Caveat · from $18.76 · has artwork
+  - Fri Jan 1 10pm — Hot Gossip with Jonathan van Halem at Union Hall · from $15.92 · has artwork
+  - Sat Jan 2 4pm — Seatbelts, Kids! The Unauthorized Magic School Bus Parody Musical at Caveat · from $18.76 · has artwork
+  - Sat Jan 2 7pm — Feel The News Comedy at Friends and Lovers · from $12.51 · has artwork
+  - Sat Jan 2 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Top Comedians on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
+  - Sat Jan 2 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
+
+## Week 3: Jan 8 to Jan 14 — 20 picks — 6 without artwork · 8 Eventbrite leads not yet reviewed
+
 - Fri Jan 8 6pm — **6PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Fri Jan 8 7pm · doors 6:30pm — **The Earth is Flat** at Caveat
 - Fri Jan 8 8pm — **50 First Jokes Fest: 20th Annual "50 First Jokes" #1** at The Bell House
@@ -127,21 +121,21 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Tue Jan 12 7pm · doors 6:30pm — **The Jewish Dating Game!** at Caveat
 - Tue Jan 12 10:30pm — **Stand-Up On The Spot** at New York Comedy Club (East Village)
 - Wed Jan 13 7pm · doors 6:30pm — **Peer Revue** at Caveat
+- Thu Jan 14 7:30pm · doors 6:30pm — **Abby Govindan: Pushing 30** at The Bell House · NO ARTWORK
+- Thu Jan 14 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · NO ARTWORK · SOLD OUT · heat 100
 
   Leads to review:
-  - Thu Jan 7 7pm — Hollywood Love Story: The Original Nepo Baby Saves the World at Caveat · from $24.41 · has artwork
-  - Thu Jan 7 7pm — Breakdancers VS Comedians at Littlefield · from $24.36 · has artwork
-  - Thu Jan 7 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
   - Fri Jan 8 7pm — Boyz In The Woods Comedy at Friends and Lovers · from $14.64 · has artwork
   - Fri Jan 8 7:30pm — Littlefield: The Occasionalists Present: BOWIE-OKE Live Band Karaoke at Littlefield · from $18.71 · has artwork
   - Fri Jan 8 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Friday Stand-Up on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
   - Fri Jan 8 10pm — Wham! Bam! Thank You Ma'am! A Bowie Dance Party! at Littlefield · from $9.73 · has artwork
   - Sat Jan 9 7pm — Comedy Night at Don't Tell Mama! at Don't Tell Mama · from $28.52 · has artwork
+  - Sat Jan 9 10pm — SHAKE!: DJ Monk-One x DJ Prestige at Friends and Lovers · from $7.18 · has artwork
+  - Wed Jan 13 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
+  - Wed Jan 13 9pm — Review Mode with Carson Olshansky at Club Cumming · from $17.85 · has artwork
 
-## Week 4: Jan 14 to Jan 20 — 13 picks — 7 without artwork · 2 Eventbrite leads not yet reviewed
+## Week 4: Jan 15 to Jan 21 — 13 picks — 6 without artwork · 2 Eventbrite leads not yet reviewed
 
-- Thu Jan 14 7:30pm · doors 6:30pm — **Abby Govindan: Pushing 30** at The Bell House · NO ARTWORK
-- Thu Jan 14 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · NO ARTWORK · SOLD OUT · heat 100
 - Fri Jan 15 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Fri Jan 15 7:30pm — **Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade!** at The Bell House · NO ARTWORK
 - Fri Jan 15 7:30pm · doors 7pm · cocktail hour 6pm — **Plain Slice Comedy** at Fort Hamilton Distillery & Tasting Room
@@ -153,15 +147,15 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Tue Jan 19 7:30pm · doors 7pm — **BAGWORK with Ontonio Kareem** at Union Hall
 - Tue Jan 19 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Wed Jan 20 7pm · doors 6:15pm — **Mom Nights Out** at West Side Comedy Club
+- Thu Jan 21 7:30pm — **Two Dykes and a Mic: Soaking Wet Tour** at The Bell House · NO ARTWORK
+- Thu Jan 21 7:30pm · doors 7pm — **The Liva Experiment** at Union Hall
 
   Leads to review:
   - Fri Jan 15 7pm — Awkward Sex...And The City at Friends and Lovers · from $12.51 · has artwork
   - Wed Jan 20 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
-## Week 5: Jan 21 to Jan 27 — 18 picks — 7 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 5: Jan 22 to Jan 28 — 17 picks — 6 without artwork · 1 Eventbrite lead not yet reviewed
 
-- Thu Jan 21 7:30pm — **Two Dykes and a Mic: Soaking Wet Tour** at The Bell House · NO ARTWORK
-- Thu Jan 21 7:30pm · doors 7pm — **The Liva Experiment** at Union Hall
 - Fri Jan 22 8pm · doors 7:30pm — **Friday Shows — Dara Jemmott & Leighann Lord** at West Side Comedy Club · NO ARTWORK
 - Fri Jan 22 9:30pm · doors 9pm — **HR Will See You Now** at Caveat
 - Fri Jan 22 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club
@@ -178,13 +172,13 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Tue Jan 26 9:30pm · doors 8:30pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club · NO ARTWORK
 - Wed Jan 27 7pm — **Gorge Night with Jake Cornell** at Club Cumming · NO ARTWORK
 - Wed Jan 27 7pm · doors 6:30pm — **Science Tonight! - Microscope Vs Telescope** at Caveat
+- Thu Jan 28 8:30pm · doors 8pm — **IRL Comedy Show** at St. Marks Comedy Club
 
   Leads to review:
   - Wed Jan 27 9pm — Love, Sex & Magic: Comedy Variety Show at Club Cumming · from $17.85 · has artwork
 
-## Week 6: Jan 28 to Feb 3 — 5 picks — only 5 picks; target 8 · 3 without artwork · nothing in Brooklyn
+## Week 6: Jan 29 to Feb 4 — 4 picks — only 4 picks; target 8 · 3 without artwork · nothing in Brooklyn
 
-- Thu Jan 28 8:30pm · doors 8pm — **IRL Comedy Show** at St. Marks Comedy Club
 - Fri Jan 29 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Fri Jan 29 8:30pm · doors 7:30pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Fri Jan 29 9:30pm · doors 9pm — **Deep Cuts** at Caveat
