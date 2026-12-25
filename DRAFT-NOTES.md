@@ -7246,7 +7246,7 @@ Confirmed at the API level first (`GET /v23.0/me` returns HTTP 400,
 no refresh route left — only a fresh `IG_ACCESS_TOKEN` in
 `/opt/data/profiles/comedy/.env` fixes this. `POSTED-IG.json` stayed
 byte-identical to HEAD at 112 entries (last post 2026-11-12), so there was no
-"IG post log" commit to make. The feed is **41 days dark**.
+"IG post log" commit to make. The feed is **43 days dark** (last post Nov 12).
 
 **Counts agree.** The cover lists the three carousel shows and the caption's
 first line reads "Friday night. Three good bets." — the same three, and the
