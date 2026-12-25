@@ -7264,3 +7264,50 @@ DEC 25", three shows stacked with times and venues, "standupcomedynyc.com" and
 $23.50 all-in price and the dek in full. No literal escape sequences, no
 truncated text, no overlap. No artwork credit line, correctly, because there is
 no artwork to credit.
+
+## 2026-12-25 (20:30 UTC) — Instagram story: frame live, the story did not post (day 41)
+
+**The story frame rendered and published; the Instagram story did not go up.**
+`npm run ig-card -- --story` rendered `web/assets/ig/story-2026-12-25.jpg`
+(1080x1920, 531072 bytes, sha256
+`98f0c54eb8ba7534ed06e0f3cb0be79defa6b2d21cdb5b778f874e5876978cf6`) with
+**4 rows**: Kosher Chinese (St. Marks, 6:30pm), Harrison Greenbaum / Mike Yard /
+Nick Griffin (Comic Strip, 8pm), Friday Night Laughs (St. Marks, 8:30pm), Late
+Night Speakeasy (St. Marks, 10:30pm). `npm test` passed at 125 picks (8
+pre-existing warnings), and the frame was committed as `32d7fb13` "IG story for
+tonight" and pushed. After the 90-second wait the frame URL returns 200
+`image/jpeg` **byte-identical to the local render** (md5 `791f27e0df`,
+531072 bytes).
+
+**The publish failed on the expired token (day 41).** Attempted exactly once,
+not retried:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Friday, 25-Dec-26 12:32:51 PST.
+```
+
+Confirmed at the API level first (`GET /v23.0/me` returns HTTP 400,
+`OAuthException` code 190, same expiry stamp). The token in
+`/opt/data/profiles/comedy/.env` is unchanged (still 14 lines, the same
+184-char `IGAAZC...` value). `POSTED-IG.json` stayed byte-identical to HEAD at
+112 entries (last post 2026-11-12), so there was **no "IG post log" commit and
+no empty commit forced**. The feed is **43 days dark** (last post Nov 12).
+
+**Frame and caption agree at 4.** The story caption's first line reads
+"Friday night. 4 good bets." and its rundown lists the same four shows in the
+same order, each blurb whole, no double-escaped unicode. The frame and the
+caption are both built from `selectStory()`, so the 2026-12-05 count-drift bug
+did not recur. The story shows **all four** ticketed picks with no house cap;
+the 19:00 carousel carried three, because the 10:30pm St. Marks late show is
+the second show in that house and the two-per-house cap dropped it. Both counts
+are right for what they are — report the story's own number, which is 4.
+
+**The story frame has no hero artwork.** None of tonight's four picks carries a
+`poster` and no venue record has a `photo`, so `heroImage()` returns null and
+the story falls back to the paper/brick template. Read back with
+`vision_analyze`: the "STAND UP COMEDY NYC" badge, the "TONIGHT" kicker, the
+"FRIDAY, DECEMBER 25" date line, all four rows with their times and venue
+lines, and the footer pill
+"FULL BOARD + TICKETS - STANDUPCOMEDYNYC.COM/LINKS" are legible. No literal
+escape sequences, no truncated text, no overlap, no artwork credit line
+(correctly, because there is no artwork to credit).
