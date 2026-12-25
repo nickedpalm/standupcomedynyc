@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-24T11:02:35.075Z",
+ "retrieved_at": "2026-12-25T11:02:41.687Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,11 +27,31 @@
  ],
  "leads": [
   {
+   "id": "1ysq3tm",
+   "date": "2026-12-24",
+   "subreddit": "nycevents",
+   "title": "My ad-free NYC events site just hit 5,000+ daily visitors! I wanted to share some features I've been working on",
+   "score": 0,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ysq3tm/my_adfree_nyc_events_site_just_hit_5000_daily/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [
+    "https://nycfunevents.com/",
+    "https://nycfunevents.com/#q=board+games",
+    "https://nycfunevents.com/#city=brooklyn&amp;order=time"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hey NYC! I've been working daily for the last 4 months on [**NYC Fun Events**](https://nycfunevents.com/) \\- originally it was just a pet project I used to track events at \\~a dozen places in NYC. That was about a year ago. Dozens of friends asked me to share it publicly so I bou"
+  },
+  {
    "id": "1yrvzpi",
    "date": "2026-12-23",
    "subreddit": "Bushwick",
    "title": "Philosophy meetup tonight: The ethics of dating in the ghosting era",
-   "score": 8,
+   "score": 10,
    "comments": 3,
    "url": "https://www.reddit.com/r/Bushwick/comments/1yrvzpi/philosophy_meetup_tonight_the_ethics_of_dating_in/",
    "venues_mentioned": [
@@ -43,7 +63,7 @@
     "https://tinycupboardgames.com/philosophers-salon"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Tonight at 630pm-8pm; free to attend (support the bar and or food) . At the tiny cupboard, in either the game bar or comedy club based on turnout. RSVP here: [https://tinycupboardgames.com/philosophers-salon](https://tinycupboardgames.com/philosophers-salon) This week's topic is "
   },
   {
@@ -51,7 +71,7 @@
    "date": "2026-12-23",
    "subreddit": "astoria",
    "title": "We're Astoria filmmakers who just made a Christmas heist movie during NYC's actual SantaCon",
-   "score": 35,
+   "score": 41,
    "comments": 5,
    "url": "https://www.reddit.com/r/astoria/comments/1yrjiar/were_astoria_filmmakers_who_just_made_a_christmas/",
    "venues_mentioned": [],
@@ -61,7 +81,7 @@
     "https://youtu.be/ZrH4Jl6BN9M"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hey neighbors! I'm a local filmmaker and founder of Rebel Lens Films, an independent production company based in Astoria, Queens. We just released our newest short film, SantaCONS, a dark Christmas comedy about three guys who decide to pull off a heist during SantaCon. We started"
   },
   {
@@ -101,7 +121,7 @@
    "date": "2026-12-22",
    "subreddit": "Greenpoint",
    "title": "Free stand-up comedy at Paulie Gee's Slice Shop tonight (Tue 12/22), 8pm",
-   "score": 1,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1yr41mr/free_standup_comedy_at_paulie_gees_slice_shop/",
    "venues_mentioned": [],
@@ -179,7 +199,7 @@
    "date": "2026-12-21",
    "subreddit": "longislandcity",
    "title": "free stand-up comedy at the local ny tonight (sun 12/20), 8:30pm",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/longislandcity/comments/1ypswln/free_standup_comedy_at_the_local_ny_tonight_sun/",
    "venues_mentioned": [
@@ -199,8 +219,8 @@
    "date": "2026-12-20",
    "subreddit": "williamsburg",
    "title": "Things to do in Williamsburg this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 18,
-   "comments": 4,
+   "score": 19,
+   "comments": 5,
    "url": "https://www.reddit.com/r/williamsburg/comments/1yppb0f/things_to_do_in_williamsburg_this_week_mon_dec_21/",
    "venues_mentioned": [
     "Brooklyn Improv",
@@ -222,7 +242,7 @@
    "date": "2026-12-20",
    "subreddit": "lowereastside",
    "title": "Things to do on the Lower East Side this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 13,
+   "score": 14,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yppslx/things_to_do_on_the_lower_east_side_this_week_mon/",
    "venues_mentioned": [
@@ -246,8 +266,8 @@
    "date": "2026-12-20",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 38,
-   "comments": 12,
+   "score": 42,
+   "comments": 13,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ypol55/things_to_do_in_bushwick_this_week_mon_dec_21_sun/",
    "venues_mentioned": [
     "The Tiny Cupboard",
@@ -271,7 +291,7 @@
    "date": "2026-12-20",
    "subreddit": "Bushwick",
    "title": "Don't Miss the Last Show of 2026 at Bibblebash in Bushwick with Liz Miele. Tuesday 12/22. 7pm. Free and BYOB so actually free.",
-   "score": 2,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1yp5k7a/dont_miss_the_last_show_of_2026_at_bibblebash_in/",
    "venues_mentioned": [
@@ -294,7 +314,7 @@
    "date": "2026-12-20",
    "subreddit": "parkslope",
    "title": "Things to do in Park Slope this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 15,
+   "score": 16,
    "comments": 2,
    "url": "https://www.reddit.com/r/parkslope/comments/1yppz9x/things_to_do_in_park_slope_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -317,8 +337,8 @@
    "date": "2026-12-20",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 16,
-   "comments": 6,
+   "score": 17,
+   "comments": 7,
    "url": "https://www.reddit.com/r/crownheights/comments/1yppfvf/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
     "Acoustik Garden Lounge",
@@ -341,7 +361,7 @@
    "date": "2026-12-20",
    "subreddit": "BedStuy",
    "title": "Things to do in Bed-Stuy this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 16,
+   "score": 15,
    "comments": 0,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ypo5zf/things_to_do_in_bedstuy_this_week_mon_dec_21_sun/",
    "venues_mentioned": [
@@ -364,7 +384,7 @@
    "date": "2026-12-20",
    "subreddit": "ridgewood",
    "title": "Things to do in Ridgewood this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 31,
+   "score": 36,
    "comments": 3,
    "url": "https://www.reddit.com/r/ridgewood/comments/1ypofav/things_to_do_in_ridgewood_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -451,7 +471,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Stand Up Comedies in Astoria recs",
-   "score": 3,
+   "score": 4,
    "comments": 3,
    "url": "https://www.reddit.com/r/astoria/comments/1yozn3e/stand_up_comedies_in_astoria_recs/",
    "venues_mentioned": [],
@@ -467,7 +487,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Champions Pizza",
-   "score": 136,
+   "score": 138,
    "comments": 16,
    "url": "https://www.reddit.com/r/astoria/comments/1yoxgvd/champions_pizza/",
    "venues_mentioned": [],
@@ -483,7 +503,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Comedy Show 12/27 @ QED",
-   "score": 13,
+   "score": 12,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1yoaxuj/comedy_show_1227_qed/",
    "venues_mentioned": [],
@@ -501,7 +521,7 @@
    "date": "2026-12-19",
    "subreddit": "Brooklyn",
    "title": "Anyone left the Jacqueline Novak show at the Bell House feeling disappointed?",
-   "score": 34,
+   "score": 29,
    "comments": 32,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yocusr/anyone_left_the_jacqueline_novak_show_at_the_bell/",
    "venues_mentioned": [
@@ -558,7 +578,7 @@
    "date": "2026-12-18",
    "subreddit": "ridgewood",
    "title": "Drag poetry show Sunday in Ridgewood",
-   "score": 2,
+   "score": 1,
    "comments": 0,
    "url": "https://www.reddit.com/r/ridgewood/comments/1ynwcof/drag_poetry_show_sunday_in_ridgewood/",
    "venues_mentioned": [],
@@ -673,7 +693,7 @@
    "date": "2026-12-17",
    "subreddit": "Greenpoint",
    "title": "Local Comedy 12/17",
-   "score": 3,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ymqium/local_comedy_1217/",
    "venues_mentioned": [
@@ -953,7 +973,7 @@
    "date": "2026-12-15",
    "subreddit": "Greenpoint",
    "title": "live music at greenpoint comedy club tonight",
-   "score": 4,
+   "score": 5,
    "comments": 1,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ylivfg/live_music_at_greenpoint_comedy_club_tonight/",
    "venues_mentioned": [
@@ -971,7 +991,7 @@
    "date": "2026-12-14",
    "subreddit": "nycevents",
    "title": "Husband performing at West Side Comedy Club this Saturday!",
-   "score": 5,
+   "score": 4,
    "comments": 1,
    "url": "https://www.reddit.com/r/nycevents/comments/1ykv8cv/husband_performing_at_west_side_comedy_club_this/",
    "venues_mentioned": [
@@ -1071,7 +1091,7 @@
    "date": "2026-12-14",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 52,
+   "score": 55,
    "comments": 23,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ykb4wj/things_to_do_in_bushwick_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -1336,7 +1356,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 30,
+   "score": 34,
    "comments": 5,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -1445,231 +1465,6 @@
    "free": true,
    "new_since_last_run": false,
    "excerpt": "Comedian **Brandon Collins** of Drunk Black History and Comedy Outliers hosts this FREE, unpredictable variety show that features comics, storytellers, performing artists, 2026 trivia, and much more! **Featuring performances by:** Gastor Almonte (Don't Tell Comedy) Ophira Eisenbe"
-  },
-  {
-   "id": "1yhpouw",
-   "date": "2026-12-10",
-   "subreddit": "nycevents",
-   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yhpouw/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
-   "venues_mentioned": [],
-   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
-   "time_mentioned": "7PM",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yhp6e4",
-   "date": "2026-12-10",
-   "subreddit": "nycevents",
-   "title": "NYC Weekend Events: Fri Dec 11 – Sun Dec 13, 2026: Fran Lebowitz, Bill Frisell, Unsilent Night, Geminids &amp; More",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yhp6e4/nyc_weekend_events_fri_dec_11_sun_dec_13_2026/",
-   "venues_mentioned": [
-    "Caveat",
-    "The Bell House",
-    "Starr Bar",
-    "Beacon Theatre",
-    "The Town Hall",
-    "Carnegie Hall",
-    "Warsaw",
-    "Bowery Ballroom",
-    "Le Poisson Rouge",
-    "Madison Square Garden",
-    "Bar Bayeux",
-    "Club Cumming"
-   ],
-   "when_mentioned": "Sunday night, NYC Parks hosts a free Geminids ",
-   "time_mentioned": "5PM",
-   "links": [
-    "https://www.nycfunevents.com/",
-    "https://www.nycfunevents.com/newsletter/",
-    "https://www.nycgovparks.org/events/2026/12/11/winter-lantern-festival"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hi NYC! This weekend Fran Lebowitz holds court at The Town Hall, Bill Frisell plays a solo benefit at Roulette, and the 35th annual Unsilent Night fills Washington Square Park with sound. On Sunday night, NYC Parks hosts a free Geminids meteor shower watch in Rockaway. *More at* "
-  },
-  {
-   "id": "1yhm36n",
-   "date": "2026-12-10",
-   "subreddit": "nycevents",
-   "title": "Brown Point Comedy this Saturday at Alke Cafe 8pm!",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yhm36n/brown_point_comedy_this_saturday_at_alke_cafe_8pm/",
-   "venues_mentioned": [
-    "Alke Cafe"
-   ],
-   "when_mentioned": "Saturday at Alke Cafe 8pm",
-   "time_mentioned": "8pm",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yhkndb",
-   "date": "2026-12-10",
-   "subreddit": "nycevents",
-   "title": "Comedy Show Inside a Ludlow St GYM THIS SATURDAY 12/12!",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yhkndb/comedy_show_inside_a_ludlow_st_gym_this_saturday/",
-   "venues_mentioned": [
-    "720 Strength Lower East Side"
-   ],
-   "when_mentioned": "SATURDAY 12/12",
-   "time_mentioned": "7pm",
-   "links": [
-    "https://www.google.com/maps/place/720+Strength+Lower+East+Side/@40.716001,-73.9927479,17z/data=!3m1!4b1!4m6!3m5!1s0x89c25bd92046ae97:0x1e54f4643d17223c!8m2!3d40.716001!4d-73.990173!16s%2Fg%2F11y394drsb?entry=ttu&amp;g_ep=EgoyMDI2MDkxNC4wIKXMDSoASAFQAw%3D%3D",
-    "https://clyx.com/feed/leg-day-comedy-13"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Come check out a comedy show at a GYM on the Lower East Side THIS SATURDAY 12/12 at 7pm! Killer lineup (flyer attached). BYOB. Venue: [720 Strength Lower East Side (36 Ludlow Street)](https://www.google.com/maps/place/720+Strength+Lower+East+Side/@40.716001,-73.9927479,17z/data=!"
-  },
-  {
-   "id": "1yhppkh",
-   "date": "2026-12-10",
-   "subreddit": "nycComedy",
-   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1yhppkh/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
-   "venues_mentioned": [],
-   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
-   "time_mentioned": "7PM",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yhm3z9",
-   "date": "2026-12-10",
-   "subreddit": "nycComedy",
-   "title": "This Saturday! Bigger Than Me Comedy Presents: BrownPoint Comedy NYC 8pm at Alke Cafe!",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1yhm3z9/this_saturday_bigger_than_me_comedy_presents/",
-   "venues_mentioned": [
-    "Alke Cafe"
-   ],
-   "when_mentioned": "Saturday",
-   "time_mentioned": "8pm",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yhkouc",
-   "date": "2026-12-10",
-   "subreddit": "nycComedy",
-   "title": "Comedy Show at a LES GYM THIS SATURDAY 12/12!",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1yhkouc/comedy_show_at_a_les_gym_this_saturday_1212/",
-   "venues_mentioned": [],
-   "when_mentioned": "SATURDAY 12/12",
-   "time_mentioned": "7pm",
-   "links": [
-    "https://clyx.com/feed/leg-day-comedy-13**",
-    "https://clyx.com/feed/leg-day-comedy-13"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Hi guys!! I run a monthly comedy show called Leg Day Comedy inside a GYM -- 720 Strength at 36 Ludlow St. We're back **this Saturday 12/12 at 7pm** with a bunch of great NYC comics. It's BYOB and runs about 80 minutes. **Lineup:** Josh Ocean Thomas Opey Olagbaju Lauren Cocroft Is"
-  },
-  {
-   "id": "1yhpp6z",
-   "date": "2026-12-10",
-   "subreddit": "lowereastside",
-   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/lowereastside/comments/1yhpp6z/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
-   "venues_mentioned": [],
-   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
-   "time_mentioned": "7PM",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yhkr3f",
-   "date": "2026-12-10",
-   "subreddit": "lowereastside",
-   "title": "Comedy Show Inside a Ludlow St GYM THIS SATURDAY 12/12!",
-   "score": 4,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/lowereastside/comments/1yhkr3f/comedy_show_inside_a_ludlow_st_gym_this_saturday/",
-   "venues_mentioned": [],
-   "when_mentioned": "SATURDAY 12/12",
-   "time_mentioned": "7pm",
-   "links": [
-    "https://clyx.com/feed/leg-day-comedy-13"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Hi guys!! I run a monthly comedy show called Leg Day Comedy inside a GYM -- 720 Strength at 36 Ludlow St. We're back **this Saturday 12/12 at 7pm** with a bunch of great NYC comics. It's BYOB and runs about 80 minutes. If you're around and looking for something to do, come by! Wo"
-  },
-  {
-   "id": "1yhm7ew",
-   "date": "2026-12-10",
-   "subreddit": "AskNYC",
-   "title": "How to Dispose of Popcorn Machine?",
-   "score": 24,
-   "comments": 24,
-   "url": "https://www.reddit.com/r/AskNYC/comments/1yhm7ew/how_to_dispose_of_popcorn_machine/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.walmart.com/ip/Nostalgia-2-5-oz-Popcorn-Maker-Cart-Vintage-Movie-Theater-Popcorn-Machine-with-Stainless-Steel-Kettle-Black/5244855070"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "After 15 years of service, my popcorn machine has finally left for the great kettle in the sky. How in the hell do I properly recycle/dispose of it? [It is this stand-up kind.](https://www.walmart.com/ip/Nostalgia-2-5-oz-Popcorn-Maker-Cart-Vintage-Movie-Theater-Popcorn-Machine-wi"
-  },
-  {
-   "id": "1yhppd7",
-   "date": "2026-12-10",
-   "subreddit": "parkslope",
-   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 3,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/parkslope/comments/1yhppd7/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
-   "venues_mentioned": [],
-   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
-   "time_mentioned": "7PM",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yhpqwl",
-   "date": "2026-12-10",
-   "subreddit": "Greenpoint",
-   "title": "Friday 12/18/26 7PM Standup Comedy at Fort Hamilton Distillery (Industry City, Brooklyn)",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Greenpoint/comments/1yhpqwl/friday_121826_7pm_standup_comedy_at_fort_hamilton/",
-   "venues_mentioned": [],
-   "when_mentioned": "Friday 12/18/26 7PM Standup Comedy at Fort Ham",
-   "time_mentioned": "7PM",
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
   }
  ]
 }

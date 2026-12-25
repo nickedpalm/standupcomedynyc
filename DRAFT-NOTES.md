@@ -7152,3 +7152,72 @@ tonight", confirmed all 5 URLs return 200 `image/jpeg`, and attempted the carous
 publish exactly once — it failed on the same expiry, so the carousel is also not
 live. This story run therefore owed only the story publish, which it attempted once.
 Two separate publishes, two separate one-shot failures, same root cause.
+
+## 2026-12-25 — Week 6 filled: seven verified picks for Jan 29 – Feb 3
+
+The Dec 24 run verified seven week-6 shows and then died before writing them, so
+the board's sixth week was still sitting at 4 picks against a target of 8. Every
+number below was re-checked on the room's own page or its own API before it went
+in — the sibling run's notes were treated as a lead, not as a source.
+
+**Caveat** (Lower East Side), all four from `caveat.nyc/api/events/listings`, each
+cross-checked against the Eventbrite `ticket-information` endpoint (`on_sale`,
+`isSoldOut: false`):
+
+- `disarming-humor-caveat-2027-01-30` — Disarming Humor: Can Comedy Save the World?,
+  Jan 30, 4pm, doors 3:30pm, $24.41 early bird / $30.08 standard / $30 door, EB
+  2006360103078. Bill Hartung, Orli Matlow and Morgan Johns.
+- `chinese-american-dream-rachel-yu-caveat-2027-01-30` — The Chinese American Dream
+  by Rachel Yu, Jan 30, 7pm, doors 6:30pm, $30.08 incl. fees / $30 door, EB
+  2007795258667. One-woman show: stand-up, storytelling, puppets and a musical number.
+- `group-therapy-caveat-2027-01-31` — Group Therapy, Jan 31, 5pm, doors 4:30pm,
+  $18.76 early bird / $24.41 standard / $20 door, EB 2005997961904. Dr. Bette R.
+  Helpe hosts a session on celebrity impersonators with a real therapist on the bill.
+- `next-slide-please-caveat-2027-02-03` — Next Slide Please, Feb 3, 7pm, doors 6:30pm,
+  $18.76 early bird / $24.41 standard / $25 door, EB 2005669458341. Reed Kavner hosts
+  a PowerPoint show.
+
+**Gotham Comedy Club** (Chelsea) — `east-side-comedy-night-gotham-2027-02-03`,
+Feb 3, 7pm, doors 6:15pm. Read on Gotham's own event page: hosted by Carla Johnston
+with Regina DeCicco and Damion Sammarco, fundraiser for East Side Community High
+School Class of 2027, $37 early bird through January 15 then $47 GA, 2-beverage
+minimum. The page gives no end time, so `end_time_confirmed` is false.
+
+**Comic Strip Live** (Upper East Side) — Jan 30 and Jan 31, 8pm, $25.71 incl. fees.
+
+### A correction to the Dec 24 run: the Comic Strip dates were wrong
+
+The sibling run dated the Van Horn lineup Jan 30 and the DF Sweedler show Jan 31.
+Comic Strip's own schedule page, read as DOM cards (each card's own heading and its
+own Eventbrite link paired, not by position on the page), pairs them differently, and
+each listing's own JSON-LD `startDate` confirms it:
+
+- `tom-van-horn-carla-oakerson-monroe-martin-comic-strip-2027-01-30` — Sat Jan 30,
+  8pm. EB 2007533779576, JSON-LD startDate 2027-01-30T20:00:00-05:00. Lineup:
+  Tom Van Horn, Carla Oakerson, Monroe Martin, Mick Thomas & Jason Salmon.
+  (The 10:30pm late show that night, EB 2007533783588, carries the same lineup.)
+- `df-sweedler-tobin-miller-carla-oakerson-comic-strip-2027-01-31` — Sun Jan 31,
+  8pm. EB 2007533785594, JSON-LD startDate 2027-01-31T20:00:00-05:00. Lineup:
+  DF Sweedler, Tobin Miller, Carla Oakerson, Pedro Gonzalez, Kyle Mara & Eagle Witt.
+
+The Jan 29 8pm show (EB 2007533774561) is a different bill — Tobin Miller, Pedro
+Gonzalez, Kendra Cunningham, Connor O'Brien & Harrison Greenbaum — so it was left
+off rather than reusing a lineup that belongs to a different night.
+
+### Artwork
+
+Four Caveat flyers copied off the room's own S3 and recorded in POSTER-SOURCES.json
+with sha256, byte size and credit. Each of the four files has a distinct hash — no
+file was reused across two dates. Read with vision before publishing: the Group
+Therapy image is a dated flyer (it prints "January 31st 5:00pm"), the other three are
+undated official artwork (the Earth, Rachel Yu on stage, and the Next Slide Please
+title card).
+
+### Still open
+
+- **Week 6 still has nothing in Brooklyn.** Union Hall's Eventbrite organizer page
+  carries no 2027-02 listings and Littlefield's own calendar shows only non-stand-up
+  formats in that window (Young Hot Sluts, a book launch), so no Brooklyn pick could
+  be verified. Bushwick and BK Made publish only December dates.
+- 65 picks are still stale (last verified over 14 days ago) and St. Marks still holds
+  19 of the next 7 days. Both need a freshness and mix pass, not more picks.
