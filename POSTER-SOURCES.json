@@ -6422,5 +6422,35 @@
   "bytes": 137662,
   "sha256": "f4428ae77fdcfff12fba4dd297d32aff2d338433f0afd624d114b66f64197bb9",
   "reuse_status": "Official promotional artwork from the room's own public flyer; no separate reuse license identified. Site display with credit only."
+ },
+ {
+  "event_id": "freshly-squeezed-eastville-2027-01-31",
+  "src": "/assets/posters/freshly-squeezed-eastville-2027-01-31.jpg",
+  "width": 1080,
+  "height": 1350,
+  "source_url": "https://www.eastvillecomedy.com/shows/16976",
+  "credit": "Artwork: Eastville Comedy Club / show organizer",
+  "alt": "FRESHLY SQUEEZED - the show's own graphic in orange and purple, naming the hosts Mycal Dede and Zahid Dewji, over the line \"new jokes showcase every Sunday at 7 PM\", with no calendar date.",
+  "kind": "undated official show artwork",
+  "original_image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/eventbc814119-0bb5-4ad9-874e-e12f9860c773.webp",
+  "retrieved_at": "2026-12-25",
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "bytes": 221643,
+  "sha256": "fd18b2f9012ce275e58b44198feb18cfb2d686b87a20bc6b188ff092849b9d8c"
+ },
+ {
+  "event_id": "runnin-it-eastville-2027-02-02",
+  "src": "/assets/posters/runnin-it-eastville-2027-02-02.jpg",
+  "width": 2400,
+  "height": 1807,
+  "source_url": "https://www.eastvillecomedy.com/shows/17018",
+  "credit": "Artwork: Eastville Comedy Club / show organizer",
+  "alt": "RUNNIN' IT - the show's own graphic: a vintage microphone on a black background with the title in distressed block capitals and the room's name in script underneath. No date or price is printed on it.",
+  "kind": "undated official show artwork",
+  "original_image_url": "https://storage.googleapis.com/partner-portal-storage/ticketing/events/event09490879-ff8c-4903-bf57-1e20a642c8d3.webp",
+  "retrieved_at": "2026-12-25",
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "bytes": 355609,
+  "sha256": "bb33234ceab008b17e4021af62a52090aab339052ab905d324f723b533e6ef89"
  }
 ]

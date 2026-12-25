@@ -177,7 +177,7 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
   Leads to review:
   - Wed Jan 27 9pm — Love, Sex & Magic: Comedy Variety Show at Club Cumming · from $17.85 · has artwork
 
-## Week 6: Jan 29 to Feb 4 — 11 picks — 6 without artwork · nothing in Brooklyn
+## Week 6: Jan 29 to Feb 4 — 14 picks — 7 without artwork
 
 - Fri Jan 29 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Fri Jan 29 8:30pm · doors 7:30pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
@@ -186,8 +186,11 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Sat Jan 30 4pm · doors 3:30pm — **Disarming Humor: Can Comedy Save the World?** at Caveat
 - Sat Jan 30 7pm · doors 6:30pm — **The Chinese American Dream by Rachel Yu** at Caveat
 - Sat Jan 30 8pm — **Tom Van Horn, Carla Oakerson, Monroe Martin, Mick Thomas, & Jason Salmon** at Comic Strip Live · NO ARTWORK
+- Sat Jan 30 10pm · doors 9:30pm — **Comedy After Dark at Eastville Comedy Club** at Eastville Comedy Club · NO ARTWORK
 - Sun Jan 31 5pm · doors 4:30pm — **Group Therapy** at Caveat
+- Sun Jan 31 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 - Sun Jan 31 8pm — **DF Sweedler, Tobin Miller, Carla Oakerson, & more** at Comic Strip Live · NO ARTWORK
+- Tue Feb 2 8pm · doors 7:30pm — **Runnin' It** at Eastville Comedy Club
 - Wed Feb 3 7pm · doors 6:30pm — **Next Slide Please** at Caveat
 - Wed Feb 3 7pm · doors 6:15pm — **East Side Comedy Night!** at Gotham Comedy Club · NO ARTWORK
 

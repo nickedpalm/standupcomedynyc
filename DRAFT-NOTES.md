@@ -7311,3 +7311,78 @@ lines, and the footer pill
 "FULL BOARD + TICKETS - STANDUPCOMEDYNYC.COM/LINKS" are legible. No literal
 escape sequences, no truncated text, no overlap, no artwork credit line
 (correctly, because there is no artwork to credit).
+
+## 2026-12-25 (23:00 UTC) — Instagram comment check: 0 unanswered; week 6 finally gets Brooklyn
+
+**IG comments: 0 unanswered. No replies sent, no messages sent, nothing left for
+Nick on the comment side.** The Meta token is still dead — expired 2026-11-14
+07:51:47 PST, now **day 41**. Confirmed at the API level (`GET /v23.0/me` ->
+`OAuthException` code 190). Both `npm run ig-comments -- --list` and
+`npm run ig-messages -- --list` printed their own fallback guidance, so neither
+was read as "0 comments."
+
+**Comments proven logged out, three independent methods, all against a
+positive control:**
+- Fast in-page count sweep (`fastbatch_1225b.js`, shortcodes read from
+  `POSTED-IG.json`): 57 posts, **0 non-zero**, 0 bad shortcodes, 0 date
+  mismatches. NASA control `DfahZrMjAqq` read **944 before and after**.
+- Local Playwright rendered sweep (`sweep_1225b.js`): 57 posts, **0 non-zero**,
+  every one rendering "No comments yet." with `comment_count` 0; control 944
+  comments / 11 rows before and after; 0 errors. One post carries "Comments on
+  this post have been limited" (`DfVK817G-gr`) — same one as every prior run.
+- Managed browser, six posts spread across the feed plus a rendered read of
+  the newest post: all 0 comments; the newest post's DOM reads "No comments
+  yet. / Start the conversation."
+- Feed count: `/standupcomedynyc/embed/` prints **57 posts**, matching our log;
+  the newest-10 rail returns 10 codes, **all in our log** — nothing newer was
+  published.
+
+**DM inbox: unverifiable, not empty.** `/direct/inbox/` redirects to
+`/accounts/login/`; no logged-out DM surface exists. Only a fresh
+`IG_ACCESS_TOKEN` unblocks it.
+
+`IG-REPLIES.json` stays `[]` (unchanged), so there was no "IG replies" commit
+and no Telegram message.
+
+### Also landed: the week-6 Brooklyn gap three sibling runs left open
+
+The Dec 24 and Dec 25 edition jobs and the Dec 25 comment-check run all
+flagged the same hole: **week 6 (Jan 29 - Feb 4) had 11 picks and nothing in
+Brooklyn**. The calendar's own `nothing in Brooklyn` flag was still firing.
+Eastville Comedy Club (487 Atlantic Ave, Boerum Hill - registered, Brooklyn)
+publishes five shows that week, so the gap was closable.
+
+**Every number re-read from the room's own show page and its PunchUp ticket
+page in the browser - none of the sibling notes' figures were trusted.**
+
+| Date | Time | Show | Price |
+|---|---|---|---|
+| Sat Jan 30 | 10pm - doors 9:30pm | Comedy After Dark | $32.15 incl. fees GA; $43.84 front row |
+| Sun Jan 31 | 7pm - doors 6:30pm | Freshly Squeezed (Dewji and Dede) | $12.12 incl. fees |
+| Tue Feb 2 | 8pm - doors 7:30pm | Runnin' It | $11.96 incl. fees |
+
+All three carry the room's **2-drink minimum**, stated in the price label.
+Only Freshly Squeezed has a named lineup (Myke Dede, Zahid Dewji); the other
+two say "Lineups Subject to Change," so **no lineup is claimed** for them.
+
+**Week 6 went 11 -> 14 picks and the `nothing in Brooklyn` flag cleared.**
+Two posters pulled off the room's own CDN (`developers.punchup.live` ->
+`storage.googleapis.com/partner-portal-storage`), converted to JPEG, read
+with vision before shipping: Freshly Squeezed is the room's orange-and-purple
+graphic with no date on it (**undated official show artwork**), and Runnin' It
+is a vintage microphone on black with no date or price (**undated official
+show artwork**). Comedy After Dark ships with no poster - the room publishes
+no image for it. Distinct sha256s, recorded in POSTER-SOURCES.json with
+credit.
+
+`npm test` passes at **128 picks** (8 warnings, the same 8 as before the
+change - no new ones). Poster-provenance drift re-checked at **0**; no live
+poster still reads "Local review draft only."
+
+### Still open
+- **65 picks are stale** (last verified over 14 days ago) and **St. Marks still
+  holds 19 of the next 7 days** (42%, over the one-third cap). Both need a
+  freshness and mix pass, not more picks.
+- The IG feed is **43 days dark** - the carousel and story jobs still render
+  and commit their cards, but every publish attempt fails on the expired
+  token.
