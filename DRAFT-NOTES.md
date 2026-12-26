@@ -7572,3 +7572,53 @@ DECEMBER 26" date line, all five visible rows with their times and venue
 lines, the "+ 4 MORE TONIGHT" overflow line and the footer pill are legible.
 No literal escape sequences, no truncated text, no overlap. The artwork credit
 line reads "Flatbush Comedy Festival / The Mvmnt (from the event listing)".
+
+## Dec 26, 2026 (23:00 UTC) — comment-check run: artwork, one wrong end time, one wrong count
+
+**The 11:00 edition job's five picks were already landed by the 14:00 run**
+(CHURCH, Immigrant Jam, $3 Monday Night StandUp, A TRUE YORK Feb 4, the
+Comic Strip Sweedler bill), but all five shipped **without artwork**. All five
+now have a poster and a POSTER-SOURCES record.
+
+**CHURCH ran an hour longer than the board said.** Littlefield's own event page
+prints `February 5, 2027, 8:00 pm - 11:00 pm`; the pick had `ends_at` 10:00 pm.
+Checked the room's other dates before changing it — PERU FLORES Dec 29 prints
+8:00–10:00 pm, The Comedy, King! Jan 6 prints 8:00–10:00 pm — so the printed
+range really varies per show and 10 pm was not the room's default block.
+Corrected to 11:00 pm and set `end_time_confirmed: true`.
+
+**"Six comics" was wrong.** The Comic Strip Jan 3 title is "DF Sweedler, Matt
+Pavich, Caroline Hanes, Al Lubel, & more!" and the room's own schedule page
+prints six names plus "& more" — two more are behind the "& more"
+(Harrison Greenbaum, Eagle Witt). The blurb claimed a count the title itself
+contradicts. Rewritten to name the four without claiming a total.
+
+**St. Marks publishes one room photo for every show page** — the same
+`show-fliers/0.7862414551778034.jpeg` on all of them. It was already in the
+registry as a "venue photo" for the archived Dec 5 A TRUE YORK date. The club
+was running **30 live picks with 25 of them blank**, and the board's St. Marks
+block is the densest thing on it. All 30 now carry the room photo, each with
+its own POSTER-SOURCES record pointing at that date's own show page as
+`source_url`. Same image, many dates — the alt text says "the room", not a
+date, so nothing claims more than the file shows.
+
+**New posters:** CHURCH (the show's own flyer — the printed date reads
+`2.5.27`, Doors 7pm, Show 8pm), Immigrant Jam (Caveat's own graphic, no
+date printed), the Comic Strip Jan 3 listing image (a performer with a
+microphone, no text — recorded as `performer photo from the event page`, not
+a flyer).
+
+**Rotated:** `prime-time-comedy-show-st-marks-2026-12-26` expired at 6:00 pm
+and is now in the December archive. The check's "1 expired pick still in
+picks.json" warning cleared.
+
+**Also retired** four POSTER-SOURCES records whose events are off the board
+and whose files no site page references any more. Two Not Ripe Bananas
+records were left alone on purpose: the file is still the poster for the live
+Dec 29 date.
+
+`npm test` passes at 128 picks with **3 warnings, down from 8**. Poster
+provenance drift re-checked at 0; every live poster now carries
+width/height/source_url, which the board's renderer needs to size the image.
+Verified live: `data/picks.json` returns 128, CHURCH reads 11:00 pm, all 30
+St. Marks picks have a poster, and all four new files return 200 image/jpeg.
