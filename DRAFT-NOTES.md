@@ -7436,3 +7436,70 @@ act is named in any of the five.
   freshness and mix pass, not more picks.
 - The IG feed is **44 days dark** - the carousel and story jobs still render
   and commit their cards, but every publish attempt fails on the expired token.
+
+## IG carousel cards for tonight — December 26, 2026 (19:00 run)
+
+**Eight cards rendered and published; the Instagram carousel did not go up.**
+`npm run ig-card -- --tonight --photo` rendered the cover plus seven pick cards
+(`tonight-2026-12-26`, `prime-time-comedy-show-st-marks-2026-12-26`,
+`friendship-comedy-night-tipsy-village-2026-12-26`,
+`primetime-comedy-show-grisly-pear-2026-12-26`,
+`stand-up-comedy-nyc-top-comedians-upper-east-side-2026-12-26`,
+`hahaholidays-comedy-show-mvmnt-studio-2026-12-26`,
+`a-true-york-st-marks-2026-12-26`,
+`late-night-stand-up-nyc-upper-east-side-2026-12-26`). `npm test` passed at
+129 picks with the same 8 warnings as before this run and no new ones. The
+cards were committed as `0e97f44f` "IG cards for tonight" and pushed. After 90
+seconds all eight URLs return 200 `image/jpeg`.
+
+**The publish failed on the expired token (day 42).** Attempted exactly once,
+not retried:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Saturday, 26-Dec-26 11:02:48 PST.
+```
+
+Confirmed at the API level first (`GET /v23.0/me` returns HTTP 400,
+`OAuthException` code 190). The refresh path was tried once as well
+(`npm run ig-post -- --refresh-token`) and returned the same expiry, so there is
+no refresh route left — only a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env` fixes this. `POSTED-IG.json` stayed
+byte-identical to HEAD at 112 entries (last post 2026-11-12), so there was no
+"IG post log" commit to make. The feed is **44 days dark** (last post Nov 12).
+
+**Counts agree.** The cover reads "7 SHOWS WORTH YOUR SATURDAY" and the
+caption's first line reads "Saturday night. 7 good bets." — the same seven, and
+the caption's rundown lists all seven. The board has nine picks tonight: the
+two-per-house cap dropped St. Marks' Speakeasy Saturday Night (8:30pm) and
+Saturday Late Night Comedy (10:30pm), the third St. Marks show of the night.
+They stay on the board.
+
+**Artwork, and the paper fallback.** Four picks carry official artwork and got
+the photo-first card: Friendship Comedy Night (Tipsy Village), Stand-Up Comedy
+NYC (Upper East Side Comedy Club), HaHaHolidays (The Mvmnt Studio) and Late
+Night Stand-Up NYC (Upper East Side Comedy Club). The other three — Prime Time
+Comedy Show, 8PM Primetime at The Grisly Pear and A TRUE YORK — have no poster
+and no venue photo, so `heroImage()` returns null and the script fell back to
+the paper bulletin card, which is correct.
+
+**The cover's hero is the HaHaHolidays flyer.** It is the only pick with
+`poster` plus a crowd in the frame, so it outranked the other artwork on
+image area; the card carries the credit "Artwork: Flatbush Comedy Festival /
+The Mvmnt (from the event listing)". The caption's art line groups the two
+Eventbrite-sourced credits and keeps the Mvmnt credit in full:
+`Art: Flop House Comedy (Eventbrite) · Upper East Side Comedy Club (from the
+room's own flyer) · Flatbush Comedy Festival / The Mvmnt (from the event listing)`.
+
+**Read back with `vision_analyze`.** The cover is a clean photo-first card:
+gold "SAT, DEC 26" chip, red headline band over the flyer, the seven-show stack
+in start-time order (Prime Time 4:30, Friendship 7pm, Grisly Pear 8pm, Upper
+East Side 8pm, HaHaHolidays 8:15, +2 more), the "SWIPE FOR THE PICKS" pill and
+the credit line. The HaHaHolidays card shows the Mvmnt flyer full-bleed with
+"Tonight · 8:15" and "GET YOUR LAST LAUGH OF THE YEAR!" over it, the dek in
+full and the same credit. The Prime Time card is the paper bulletin: "TONIGHT ·
+4:30PM", the title in three lines, "ST. MARKS COMEDY CLUB / EAST VILLAGE", the
+$14.00 all-in price and the blurb, with "standupcomedynyc.com" and "LINK IN
+BIO" in the footer. No literal escape sequences anywhere (the double-escape
+check on `web/data/picks.json` found zero `\uXXXX` sequences), no truncated
+text, no overlap.
