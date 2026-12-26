@@ -11,9 +11,9 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Schiffman.
+Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey Avery.
 
-## Week 1: Dec 26 to Jan 1 — 41 picks — 25 without artwork · 32 Eventbrite leads not yet reviewed
+## Week 1: Dec 26 to Jan 1 — 41 picks — 25 without artwork · 35 Eventbrite leads not yet reviewed
 
 - Sat Dec 26 4:30pm · doors 4pm — **Prime Time Comedy Show** at St. Marks Comedy Club · NO ARTWORK
 - Sat Dec 26 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
@@ -67,7 +67,7 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
   - Sat Dec 26 11pm — Littlefield: Dancehall Forever at Littlefield · from $0 · has artwork
   - Sat Dec 26 11pm — After Hours at Flop House | Late-Night Stand-Up Comedy in Williamsburg at Flop House Comedy · from $12.51 · has artwork
 
-## Week 2: Jan 2 to Jan 8 — 21 picks — 6 without artwork · 19 Eventbrite leads not yet reviewed
+## Week 2: Jan 2 to Jan 8 — 22 picks — 7 without artwork · 21 Eventbrite leads not yet reviewed
 
 - Sat Jan 2 7pm · doors 6:30pm — **Tom D's Big New York Show** at Caveat
 - Sat Jan 2 7:30pm · doors 7pm — **Zach Schiffman: FLIGHT RISK** at Union Hall
@@ -75,6 +75,7 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Sat Jan 2 9:30pm · doors 9pm — **A Night of Un-Topical Comedy** at Caveat
 - Sun Jan 3 4:30pm · doors 4pm — **Mira, I'm Just Sayin'** at Eastville Comedy Club
 - Sun Jan 3 6pm · doors 5:45pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
+- Sun Jan 3 8pm — **DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel, & more** at Comic Strip Live · NO ARTWORK
 - Mon Jan 4 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
 - Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
@@ -173,7 +174,7 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
   Leads to review:
   - Wed Jan 27 9pm — Love, Sex & Magic: Comedy Variety Show at Club Cumming · from $17.85 · has artwork
 
-## Week 6: Jan 30 to Feb 5 — 10 picks — 4 without artwork
+## Week 6: Jan 30 to Feb 5 — 14 picks — 8 without artwork
 
 - Sat Jan 30 4pm · doors 3:30pm — **Disarming Humor: Can Comedy Save the World?** at Caveat
 - Sat Jan 30 7pm · doors 6:30pm — **The Chinese American Dream by Rachel Yu** at Caveat
@@ -182,7 +183,11 @@ Ranked 12; run 5, reuse 0, skip 7; ~63,000 tokens saved. No recent data: Zach Sc
 - Sun Jan 31 5pm · doors 4:30pm — **Group Therapy** at Caveat
 - Sun Jan 31 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 - Sun Jan 31 8pm — **DF Sweedler, Tobin Miller, Carla Oakerson, & more** at Comic Strip Live · NO ARTWORK
+- Mon Feb 1 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
 - Tue Feb 2 8pm · doors 7:30pm — **Runnin' It** at Eastville Comedy Club
 - Wed Feb 3 7pm · doors 6:30pm — **Next Slide Please** at Caveat
 - Wed Feb 3 7pm · doors 6:15pm — **East Side Comedy Night!** at Gotham Comedy Club · NO ARTWORK
+- Thu Feb 4 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
+- Fri Feb 5 7pm · doors 6:30pm — **Immigrant Jam** at Caveat · NO ARTWORK
+- Fri Feb 5 8pm · doors 7pm — **CHURCH** at Littlefield · NO ARTWORK
 

@@ -1,7 +1,11 @@
 {
- "generated_at": "2026-12-23T11:05:47.382Z",
- "performers_considered": 12,
+ "generated_at": "2026-12-26T11:00:45.946Z",
+ "performers_considered": 14,
  "shortlist": [
+  {
+   "name": "Yurie Collins",
+   "priority": 105
+  },
   {
    "name": "Gavin Matts",
    "priority": 105
@@ -16,115 +20,94 @@
   },
   {
    "name": "Dan Naturman",
-   "priority": 25
+   "priority": 40
   },
   {
    "name": "Zach Schiffman",
    "priority": 20
   },
   {
-   "name": "Yurie Collins",
-   "priority": 5
+   "name": "Dancehall Forever",
+   "priority": 20
+  },
+  {
+   "name": "Attention Deficit",
+   "priority": 20
   },
   {
    "name": "Joey Avery",
    "priority": 5
   },
   {
-   "name": "Dancehall Forever",
-   "priority": 5
-  },
-  {
-   "name": "Attention Deficit",
-   "priority": 5
-  },
-  {
-   "name": "Sing",
+   "name": "Disarming Humor",
    "priority": 5
   }
  ],
  "run": [
   {
-   "name": "Dan Naturman",
-   "priority": 25,
+   "name": "Joey Avery",
+   "priority": 5,
    "next": {
-    "id": "dan-naturman-comic-strip-2026-12-28",
-    "date": "2026-12-28",
-    "venue": "Comic Strip Live",
-    "days": 5,
-    "featured": false,
-    "poster": false,
-    "demand": null
-   },
-   "cheap_signals": [
-    "tickets available",
-    "4 listings this month"
-   ],
-   "reason": "in the decision window and not yet decided"
-  },
-  {
-   "name": "Zach Schiffman",
-   "priority": 20,
-   "next": {
-    "id": "zach-schiffman-flight-risk-union-hall-2027-01-02",
-    "date": "2027-01-02",
-    "venue": "Union Hall",
-    "days": 10,
+    "id": "joey-avery-sesh-2027-01-07",
+    "date": "2027-01-07",
+    "venue": "Sesh Comedy",
+    "days": 12,
     "featured": false,
     "poster": true,
     "demand": null
    },
    "cheap_signals": [],
-   "reason": "in the decision window and not yet decided"
+   "reason": "filled to the minimum of 5"
+  }
+ ],
+ "reuse": [
+  {
+   "name": "Dan Naturman",
+   "priority": 40,
+   "cached": {
+    "at": "2026-12-23T14:06:05.157Z",
+    "age_days": 2.9,
+    "fresh": true,
+    "note": "No usable recent data: Reddit 404ed and Hacker News' single story was a Dan Murphy data breach, so his Comic Strip Monday rests on the room's own event page naming him headliner."
+   }
+  },
+  {
+   "name": "Zach Schiffman",
+   "priority": 20,
+   "cached": {
+    "at": "2026-12-23T14:06:05.196Z",
+    "age_days": 2.9,
+    "fresh": true,
+    "note": "Nothing at all: Reddit 404ed and Hacker News returned zero stories for the name, so his Union Hall Flight Risk date rests on the room's own calendar."
+   }
   },
   {
    "name": "Dancehall Forever",
-   "priority": 5,
-   "next": {
-    "id": null,
-    "date": "2026-12-27",
-    "venue": "Littlefield",
-    "days": 4,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "in the decision window and not yet decided"
+   "priority": 20,
+   "cached": {
+    "at": "2026-12-23T14:06:05.230Z",
+    "age_days": 2.9,
+    "fresh": true,
+    "note": "Nothing at all: Reddit 404ed and Hacker News returned zero stories, so the show was held anyway - it is a dance party, not a comedy show."
+   }
   },
   {
    "name": "Attention Deficit",
-   "priority": 5,
-   "next": {
-    "id": null,
-    "date": "2026-12-29",
-    "venue": "Flop House Comedy",
-    "days": 6,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "in the decision window and not yet decided"
-  },
-  {
-   "name": "Sing",
-   "priority": 5,
-   "next": {
-    "id": null,
-    "date": "2027-01-01",
-    "venue": "Caveat",
-    "days": 9,
-    "lead": true
-   },
-   "cheap_signals": [
-    "Eventbrite lead only"
-   ],
-   "reason": "in the decision window and not yet decided"
+   "priority": 20,
+   "cached": {
+    "at": "2026-12-23T14:06:05.289Z",
+    "age_days": 2.9,
+    "fresh": true,
+    "note": "False positives only: Reddit 404ed and every Hacker News hit was about attention in machine learning, not the Caveat showcase, so it rests on the room's own listing."
+   }
   }
  ],
- "reuse": [],
  "skip": [
+  {
+   "name": "Yurie Collins",
+   "priority": 105,
+   "reason": "already sold out; research cannot change the call"
+  },
   {
    "name": "Gavin Matts",
    "priority": 105,
@@ -141,14 +124,19 @@
    "reason": "already sold out; research cannot change the call"
   },
   {
-   "name": "Yurie Collins",
+   "name": "Disarming Humor",
    "priority": 5,
-   "reason": "next show in 14 days, outside the 10-day window"
+   "reason": "next show in 35 days, outside the 10-day window"
   },
   {
-   "name": "Joey Avery",
+   "name": "Group Therapy",
    "priority": 5,
-   "reason": "next show in 15 days, outside the 10-day window"
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Sing",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
   },
   {
    "name": "Tell",
@@ -161,9 +149,9 @@
    "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 63000,
- "estimate_basis": "9000 tokens per last30days run, 7 runs avoided out of 12",
+ "estimated_tokens_saved": 117000,
+ "estimate_basis": "9000 tokens per last30days run, 13 runs avoided out of 14",
  "no_recent_data": [
-  "Zach Schiffman"
+  "Joey Avery"
  ]
 }

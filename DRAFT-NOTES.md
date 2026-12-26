@@ -7386,3 +7386,53 @@ poster still reads "Local review draft only."
 - The IG feed is **43 days dark** - the carousel and story jobs still render
   and commit their cards, but every publish attempt fails on the expired
   token.
+
+## Dec 26, 2026 - comment-check run lands the Dec 26 edition job's five verified picks
+
+The 11:00 edition job on Dec 26 verified five shows and then ran out of tool
+calls before writing any of them. Nothing was published. This run re-verified
+all five against the room's own page and wrote them into the board.
+
+**Every number re-read here, not taken from the sibling's note.** Where the
+sibling's note was wrong, it was wrong and is recorded below.
+
+| Date | Time | Show | Room | Price |
+|---|---|---|---|---|
+| Fri Feb 5 | 8pm - doors 7pm | CHURCH | Littlefield, Gowanus | $18.71 early bird ($18.71-$24.36) |
+| Fri Feb 5 | 7pm - doors 6:30pm | Immigrant Jam | Caveat, Lower East Side | $18.76 incl. fees; $25 at the door |
+| Mon Feb 1 | 7:30pm - doors 7pm | $3 Monday Night StandUp Show | St. Marks Comedy Club, East Village | $3.00 all-in ($1 + $2 fee) |
+| Thu Feb 4 | 6:30pm - doors 6pm | A TRUE YORK COMEDY EXPERIENCE | St. Marks Comedy Club, East Village | $14.00 all-in ($12 + $2 fee) |
+| Sun Jan 3 | 8pm | DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel and more | Comic Strip Live, Upper East Side | $25.71 incl. fees |
+
+**The sibling's Comic Strip date was wrong and is fixed here.** It listed this
+show as **Jan 3, 8pm**; the board now carries Jan 3, and the club's own page
+confirms it - the card order in the rendered DOM puts the DF Sweedler/Matt
+Pavich lineup on the "Sunday 03 January 1/3/27 8:00 pm" card, the Eventbrite
+listing it links to (`2007526007329`) carries `startDate` 2027-01-03T20:00
+and `availabilityEnds` 2027-01-04T03:00Z, and the accessibility tree agrees.
+Every other card on that schedule was cross-checked the same way against its own
+Eventbrite `startDate`: 30 of 30 matched, so the pairing method is sound.
+The board's existing Jan 30 and Jan 31 Comic Strip picks re-read clean too
+(`2007533779576` and `2007533785594`, both 2027-01-30 / 2027-01-31 at 8pm).
+
+**Prices came from the source that sells the ticket.** Littlefield: the room's
+own all-shows page gives doors 7 / show 8 on Fri Feb 5 and links its listing
+(`wfea_eb_id=2007692784163`), whose Eventbrite JSON-LD reads $18.71-$24.36,
+InStock. Caveat: the room's own listings API gives doors 6:30 / show 7:00,
+`google_start_time` 19:00 and `google_end_time` 20:30 on 2027-02-05, $18.76
+advance with fees and $25 at the door. St. Marks: both show pages carry the
+room's own Stripe widget - $1 ticket + $2 service fee = $3.00 on the Monday
+and $12 + $2 = $14.00 on the Thursday - and the pages give the end times
+(9:00pm and 8:00pm), so both end times are confirmed rather than guessed.
+
+**Week 6 (Jan 30 - Feb 5) went 10 -> 14 picks** and the three missing nights
+- Feb 1, Feb 4 and Feb 5 - are now covered. `npm test` passes at **129 picks**
+with the same 8 warnings as before this change and no new ones. No held-out
+act is named in any of the five.
+
+**Still open**
+- **67 picks are stale** (last verified over 14 days ago) and **St. Marks holds
+  16 of the next 7 days** (36%, just over the one-third cap). Both need a
+  freshness and mix pass, not more picks.
+- The IG feed is **44 days dark** - the carousel and story jobs still render
+  and commit their cards, but every publish attempt fails on the expired token.

@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-25T11:02:41.687Z",
+ "retrieved_at": "2026-12-26T11:02:16.968Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,11 +27,89 @@
  ],
  "leads": [
   {
+   "id": "1ytke72",
+   "date": "2026-12-25",
+   "subreddit": "nycevents",
+   "title": "Big Lineup in Bayside Queens! January 7th! $10 Door. Open Mic After! Check Us Out!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ytke72/big_lineup_in_bayside_queens_january_7th_10_door/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1ytgbat",
+   "date": "2026-12-25",
+   "subreddit": "nycevents",
+   "title": "Things to do in NYC this weekend (Fri Dec 25 – Sun Dec 27)",
+   "score": 4,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1ytgbat/things_to_do_in_nyc_this_weekend_fri_dec_25_sun/",
+   "venues_mentioned": [
+    "The Stand",
+    "Bushwick Comedy Club",
+    "Suite",
+    "Sony Hall",
+    "Madison Square Garden",
+    "The Stand West",
+    "Bar Bayeux"
+   ],
+   "when_mentioned": "Sunday's Holiday Nostalgia Rides, there's plen",
+   "time_mentioned": "10:00 AM",
+   "links": [
+    "https://www.nycfunevents.com/",
+    "https://www.nycfunevents.com/newsletter/",
+    "https://www.mas.org/event-type/tour/"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi NYC! Whether you're spending Christmas Day catching the Knicks at Madison Square Garden, heading to Yankee Stadium for the Pinstripe Bowl, or riding vintage subway cars on Sunday's Holiday Nostalgia Rides, there's plenty happening across all five boroughs this holiday weekend."
+  },
+  {
+   "id": "1ytkdjn",
+   "date": "2026-12-25",
+   "subreddit": "nycComedy",
+   "title": "Big Lineup in Queens! January 7th! Open Mic After! Check Us Out!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycComedy/comments/1ytkdjn/big_lineup_in_queens_january_7th_open_mic_after/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1ytk3s6",
+   "date": "2026-12-25",
+   "subreddit": "AskNYC",
+   "title": "Broadway comedy club",
+   "score": 0,
+   "comments": 11,
+   "url": "https://www.reddit.com/r/AskNYC/comments/1ytk3s6/broadway_comedy_club/",
+   "venues_mentioned": [
+    "Broadway Comedy Club"
+   ],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "I’m coming into town tomorrow to see family and got these free tickets on eventbrite for a comedy show but I’ve never used that company before to get tickets. Is it legit???? I saw there’s a two drink minimum requirement which isn’t a problem I’m just to make sure well actually b"
+  },
+  {
    "id": "1ysq3tm",
    "date": "2026-12-24",
    "subreddit": "nycevents",
    "title": "My ad-free NYC events site just hit 5,000+ daily visitors! I wanted to share some features I've been working on",
-   "score": 0,
+   "score": 1,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycevents/comments/1ysq3tm/my_adfree_nyc_events_site_just_hit_5000_daily/",
    "venues_mentioned": [],
@@ -43,7 +121,7 @@
     "https://nycfunevents.com/#city=brooklyn&amp;order=time"
    ],
    "free": true,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Hey NYC! I've been working daily for the last 4 months on [**NYC Fun Events**](https://nycfunevents.com/) \\- originally it was just a pet project I used to track events at \\~a dozen places in NYC. That was about a year ago. Dozens of friends asked me to share it publicly so I bou"
   },
   {
@@ -51,8 +129,8 @@
    "date": "2026-12-23",
    "subreddit": "Bushwick",
    "title": "Philosophy meetup tonight: The ethics of dating in the ghosting era",
-   "score": 10,
-   "comments": 3,
+   "score": 11,
+   "comments": 4,
    "url": "https://www.reddit.com/r/Bushwick/comments/1yrvzpi/philosophy_meetup_tonight_the_ethics_of_dating_in/",
    "venues_mentioned": [
     "The Tiny Cupboard"
@@ -71,7 +149,7 @@
    "date": "2026-12-23",
    "subreddit": "astoria",
    "title": "We're Astoria filmmakers who just made a Christmas heist movie during NYC's actual SantaCon",
-   "score": 41,
+   "score": 43,
    "comments": 5,
    "url": "https://www.reddit.com/r/astoria/comments/1yrjiar/were_astoria_filmmakers_who_just_made_a_christmas/",
    "venues_mentioned": [],
@@ -199,7 +277,7 @@
    "date": "2026-12-21",
    "subreddit": "longislandcity",
    "title": "free stand-up comedy at the local ny tonight (sun 12/20), 8:30pm",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/longislandcity/comments/1ypswln/free_standup_comedy_at_the_local_ny_tonight_sun/",
    "venues_mentioned": [
@@ -242,7 +320,7 @@
    "date": "2026-12-20",
    "subreddit": "lowereastside",
    "title": "Things to do on the Lower East Side this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 14,
+   "score": 12,
    "comments": 0,
    "url": "https://www.reddit.com/r/lowereastside/comments/1yppslx/things_to_do_on_the_lower_east_side_this_week_mon/",
    "venues_mentioned": [
@@ -266,7 +344,7 @@
    "date": "2026-12-20",
    "subreddit": "Bushwick",
    "title": "Things to do in Bushwick this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 42,
+   "score": 46,
    "comments": 13,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ypol55/things_to_do_in_bushwick_this_week_mon_dec_21_sun/",
    "venues_mentioned": [
@@ -291,7 +369,7 @@
    "date": "2026-12-20",
    "subreddit": "Bushwick",
    "title": "Don't Miss the Last Show of 2026 at Bibblebash in Bushwick with Liz Miele. Tuesday 12/22. 7pm. Free and BYOB so actually free.",
-   "score": 4,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1yp5k7a/dont_miss_the_last_show_of_2026_at_bibblebash_in/",
    "venues_mentioned": [
@@ -337,7 +415,7 @@
    "date": "2026-12-20",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 17,
+   "score": 18,
    "comments": 7,
    "url": "https://www.reddit.com/r/crownheights/comments/1yppfvf/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -361,7 +439,7 @@
    "date": "2026-12-20",
    "subreddit": "BedStuy",
    "title": "Things to do in Bed-Stuy this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 15,
+   "score": 17,
    "comments": 0,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ypo5zf/things_to_do_in_bedstuy_this_week_mon_dec_21_sun/",
    "venues_mentioned": [
@@ -384,7 +462,7 @@
    "date": "2026-12-20",
    "subreddit": "ridgewood",
    "title": "Things to do in Ridgewood this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 36,
+   "score": 37,
    "comments": 3,
    "url": "https://www.reddit.com/r/ridgewood/comments/1ypofav/things_to_do_in_ridgewood_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -455,7 +533,7 @@
    "date": "2026-12-19",
    "subreddit": "nycComedy",
    "title": "Comedy Show 12/27 @ QED",
-   "score": 1,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yob193/comedy_show_1227_qed/",
    "venues_mentioned": [],
@@ -471,7 +549,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Stand Up Comedies in Astoria recs",
-   "score": 4,
+   "score": 5,
    "comments": 3,
    "url": "https://www.reddit.com/r/astoria/comments/1yozn3e/stand_up_comedies_in_astoria_recs/",
    "venues_mentioned": [],
@@ -503,7 +581,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Comedy Show 12/27 @ QED",
-   "score": 12,
+   "score": 15,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1yoaxuj/comedy_show_1227_qed/",
    "venues_mentioned": [],
@@ -539,7 +617,7 @@
    "date": "2026-12-19",
    "subreddit": "parkslope",
    "title": "surf music extravaganza at young ethel's tonight (sat 12/19), 9pm to midnight, cover TBA",
-   "score": 3,
+   "score": 4,
    "comments": 2,
    "url": "https://www.reddit.com/r/parkslope/comments/1yorehk/surf_music_extravaganza_at_young_ethels_tonight/",
    "venues_mentioned": [
@@ -578,7 +656,7 @@
    "date": "2026-12-18",
    "subreddit": "ridgewood",
    "title": "Drag poetry show Sunday in Ridgewood",
-   "score": 1,
+   "score": 0,
    "comments": 0,
    "url": "https://www.reddit.com/r/ridgewood/comments/1ynwcof/drag_poetry_show_sunday_in_ridgewood/",
    "venues_mentioned": [],
@@ -693,7 +771,7 @@
    "date": "2026-12-17",
    "subreddit": "Greenpoint",
    "title": "Local Comedy 12/17",
-   "score": 4,
+   "score": 2,
    "comments": 0,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ymqium/local_comedy_1217/",
    "venues_mentioned": [
@@ -787,7 +865,7 @@
    "date": "2026-12-16",
    "subreddit": "Bushwick",
    "title": "Free Philosophy Discussion tonight 630pm in bushwick on Plato's Republic",
-   "score": 8,
+   "score": 9,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ymau6r/free_philosophy_discussion_tonight_630pm_in/",
    "venues_mentioned": [
@@ -1131,7 +1209,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Bret Raybould Headlines Bibblebash this week on the Bed Stuy / Bushwick border 12/15 at 7pm (Halsey J area). Free Show. Really it's free! Why won't anyone believe me?! Not even drinks sold. Buy whatever at the deli across the street. Bring whatever as long as it doesn't smoke inside. Yes! No meth.",
-   "score": 3,
+   "score": 2,
    "comments": 1,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykzgfi/bret_raybould_headlines_bibblebash_this_week_on/",
    "venues_mentioned": [
@@ -1154,7 +1232,7 @@
    "date": "2026-12-14",
    "subreddit": "BedStuy",
    "title": "Free Poetry , Literary and Performance Open Mic 630pm tonight!",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ykpcbo/free_poetry_literary_and_performance_open_mic/",
    "venues_mentioned": [],
@@ -1230,7 +1308,7 @@
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "New Comedy Show and Open Mic in Bayside, Queens",
-   "score": 5,
+   "score": 6,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjvr5k/new_comedy_show_and_open_mic_in_bayside_queens/",
    "venues_mentioned": [],
@@ -1246,7 +1324,7 @@
    "date": "2026-12-13",
    "subreddit": "nycComedy",
    "title": "Untopical Comedy",
-   "score": 4,
+   "score": 5,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycComedy/comments/1yjmmnt/untopical_comedy/",
    "venues_mentioned": [
@@ -1282,7 +1360,7 @@
    "date": "2026-12-13",
    "subreddit": "astoria",
    "title": "Things to do in Astoria this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 16,
+   "score": 15,
    "comments": 4,
    "url": "https://www.reddit.com/r/astoria/comments/1yk1oz2/things_to_do_in_astoria_this_week_mon_dec_14_sun/",
    "venues_mentioned": [
@@ -1356,7 +1434,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 34,
+   "score": 32,
    "comments": 5,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -1379,7 +1457,7 @@
    "date": "2026-12-13",
    "subreddit": "crownheights",
    "title": "TONIGHT! Free Comedy at Bar Bayeux",
-   "score": 7,
+   "score": 6,
    "comments": 0,
    "url": "https://www.reddit.com/r/crownheights/comments/1yk218x/tonight_free_comedy_at_bar_bayeux/",
    "venues_mentioned": [
@@ -1429,42 +1507,6 @@
    "free": false,
    "new_since_last_run": false,
    "excerpt": ""
-  },
-  {
-   "id": "1yimnii",
-   "date": "2026-12-11",
-   "subreddit": "nycevents",
-   "title": "FREE Comedy/Variety Show in Brooklyn on Sunday!!!",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yimnii/free_comedyvariety_show_in_brooklyn_on_sunday/",
-   "venues_mentioned": [],
-   "when_mentioned": "Sunday",
-   "time_mentioned": "8pm",
-   "links": [
-    "https://www.eventbrite.com/e/sunday-shuffle-tickets-2005484082878"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Comedian **Brandon Collins** of Drunk Black History and Comedy Outliers hosts this FREE, unpredictable variety show that features comics, storytellers, performing artists, 2026 trivia, and much more! **Featuring performances by:** Gastor Almonte (Don't Tell Comedy) Ophira Eisenbe"
-  },
-  {
-   "id": "1yimmom",
-   "date": "2026-12-11",
-   "subreddit": "nycevents",
-   "title": "FREE Comedy/Variety Show on Sunday in Brooklyn!",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yimmom/free_comedyvariety_show_on_sunday_in_brooklyn/",
-   "venues_mentioned": [],
-   "when_mentioned": "Sunday in Brooklyn",
-   "time_mentioned": "8pm",
-   "links": [
-    "https://www.eventbrite.com/e/sunday-shuffle-tickets-2005484082878"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Comedian **Brandon Collins** of Drunk Black History and Comedy Outliers hosts this FREE, unpredictable variety show that features comics, storytellers, performing artists, 2026 trivia, and much more! **Featuring performances by:** Gastor Almonte (Don't Tell Comedy) Ophira Eisenbe"
   }
  ]
 }

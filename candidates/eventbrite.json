@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-25T11:02:13.342Z",
+ "retrieved_at": "2026-12-26T11:01:53.172Z",
  "note": "Leads from Eventbrite organizer pages of registered rooms. Open the event page before adding a pick; artwork needs a POSTER-SOURCES record.",
  "organizers": [
   {
@@ -100,82 +100,6 @@
   }
  ],
  "events": [
-  {
-   "venue": "Comic Strip Live",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
-   "title": "Harrison Greenbaum, Mike Yard, Nick Griffin!",
-   "date": "2026-12-25",
-   "time": "8pm",
-   "starts_at": "2026-12-25T20:00:00-05:00",
-   "ends_at": "2026-12-25",
-   "location_name": "Comic Strip Live",
-   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
-   "price_from": 25.71,
-   "url": "https://www.eventbrite.com/e/harrison-greenbaum-mike-yard-nick-griffin-tickets-2005162151974",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198414784%2F136153380524%2F1%2Foriginal.20261120-200922?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.491&fp-y=0.169&s=58a8b1f76323daba156a43b14a20fa6c",
-   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
-   "venue_name_matches": true,
-   "already_a_pick": true,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "The Prime Time Show at Flop House | Stand-Up Comedy in Williamsburg",
-   "date": "2026-12-25",
-   "time": "8pm",
-   "starts_at": "2026-12-25T20:00:00-05:00",
-   "ends_at": "2026-12-25T21:30:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 7.18,
-   "url": "https://www.eventbrite.com/e/the-prime-time-show-at-flop-house-stand-up-comedy-in-williamsburg-tickets-2005436682101",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187515756%2F369144123539%2F1%2Foriginal.20260623-211226?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=12aaf8d6970088698166439988134958",
-   "description": "Flop House Comedy Club, Williamsburg · 8:00–9:30pm · 362 Grand St, Brooklyn. Featuring comics seen on Netflix, HBO, and Comedy Central.",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "The Late Show at Flop House | Stand-Up Comedy in Williamsburg",
-   "date": "2026-12-25",
-   "time": "9:30pm",
-   "starts_at": "2026-12-25T21:30:00-05:00",
-   "ends_at": "2026-12-25T23:00:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 23.18,
-   "url": "https://www.eventbrite.com/e/the-late-show-at-flop-house-stand-up-comedy-in-williamsburg-tickets-2005436683104",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187517859%2F369144123539%2F1%2Foriginal.20260623-214301?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=106f0378524fc8c23117677e1654d7ee",
-   "description": "Flop House Comedy Club, Williamsburg · 9:30pm - 11pm · 362 Grand St, Brooklyn",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Flop House Comedy",
-   "neighborhood": "Williamsburg",
-   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
-   "title": "After Hours at Flop House | Late-Night Stand-Up Comedy in Williamsburg",
-   "date": "2026-12-25",
-   "time": "11pm",
-   "starts_at": "2026-12-25T23:00:00-05:00",
-   "ends_at": "2026-12-26T00:30:00-05:00",
-   "location_name": "362 Grand St",
-   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
-   "price_from": 12.51,
-   "url": "https://www.eventbrite.com/e/after-hours-at-flop-house-late-night-stand-up-comedy-in-williamsburg-tickets-2005436696143",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188127831%2F369144123539%2F1%2Foriginal.20260703-005757?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=efc24b9c480b9a31029113fc5f7d9f88",
-   "description": "Flop House Comedy Club, Williamsburg · 11:00pm–[12:30am] · 362 Grand St, Brooklyn Rapid-fire, late-night, only $10, Surprise lineup.",
-   "venue_name_matches": false,
-   "already_a_pick": false,
-   "seen_before": true
-  },
   {
    "venue": "Flop House Comedy",
    "neighborhood": "Williamsburg",
@@ -307,25 +231,6 @@
    "description": "Flop House Comedy Club, Williamsburg · 9:30pm - 11pm · 362 Grand St, Brooklyn, featuring comics seen on Netflix, HBO, and Comedy Central.",
    "venue_name_matches": false,
    "already_a_pick": false,
-   "seen_before": true
-  },
-  {
-   "venue": "Upper East Side Comedy Club",
-   "neighborhood": "Upper East Side",
-   "organizer": "https://www.eventbrite.com/o/121391640642",
-   "title": "Funny People Live Presents: Late Night Stand-Up NYC | Comedy on the Upper East Side",
-   "date": "2026-12-26",
-   "time": "10pm",
-   "starts_at": "2026-12-26T22:00:00-05:00",
-   "ends_at": "2026-12-26T23:30:00-05:00",
-   "location_name": "Upper East Side Comedy Club at Bedford Falls, NYC",
-   "location_address": "206 E 67th St, New York, NY 10065, New York",
-   "price_from": 12,
-   "url": "https://www.eventbrite.com/e/funny-people-live-presents-late-night-stand-up-nyc-comedy-on-the-upper-east-side-tickets-2004491896221",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200321073%2F156982928809%2F1%2Foriginal.20261223-175238?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f4f6da2c0ab862725969bc1ff3091216",
-   "description": "Featuring James Mwaura (Don't Tell Comedy), Sam Rubinoff (Are You Garbage), Daniel Speiser (New York Comedy Club) & Many More!",
-   "venue_name_matches": true,
-   "already_a_pick": true,
    "seen_before": true
   },
   {
@@ -766,6 +671,25 @@
    "seen_before": true
   },
   {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "OnlyFriends",
+   "date": "2026-12-30",
+   "time": "8pm",
+   "starts_at": "2026-12-30T20:00:00-05:00",
+   "ends_at": "2026-12-30T21:30:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 12.51,
+   "url": "https://www.eventbrite.com/e/onlyfriends-tickets-2005822867191",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187482940%2F369144123539%2F1%2Foriginal.20260623-144436?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1280%2C640&s=c4421b1c769fa7a65206a8d15d9d4cd7",
+   "description": "A comedy showcase where comedians try their new material on their friends.",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
+  },
+  {
    "venue": "Club Cumming",
    "neighborhood": "East Village",
    "organizer": "https://www.eventbrite.com/o/33126418015",
@@ -802,6 +726,25 @@
    "venue_name_matches": true,
    "already_a_pick": true,
    "seen_before": true
+  },
+  {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "Grapevine Comedy - NYC Stand Up",
+   "date": "2026-12-30",
+   "time": "9:31pm",
+   "starts_at": "2026-12-30T21:31:00-05:00",
+   "ends_at": "2026-12-30T23:00:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 12.51,
+   "url": "https://www.eventbrite.com/e/grapevine-comedy-nyc-stand-up-tickets-2005822889257",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188394340%2F369144123539%2F1%2Foriginal.20260707-184751?w=940&auto=format%2Ccompress&q=75&sharp=10&s=38a31e051ad7f3832eb29415882a480b",
+   "description": "Step into the heart of Williamsburg every Wednesday night for Grapevine Comedy, where the city’s brightest up-and-coming comedians mix it up",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Union Hall",
@@ -973,6 +916,25 @@
    "venue_name_matches": false,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Flop House Comedy",
+   "neighborhood": "Williamsburg",
+   "organizer": "https://www.eventbrite.com/o/flop-house-comedy-74484939183",
+   "title": "Brownie Points Comedy Show",
+   "date": "2026-12-31",
+   "time": "9:30pm",
+   "starts_at": "2026-12-31T21:30:00-05:00",
+   "ends_at": "2026-12-31T23:00:00-05:00",
+   "location_name": "362 Grand St",
+   "location_address": "362 Grand Street, Brooklyn, NY 11211, Brooklyn",
+   "price_from": 23.18,
+   "url": "https://www.eventbrite.com/e/brownie-points-comedy-show-tickets-2005822908314",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187941492%2F369144123539%2F1%2Foriginal.20260630-181100?w=940&auto=format%2Ccompress&q=75&sharp=10&s=f470c125c32133aa24583910e7143a18",
+   "description": "A hilarious line up of the funniest comedians of color in New York City",
+   "venue_name_matches": false,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Comic Strip Live",
@@ -1200,7 +1162,7 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1276,7 +1238,7 @@
    "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
    "venue_name_matches": true,
    "already_a_pick": false,
-   "seen_before": false
+   "seen_before": true
   },
   {
    "venue": "Upper East Side Comedy Club",
@@ -1315,6 +1277,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Comic Strip Live",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/comic-strip-live-comedy-club-8100188167",
+   "title": "DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel, & more!",
+   "date": "2027-01-03",
+   "time": "8pm",
+   "starts_at": "2027-01-03T20:00:00-05:00",
+   "ends_at": "2027-01-03",
+   "location_name": "Comic Strip Live",
+   "location_address": "1568 2nd Ave, New York, NY 10028, New York",
+   "price_from": 25.71,
+   "url": "https://www.eventbrite.com/e/df-sweedler-matt-pavich-caroline-hanes-al-lubel-more-tickets-2007526007329",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200175269%2F136153380524%2F1%2Foriginal.20261220-202525?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=895405615111bde312ccd7b6049a18cd",
+   "description": "Be part of history, celebrating 50 years of Comedy at the World Comic Strip! Comedians from, HBO, The Tonight Show, SNL & More ~",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Union Hall",
@@ -1543,6 +1524,25 @@
    "venue_name_matches": true,
    "already_a_pick": false,
    "seen_before": true
+  },
+  {
+   "venue": "Upper East Side Comedy Club",
+   "neighborhood": "Upper East Side",
+   "organizer": "https://www.eventbrite.com/o/121391640642",
+   "title": "Funny People Live Presents: Late Night Stand-Up NYC | Friday Comedy on the Upper East Side",
+   "date": "2027-01-08",
+   "time": "10pm",
+   "starts_at": "2027-01-08T22:00:00-05:00",
+   "ends_at": "2027-01-08T23:30:00-05:00",
+   "location_name": "Upper East Side Comedy Club at Bedford Falls, NYC",
+   "location_address": "206 E 67th St, New York, NY 10065, New York",
+   "price_from": 12,
+   "url": "https://www.eventbrite.com/e/funny-people-live-presents-late-night-stand-up-nyc-friday-comedy-on-the-upper-east-side-tickets-2006076421579",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199318831%2F156982928809%2F1%2Foriginal.20261207-083350?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=76aba9dff1c55e1ad385357bcc9875d0",
+   "description": "Funny People Live presents stand-up at Upper East Side Comedy Club. Lineup coming soon: NYC's best comics from Netflix, HBO & more!",
+   "venue_name_matches": true,
+   "already_a_pick": false,
+   "seen_before": false
   },
   {
    "venue": "Don't Tell Mama",
