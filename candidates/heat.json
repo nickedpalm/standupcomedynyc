@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-12-25T09:21:15.525Z",
+ "generated_at": "2026-12-26T09:20:04.344Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
+  {
+   "id": "yurie-collins-nycc-2027-01-06",
+   "title": "Yurie Collins: People Different",
+   "venue": "New York Comedy Club (Upper West Side)",
+   "date": "2027-01-06",
+   "heat": 100,
+   "demand": "sold_out",
+   "availability": "SoldOut",
+   "second_show": false,
+   "performer": "Yurie Collins",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "sold out on the ticket page"
+   ]
+  },
   {
    "id": "gavin-matts-failure-union-hall-2027-01-06",
    "title": "Gavin Matts: (failure)",
@@ -30,14 +46,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11196,
-    "views_prior_30d": 13243,
-    "change": -15
+    "views_30d": 11020,
+    "views_prior_30d": 13291,
+    "change": -17
    },
    "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 373 views a day"
+    "Wikipedia: 367 views a day"
    ]
   },
   {
@@ -132,73 +148,15 @@
    "performer": "Dan Naturman",
    "wikipedia": {
     "title": "Dan Naturman",
-    "views_30d": 305,
-    "views_prior_30d": 271,
-    "change": 13
+    "views_30d": 299,
+    "views_prior_30d": 279,
+    "change": 7
    },
    "reddit": null,
    "reasons": [
     "tickets available",
-    "5 listings this month"
+    "7 listings this month"
    ]
-  },
-  {
-   "id": "kosher-chinese-st-marks-2026-12-25",
-   "title": "Kosher Chinese – A Christmas Comedy Show!",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-25",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "harrison-greenbaum-mike-yard-nick-griffin-comic-strip-2026-12-25",
-   "title": "Harrison Greenbaum, Mike Yard, Nick Griffin",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-25",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "friday-night-laughs-st-marks-2026-12-25",
-   "title": "Friday Night Laughs Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-25",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "late-night-speakeasy-comedy-show-st-marks-2026-12-25",
-   "title": "Late Night Speakeasy Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-25",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "prime-time-comedy-show-st-marks-2026-12-26",
@@ -229,6 +187,22 @@
    "reasons": []
   },
   {
+   "id": "friendship-comedy-night-tipsy-village-2026-12-26",
+   "title": "Friendship Comedy Night",
+   "venue": "Tipsy Village",
+   "date": "2026-12-26",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "primetime-comedy-show-grisly-pear-2026-12-26",
    "title": "8PM Primetime Comedy Show at The Grisly Pear Greenwich Village",
    "venue": "The Grisly Pear",
@@ -246,6 +220,22 @@
    "id": "stand-up-comedy-nyc-top-comedians-upper-east-side-2026-12-26",
    "title": "Stand-Up Comedy NYC | Top Comedians on the Upper East Side",
    "venue": "Upper East Side Comedy Club",
+   "date": "2026-12-26",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "hahaholidays-comedy-show-mvmnt-studio-2026-12-26",
+   "title": "HaHaHolidays Comedy Show: Get Your Last Laugh of the Year!",
+   "venue": "The Mvmnt Studio",
    "date": "2026-12-26",
    "heat": 0,
    "demand": null,
@@ -279,20 +269,32 @@
    "date": "2026-12-26",
    "heat": 0,
    "demand": null,
-   "availability": "InStock",
+   "availability": null,
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
+   "reasons": []
   },
   {
    "id": "saturday-late-night-comedy-st-marks-2026-12-26",
    "title": "Saturday Late Night Comedy",
    "venue": "St. Marks Comedy Club",
    "date": "2026-12-26",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "period-between-xmas-and-new-years-qed-astoria-2026-12-27",
+   "title": "The \"Period Between Xmas and New Years Where No One Knows What Day or Time It Is\" Comedy Show",
+   "venue": "QED Astoria",
+   "date": "2026-12-27",
    "heat": 0,
    "demand": null,
    "availability": null,
@@ -611,6 +613,22 @@
    "reasons": []
   },
   {
+   "id": "merlesque-how-an-adult-woman-became-a-mermaid-caveat-2026-12-30",
+   "title": "Merlesque: How an Adult Woman Became a Mermaid",
+   "venue": "Caveat",
+   "date": "2026-12-30",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "pregame-littlefield-2026-12-31",
    "title": "Pregame: A NYE Comedy Show Before Your Other Plans",
    "venue": "Littlefield",
@@ -710,6 +728,22 @@
    "availability": "InStock",
    "second_show": false,
    "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "zach-schiffman-flight-risk-union-hall-2027-01-02",
+   "title": "Zach Schiffman: FLIGHT RISK",
+   "venue": "Union Hall",
+   "date": "2027-01-02",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Zach Schiffman",
    "wikipedia": null,
    "reddit": null,
    "reasons": [
@@ -819,23 +853,25 @@
    "reasons": []
   },
   {
-   "id": "yurie-collins-nycc-2027-01-06",
-   "title": "Yurie Collins: People Different",
-   "venue": "New York Comedy Club (Upper West Side)",
-   "date": "2027-01-06",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Yurie Collins",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
    "id": "cold-plunge-kurt-braunohler-union-hall-2027-01-06",
    "title": "Cold Plunge with Kurt Braunohler",
    "venue": "Union Hall",
+   "date": "2027-01-06",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "the-comedy-king-gabriel-gara-lonning-littlefield-2027-01-06",
+   "title": "The Comedy, King! by Gabriel Gara Lonning",
+   "venue": "Littlefield",
    "date": "2027-01-06",
    "heat": 0,
    "demand": null,
@@ -1393,9 +1429,9 @@
    "reasons": []
   },
   {
-   "id": "congrats-on-not-killing-yourself-caveat-2027-01-23",
-   "title": "Congrats On Not Killing Yourself!",
-   "venue": "Caveat",
+   "id": "st-marks-saturdays-comedy-show-st-marks-2027-01-23",
+   "title": "St Marks Saturdays Comedy Show",
+   "venue": "St. Marks Comedy Club",
    "date": "2027-01-23",
    "heat": 0,
    "demand": null,
@@ -1407,56 +1443,10 @@
    "reasons": []
   },
   {
-   "id": "jonathan-van-halem-special-taping-union-hall-2027-01-24",
-   "title": "Jonathan van Halem Special Taping",
-   "venue": "Union Hall",
-   "date": "2027-01-24",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "gorge-night-jake-cornell-club-cumming-2027-01-27",
-   "title": "Gorge Night with Jake Cornell",
-   "venue": "Club Cumming",
-   "date": "2027-01-27",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "peter-and-friends-st-marks-2027-02-06",
-   "title": "Peter & Friends Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2027-02-06",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "tony-dabas-st-marks-2027-02-21",
-   "title": "Tony Dabas (Tony D Comedy Tour)",
-   "venue": "St. Marks Comedy Club",
-   "date": "2027-02-21",
+   "id": "congrats-on-not-killing-yourself-caveat-2027-01-23",
+   "title": "Congrats On Not Killing Yourself!",
+   "venue": "Caveat",
+   "date": "2027-01-23",
    "heat": 0,
    "demand": null,
    "availability": null,
@@ -1515,6 +1505,22 @@
    ]
   },
   {
+   "id": "jonathan-van-halem-special-taping-union-hall-2027-01-24",
+   "title": "Jonathan van Halem Special Taping",
+   "venue": "Union Hall",
+   "date": "2027-01-24",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "cliff-hanger-caveat-2027-01-25",
    "title": "Cliff Hanger",
    "venue": "Caveat",
@@ -1531,10 +1537,54 @@
    ]
   },
   {
+   "id": "3-monday-night-standup-st-marks-2027-01-25",
+   "title": "$3 Monday Night StandUp Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-25",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "critical-thinking-club-caveat-2027-01-26",
    "title": "The Critical Thinking Club",
    "venue": "Caveat",
    "date": "2027-01-26",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "gong-show-robert-punchur-st-marks-2027-01-26",
+   "title": "The Gong Show - Hosted by Robert Punchur",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-01-26",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "gorge-night-jake-cornell-club-cumming-2027-01-27",
+   "title": "Gorge Night with Jake Cornell",
+   "venue": "Club Cumming",
+   "date": "2027-01-27",
    "heat": 0,
    "demand": null,
    "availability": "InStock",
@@ -1561,64 +1611,6 @@
    "reasons": [
     "tickets available"
    ]
-  },
-  {
-   "id": "deep-cuts-caveat-2027-01-29",
-   "title": "Deep Cuts",
-   "venue": "Caveat",
-   "date": "2027-01-29",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Deep Cuts",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "st-marks-saturdays-comedy-show-st-marks-2027-01-23",
-   "title": "St Marks Saturdays Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2027-01-23",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "3-monday-night-standup-st-marks-2027-01-25",
-   "title": "$3 Monday Night StandUp Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2027-01-25",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "gong-show-robert-punchur-st-marks-2027-01-26",
-   "title": "The Gong Show - Hosted by Robert Punchur",
-   "venue": "St. Marks Comedy Club",
-   "date": "2027-01-26",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "irl-comedy-show-st-marks-2027-01-28",
@@ -1663,6 +1655,22 @@
    "reasons": []
   },
   {
+   "id": "deep-cuts-caveat-2027-01-29",
+   "title": "Deep Cuts",
+   "venue": "Caveat",
+   "date": "2027-01-29",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Deep Cuts",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "late-night-speakeasy-st-marks-2027-01-29",
    "title": "Late Night Speakeasy Comedy Show",
    "venue": "St. Marks Comedy Club",
@@ -1677,58 +1685,26 @@
    "reasons": []
   },
   {
-   "id": "the-comedy-king-gabriel-gara-lonning-littlefield-2027-01-06",
-   "title": "The Comedy, King! by Gabriel Gara Lonning",
-   "venue": "Littlefield",
-   "date": "2027-01-06",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "zach-schiffman-flight-risk-union-hall-2027-01-02",
-   "title": "Zach Schiffman: FLIGHT RISK",
-   "venue": "Union Hall",
-   "date": "2027-01-02",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Zach Schiffman",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "hahaholidays-comedy-show-mvmnt-studio-2026-12-26",
-   "title": "HaHaHolidays Comedy Show: Get Your Last Laugh of the Year!",
-   "venue": "The Mvmnt Studio",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "merlesque-how-an-adult-woman-became-a-mermaid-caveat-2026-12-30",
-   "title": "Merlesque: How an Adult Woman Became a Mermaid",
+   "id": "disarming-humor-caveat-2027-01-30",
+   "title": "Disarming Humor: Can Comedy Save the World?",
    "venue": "Caveat",
-   "date": "2026-12-30",
+   "date": "2027-01-30",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Disarming Humor",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "chinese-american-dream-rachel-yu-caveat-2027-01-30",
+   "title": "The Chinese American Dream by Rachel Yu",
+   "venue": "Caveat",
+   "date": "2027-01-30",
    "heat": 0,
    "demand": null,
    "availability": "InStock",
@@ -1741,10 +1717,10 @@
    ]
   },
   {
-   "id": "friendship-comedy-night-tipsy-village-2026-12-26",
-   "title": "Friendship Comedy Night",
-   "venue": "Tipsy Village",
-   "date": "2026-12-26",
+   "id": "tom-van-horn-carla-oakerson-monroe-martin-mick-thomas-comic-strip-2027-01-30",
+   "title": "Tom Van Horn, Carla Oakerson, Monroe Martin, Mick Thomas, & Jason Salmon",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-30",
    "heat": 0,
    "demand": null,
    "availability": "InStock",
@@ -1757,10 +1733,128 @@
    ]
   },
   {
-   "id": "period-between-xmas-and-new-years-qed-astoria-2026-12-27",
-   "title": "The \"Period Between Xmas and New Years Where No One Knows What Day or Time It Is\" Comedy Show",
-   "venue": "QED Astoria",
-   "date": "2026-12-27",
+   "id": "comedy-after-dark-eastville-2027-01-30",
+   "title": "Comedy After Dark at Eastville Comedy Club",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-01-30",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "group-therapy-caveat-2027-01-31",
+   "title": "Group Therapy",
+   "venue": "Caveat",
+   "date": "2027-01-31",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Group Therapy",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "freshly-squeezed-eastville-2027-01-31",
+   "title": "Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-01-31",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "df-sweedler-tobin-miller-carla-oakerson-comic-strip-2027-01-31",
+   "title": "DF Sweedler, Tobin Miller, Carla Oakerson, & more",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-31",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "runnin-it-eastville-2027-02-02",
+   "title": "Runnin' It",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-02",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "next-slide-please-caveat-2027-02-03",
+   "title": "Next Slide Please",
+   "venue": "Caveat",
+   "date": "2027-02-03",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Next Slide Please",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "east-side-comedy-night-gotham-2027-02-03",
+   "title": "East Side Comedy Night!",
+   "venue": "Gotham Comedy Club",
+   "date": "2027-02-03",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "peter-and-friends-st-marks-2027-02-06",
+   "title": "Peter & Friends Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-06",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "tony-dabas-st-marks-2027-02-21",
+   "title": "Tony Dabas (Tony D Comedy Tour)",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-21",
    "heat": 0,
    "demand": null,
    "availability": null,
