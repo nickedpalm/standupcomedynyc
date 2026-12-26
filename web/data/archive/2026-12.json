@@ -4545,5 +4545,28 @@
   "demand": null,
   "demand_checked": "2026-12-25",
   "archived_at": "2026-12-26"
+ },
+ {
+  "id": "prime-time-comedy-show-st-marks-2026-12-26",
+  "title": "Prime Time Comedy Show",
+  "date": "2026-12-26",
+  "starts_at": "2026-12-26T16:30:00-05:00",
+  "ends_at": "2026-12-26T18:00:00-05:00",
+  "end_time_confirmed": true,
+  "time_label": "4:30pm · doors 4pm",
+  "venue": "St. Marks Comedy Club",
+  "neighborhood": "East Village",
+  "price_amount": 14,
+  "price_label": "$14.00 after fees (ticket $12 + service $2)",
+  "ticket_url": "https://www.stmarkscomedy.com/shows/prime-time-comedy-show-2026-12-26-b9e77f07",
+  "source_url": "https://www.stmarkscomedy.com/shows/prime-time-comedy-show-2026-12-26-b9e77f07",
+  "verified_at": "2026-11-21",
+  "description": "The day after Christmas gets a 4:30 show that is over by six, so the East Village is still yours for the rest of the night, and the ticket comes to $14 with the fee already in.",
+  "tier": "special",
+  "featured": false,
+  "poster": null,
+  "demand": null,
+  "demand_checked": "2026-12-26",
+  "archived_at": "2026-12-26"
  }
 ]

@@ -13,47 +13,46 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey Avery.
 
-## Week 1: Dec 26 to Jan 1 — 41 picks — 25 without artwork · 35 Eventbrite leads not yet reviewed
+## Week 1: Dec 26 to Jan 1 — 40 picks — 10 without artwork · 35 Eventbrite leads not yet reviewed
 
-- Sat Dec 26 4:30pm · doors 4pm — **Prime Time Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Sat Dec 26 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
+- Sat Dec 26 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
 - Sat Dec 26 7pm — **Friendship Comedy Night** at Tipsy Village
 - Sat Dec 26 8pm — **8PM Primetime Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Sat Dec 26 8pm · doors 7:30pm — **Stand-Up Comedy NYC | Top Comedians on the Upper East Side** at Upper East Side Comedy Club
 - Sat Dec 26 8:15pm · doors 7:30pm — **HaHaHolidays Comedy Show: Get Your Last Laugh of the Year!** at The Mvmnt Studio
-- Sat Dec 26 8:30pm · doors 8pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
+- Sat Dec 26 8:30pm · doors 8pm — **Speakeasy Saturday Night** at St. Marks Comedy Club
 - Sat Dec 26 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club
-- Sat Dec 26 10:30pm · doors 10pm — **Saturday Late Night Comedy** at St. Marks Comedy Club · NO ARTWORK
+- Sat Dec 26 10:30pm · doors 10pm — **Saturday Late Night Comedy** at St. Marks Comedy Club
 - Sun Dec 27 5pm — **The "Period Between Xmas and New Years Where No One Knows What Day or Time It Is" Comedy Show** at QED Astoria
-- Sun Dec 27 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Sun Dec 27 7:30pm · doors 7pm — **Sunday Funday Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Sun Dec 27 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club
+- Sun Dec 27 7:30pm · doors 7pm — **Sunday Funday Comedy Show** at St. Marks Comedy Club
 - Sun Dec 27 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Sun Dec 27 8pm — **Tom Van Horn, Marla Schultz, Harrison Greenbaum, & Kareem Green** at Comic Strip Live · NO ARTWORK
-- Sun Dec 27 9:30pm · doors 9pm — **Sunday Late Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Sun Dec 27 9:30pm · doors 9pm — **Sunday Late Comedy Show** at St. Marks Comedy Club
 - Mon Dec 28 7:30pm · doors 7pm — **Famous Last Words** at Union Hall
-- Mon Dec 28 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Mon Dec 28 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
 - Mon Dec 28 8pm — **Dan Naturman** at Comic Strip Live · NO ARTWORK
-- Mon Dec 28 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
+- Mon Dec 28 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
 - Tue Dec 29 7:30pm · doors 7pm — **PRETTY MAJOR Hosted by Jay Jurden** at Union Hall
-- Tue Dec 29 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
+- Tue Dec 29 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
 - Tue Dec 29 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Tue Dec 29 8pm · doors 7pm — **PERU FLORES: HANDLE WITH CARE** at Littlefield · NO ARTWORK
 - Tue Dec 29 8pm — **Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, & Mike Yard** at Comic Strip Live · NO ARTWORK
-- Tue Dec 29 9:30pm · doors 9pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club · NO ARTWORK
+- Tue Dec 29 9:30pm · doors 9pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club
 - Wed Dec 30 7pm · doors 6:30pm — **Grace Bahler's Braided** at Club Cumming
 - Wed Dec 30 7pm — **Stand-up Comedy Deluxe** at Punching Bag Comedy
-- Wed Dec 30 7:30pm · doors 7pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Wed Dec 30 7:30pm · doors 7pm — **Down Bad Comedy Show** at St. Marks Comedy Club
 - Wed Dec 30 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Wed Dec 30 8pm — **Wednesday Favs** at West Side Comedy Club
 - Wed Dec 30 8pm — **Sheba Mason, Jason Salmon, Vanessa Hollingshead, Jordan Rock, & more** at Comic Strip Live · NO ARTWORK
-- Wed Dec 30 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
+- Wed Dec 30 9:30pm · doors 9pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
 - Wed Dec 30 9:30pm · doors 9pm — **Merlesque: How an Adult Woman Became a Mermaid** at Caveat
-- Thu Dec 31 6:30pm · doors 6pm — **NYE PREGAME COMEDY SHOW** at St. Marks Comedy Club · NO ARTWORK · going fast · heat 25
+- Thu Dec 31 6:30pm · doors 6pm — **NYE PREGAME COMEDY SHOW** at St. Marks Comedy Club · going fast · heat 25
 - Thu Dec 31 7pm · doors 6pm — **Pregame: A NYE Comedy Show Before Your Other Plans** at Littlefield
 - Thu Dec 31 7:30pm · doors 7pm — **Best Year Ever** at Union Hall
 - Thu Dec 31 8pm — **NYE Comedy Show** at The Grisly Pear
 - Thu Dec 31 8pm · doors 7:30pm — **Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show** at Upper East Side Comedy Club · NO ARTWORK
-- Thu Dec 31 8:30pm · doors 8pm — **NYE PREGAME COMEDY SHOW** at St. Marks Comedy Club · NO ARTWORK · going fast · heat 25
+- Thu Dec 31 8:30pm · doors 8pm — **NYE PREGAME COMEDY SHOW** at St. Marks Comedy Club · going fast · heat 25
 - Thu Dec 31 10:30pm · doors 10pm — **NYE Countdown & Champagne Toast Comedy & AfterParty** at St. Marks Comedy Club
 - Fri Jan 1 6pm — **6PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 
@@ -67,7 +66,7 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
   - Sat Dec 26 11pm — Littlefield: Dancehall Forever at Littlefield · from $0 · has artwork
   - Sat Dec 26 11pm — After Hours at Flop House | Late-Night Stand-Up Comedy in Williamsburg at Flop House Comedy · from $12.51 · has artwork
 
-## Week 2: Jan 2 to Jan 8 — 22 picks — 7 without artwork · 21 Eventbrite leads not yet reviewed
+## Week 2: Jan 2 to Jan 8 — 22 picks — 6 without artwork · 21 Eventbrite leads not yet reviewed
 
 - Sat Jan 2 7pm · doors 6:30pm — **Tom D's Big New York Show** at Caveat
 - Sat Jan 2 7:30pm · doors 7pm — **Zach Schiffman: FLIGHT RISK** at Union Hall
@@ -75,7 +74,7 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
 - Sat Jan 2 9:30pm · doors 9pm — **A Night of Un-Topical Comedy** at Caveat
 - Sun Jan 3 4:30pm · doors 4pm — **Mira, I'm Just Sayin'** at Eastville Comedy Club
 - Sun Jan 3 6pm · doors 5:45pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
-- Sun Jan 3 8pm — **DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel, & more** at Comic Strip Live · NO ARTWORK
+- Sun Jan 3 8pm — **DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel, & more** at Comic Strip Live
 - Mon Jan 4 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
 - Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
@@ -102,7 +101,7 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
   - Sat Jan 2 11:59pm — Funny People Live Presents: MIDNIGHT MADNESS | Secret Lineup Late-Night Stand-Up at UESC at Upper East Side Comedy Club · from $13 · has artwork
   - Sun Jan 3 2:30pm — A Confessional Of A Recovering Catholic: The Musical at Caveat · from $18.76 · has artwork
 
-## Week 3: Jan 9 to Jan 15 — 19 picks — 7 without artwork · 5 Eventbrite leads not yet reviewed
+## Week 3: Jan 9 to Jan 15 — 19 picks — 6 without artwork · 5 Eventbrite leads not yet reviewed
 
 - Sat Jan 9 7pm · doors 6:30pm — **The Ocean Hates You! with Forrest Shaw** at Caveat
 - Sat Jan 9 7pm — **50FJ FEST: John F. O'Donnell Special Taping** at The Bell House · going fast · heat 25
@@ -120,7 +119,7 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
 - Wed Jan 13 7pm · doors 6:30pm — **Peer Revue** at Caveat
 - Thu Jan 14 7:30pm · doors 6:30pm — **Abby Govindan: Pushing 30** at The Bell House · NO ARTWORK
 - Thu Jan 14 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · NO ARTWORK · SOLD OUT · heat 100
-- Fri Jan 15 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Fri Jan 15 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club
 - Fri Jan 15 7:30pm — **Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade!** at The Bell House · NO ARTWORK
 - Fri Jan 15 7:30pm · doors 7pm · cocktail hour 6pm — **Plain Slice Comedy** at Fort Hamilton Distillery & Tasting Room
 
@@ -131,13 +130,13 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
   - Wed Jan 13 9pm — Review Mode with Carson Olshansky at Club Cumming · from $17.85 · has artwork
   - Fri Jan 15 7pm — Awkward Sex...And The City at Friends and Lovers · from $12.51 · has artwork
 
-## Week 4: Jan 16 to Jan 22 — 13 picks — 5 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 4: Jan 16 to Jan 22 — 13 picks — 2 without artwork · 1 Eventbrite lead not yet reviewed
 
 - Sat Jan 16 4pm · doors 3:15pm — **Afternoon Delight** at West Side Comedy Club
-- Sat Jan 16 8:30pm · doors 7:30pm — **Speakeasy Saturday Night** at St. Marks Comedy Club · NO ARTWORK
-- Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Sat Jan 16 8:30pm · doors 7:30pm — **Speakeasy Saturday Night** at St. Marks Comedy Club
+- Sun Jan 17 5:30pm · doors 4:30pm — **Down Bad Comedy Show** at St. Marks Comedy Club
 - Sun Jan 17 6pm · doors 5:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
-- Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
 - Tue Jan 19 7:30pm · doors 7pm — **BAGWORK with Ontonio Kareem** at Union Hall
 - Tue Jan 19 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Wed Jan 20 7pm · doors 6:15pm — **Mom Nights Out** at West Side Comedy Club
@@ -150,31 +149,31 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
   Leads to review:
   - Wed Jan 20 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
 
-## Week 5: Jan 23 to Jan 29 — 18 picks — 8 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 5: Jan 23 to Jan 29 — 18 picks — 2 without artwork · 1 Eventbrite lead not yet reviewed
 
 - Sat Jan 23 1:30pm · doors 1pm — **A Self-Watering Plant** at Caveat
-- Sat Jan 23 6:30pm · doors 5:30pm — **St Marks Saturdays Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Sat Jan 23 6:30pm · doors 5:30pm — **St Marks Saturdays Comedy Show** at St. Marks Comedy Club
 - Sat Jan 23 7pm · doors 6:30pm — **Congrats On Not Killing Yourself!** at Caveat
 - Sat Jan 23 9:30pm · doors 9pm — **Drunk Planet Earth** at Caveat
 - Sun Jan 24 2:30pm · doors 2pm — **Impossible New York Stories** at Caveat
 - Sun Jan 24 5pm · doors 4:30pm — **DYKE-POCALYPSE: a musical by Lesbian Boyband Sweet Princes** at Caveat
 - Sun Jan 24 7:30pm · doors 7pm — **Jonathan van Halem Special Taping** at Union Hall · NO ARTWORK
 - Mon Jan 25 7pm · doors 6:30pm — **Cliff Hanger** at Caveat
-- Mon Jan 25 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Mon Jan 25 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
 - Tue Jan 26 7pm · doors 6:30pm — **The Critical Thinking Club** at Caveat
-- Tue Jan 26 9:30pm · doors 8:30pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club · NO ARTWORK
+- Tue Jan 26 9:30pm · doors 8:30pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club
 - Wed Jan 27 7pm — **Gorge Night with Jake Cornell** at Club Cumming · NO ARTWORK
 - Wed Jan 27 7pm · doors 6:30pm — **Science Tonight! - Microscope Vs Telescope** at Caveat
 - Thu Jan 28 8:30pm · doors 8pm — **IRL Comedy Show** at St. Marks Comedy Club
-- Fri Jan 29 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club · NO ARTWORK
-- Fri Jan 29 8:30pm · doors 7:30pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Fri Jan 29 6:30pm · doors 5:30pm — **After Work Comedy Show** at St. Marks Comedy Club
+- Fri Jan 29 8:30pm · doors 7:30pm — **Friday Night Laughs Comedy Show** at St. Marks Comedy Club
 - Fri Jan 29 9:30pm · doors 9pm — **Deep Cuts** at Caveat
-- Fri Jan 29 10:30pm · doors 9:30pm — **Late Night Speakeasy Comedy Show** at St. Marks Comedy Club · NO ARTWORK
+- Fri Jan 29 10:30pm · doors 9:30pm — **Late Night Speakeasy Comedy Show** at St. Marks Comedy Club
 
   Leads to review:
   - Wed Jan 27 9pm — Love, Sex & Magic: Comedy Variety Show at Club Cumming · from $17.85 · has artwork
 
-## Week 6: Jan 30 to Feb 5 — 14 picks — 8 without artwork
+## Week 6: Jan 30 to Feb 5 — 14 picks — 4 without artwork
 
 - Sat Jan 30 4pm · doors 3:30pm — **Disarming Humor: Can Comedy Save the World?** at Caveat
 - Sat Jan 30 7pm · doors 6:30pm — **The Chinese American Dream by Rachel Yu** at Caveat
@@ -183,11 +182,11 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
 - Sun Jan 31 5pm · doors 4:30pm — **Group Therapy** at Caveat
 - Sun Jan 31 7pm · doors 6:30pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
 - Sun Jan 31 8pm — **DF Sweedler, Tobin Miller, Carla Oakerson, & more** at Comic Strip Live · NO ARTWORK
-- Mon Feb 1 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club · NO ARTWORK
+- Mon Feb 1 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
 - Tue Feb 2 8pm · doors 7:30pm — **Runnin' It** at Eastville Comedy Club
 - Wed Feb 3 7pm · doors 6:30pm — **Next Slide Please** at Caveat
 - Wed Feb 3 7pm · doors 6:15pm — **East Side Comedy Night!** at Gotham Comedy Club · NO ARTWORK
-- Thu Feb 4 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club · NO ARTWORK
-- Fri Feb 5 7pm · doors 6:30pm — **Immigrant Jam** at Caveat · NO ARTWORK
-- Fri Feb 5 8pm · doors 7pm — **CHURCH** at Littlefield · NO ARTWORK
+- Thu Feb 4 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
+- Fri Feb 5 7pm · doors 6:30pm — **Immigrant Jam** at Caveat
+- Fri Feb 5 8pm · doors 7pm — **CHURCH** at Littlefield
 

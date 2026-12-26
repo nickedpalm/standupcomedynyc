@@ -1,27 +1,5 @@
 [
  {
-  "id": "prime-time-comedy-show-st-marks-2026-12-26",
-  "title": "Prime Time Comedy Show",
-  "date": "2026-12-26",
-  "starts_at": "2026-12-26T16:30:00-05:00",
-  "ends_at": "2026-12-26T18:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "4:30pm · doors 4pm",
-  "venue": "St. Marks Comedy Club",
-  "neighborhood": "East Village",
-  "price_amount": 14,
-  "price_label": "$14.00 after fees (ticket $12 + service $2)",
-  "ticket_url": "https://www.stmarkscomedy.com/shows/prime-time-comedy-show-2026-12-26-b9e77f07",
-  "source_url": "https://www.stmarkscomedy.com/shows/prime-time-comedy-show-2026-12-26-b9e77f07",
-  "verified_at": "2026-11-21",
-  "description": "The day after Christmas gets a 4:30 show that is over by six, so the East Village is still yours for the rest of the night, and the ticket comes to $14 with the fee already in.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2026-12-26"
- },
- {
   "id": "a-true-york-st-marks-2026-12-26",
   "title": "A TRUE YORK COMEDY EXPERIENCE",
   "date": "2026-12-26",
@@ -39,7 +17,15 @@
   "description": "The Saturday night early show, out by eight so the rest of the holiday weekend is still ahead of you.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-26-5a00924a"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -176,7 +162,15 @@
   "description": "The room's Saturday house show at 8:30, with Tait Winston and the regulars on the bill.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/speakeasy-saturday-night-2026-12-26-1f843da4"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -229,7 +223,15 @@
   "description": "The 10:30 Saturday closer with the stacked house lineup, done by midnight.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/saturday-late-night-comedy-2026-12-26-677259f9"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -282,7 +284,15 @@
   "description": "The Sunday early show, and at $17 it is the cheapest of the Sunday slots the room runs.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2026-12-27-f1375beb"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -304,7 +314,15 @@
   "description": "The 7:30 Sunday slot with the room's regular Sunday crew, and the show is done by nine.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/sunday-funday-comedy-show-2026-12-27-88dd1b21"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -371,7 +389,15 @@
   "description": "Sunday Funday's crew plus Brandon Ledesma at 9:30 in the same East Village room, done by eleven, for $17 with fees and a two-drink minimum.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/sunday-late-comedy-show-2026-12-27-38414c9a"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -424,7 +450,15 @@
   "description": "Three dollars for the Monday night show, and it is the cheapest ticket the room sells all week.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2026-12-28-4863ff9e"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -469,7 +503,15 @@
   "description": "The Monday night slot with the stacked house lineup, out by eleven.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-28-9cd0a922"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -521,7 +563,15 @@
   "description": "The Tuesday night slot with the stacked house lineup, done by nine.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-29-5f5f384b"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -620,7 +670,15 @@
   "description": "Ten dollars for the 9:30 gong show in the St. Marks back room, where the audience decides how long each comic gets and the gong ends it.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2026-12-29-b5946fac"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -702,7 +760,15 @@
   "description": "The Wednesday seven-thirty in the East Village brick room, with a single drink minimum and the show over by nine.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2026-12-30-cc28e34d"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -800,7 +866,15 @@
   "description": "The last New Year’s Eve weeknight show in the brick room, over by eleven so there is still a night in front of you.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-30-0457de99"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -853,7 +927,15 @@
   "description": "The early New Year’s Eve show in the East Village brick room, done by eight so the countdown is still ahead of you.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/nye-pregame-comedy-show-2026-12-31-57f30b15"
+  },
   "demand": "going_fast",
   "demand_checked": "2026-12-26"
  },
@@ -990,7 +1072,15 @@
   "description": "The second New Year’s Eve pregame show in the same room, with time in it for the countdown after it.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/nye-pregame-comedy-show-2026-12-31-7f176812"
+  },
   "demand": "going_fast",
   "demand_checked": "2026-12-26"
  },
@@ -2113,7 +2203,16 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-26"
+  "demand_checked": "2026-12-26",
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/after-work-comedy-show-2027-01-15-dd77bb37"
+  }
  },
  {
   "id": "wait-wait-comedy-grab-bag-alzo-slade-bell-house-2027-01-15",
@@ -2220,7 +2319,16 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-26"
+  "demand_checked": "2026-12-26",
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/speakeasy-saturday-night-2027-01-16-507f2e07"
+  }
  },
  {
   "id": "down-bad-comedy-show-st-marks-2027-01-17",
@@ -2241,7 +2349,16 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-26"
+  "demand_checked": "2026-12-26",
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2027-01-17-83abed51"
+  }
  },
  {
   "id": "freshly-squeezed-eastville-2027-01-17",
@@ -2294,7 +2411,16 @@
   "featured": false,
   "demand": null,
   "demand_checked": "2026-12-26",
-  "verification_note": "Re-read the club's own show page on December 14: 7:30pm to 9:00pm, doors 6:30pm, checkout 1 x Ticket $1.00 plus Service Fee $2.00 for a $3.00 total with free popcorn, two-drink minimum, ages 18+. The old blurb called it the cheapest ticket we list, which the board contradicts - several upcoming picks are free - so it now sells what the page prints."
+  "verification_note": "Re-read the club's own show page on December 14: 7:30pm to 9:00pm, doors 6:30pm, checkout 1 x Ticket $1.00 plus Service Fee $2.00 for a $3.00 total with free popcorn, two-drink minimum, ages 18+. The old blurb called it the cheapest ticket we list, which the board contradicts - several upcoming picks are free - so it now sells what the page prints.",
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-01-18-31bb93eb"
+  }
  },
  {
   "id": "bagwork-with-ontonio-kareem-union-hall-2027-01-19",
@@ -2576,7 +2702,15 @@
   "description": "The East Village room's own Saturday early show, twelve dollars all-in at 6:30 so the night still has Friday-weekend hours left in it.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-01-23-defd284a"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -2772,7 +2906,15 @@
   "description": "Three dollars gets a Monday night set in the brick room at 12 St Marks Place, popcorn included, with the two-drink minimum on top.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-01-25-df853f46"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -2824,7 +2966,15 @@
   "description": "Robert Punchur's Gong Show, the late Tuesday slot where the room decides who goes on - ten dollars all-in for the format the club has run for years.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2027-01-26-0029d4c9"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -2929,7 +3079,15 @@
   "description": "The ten-dollar early Friday slot at 12 St Marks Place, done by eight so the weekend is still ahead of you.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/after-work-comedy-show-2027-01-29-16e1cb46"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -2951,7 +3109,15 @@
   "description": "The main Friday set at 12 St Marks Place - the stacked New York bill in the brick-walled room, with the two-drink minimum that buys the tab.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/friday-night-laughs-comedy-show-2027-01-29-b7ef9473"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -3003,7 +3169,15 @@
   "description": "The room's last slot, ten-thirty to midnight at 12 St Marks Place, for the people who decided the night's real start was after the dinner crowd left.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/late-night-speakeasy-comedy-show-2027-01-29-b361fedf"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -3323,7 +3497,15 @@
   "description": "Tony Dabas brings the tour into the East Village brick room for a Sunday in February, and the ticket is $44 all-in.",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/tony-dabas-tony-d-comedy-tour-2027-02-21-02384f6b"
+  },
   "demand": null,
   "demand_checked": "2026-12-26"
  },
@@ -3332,8 +3514,8 @@
   "title": "CHURCH",
   "date": "2027-02-05",
   "starts_at": "2027-02-05T20:00:00-05:00",
-  "ends_at": "2027-02-05T22:00:00-05:00",
-  "end_time_confirmed": false,
+  "ends_at": "2027-02-05T23:00:00-05:00",
+  "end_time_confirmed": true,
   "time_label": "8pm · doors 7pm",
   "venue": "Littlefield",
   "neighborhood": "Gowanus",
@@ -3344,7 +3526,15 @@
   "verified_at": "2026-12-26",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/church-littlefield-2027-02-05.jpg",
+   "alt": "CHURCH, the show's own flyer: the title in pink capitals, a comedian with a microphone at right, and the printed date 2.5.27 with Doors at 7pm and Show at 8pm.",
+   "credit": "Artwork: Littlefield",
+   "kind": "dated event flyer",
+   "width": 3012,
+   "height": 1498,
+   "source_url": "https://littlefieldnyc.com/event/?wfea_eb_id=2007692784163"
+  },
   "demand": null,
   "demand_checked": "2026-12-26",
   "description": "The weird one: a one-woman show from a former megachurch pastor, about queerness and faith, with live musical guests along for the ride."
@@ -3366,7 +3556,15 @@
   "verified_at": "2026-12-26",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/immigrant-jam-caveat-2027-02-05.jpg",
+   "alt": "Lucie Pohl's Immigrant Jam comedy - the show's own graphic, a woman with a microphone in front of green rays on black, with the title in pink and yellow and the line funny. and not from here. No date or price is printed on it.",
+   "credit": "Artwork: Caveat",
+   "kind": "undated official show artwork",
+   "width": 2000,
+   "height": 1000,
+   "source_url": "https://caveat.nyc/events/immigrant-jam-2027-02-05"
+  },
   "demand": null,
   "demand_checked": "2026-12-26",
   "description": "Lucie Pohl hosts the immigrant and first-generation comics she built the show around, and the room is the size where that kind of line actually lands."
@@ -3388,7 +3586,15 @@
   "verified_at": "2026-12-26",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-02-01-8aa28758"
+  },
   "demand": null,
   "demand_checked": "2026-12-26",
   "description": "Three dollars gets a Monday night set in the brick room at 12 St Marks Place, popcorn included, with the two-drink minimum on top."
@@ -3410,7 +3616,15 @@
   "verified_at": "2026-12-26",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/st-marks-room.jpg",
+   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
+   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
+   "kind": "venue photo",
+   "width": 2054,
+   "height": 1540,
+   "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2027-02-04-804f565f"
+  },
   "demand": null,
   "demand_checked": "2026-12-26",
   "description": "The early Thursday slot, done by eight, so the night is still yours when you get out of the brick room."
@@ -3432,9 +3646,17 @@
   "verified_at": "2026-12-26",
   "tier": "special",
   "featured": false,
-  "poster": null,
+  "poster": {
+   "src": "/assets/posters/df-sweedler-comic-strip-2027-01-03.jpg",
+   "alt": "A performer with a microphone against a black background - the listing image for the January 3 Sunday 8pm at Comic Strip Live. No date, title or price is printed on it.",
+   "credit": "Photo: Comic Strip Live (the listing image for this show)",
+   "kind": "performer photo from the event page",
+   "width": 940,
+   "height": 494,
+   "source_url": "https://comicstriplive.com/schedule/"
+  },
   "demand": null,
   "demand_checked": "2026-12-26",
-  "description": "Six comics on the Sunday 8pm, billed with their credits - Caroline Hanes from Peacock, Al Lubel from the Late Show, and Matt Pavich in the same room."
+  "description": "The Sunday 8pm bills Caroline Hanes from Peacock and Al Lubel from the Late Show, with Matt Pavich and DF Sweedler in the same room."
  }
 ]
