@@ -7503,3 +7503,72 @@ $14.00 all-in price and the blurb, with "standupcomedynyc.com" and "LINK IN
 BIO" in the footer. No literal escape sequences anywhere (the double-escape
 check on `web/data/picks.json` found zero `\uXXXX` sequences), no truncated
 text, no overlap.
+
+## 2026-12-26 (20:30 UTC) — Instagram story: frame live with 9 picks, publish blocked on the expired token (day 42)
+
+**The story frame rendered and published; the Instagram story did not go up.**
+`npm run ig-card -- --story` rendered `web/assets/ig/story-2026-12-26.jpg`
+(1080x1920, 295,939 bytes, sha256
+`2e73ee11c5fabafdc00953cf0a37ba85a091b40c12d73c2989998cb4e67880bc`) with
+**5 rows + "+ 4 MORE TONIGHT"** — **9 picks with tickets** on the board:
+Prime Time Comedy Show (St. Marks, 4:30pm) · A True York Comedy Experience
+(St. Marks, 6:30pm) · Friendship Comedy Night (Tipsy Village, 7pm) · 8PM
+Primetime Comedy Show (The Grisly Pear, 8pm) · Stand-Up Comedy NYC | Top
+Comedians (Upper East Side Comedy Club, 8pm) · HaHaHolidays Comedy Show (The
+Mvmnt Studio, 8:15pm) · Speakeasy Saturday Night (St. Marks, 8:30pm) · Late
+Night Stand-Up NYC (Upper East Side Comedy Club, 10pm) · Saturday Late Night
+Comedy (St. Marks, 10:30pm).
+
+`npm test` passed at 129 picks (8 pre-existing warnings — 6 stale
+POSTER-SOURCES records, freshness, venue mix — no new ones). The frame was
+committed as `fe11f2bf` "IG story for tonight" and pushed. After the
+90-second wait the frame URL returns 200 `image/jpeg` **byte-identical to the
+local render** (md5 `9db5d81491`, 295,939 bytes, sha256 matches).
+
+**The publish failed on the expired token (day 42).** Attempted exactly once,
+not retried:
+
+```
+ig-post: caption over 2200 chars at blurb cap 140
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Saturday, 26-Dec-26 12:33:06 PST.
+```
+
+Confirmed at the API level first (`GET /v23.0/me` returns HTTP 400,
+`OAuthException` code 190, same expiry stamp). The `caption over 2200 chars
+at blurb cap 140` line is the known **false alarm**, not a second failure: the
+story caption is **2,120 characters**, under Instagram's 2,200 limit, with all
+9 blurbs present and **none dropped**. The token error is the only real
+blocker.
+
+`/opt/data/profiles/comedy/.env` is unchanged — 14 lines, mtime still
+2026-09-20 14:49:09, mode 600, same `IGAAZCXh` prefix — so no new token has
+landed. `POSTED-IG.json` stayed byte-identical to HEAD at **112 entries** (last
+post 2026-11-12), so there was **no "IG post log" commit and no empty commit
+forced**. The feed is **44 days dark**.
+
+**Frame and caption agree at 9.** `selectStory()` returns 9 (no house cap),
+the frame prints 5 rows plus "+ 4 MORE TONIGHT", and the `--dry-run` caption's
+first line is "Saturday night. 9 good bets." with the same nine in the same
+order, each blurb whole, no double-escaped unicode. The frame and the caption
+are both built from `selectStory()`, so the 2026-12-05 count-drift bug did not
+recur.
+
+**The story shows 9; the 19:00 carousel carried 7.** The two-per-house cap
+dropped St. Marks' Speakeasy Saturday Night (8:30pm) and Saturday Late Night
+Comedy (10:30pm) from the carousel, not from the board. Both counts are right
+for what they are — report the story's own number, which is 9.
+
+**The 19:00 carousel run had already attempted the carousel publish** (it
+failed on the same expiry — see
+`/opt/data/profiles/comedy/cron/output/6b022737c542/2026-12-26_19-04-15.md`),
+so this run owed only the story publish. Two separate one-shot failures on the
+same root cause, not one publish retried.
+
+**The frame has hero artwork tonight.** The Flatbush Comedy Festival flyer
+("FLATBUSH COMEDY FESTIVAL | THE MVMNT NYC" across the top) is the
+background, so the frame is photo-first rather than the paper fallback. Read
+back with `vision_analyze`: the gold "TONIGHT" kicker, the "SATURDAY,
+DECEMBER 26" date line, all five visible rows with their times and venue
+lines, the "+ 4 MORE TONIGHT" overflow line and the footer pill are legible.
+No literal escape sequences, no truncated text, no overlap. The artwork credit
+line reads "Flatbush Comedy Festival / The Mvmnt (from the event listing)".
