@@ -7761,3 +7761,48 @@ fixed 54px row type overflowed the bottom: the artwork credit line landed on
 top of the "Full board + tickets" pill. `scripts/ig-card.js` now sizes the
 story rows from the longest title on the frame (36-54px), the way the cover
 card's rows already did.
+
+## Dec 27, 2026 (23:00 UTC) — comment-check run: Two Dykes had moved, Bell House re-verified
+
+The IG comment sweep found nothing to reply to (see the run report), so this
+pass went into the board instead.
+
+**Two Dykes and a Mic: Soaking Wet Tour moved off Jan 21.** This was the open
+item the 14:00 run could not close: the pick was on the board for Thursday
+January 21 at The Bell House, and the room's own January calendar no longer
+listed it. Re-reading the room's calendar month by month, the show is on
+**Wednesday April 14, 2027 at 7:30 PM** in the room's April calendar, linked to
+the same Ticketmaster event id (`300064CD17C4A046`). Live Nation's own page for
+that event agrees: "Two Dykes and a Mic: Soaking Wet Tour at The Bell House on
+Wed, Apr 14, 2027, 7:30 PM". The podcast's site lists the Soaking Wet Tour with
+a Brooklyn date on that same event id, and the tour's other stops are Los Angeles
+(March 10), Brooklyn (April 14) and Boston (April 15) — so the whole run moved
+a quarter, not just this date. The pick was moved to Apr 14, the id and the
+ticket URL changed with it, and the show's own tour artwork (identical bytes to
+the October 3, 2026 date) was filed as its poster.
+
+**Jan 21 at The Bell House is now Malik Elassal** (7:00 PM, with a second set
+at 9:30 PM). The room's January calendar and Live Nation's event page both list
+it, with the 7 PM set confirmed as scheduled and on sale. Added as a pick with
+the official performer photo from the event page and the price left unknown
+behind the Ticketmaster link.
+
+**Seven Bell House picks re-verified against the room's own pages** — the 50FJ
+festival page confirms all four 50 First Jokes shows (Jan 8, Jan 9 x2, Jan 10)
+with their own times and descriptions, and the January calendar confirms
+UpDating (Jan 7), Abby Govindan (Jan 14) and the Alzo Slade grab bag (Jan 15).
+`verified_at` refreshed on all of them. This cleared the last freshness warning
+in `npm test`: 8 stale picks -> 0.
+
+**Poster provenance drift repaired (4 records):** three St. Marks poster
+`source_url`s still pointed at the old show slugs, which now 301 to the renamed
+pages (SUNDAY EARLY LAUGHS, Alvin Kuai, SUNDAY NIGHT LIVE). The WSCC "Just A
+Mother Show" headshot alt text still called the show "Mom Nights Out" and said
+"five comics" instead of five besides the host. Three live picks (Plain Slice,
+Afternoon Delight, Just A Mother Show) still carried `Local review draft only`
+as their reuse status despite shipping on the site — now `Site display with
+credit only`, which is still not `reuse: granted`, so they stay off Instagram
+cards. A drift check against POSTER-SOURCES.json now reports 0 differences.
+
+`npm test`: ok (120 picks, 8 pages, 24 scripts), 5 warnings, all of them the
+old "artwork can be retired" notices for shows already rotated out.
