@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-27",
  "handle": "@standupcomedynyc",
  "tagline": "The neighborhood bulletin for NYC stand-up. Tonight's picks first, then the rest of the board.",
  "links": [
@@ -27,6 +27,15 @@
    "kind": "external",
    "starts": "2027-01-10",
    "ends": "2027-01-24"
+  },
+  {
+   "id": "50-first-jokes-fest",
+   "label": "50 First Jokes Fest, 20th year",
+   "note": "Bell House, Jan 8-10 - four shows over three nights",
+   "url": "https://www.ticketmaster.com/event/3000655CB4867E29",
+   "kind": "external",
+   "starts": "2027-01-05",
+   "ends": "2027-01-11"
   },
   {
    "id": "open-mics",
