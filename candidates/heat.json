@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:20:12.655Z",
+ "generated_at": "2026-12-27T11:27:06.272Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -13,7 +13,14 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Yurie Collins",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -29,9 +36,24 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 1,
+    "upvotes": 21,
+    "comments": 8,
+    "subreddits": [
+     "StandUpComedy"
+    ],
+    "top": {
+     "title": "Gavin Matts - present",
+     "subreddit": "StandUpComedy",
+     "score": 21,
+     "url": "https://www.reddit.com/r/StandUpComedy/comments/1yp5yvv/gavin_matts_present/"
+    }
+   },
    "reasons": [
-    "sold out on the ticket page"
+    "sold out on the ticket page",
+    "Reddit: 1 post in 30 days, 21 upvotes (top: r/StandUpComedy)"
    ]
   },
   {
@@ -50,7 +72,14 @@
     "views_prior_30d": 13362,
     "change": -19
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Jessica Kirson",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page",
     "Wikipedia: 363 views a day"
@@ -67,7 +96,14 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Alyce Chan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -152,7 +188,14 @@
     "views_prior_30d": 304,
     "change": -11
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Dan Naturman",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available",
     "7 listings this month"
@@ -255,7 +298,14 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Famous Last Words",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -329,7 +379,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -389,7 +446,14 @@
    "second_show": false,
    "performer": "Grace Bahler's Braided",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Grace Bahler's Braided",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -447,7 +511,14 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Wednesday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -523,7 +594,14 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Best Year Ever",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -613,7 +691,14 @@
    "second_show": false,
    "performer": "Zach Schiffman",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Zach Schiffman",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -763,7 +848,14 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Joey Avery",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1047,7 +1139,14 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Abby Govindan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1103,7 +1202,14 @@
    "second_show": false,
    "performer": "Afternoon Delight",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Afternoon Delight",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1189,7 +1295,14 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1203,7 +1316,14 @@
    "second_show": false,
    "performer": "Mom Nights Out",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Mom Nights Out",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1335,7 +1455,14 @@
    "second_show": false,
    "performer": "Drunk Planet Earth",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Drunk Planet Earth",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1399,7 +1526,14 @@
    "second_show": false,
    "performer": "Cliff Hanger",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Cliff Hanger",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1533,7 +1667,14 @@
    "second_show": false,
    "performer": "Deep Cuts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Deep Cuts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1563,7 +1704,14 @@
    "second_show": false,
    "performer": "Disarming Humor",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Disarming Humor",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1625,7 +1773,14 @@
    "second_show": false,
    "performer": "Group Therapy",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Group Therapy",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1685,7 +1840,14 @@
    "second_show": false,
    "performer": "Next Slide Please",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Next Slide Please",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1759,7 +1921,14 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Immigrant Jam",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {

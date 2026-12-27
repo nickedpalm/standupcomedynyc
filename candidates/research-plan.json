@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-26T11:00:45.946Z",
+ "generated_at": "2026-12-27T11:24:00.805Z",
  "performers_considered": 14,
  "shortlist": [
   {
    "name": "Yurie Collins",
-   "priority": 105
+   "priority": 120
   },
   {
    "name": "Gavin Matts",
-   "priority": 105
+   "priority": 120
   },
   {
    "name": "Jessica Kirson",
@@ -51,7 +51,7 @@
     "id": "joey-avery-sesh-2027-01-07",
     "date": "2027-01-07",
     "venue": "Sesh Comedy",
-    "days": 12,
+    "days": 11,
     "featured": false,
     "poster": true,
     "demand": null
@@ -66,7 +66,7 @@
    "priority": 40,
    "cached": {
     "at": "2026-12-23T14:06:05.157Z",
-    "age_days": 2.9,
+    "age_days": 3.9,
     "fresh": true,
     "note": "No usable recent data: Reddit 404ed and Hacker News' single story was a Dan Murphy data breach, so his Comic Strip Monday rests on the room's own event page naming him headliner."
    }
@@ -76,7 +76,7 @@
    "priority": 20,
    "cached": {
     "at": "2026-12-23T14:06:05.196Z",
-    "age_days": 2.9,
+    "age_days": 3.9,
     "fresh": true,
     "note": "Nothing at all: Reddit 404ed and Hacker News returned zero stories for the name, so his Union Hall Flight Risk date rests on the room's own calendar."
    }
@@ -86,7 +86,7 @@
    "priority": 20,
    "cached": {
     "at": "2026-12-23T14:06:05.230Z",
-    "age_days": 2.9,
+    "age_days": 3.9,
     "fresh": true,
     "note": "Nothing at all: Reddit 404ed and Hacker News returned zero stories, so the show was held anyway - it is a dance party, not a comedy show."
    }
@@ -96,7 +96,7 @@
    "priority": 20,
    "cached": {
     "at": "2026-12-23T14:06:05.289Z",
-    "age_days": 2.9,
+    "age_days": 3.9,
     "fresh": true,
     "note": "False positives only: Reddit 404ed and every Hacker News hit was about attention in machine learning, not the Caveat showcase, so it rests on the room's own listing."
    }
@@ -105,12 +105,12 @@
  "skip": [
   {
    "name": "Yurie Collins",
-   "priority": 105,
+   "priority": 120,
    "reason": "already sold out; research cannot change the call"
   },
   {
    "name": "Gavin Matts",
-   "priority": 105,
+   "priority": 120,
    "reason": "already sold out; research cannot change the call"
   },
   {
@@ -126,7 +126,7 @@
   {
    "name": "Disarming Humor",
    "priority": 5,
-   "reason": "next show in 35 days, outside the 10-day window"
+   "reason": "next show in 34 days, outside the 10-day window"
   },
   {
    "name": "Group Therapy",

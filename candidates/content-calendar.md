@@ -13,7 +13,7 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey Avery.
 
-## Week 1: Dec 27 to Jan 2 — 36 picks — 9 without artwork · 33 Eventbrite leads not yet reviewed
+## Week 1: Dec 27 to Jan 2 — 35 picks — 9 without artwork · 37 Eventbrite leads not yet reviewed
 
 - Sun Dec 27 5pm — **The "Period Between Xmas and New Years Where No One Knows What Day or Time It Is" Comedy Show** at QED Astoria
 - Sun Dec 27 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club
@@ -31,7 +31,6 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
 - Tue Dec 29 8pm · doors 7pm — **PERU FLORES: HANDLE WITH CARE** at Littlefield · NO ARTWORK
 - Tue Dec 29 8pm — **Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, & Mike Yard** at Comic Strip Live · NO ARTWORK
 - Tue Dec 29 9:30pm · doors 9pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club
-- Wed Dec 30 7pm · doors 6:30pm — **Grace Bahler's Braided** at Club Cumming
 - Wed Dec 30 7pm — **Stand-up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 30 7:30pm · doors 7pm — **Down Bad Comedy Show** at St. Marks Comedy Club
 - Wed Dec 30 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
@@ -62,7 +61,7 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
   - Tue Dec 29 8pm — Unclean Comedy at Flop House Comedy · from $12.51 · has artwork
   - Wed Dec 30 7pm — Grace Bahler's Braided at Club Cumming · from $17.85 · has artwork
 
-## Week 2: Jan 3 to Jan 9 — 23 picks — 6 without artwork · 16 Eventbrite leads not yet reviewed
+## Week 2: Jan 3 to Jan 9 — 23 picks — 6 without artwork · 18 Eventbrite leads not yet reviewed
 
 - Sun Jan 3 4:30pm · doors 4pm — **Mira, I'm Just Sayin'** at Eastville Comedy Club
 - Sun Jan 3 6pm · doors 5:45pm — **Freshly Squeezed Hosted by Zahid Dewji & Mycal Dede** at Eastville Comedy Club
@@ -90,13 +89,13 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
 
   Leads to review:
   - Sun Jan 3 2:30pm — A Confessional Of A Recovering Catholic: The Musical at Caveat · from $18.76 · has artwork
-  - Sun Jan 3 8pm — DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel, & more! at Comic Strip Live · from $25.71 · has artwork
   - Mon Jan 4 7:30pm — Frankenstein's Baby at Union Hall · from $15.92 · has artwork
+  - Mon Jan 4 8pm — The Peter Stewart Show! at Comic Strip Live · from $25.71 · has artwork
   - Tue Jan 5 7pm — The New York Groove Live! at Caveat · from $18.76 · has artwork
   - Wed Jan 6 7pm — Charlotte & CJ Fight to the Death at Caveat · from $18.76 · has artwork
   - Wed Jan 6 7pm — Gorge Night with Jake Cornell at Club Cumming · from $17.85 · has artwork
+  - Wed Jan 6 8pm — Mike Burton, Caroline Hanes, Al Lubel, Vanessa Hollingshead, & more! at Comic Strip Live · from $25.71 · has artwork
   - Thu Jan 7 7pm — Hollywood Love Story: The Original Nepo Baby Saves the World at Caveat · from $24.41 · has artwork
-  - Thu Jan 7 7pm — Breakdancers VS Comedians at Littlefield · from $24.36 · has artwork
 
 ## Week 3: Jan 10 to Jan 16 — 16 picks — 6 without artwork · 3 Eventbrite leads not yet reviewed
 
@@ -129,7 +128,7 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
 - Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
 - Tue Jan 19 7:30pm · doors 7pm — **BAGWORK with Ontonio Kareem** at Union Hall
 - Tue Jan 19 8pm — **Not Ripe Bananas** at West Side Comedy Club
-- Wed Jan 20 7pm · doors 6:15pm — **Mom Nights Out** at West Side Comedy Club
+- Wed Jan 20 7pm · doors 6:15pm — **Just A Mother Show** at West Side Comedy Club
 - Thu Jan 21 7:30pm — **Two Dykes and a Mic: Soaking Wet Tour** at The Bell House · NO ARTWORK
 - Thu Jan 21 7:30pm · doors 7pm — **The Liva Experiment** at Union Hall
 - Fri Jan 22 8pm · doors 7:30pm — **Friday Shows — Dara Jemmott & Leighann Lord** at West Side Comedy Club · NO ARTWORK

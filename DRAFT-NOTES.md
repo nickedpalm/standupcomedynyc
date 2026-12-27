@@ -7622,3 +7622,99 @@ provenance drift re-checked at 0; every live poster now carries
 width/height/source_url, which the board's renderer needs to size the image.
 Verified live: `data/picks.json` returns 128, CHURCH reads 11:00 pm, all 30
 St. Marks picks have a poster, and all four new files return 200 image/jpeg.
+
+## Dec 27, 2026 (19:00 UTC) — IG carousel: 6 cards live, post blocked on the expired token (day 44)
+
+**The cards rendered, tested, committed, pushed and are live. The Instagram
+carousel did not go up.** `npm run ig-card -- --tonight --photo` rendered the
+cover plus five pick cards (`tonight-2026-12-27`,
+`period-between-xmas-and-new-years-qed-astoria-2026-12-27`,
+`down-bad-comedy-show-st-marks-2026-12-27`,
+`8pm-comedy-show-grisly-pear-2026-12-27`,
+`tom-van-horn-marla-schultz-harrison-greenbaum-comic-strip-2026-12-27`,
+`sunday-funday-comedy-show-st-marks-2026-12-27`). `npm test` passed at 119
+picks with 6 warnings, none new. Committed `4403084e` "IG cards for tonight"
+and pushed. After the 90-second wait all six URLs return 200 `image/jpeg`.
+
+**The publish failed on the expired token (day 44).** Attempted exactly once,
+not retried:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired
+on Saturday, 14-Nov-26 07:51:47 PST. The current time is Sunday, 27-Dec-26 11:05:37 PST.
+```
+
+Confirmed at the API level first (`GET /v23.0/me` -> HTTP 400,
+`OAuthException` code 190, same expiry stamp). The refresh path was tried once
+too and returned the same expiry, so there is no refresh route left — only a
+fresh `IG_ACCESS_TOKEN` in `/opt/data/profiles/comedy/.env` fixes this. The
+failure came on the very first call, container creation, so Instagram created
+nothing and there is no orphan item to hunt for. `POSTED-IG.json` stayed
+byte-identical to HEAD at 112 entries (last post 2026-11-12), so there was no
+"IG post log" commit to make. The feed is **44 days dark**.
+
+**Counts agree.** The cover reads "5 SHOWS WORTH YOUR SUNDAY" and the
+caption's first line reads "Sunday night. 5 good bets." — the same five. The
+board has six picks tonight: the two-per-house cap dropped St. Marks' Sunday
+Late Comedy Show (9:30pm), the room's third show of the night. It stays on the
+board. Tonight's six: The "Period Between Xmas and New Years" (QED Astoria,
+5pm), Down Bad (St. Marks, 5:30pm), Sunday Funday (St. Marks, 7:30pm), 8PM
+Comedy Show (The Grisly Pear, 8pm), Tom Van Horn / Marla Schultz / Harrison
+Greenbaum / Kareem Green (Comic Strip, 8pm), Sunday Late (St. Marks, 9:30pm).
+
+**Artwork and the paper fallback.** Two picks carry official artwork and got
+the photo-first card: The "Period Between Xmas and New Years" (QED Astoria's own
+flyer, full-bleed with the credit line "Artwork: Q.E.D. Astoria (the room's own
+flyer)") and Sunday Funday, which uses St. Marks' room photo. The other three
+— Down Bad, 8PM at The Grisly Pear and the Comic Strip bill — have no poster
+and no venue photo, so the script fell back to the paper bulletin card, which
+is correct. Read back with `vision_analyze`: the cover is clean, the QED flyer
+fills the frame, the paper card shows the Grisly Pear title, the $28.68
+all-in price and the blurb, and the Sunday Funday card shows the St. Marks room
+photo with "Photo: St. Marks Comedy Club (the club's own room photo)". No
+literal escape sequences (zero `\uXXXX` in picks.json), no truncated text, no
+overlap.
+
+## Dec 27, 2026 — board corrections found by the 14:00 comment-check run
+
+The comment-check job left these uncommitted. The live board was still
+advertising a cancelled show, so they went out in this run. Every correction
+below was re-verified here against the room's own page before publishing.
+
+**Grace Bahler's Braided (Club Cumming, Dec 30) is cancelled.** The room's
+show page 404s and the show is gone from its December schedule — Dec 30 now
+reads "Is This Gay? with Evan Lazarus & Erik Martini". Eventbrite's listing
+for the show carries `eventStatus: EventCancelled` and the word "Cancelled" on
+the page, with the date still printed. Dropped from the board; the flyer moved
+to `web/assets/posters/archive/` and the POSTER-SOURCES record marked
+`archived`.
+
+**"Mom Nights Out" is now "Just A Mother Show"** at West Side Comedy Club
+(Jan 20). The old slug 404s; the live page lists six comics — Ellen Feeney
+(host, the only one with initials rather than a photo, which is how this room
+marks the host) plus Casey Balsham, Dena Blizzard, Liz Glazer, Felicia Madison
+and Frenchie Ferenczi. The board said five. Title, lineup, source URL and alt
+text corrected; the $28.10 price was right.
+
+**Grisly Pear NYE (Dec 31) changed both URL and lineup.** The old URL
+redirects to a dated slug, and the bill is now Farzin Moradi, Tomas Liebel,
+Jill Weiner and Stephen Bolles — Candyce Cook is no longer on it. Source URL,
+ticket URL, poster provenance and blurb corrected.
+
+**Freshness re-verification: 68 stale picks down to 8.** 57 picks re-checked
+against their own source pages here (title and date both present, HTTP 200) —
+including PhD&D and Joey Avery, read in the browser — plus Peru Flores at
+Littlefield, confirmed in the browser as Dec 29, doors 7pm, show 8pm, opening
+set by Nick Rosenthal. `verified_at` refreshed on all of them. The 8 still stale
+are all Bell House, behind a Vercel checkpoint (HTTP 429) that also blocks the
+managed browser.
+
+**Two poster-provenance drifts fixed:** Caveat's "Next Slide Please" now
+records 2000x1000, which matches the actual file on disk, and the Comic Strip
+Jan 3 listing image points at its Eventbrite listing instead of the room's
+schedule page.
+
+`npm test` passes at 119 picks with 6 warnings, down from 68 freshness
+warnings. Still open: **Two Dykes and a Mic (Bell House, Jan 21)** is on the
+board but does not appear on the room's live January calendar, and it cannot be
+re-checked because the calendar is 429-blocked.
