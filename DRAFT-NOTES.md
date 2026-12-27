@@ -7718,3 +7718,46 @@ schedule page.
 warnings. Still open: **Two Dykes and a Mic (Bell House, Jan 21)** is on the
 board but does not appear on the room's live January calendar, and it cannot be
 re-checked because the calendar is 429-blocked.
+
+**Three of tonight's six shows had drifted from their own pages.** Re-checked
+every show on the December 27 board against its source page, and three were
+wrong:
+
+- **St. Marks 5:30pm** — the room renamed the show. The old slug
+  `/shows/down-bad-comedy-show-2026-12-27-f1375beb` now 301s to
+  `/shows/sunday-early-laughs-with-alexis-carabano-hbo-max-and-hbo-lat-2026-12-27-f1375beb`,
+  "SUNDAY EARLY LAUGHS with Alexis Carabano (HBO Max and HBO Latino) and the
+  down bad comedy crew". Alexis Carabano headlines it. The page's own checkout
+  prints $10 + $2 service = **$12 all-in**, not the $17 the board carried.
+- **St. Marks 7:30pm** — now "Alvin Kuai (COMEDY CENTRAL) and friends!", with
+  Tait Winston, Nick Tornaritis, Massey Cashore, Daniela Mora and Jason
+  Chatfield on the bill. Checkout: $8 + $2 = **$10 all-in**, not $15.
+- **St. Marks 9:30pm** — now "SUNDAY NIGHT LIVE with Tait Winston (MARCELLO
+  HERNANDEZ TOUR), Macy Kwok (ASIAN COMEDY FEST)", with Michael Fleming,
+  Tait Winston, Massey Cashore, Brandon Ledesma, Alexis Carabano, Danny
+  Carabano and Macy Kwok. Checkout: $10 + $2 = **$12 all-in**, not $17.
+
+  All three had a `verification_note` that was empty or thin, and the old
+  "Down Bad" blurb claimed its $17 was "the cheapest of the Sunday slots the
+  room runs" — false on the board's own numbers, since Sunday Funday was $15.
+
+- **Grisly Pear 8pm** — the price dropped to **$23.24** ($20 + $3.24 fee), not
+  the $28.68 the board carried. The room's canonical slug is
+  `/events/comedy-show-at-the-grisly-pear-greenwich-village-12-27-26-08-00-pm`
+  (the old "8pm-comedy-show-at-the-..." slug redirects there).
+
+- **Comic Strip 8pm** — the board had four names; the room's schedule page and
+  its own per-show page both give five: Tom Van Horn, **Kyle Mara**,
+  Marla Schultz, Harrison Greenbaum and Kareem Green. Kyle Mara was missing.
+  Eventbrite 2005162171031 confirms Sunday Dec 27, 8 PM, $25.71, on sale.
+
+QED Astoria's 5pm matinee re-checked and unchanged: $10, Add to Cart enabled,
+Annam Choudhry hosting. The other three St. Marks picks on the board (Dec 28,
+Dec 30, Dec 31) are separate shows and were left alone.
+
+**The story frame's row type now scales with the longest title.** With St.
+Marks printing its full show name on three of tonight's six shows, the frame's
+fixed 54px row type overflowed the bottom: the artwork credit line landed on
+top of the "Full board + tickets" pill. `scripts/ig-card.js` now sizes the
+story rows from the longest title on the frame (36-54px), the way the cover
+card's rows already did.

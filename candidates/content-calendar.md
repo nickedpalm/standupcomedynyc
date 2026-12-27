@@ -16,11 +16,11 @@ Ranked 14; run 1, reuse 4, skip 9; ~117,000 tokens saved. No recent data: Joey A
 ## Week 1: Dec 27 to Jan 2 — 35 picks — 9 without artwork · 37 Eventbrite leads not yet reviewed
 
 - Sun Dec 27 5pm — **The "Period Between Xmas and New Years Where No One Knows What Day or Time It Is" Comedy Show** at QED Astoria
-- Sun Dec 27 5:30pm · doors 5pm — **Down Bad Comedy Show** at St. Marks Comedy Club
-- Sun Dec 27 7:30pm · doors 7pm — **Sunday Funday Comedy Show** at St. Marks Comedy Club
+- Sun Dec 27 5:30pm · doors 5pm — **SUNDAY EARLY LAUGHS with Alexis Carabano (HBO Max and HBO Latino) and the down bad comedy crew** at St. Marks Comedy Club
+- Sun Dec 27 7:30pm · doors 7pm — **Alvin Kuai (COMEDY CENTRAL) and friends!** at St. Marks Comedy Club
 - Sun Dec 27 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
-- Sun Dec 27 8pm — **Tom Van Horn, Marla Schultz, Harrison Greenbaum, & Kareem Green** at Comic Strip Live · NO ARTWORK
-- Sun Dec 27 9:30pm · doors 9pm — **Sunday Late Comedy Show** at St. Marks Comedy Club
+- Sun Dec 27 8pm — **Tom Van Horn, Kyle Mara, Marla Schultz, Harrison Greenbaum, & Kareem Green** at Comic Strip Live · NO ARTWORK
+- Sun Dec 27 9:30pm · doors 9pm — **SUNDAY NIGHT LIVE with Tait Winston (MARCELLO HERNANDEZ TOUR), Macy Kwok (ASIAN COMEDY FEST)** at St. Marks Comedy Club
 - Mon Dec 28 7:30pm · doors 7pm — **Famous Last Words** at Union Hall
 - Mon Dec 28 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
 - Mon Dec 28 8pm — **Dan Naturman** at Comic Strip Live · NO ARTWORK

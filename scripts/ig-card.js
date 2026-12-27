@@ -189,7 +189,15 @@ function storyCard(day, list) {
   const img = hero ? heroImage(hero) : null;
   const bg = img ? dataUrl(path.join(web, img.src.replace(/^\//, '')), 'image/' + img.src.split('.').pop().replace('jpg', 'jpeg')) : '';
   const weekday = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'long' }).format(new Date(day + 'T12:00:00-04:00'));
-  const rows = list.slice(0, 5).map((p) => `<div class="srow"><b>${esc(clock(p))}</b><div><strong>${esc(p.title)}</strong><span>${esc(venueLine(p.venue, hoodOf(p)))}${p.demand === 'going_fast' ? ' · going fast' : ''}${p.sponsored ? ' · paid listing' : ''}</span></div></div>`).join('');
+  // The row type scales with the longest title on the frame, the way the cover card's rows do.
+  // Seen 2026-12-27: a night of long room-printed titles (St. Marks prints its full show
+  // name) pushed the five rows past the bottom of the frame, and the artwork credit line
+  // landed on top of the "Full board + tickets" pill. A fixed 54px type cannot hold five
+  // rows of a 93-character title, so the size follows the content and the frame keeps its
+  // margins.
+  const storyRowSize = (maxLen) => maxLen > 80 ? 36 : maxLen > 60 ? 42 : maxLen > 40 ? 48 : 54;
+  const storyMaxLen = Math.max(...list.slice(0, 5).map((p) => p.title.length));
+  const rows = list.slice(0, 5).map((p) => `<div class="srow" style="--srs:${storyRowSize(storyMaxLen)}px"><b>${esc(clock(p))}</b><div><strong>${esc(p.title)}</strong><span>${esc(venueLine(p.venue, hoodOf(p)))}${p.demand === 'going_fast' ? ' · going fast' : ''}${p.sponsored ? ' · paid listing' : ''}</span></div></div>`).join('');
   // The frame holds five rows. On a bigger night it must say so, or the reader thinks
   // five shows is the whole list (seen 2026-11-08 and 2026-11-12).
   const more = list.length > 5 ? `<div class="smore">+ ${list.length - 5} more tonight</div>` : '';
@@ -208,7 +216,7 @@ function storyCard(day, list) {
 .shead::before{content:'';position:absolute;left:-64px;right:-64px;top:-210px;bottom:-30px;background:linear-gradient(180deg,#08060a00 0%,#08060acc 7%,#08060af7 15%,#08060a 26%);z-index:0}
 .shead i,.shead small{position:relative;z-index:1}
 .shead i{font-style:normal;display:inline-block;background:#f6c343;color:#2a1408;padding:10px 26px 14px}.shead small{display:block;font:500 40px/1.2 Oswald;letter-spacing:.2em;color:#f6c343;margin:14px 0 26px;text-transform:uppercase}
-.srow{display:flex;gap:26px;align-items:flex-start;padding:20px 0;border-top:2px solid #ffffff33}.srow b{font:700 54px/1 Oswald;color:#f6c343;min-width:150px;text-shadow:0 2px 6px #000c}.srow strong{display:block;font:700 54px/1 Oswald;text-transform:uppercase;letter-spacing:.01em;text-shadow:0 2px 6px #000c}.srow span{display:block;font:30px/1.3 Arial,sans-serif;color:#e6d8b8;margin-top:8px;text-shadow:0 2px 6px #000c}
+.srow{display:flex;gap:26px;align-items:flex-start;padding:20px 0;border-top:2px solid #ffffff33}.srow b{font:700 54px/1 Oswald;color:#f6c343;min-width:150px;text-shadow:0 2px 6px #000c}.srow strong{display:block;font:700 var(--srs,54px)/1.05 Oswald;text-transform:uppercase;letter-spacing:.01em;text-shadow:0 2px 6px #000c}.srow span{display:block;font:30px/1.3 Arial,sans-serif;color:#e6d8b8;margin-top:8px;text-shadow:0 2px 6px #000c}
 .smore{margin-top:26px;font:700 36px/1 Oswald;letter-spacing:.1em;text-transform:uppercase;color:#f6c343;text-shadow:0 2px 6px #000c}
 .spill{margin-top:34px;align-self:flex-start;border:3px solid #fff;font:700 30px/1 Oswald;letter-spacing:.12em;text-transform:uppercase;padding:18px 28px;border-radius:50px}
 .credit2{bottom:60px;left:64px}</style>
