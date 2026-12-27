@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:20:04.344Z",
+ "generated_at": "2026-12-27T09:20:12.655Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -46,14 +46,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11020,
-    "views_prior_30d": 13291,
-    "change": -17
+    "views_30d": 10890,
+    "views_prior_30d": 13362,
+    "change": -19
    },
    "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 367 views a day"
+    "Wikipedia: 363 views a day"
    ]
   },
   {
@@ -148,147 +148,15 @@
    "performer": "Dan Naturman",
    "wikipedia": {
     "title": "Dan Naturman",
-    "views_30d": 299,
-    "views_prior_30d": 279,
-    "change": 7
+    "views_30d": 271,
+    "views_prior_30d": 304,
+    "change": -11
    },
    "reddit": null,
    "reasons": [
     "tickets available",
     "7 listings this month"
    ]
-  },
-  {
-   "id": "prime-time-comedy-show-st-marks-2026-12-26",
-   "title": "Prime Time Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-26",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "friendship-comedy-night-tipsy-village-2026-12-26",
-   "title": "Friendship Comedy Night",
-   "venue": "Tipsy Village",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "primetime-comedy-show-grisly-pear-2026-12-26",
-   "title": "8PM Primetime Comedy Show at The Grisly Pear Greenwich Village",
-   "venue": "The Grisly Pear",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "stand-up-comedy-nyc-top-comedians-upper-east-side-2026-12-26",
-   "title": "Stand-Up Comedy NYC | Top Comedians on the Upper East Side",
-   "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "hahaholidays-comedy-show-mvmnt-studio-2026-12-26",
-   "title": "HaHaHolidays Comedy Show: Get Your Last Laugh of the Year!",
-   "venue": "The Mvmnt Studio",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "speakeasy-saturday-night-st-marks-2026-12-26",
-   "title": "Speakeasy Saturday Night",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "late-night-stand-up-nyc-upper-east-side-2026-12-26",
-   "title": "Late Night Stand-Up NYC | Comedy on the Upper East Side",
-   "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "saturday-late-night-comedy-st-marks-2026-12-26",
-   "title": "Saturday Late Night Comedy",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-26",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "period-between-xmas-and-new-years-qed-astoria-2026-12-27",
@@ -1863,6 +1731,80 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "church-littlefield-2027-02-05",
+   "title": "CHURCH",
+   "venue": "Littlefield",
+   "date": "2027-02-05",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "immigrant-jam-caveat-2027-02-05",
+   "title": "Immigrant Jam",
+   "venue": "Caveat",
+   "date": "2027-02-05",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Immigrant Jam",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "3-monday-night-standup-st-marks-2027-02-01",
+   "title": "$3 Monday Night StandUp Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-01",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "a-true-york-st-marks-2027-02-04",
+   "title": "A TRUE YORK COMEDY EXPERIENCE",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-04",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "df-sweedler-matt-pavich-caroline-hanes-al-lubel-comic-strip-2027-01-03",
+   "title": "DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel, & more",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-03",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   }
  ]
 }
