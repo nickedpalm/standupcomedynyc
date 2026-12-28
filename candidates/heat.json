@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-12-27T11:27:06.272Z",
+ "generated_at": "2026-12-28T09:24:03.934Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
+  {
+   "id": "pretty-major-union-hall-2026-12-29",
+   "title": "PRETTY MAJOR Hosted by Jay Jurden",
+   "venue": "Union Hall",
+   "date": "2026-12-29",
+   "heat": 100,
+   "demand": "sold_out",
+   "availability": "SoldOut",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "sold out on the ticket page"
+   ]
+  },
   {
    "id": "yurie-collins-nycc-2027-01-06",
    "title": "Yurie Collins: People Different",
@@ -13,14 +29,7 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Yurie Collins",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -36,24 +45,9 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Gavin Matts",
-    "posts_30d": 1,
-    "upvotes": 21,
-    "comments": 8,
-    "subreddits": [
-     "StandUpComedy"
-    ],
-    "top": {
-     "title": "Gavin Matts - present",
-     "subreddit": "StandUpComedy",
-     "score": 21,
-     "url": "https://www.reddit.com/r/StandUpComedy/comments/1yp5yvv/gavin_matts_present/"
-    }
-   },
+   "reddit": null,
    "reasons": [
-    "sold out on the ticket page",
-    "Reddit: 1 post in 30 days, 21 upvotes (top: r/StandUpComedy)"
+    "sold out on the ticket page"
    ]
   },
   {
@@ -68,21 +62,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 10890,
-    "views_prior_30d": 13362,
+    "views_30d": 10846,
+    "views_prior_30d": 13367,
     "change": -19
    },
-   "reddit": {
-    "phrase": "Jessica Kirson",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 363 views a day"
+    "Wikipedia: 362 views a day"
    ]
   },
   {
@@ -96,14 +83,7 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Alyce Chan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -185,107 +165,35 @@
    "wikipedia": {
     "title": "Dan Naturman",
     "views_30d": 271,
-    "views_prior_30d": 304,
+    "views_prior_30d": 303,
     "change": -11
    },
-   "reddit": {
-    "phrase": "Dan Naturman",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available",
     "7 listings this month"
    ]
   },
   {
-   "id": "period-between-xmas-and-new-years-qed-astoria-2026-12-27",
-   "title": "The \"Period Between Xmas and New Years Where No One Knows What Day or Time It Is\" Comedy Show",
-   "venue": "QED Astoria",
-   "date": "2026-12-27",
-   "heat": 0,
+   "id": "malik-elassal-bell-house-2027-01-21",
+   "title": "Malik Elassal",
+   "venue": "The Bell House",
+   "date": "2027-01-21",
+   "heat": 10,
    "demand": null,
    "availability": null,
    "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "down-bad-comedy-show-st-marks-2026-12-27",
-   "title": "Down Bad Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-27",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "sunday-funday-comedy-show-st-marks-2026-12-27",
-   "title": "Sunday Funday Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-27",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "8pm-comedy-show-grisly-pear-2026-12-27",
-   "title": "8PM Comedy Show at The Grisly Pear Greenwich Village",
-   "venue": "The Grisly Pear",
-   "date": "2026-12-27",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "tom-van-horn-marla-schultz-harrison-greenbaum-comic-strip-2026-12-27",
-   "title": "Tom Van Horn, Marla Schultz, Harrison Greenbaum, & Kareem Green",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-27",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
+   "performer": "Malik Elassal",
+   "wikipedia": {
+    "title": "Malik Elassal",
+    "views_30d": 18744,
+    "views_prior_30d": 24844,
+    "change": -25
+   },
    "reddit": null,
    "reasons": [
-    "tickets available"
+    "Wikipedia: 625 views a day"
    ]
-  },
-  {
-   "id": "sunday-late-comedy-show-st-marks-2026-12-27",
-   "title": "Sunday Late Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-27",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "famous-last-words-union-hall-2026-12-28",
@@ -298,14 +206,7 @@
    "second_show": false,
    "performer": "Famous Last Words",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Famous Last Words",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -339,22 +240,6 @@
    "reasons": []
   },
   {
-   "id": "pretty-major-union-hall-2026-12-29",
-   "title": "PRETTY MAJOR Hosted by Jay Jurden",
-   "venue": "Union Hall",
-   "date": "2026-12-29",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
    "id": "a-true-york-st-marks-2026-12-29",
    "title": "A TRUE YORK COMEDY EXPERIENCE",
    "venue": "St. Marks Comedy Club",
@@ -379,14 +264,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -433,27 +311,6 @@
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "grace-bahlers-braided-club-cumming-2026-12-30",
-   "title": "Grace Bahler's Braided",
-   "venue": "Club Cumming",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Grace Bahler's Braided",
-   "wikipedia": null,
-   "reddit": {
-    "phrase": "Grace Bahler's Braided",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
    "reasons": []
   },
   {
@@ -511,14 +368,7 @@
    "second_show": false,
    "performer": "Wednesday Favs",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Wednesday Favs",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -594,14 +444,7 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Best Year Ever",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -691,14 +534,7 @@
    "second_show": false,
    "performer": "Zach Schiffman",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Zach Schiffman",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -848,14 +684,7 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Joey Avery",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1139,14 +968,7 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Abby Govindan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1202,14 +1024,7 @@
    "second_show": false,
    "performer": "Afternoon Delight",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Afternoon Delight",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1295,42 +1110,28 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
    "id": "mom-nights-out-wscc-2027-01-20",
-   "title": "Mom Nights Out",
+   "title": "Just A Mother Show",
    "venue": "West Side Comedy Club",
    "date": "2027-01-20",
    "heat": 0,
    "demand": null,
    "availability": null,
    "second_show": false,
-   "performer": "Mom Nights Out",
+   "performer": null,
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Mom Nights Out",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
-   "id": "two-dykes-and-a-mic-bell-house-2027-01-21",
+   "id": "two-dykes-and-a-mic-bell-house-2027-04-14",
    "title": "Two Dykes and a Mic: Soaking Wet Tour",
    "venue": "The Bell House",
-   "date": "2027-01-21",
+   "date": "2027-04-14",
    "heat": 0,
    "demand": null,
    "availability": null,
@@ -1455,14 +1256,7 @@
    "second_show": false,
    "performer": "Drunk Planet Earth",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Drunk Planet Earth",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1526,14 +1320,7 @@
    "second_show": false,
    "performer": "Cliff Hanger",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Cliff Hanger",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1667,14 +1454,7 @@
    "second_show": false,
    "performer": "Deep Cuts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Deep Cuts",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1704,14 +1484,7 @@
    "second_show": false,
    "performer": "Disarming Humor",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Disarming Humor",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1773,14 +1546,7 @@
    "second_show": false,
    "performer": "Group Therapy",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Group Therapy",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1840,14 +1606,7 @@
    "second_show": false,
    "performer": "Next Slide Please",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Next Slide Please",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1921,14 +1680,7 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Immigrant Jam",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
