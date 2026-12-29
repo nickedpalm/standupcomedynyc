@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:24:03.934Z",
+ "generated_at": "2026-12-29T09:21:48.295Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -12,6 +12,22 @@
    "availability": "SoldOut",
    "second_show": false,
    "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "sold out on the ticket page"
+   ]
+  },
+  {
+   "id": "best-year-ever-union-hall-2026-12-31",
+   "title": "Best Year Ever",
+   "venue": "Union Hall",
+   "date": "2026-12-31",
+   "heat": 100,
+   "demand": "sold_out",
+   "availability": "SoldOut",
+   "second_show": false,
+   "performer": "Best Year Ever",
    "wikipedia": null,
    "reddit": null,
    "reasons": [
@@ -51,6 +67,22 @@
    ]
   },
   {
+   "id": "when-you-know-you-know-eliana-kwartler-caveat-2027-01-09",
+   "title": "When You Know, You Know: A Solo Show by Eliana Kwartler",
+   "venue": "Caveat",
+   "date": "2027-01-09",
+   "heat": 100,
+   "demand": "sold_out",
+   "availability": "SoldOut",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "sold out on the ticket page"
+   ]
+  },
+  {
    "id": "jessica-kirson-nycc-2027-01-12",
    "title": "Jessica Kirson Live in New York",
    "venue": "New York Comedy Club (Midtown)",
@@ -62,14 +94,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 10846,
-    "views_prior_30d": 13367,
-    "change": -19
+    "views_30d": 10932,
+    "views_prior_30d": 13209,
+    "change": -17
    },
    "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 362 views a day"
+    "Wikipedia: 364 views a day"
    ]
   },
   {
@@ -153,28 +185,6 @@
    ]
   },
   {
-   "id": "dan-naturman-comic-strip-2026-12-28",
-   "title": "Dan Naturman",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-28",
-   "heat": 10,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Dan Naturman",
-   "wikipedia": {
-    "title": "Dan Naturman",
-    "views_30d": 271,
-    "views_prior_30d": 303,
-    "change": -11
-   },
-   "reddit": null,
-   "reasons": [
-    "tickets available",
-    "7 listings this month"
-   ]
-  },
-  {
    "id": "malik-elassal-bell-house-2027-01-21",
    "title": "Malik Elassal",
    "venue": "The Bell House",
@@ -186,58 +196,14 @@
    "performer": "Malik Elassal",
    "wikipedia": {
     "title": "Malik Elassal",
-    "views_30d": 18744,
-    "views_prior_30d": 24844,
-    "change": -25
+    "views_30d": 18712,
+    "views_prior_30d": 24646,
+    "change": -24
    },
    "reddit": null,
    "reasons": [
-    "Wikipedia: 625 views a day"
+    "Wikipedia: 624 views a day"
    ]
-  },
-  {
-   "id": "famous-last-words-union-hall-2026-12-28",
-   "title": "Famous Last Words",
-   "venue": "Union Hall",
-   "date": "2026-12-28",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Famous Last Words",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "3-monday-night-standup-show-st-marks-2026-12-28",
-   "title": "$3 Monday Night StandUp Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-28",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-28",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-28",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "a-true-york-st-marks-2026-12-29",
@@ -427,22 +393,6 @@
    "availability": "InStock",
    "second_show": false,
    "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "best-year-ever-union-hall-2026-12-31",
-   "title": "Best Year Ever",
-   "venue": "Union Hall",
-   "date": "2026-12-31",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": "Best Year Ever",
    "wikipedia": null,
    "reddit": null,
    "reasons": [
@@ -811,22 +761,6 @@
    "id": "secret-comedy-show-cozy-art-land-2027-01-09",
    "title": "Secret Comedy Show - Long Island City (BYOB)",
    "venue": "Cozy Art Land",
-   "date": "2027-01-09",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "when-you-know-you-know-eliana-kwartler-caveat-2027-01-09",
-   "title": "When You Know, You Know: A Solo Show by Eliana Kwartler",
-   "venue": "Caveat",
    "date": "2027-01-09",
    "heat": 0,
    "demand": null,
