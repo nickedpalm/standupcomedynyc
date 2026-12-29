@@ -7847,3 +7847,39 @@ Fixes made before publishing:
 
 `npm test`: ok (151 picks, 8 pages, 24 scripts), 11 warnings, all of them the
 old "artwork can be retired" notices for shows already rotated out.
+
+## 2026-12-29 (19:00 UTC, IG carousel run)
+
+Tonight's board had drifted on three of its six shows before the cards were
+rendered. Re-read every tonight pick against its own page and corrected it:
+
+- **Comic Strip Live, Dec 29** was missing a comic. The room's own schedule
+  index and its per-date page both list six names for Tuesday 29 December,
+  8:00 pm: Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, **Mick
+  Thomas** and Mike Yard. The board said five. Eventbrite event 2005163393688
+  still titles the listing with five names and carries "Lineup is subject to
+  change!", so the board follows the room's own page. Title, blurb ("Six
+  comics...") and `source_url` updated to the room's page; price $25.71 all in
+  unchanged.
+- **Peru Flores: Handle With Care** (Littlefield) sold its early-bird tier.
+  The listing's ticket information now reports no early-bird ticket available
+  (`hasEarlyBirdTickets: false`) and $24.36 as the cheapest available ticket,
+  so the board's "$18.71 early bird" price was advertising a tier that is gone.
+  Price label now reads "$24.36 incl. fees (the $18.71 early bird tier is no
+  longer available)". The blurb's "tries out a full show" was also wrong - the
+  room's copy calls it a full show, not a tryout - so it reads "performs a full
+  show".
+- **The Gong Show** (St. Marks) said "in the St. Marks back room, where the
+  audience decides how long each comic gets". The room's own page and shows
+  index call it "The legendary Gong Show - hosted by Robert Punchur" and do not
+  name a back room, and nothing on the page describes an audience-decided
+  format. The blurb now says "the late Tuesday slot where the room's gong
+  ends each comic's set". Price $10 all in and the 9:30pm start confirmed on
+  the room's checkout.
+
+St. Marks' three Dec 29 slots, Caveat's Jake Alexander show ($24.41 incl.
+fees, $25 at the door) and West Side's Not Ripe Bananas (free, 2 item minimum
+per person in the checkout) were re-verified and are unchanged.
+
+`npm test`: ok (151 picks, 8 pages, 24 scripts), 11 warnings, all of them the
+old "artwork can be retired" notices for shows already rotated out.
