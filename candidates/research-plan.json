@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T11:24:00.805Z",
- "performers_considered": 14,
+ "generated_at": "2026-12-29T11:06:30.998Z",
+ "performers_considered": 18,
  "shortlist": [
   {
    "name": "Yurie Collins",
@@ -19,15 +19,19 @@
    "priority": 100
   },
   {
-   "name": "Dan Naturman",
-   "priority": 40
+   "name": "Sing",
+   "priority": 35
+  },
+  {
+   "name": "Tell",
+   "priority": 35
   },
   {
    "name": "Zach Schiffman",
    "priority": 20
   },
   {
-   "name": "Dancehall Forever",
+   "name": "Joey Avery",
    "priority": 20
   },
   {
@@ -35,40 +39,36 @@
    "priority": 20
   },
   {
-   "name": "Joey Avery",
-   "priority": 5
-  },
-  {
-   "name": "Disarming Humor",
-   "priority": 5
+   "name": "Malik Elassal",
+   "priority": 15
   }
  ],
  "run": [
   {
-   "name": "Joey Avery",
-   "priority": 5,
+   "name": "Tell",
+   "priority": 35,
    "next": {
-    "id": "joey-avery-sesh-2027-01-07",
-    "date": "2027-01-07",
-    "venue": "Sesh Comedy",
-    "days": 11,
+    "id": "story-oke-sing-and-tell-caveat-2027-01-01",
+    "date": "2027-01-01",
+    "venue": "Caveat",
+    "days": 3,
     "featured": false,
     "poster": true,
     "demand": null
    },
    "cheap_signals": [],
-   "reason": "filled to the minimum of 5"
+   "reason": "show within 3 days and not yet decided"
   }
  ],
  "reuse": [
   {
-   "name": "Dan Naturman",
-   "priority": 40,
+   "name": "Sing",
+   "priority": 35,
    "cached": {
-    "at": "2026-12-23T14:06:05.157Z",
-    "age_days": 3.9,
+    "at": "2026-12-23T14:06:05.263Z",
+    "age_days": 5.9,
     "fresh": true,
-    "note": "No usable recent data: Reddit 404ed and Hacker News' single story was a Dan Murphy data breach, so his Comic Strip Monday rests on the room's own event page naming him headliner."
+    "note": "Nothing usable: Reddit 404ed and Hacker News returned zero stories for the name, so the Caveat Sing date rests on the room's own listing."
    }
   },
   {
@@ -76,19 +76,19 @@
    "priority": 20,
    "cached": {
     "at": "2026-12-23T14:06:05.196Z",
-    "age_days": 3.9,
+    "age_days": 5.9,
     "fresh": true,
     "note": "Nothing at all: Reddit 404ed and Hacker News returned zero stories for the name, so his Union Hall Flight Risk date rests on the room's own calendar."
    }
   },
   {
-   "name": "Dancehall Forever",
+   "name": "Joey Avery",
    "priority": 20,
    "cached": {
-    "at": "2026-12-23T14:06:05.230Z",
-    "age_days": 3.9,
+    "at": "2026-12-27T11:27:45.562Z",
+    "age_days": 2,
     "fresh": true,
-    "note": "Nothing at all: Reddit 404ed and Hacker News returned zero stories, so the show was held anyway - it is a dance party, not a comedy show."
+    "note": "Nothing at all: Reddit 404ed without keys and Hacker News returned zero stories after its prefix filter removed 17 false positives, so his Sesh Comedy Thursday 7:30pm set rests on the room's own event page and the room's Thursday showcase."
    }
   },
   {
@@ -96,9 +96,19 @@
    "priority": 20,
    "cached": {
     "at": "2026-12-23T14:06:05.289Z",
-    "age_days": 3.9,
+    "age_days": 5.9,
     "fresh": true,
     "note": "False positives only: Reddit 404ed and every Hacker News hit was about attention in machine learning, not the Caveat showcase, so it rests on the room's own listing."
+   }
+  },
+  {
+   "name": "Malik Elassal",
+   "priority": 15,
+   "cached": {
+    "at": "2026-12-28T11:43:47.926Z",
+    "age_days": 1,
+    "fresh": true,
+    "note": "Nothing at all: Hacker News returned zero stories for the name and Reddit 404ed without keys, so his Bell House Thursday 7:30pm set rests on the room's own event page."
    }
   }
  ],
@@ -124,9 +134,19 @@
    "reason": "already sold out; research cannot change the call"
   },
   {
+   "name": "Tussle",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Flow",
+   "priority": 5,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
    "name": "Disarming Humor",
    "priority": 5,
-   "reason": "next show in 34 days, outside the 10-day window"
+   "reason": "outside the top 10 by cheap ranking"
   },
   {
    "name": "Group Therapy",
@@ -134,12 +154,7 @@
    "reason": "outside the top 10 by cheap ranking"
   },
   {
-   "name": "Sing",
-   "priority": 5,
-   "reason": "outside the top 10 by cheap ranking"
-  },
-  {
-   "name": "Tell",
+   "name": "Fatwa Pending",
    "priority": 5,
    "reason": "outside the top 10 by cheap ranking"
   },
@@ -147,11 +162,21 @@
    "name": "Abby Govindan",
    "priority": 0,
    "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Michelle Balan",
+   "priority": 0,
+   "reason": "outside the top 10 by cheap ranking"
+  },
+  {
+   "name": "Mike Yard",
+   "priority": 0,
+   "reason": "outside the top 10 by cheap ranking"
   }
  ],
- "estimated_tokens_saved": 117000,
- "estimate_basis": "9000 tokens per last30days run, 13 runs avoided out of 14",
+ "estimated_tokens_saved": 153000,
+ "estimate_basis": "9000 tokens per last30days run, 17 runs avoided out of 18",
  "no_recent_data": [
-  "Joey Avery"
+  "Tell"
  ]
 }

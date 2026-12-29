@@ -7806,3 +7806,44 @@ cards. A drift check against POSTER-SOURCES.json now reports 0 differences.
 
 `npm test`: ok (120 picks, 8 pages, 24 scripts), 5 warnings, all of them the
 old "artwork can be retired" notices for shows already rotated out.
+
+**2026-12-29 — 41 picks and 19 flyers landed, after re-verifying every one
+against the room's own page** (the 11:00 edition job left this in the working
+tree; the 09:15 nightly Action runs `git add -A`, so it would have shipped
+unreviewed). Every new pick's date, time, price and lineup was re-read from
+the room's own source: Caveat's listings feed (start/end/price for all 41
+Caveat picks match the API exactly), Comic Strip Live's own per-date pages
+(each pick's page carries its own date - 1/4, 1/11, 1/18 and 1/25 for the Peter
+Stewart show, 1/21 Gladys, 1/22 and 1/26 Van Horn, 1/29 Tobin Miller), Union
+Hall's calendar and its Eventbrite listings ($15.92 all-in on all four new
+Union Hall shows, confirmed on sale), West Side Comedy Club's own show pages
+(JSON-LD start/end and availability for each), Eastville's own embedded JSON,
+and Grove 34's own show page.
+
+Fixes made before publishing:
+- **The Earth is Flat** (Caveat, Jan 8) named three comics the room does not
+  list. The room's own page names Brandon Zelman, Maeve Dunigan, Jack Norris
+  and Nikolai Vanyo. Blurb rewritten, title corrected to "The Earth is Flat,
+  and Other Facts", and `source_url` pointed at the live slug - the old one
+  404s.
+- **A Night of Un-Topical Comedy** (Caveat, Jan 2) named Jacob Williams, who is
+  not on the room's list; the room's copy names Kathleen O'Mara. Blurb rewritten
+  and the poster alt text corrected - the flyer prints no name and no date.
+- **Uptown Showdown: Love Vs. Money** (West Side, Feb 4) knocked the club's own
+  usual 8pm slot. Rewritten to sell the show on its own facts.
+- **Please Stay Seated** (West Side, Jan 14) is sold out - the club's page
+  carries `availability: SoldOut` and its only call to action is a waitlist.
+  It stays on the board with the Sold out tag, which keeps it out of the
+  Tonight carousel, and the price stays null.
+- **Comic Strip Live, Jan 26**: the `source_url` slug was truncated and 404'd.
+  Replaced with the room's live per-date page.
+- **6 POSTER-SOURCES records added** for posters that were shipping with no
+  provenance record (Please Stay Seated, Oil Change, Memento Mori, Not Ripe
+  Bananas Feb 2, Not Ripe Bananas tonight, Tony Dabas), each with bytes and
+  sha256.
+- Two stale picks re-verified against their own pages (St. Marks $3 Monday
+  Jan 18, Caveat HR Will See You Now Jan 22), clearing the last freshness
+  warnings.
+
+`npm test`: ok (151 picks, 8 pages, 24 scripts), 11 warnings, all of them the
+old "artwork can be retired" notices for shows already rotated out.

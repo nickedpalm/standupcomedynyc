@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-27T11:02:34.999Z",
+ "retrieved_at": "2026-12-29T11:04:10.086Z",
  "note": "Promoter posts from NYC neighborhood subreddits, last 14 days. Leads only: open the linked page or the venue site before anything enters the data; register the venue first.",
  "subreddits": [
   "nycevents",
@@ -27,6 +27,125 @@
  ],
  "leads": [
   {
+   "id": "1yvst61",
+   "date": "2026-12-28",
+   "subreddit": "nycevents",
+   "title": "Need some post-holiday catharsis, come see an hour of improv comedy at UCB NY based on your time home for the holidays!",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yvst61/need_some_postholiday_catharsis_come_see_an_hour/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1yvfj1a",
+   "date": "2026-12-28",
+   "subreddit": "astoria",
+   "title": "Things to do in Astoria this week | December 28 – January 3, 2027",
+   "score": 12,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/astoria/comments/1yvfj1a/things_to_do_in_astoria_this_week_december_28/",
+   "venues_mentioned": [
+    "Grove 34"
+   ],
+   "when_mentioned": "Monday, December 28 * 🎬 12 PM — [E",
+   "time_mentioned": "12 PM",
+   "links": [
+    "https://movingimage.org/event/e-t-the-extra-terrestrial-2026/2026-12-28/",
+    "https://thedittybar.com/monthly-events",
+    "https://curiousastoria.com/"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "# Things to do in Astoria this week (Dec 28–Jan 3) | New Year's Eve &amp; New Year's Day edition 🎆 Hey Astoria! Happy almost New Year! Back with another weekly roundup for anyone staying local during the final days of 2026 and the first weekend of 2027. Whether you're celebratin"
+  },
+  {
+   "id": "1yvs4vv",
+   "date": "2026-12-28",
+   "subreddit": "Brooklyn",
+   "title": "Comedy Show in Cobble Hill 12/29",
+   "score": 4,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/Brooklyn/comments/1yvs4vv/comedy_show_in_cobble_hill_1229/",
+   "venues_mentioned": [],
+   "when_mentioned": null,
+   "time_mentioned": null,
+   "links": [],
+   "free": false,
+   "new_since_last_run": true,
+   "excerpt": ""
+  },
+  {
+   "id": "1yvfljl",
+   "date": "2026-12-28",
+   "subreddit": "ridgewood",
+   "title": "Things to do in Ridgewood this week | December 28 – January 3, 2027",
+   "score": 10,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/ridgewood/comments/1yvfljl/things_to_do_in_ridgewood_this_week_december_28/",
+   "venues_mentioned": [
+    "Freda"
+   ],
+   "when_mentioned": "Monday, December 28 * 🇬🇷 [Boubouki Greek Foo",
+   "time_mentioned": "7 PM",
+   "links": [
+    "https://fosh.live/venues/cassette",
+    "https://nycfunevents.com/venues/bar-freda/",
+    "https://donyc.com/events/2026/12/29/free-range-jodi-al-menne-h-pruz-more-tickets"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hey Ridgewood! Happy almost New Year! Back with another weekly roundup for anyone staying local during the final days of 2026 and the first weekend of 2027. Whether you're celebrating with friends, looking for independent live music, discovering local artists, enjoying a neighbor"
+  },
+  {
+   "id": "1yvoom6",
+   "date": "2026-12-28",
+   "subreddit": "fortgreene",
+   "title": "Things to do in Fort Greene &amp; Clinton Hill this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 70,
+   "comments": 6,
+   "url": "https://www.reddit.com/r/fortgreene/comments/1yvoom6/things_to_do_in_fort_greene_clinton_hill_this/",
+   "venues_mentioned": [
+    "Brooklyn Paramount",
+    "Brooklyn Music Kitchen"
+   ],
+   "when_mentioned": "MONDAY, DEC 28 * **[Kids Week: Fire Making](ht",
+   "time_mentioned": "12PM",
+   "links": [
+    "https://nycfunevents.com/l/#see-ABStQdKOxl5o",
+    "https://nycfunevents.com/feed/",
+    "https://www.fortgreenepark.org/calendar/urbanparkrangers122826"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Fort Greene! It's a big New Year's week around the neighborhood, with Chromeo spinning at the Williamsburgh Savings Bank Building, a puzzle race at The Merry Meeple, a New Year's campfire in Fort Greene Park, and the Harlem Globetrotters taking over Barclays Center. Add anythi"
+  },
+  {
+   "id": "1yuzu2w",
+   "date": "2026-12-27",
+   "subreddit": "nycevents",
+   "title": "Tonight! Free Standup at Bar Bayeux! 8:30PM",
+   "score": 1,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/nycevents/comments/1yuzu2w/tonight_free_standup_at_bar_bayeux_830pm/",
+   "venues_mentioned": [
+    "Bar Bayeux"
+   ],
+   "when_mentioned": "Sunday",
+   "time_mentioned": "8:30PM",
+   "links": [
+    "https://www.eventbrite.com/e/free-brooklyn-nyc-standup-comedy-show-post-moves-comedy-every-sunday-tickets-662659320867?aff=erelpanelorg"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hey! I run a stand-up comedy show called Post Moves Comedy. Every Sunday. Doors at 8 / show at 8:30PM at Bar Bayeux. We feature club comics and folks who’ve been on TV, Don’t Tell, Netflix, and more. This next show will feature some HITTERS! RSVP now for a chance at a free drink "
+  },
+  {
    "id": "1yujayf",
    "date": "2026-12-27",
    "subreddit": "nycComedy",
@@ -39,15 +158,227 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": ""
+  },
+  {
+   "id": "1yut09q",
+   "date": "2026-12-27",
+   "subreddit": "williamsburg",
+   "title": "Things to do in Williamsburg this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 36,
+   "comments": 4,
+   "url": "https://www.reddit.com/r/williamsburg/comments/1yut09q/things_to_do_in_williamsburg_this_week_mon_dec_28/",
+   "venues_mentioned": [
+    "Brooklyn Improv",
+    "Pete's Candy Store",
+    "Brooklyn Steel"
+   ],
+   "when_mentioned": "MONDAY, DEC 28 * **[Synth Cafe: Sample Lab - R",
+   "time_mentioned": "6:30pm",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/williamsburg/",
+    "https://nycfunevents.com/feed/",
+    "https://nycfunevents.com/l/#see-hcqwDYlRaAtq"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Williamsburg! It's New Year's week, with highlights ranging from a massive NYE lineup at Signal and Carl Craig with Moodymann at Pacha to a free Roland Alpha JUNO-2 synth lab and classic screenings at Nitehawk. Add anything I missed in the comments! *See [all Williamsburg even"
+  },
+  {
+   "id": "1yutl44",
+   "date": "2026-12-27",
+   "subreddit": "lowereastside",
+   "title": "Things to do on the Lower East Side this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 9,
+   "comments": 0,
+   "url": "https://www.reddit.com/r/lowereastside/comments/1yutl44/things_to_do_on_the_lower_east_side_this_week_mon/",
+   "venues_mentioned": [
+    "Caveat",
+    "Sesh Comedy",
+    "Bowery Ballroom",
+    "The Slipper Room"
+   ],
+   "when_mentioned": "MONDAY, DEC 28 * **[Hell Yeah",
+   "time_mentioned": "6:30pm",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/lower-east-side/",
+    "https://nycfunevents.com/feed/",
+    "https://nycfunevents.com/l/#see-irZUFUcghlL7"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Lower East Side! It's New Year's week in the neighborhood, with Marc Rebillet's three-night run at Bowery Ballroom, an early-bedtime NYE comedy celebration at Caveat, live-band karaoke's three-year anniversary at Arlene's Grocery, and a *Legend of Zelda* live music jam on New "
+  },
+  {
+   "id": "1yuu41l",
+   "date": "2026-12-27",
+   "subreddit": "Bushwick",
+   "title": "Things to do in Bushwick this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 16,
+   "comments": 3,
+   "url": "https://www.reddit.com/r/Bushwick/comments/1yuu41l/things_to_do_in_bushwick_this_week_mon_dec_28_sun/",
+   "venues_mentioned": [
+    "The Tiny Cupboard",
+    "Bushwick Comedy Club",
+    "Alphaville"
+   ],
+   "when_mentioned": "MONDAY, DEC 28 * **[Poetry, Literary &amp; Per",
+   "time_mentioned": "6:30 PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/bushwick/",
+    "https://nycfunevents.com/feed/",
+    "https://nycfunevents.com/l/#see-mtjnw12kNfqQ"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Bushwick! New Year's week is packed across the neighborhood, with highlights including Xanadu's \"Fabulous Apocalypse\" NYE roller-rink blowout, Dylan Brady and Nick León at Elsewhere, Nowadays's New Years Nonstop marathon, and Studio Ghibli Jazz at The Red Pavilion. Add anythin"
+  },
+  {
+   "id": "1yuys2j",
+   "date": "2026-12-27",
+   "subreddit": "astoria",
+   "title": "Things to do in Astoria this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 30,
+   "comments": 3,
+   "url": "https://www.reddit.com/r/astoria/comments/1yuys2j/things_to_do_in_astoria_this_week_mon_dec_28_sun/",
+   "venues_mentioned": [
+    "Grove 34"
+   ],
+   "when_mentioned": "Sunday's pinball tournament at SingleCut",
+   "time_mentioned": "6:30PM",
+   "links": [
+    "https://www.meetup.com/nycgamers/events/317920532/",
+    "https://thedittybar.com/astoria-the-ditty-monthly-events",
+    "https://qedastoria.com/products/troll-2"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Astoria! New Year's week brings a silent disco at Bohemian Hall &amp; Beer Garden, classic holiday screenings at the Museum of the Moving Image like *Stand by Me* and *The Apartment*, Latin stand-up at Grove 34, and Sunday's pinball tournament at SingleCut. Add anything I miss"
+  },
+  {
+   "id": "1yutv2x",
+   "date": "2026-12-27",
+   "subreddit": "parkslope",
+   "title": "Things to do in Park Slope this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 30,
+   "comments": 4,
+   "url": "https://www.reddit.com/r/parkslope/comments/1yutv2x/things_to_do_in_park_slope_this_week_mon_dec_28/",
+   "venues_mentioned": [
+    "Littlefield",
+    "Union Hall",
+    "Young Ethel's",
+    "Freddy's Bar",
+    "Good Judy"
+   ],
+   "when_mentioned": "MONDAY, DEC 28 * **[Play Mahjong",
+   "time_mentioned": "6pm",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/park-slope/",
+    "https://nycfunevents.com/feed/",
+    "https://nycfunevents.com/l/#see-aTcFFbBGpImX"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Park Slope! This week, The Sloppy Boys play a party at Littlefield the night before New Year's Eve, Grand Army Plaza has free midnight fireworks, Big Lazy plays Barbès on New Year's night, and Dana Lyn &amp; Kyle Sanna play Irish folk to start the week. Add anything I missed i"
+  },
+  {
+   "id": "1yutcwk",
+   "date": "2026-12-27",
+   "subreddit": "Greenpoint",
+   "title": "Things to do in Greenpoint this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 16,
+   "comments": 1,
+   "url": "https://www.reddit.com/r/Greenpoint/comments/1yutcwk/things_to_do_in_greenpoint_this_week_mon_dec_28/",
+   "venues_mentioned": [
+    "Greenpoint Comedy Club"
+   ],
+   "when_mentioned": "Monday, New Year's Eve nights with Eli Escobar",
+   "time_mentioned": "6:30PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/greenpoint/",
+    "https://nycfunevents.com/feed/",
+    "https://nycfunevents.com/l/#see-zV82RpKTiA2z"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Greenpoint! Highlights this week include a free Roland Alpha JUNO-2 synth lab on Monday, New Year's Eve nights with Eli Escobar at Good Room and DR. GABBA at Brooklyn Brewery, and Bradley Zero spinning at Good Room on Saturday. Add anything I missed in the comments! *See [all "
+  },
+  {
+   "id": "1yutyn8",
+   "date": "2026-12-27",
+   "subreddit": "Harlem",
+   "title": "Things to do in Harlem this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 48,
+   "comments": 7,
+   "url": "https://www.reddit.com/r/Harlem/comments/1yutyn8/things_to_do_in_harlem_this_week_mon_dec_28_sun/",
+   "venues_mentioned": [
+    "Comedy In Harlem",
+    "Silvana"
+   ],
+   "when_mentioned": "MONDAY, DEC 28 * **[Funny Lines Open Mic](http",
+   "time_mentioned": "5:30 PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/harlem/?with=east-harlem,manhattanville-west-harlem,hamilton-heights-sugar-hill",
+    "https://nycfunevents.com/feed/",
+    "https://nycfunevents.com/l/#see-xL4h3RUfsZ8m"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Harlem! Standouts this week include a Reading Rhythms social reading party at Fumo Caffe e Vino, J Stew Groove's *Songs in the Key of Life* 50th-anniversary tribute at Shrine, and New Year's Day stand-up with Damien Lemon and TaTa Sherise at Comedy in Harlem. Add anything I mi"
+  },
+  {
+   "id": "1yut0kl",
+   "date": "2026-12-27",
+   "subreddit": "crownheights",
+   "title": "Things to do in Crown Heights this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 31,
+   "comments": 3,
+   "url": "https://www.reddit.com/r/crownheights/comments/1yut0kl/things_to_do_in_crown_heights_this_week_mon_dec/",
+   "venues_mentioned": [
+    "Bar Bayeux",
+    "Friends and Lovers",
+    "Salon on Kingston"
+   ],
+   "when_mentioned": "MONDAY, DEC 28 * **[Figure Drawing at Salon on",
+   "time_mentioned": "6:30PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/crown-heights/",
+    "https://nycfunevents.com/feed/",
+    "https://nycfunevents.com/l/#see-czTEGGq0rhrw"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Crown Heights! Ring in the new year with a free Jerome Sabbagh Quartet set and NYE jam session at Bar Bayeux, New Year's Eve parties at Friends and Lovers and Barzakh Café, and family-friendly Noon Year's Eve and Kwanzaa celebrations at the Brooklyn Children's Museum. Add anyt"
+  },
+  {
+   "id": "1yuv3wr",
+   "date": "2026-12-27",
+   "subreddit": "ridgewood",
+   "title": "Things to do in Ridgewood this week: Mon Dec 28 – Sun Jan 3, 2027",
+   "score": 23,
+   "comments": 3,
+   "url": "https://www.reddit.com/r/ridgewood/comments/1yuv3wr/things_to_do_in_ridgewood_this_week_mon_dec_28/",
+   "venues_mentioned": [
+    "Freda"
+   ],
+   "when_mentioned": "Sunday hardcore blowout headlined by Tørsö at ",
+   "time_mentioned": "5PM",
+   "links": [
+    "https://www.nycfunevents.com/neighborhoods/ridgewood/",
+    "https://nycfunevents.com/feed/",
+    "https://nycfunevents.com/l/#see-gzZevAtHVL3f"
+   ],
+   "free": true,
+   "new_since_last_run": true,
+   "excerpt": "Hi Ridgewood! Ring in 2027 locally with Nowadays's New Years Nonstop marathon, a Halloween-themed New Year's Eve at The Flying Fox, Juliana Huxtable's SHOCK VALUE at H0L0, and a Sunday hardcore blowout headlined by Tørsö at TV Eye. Add anything I missed in the comments! *See [all"
   },
   {
    "id": "1yu3ri8",
    "date": "2026-12-26",
    "subreddit": "astoria",
    "title": "Sin Vergüenza is BACK at Grove34! Jan 2nd",
-   "score": 0,
+   "score": 1,
    "comments": 0,
    "url": "https://www.reddit.com/r/astoria/comments/1yu3ri8/sin_vergüenza_is_back_at_grove34_jan_2nd/",
    "venues_mentioned": [],
@@ -55,7 +386,7 @@
    "time_mentioned": null,
    "links": [],
    "free": false,
-   "new_since_last_run": true,
+   "new_since_last_run": false,
    "excerpt": "Sin Vergüenza comedy is finally back in Astoria! This time, we celebrate over a year of shows at Astoria’s best comedy club—Grove34. Come kick off the New Year with us and experience some of NYCs hottest up and coming Latin comics! Tickets are LIVE at Grove34.com Get them now—we "
   },
   {
@@ -79,7 +410,7 @@
    "date": "2026-12-25",
    "subreddit": "nycevents",
    "title": "Things to do in NYC this weekend (Fri Dec 25 – Sun Dec 27)",
-   "score": 5,
+   "score": 7,
    "comments": 0,
    "url": "https://www.reddit.com/r/nycevents/comments/1ytgbat/things_to_do_in_nyc_this_weekend_fri_dec_25_sun/",
    "venues_mentioned": [
@@ -161,7 +492,7 @@
    "date": "2026-12-23",
    "subreddit": "Bushwick",
    "title": "Philosophy meetup tonight: The ethics of dating in the ghosting era",
-   "score": 9,
+   "score": 11,
    "comments": 5,
    "url": "https://www.reddit.com/r/Bushwick/comments/1yrvzpi/philosophy_meetup_tonight_the_ethics_of_dating_in/",
    "venues_mentioned": [
@@ -181,7 +512,7 @@
    "date": "2026-12-23",
    "subreddit": "astoria",
    "title": "We're Astoria filmmakers who just made a Christmas heist movie during NYC's actual SantaCon",
-   "score": 40,
+   "score": 46,
    "comments": 5,
    "url": "https://www.reddit.com/r/astoria/comments/1yrjiar/were_astoria_filmmakers_who_just_made_a_christmas/",
    "venues_mentioned": [],
@@ -309,7 +640,7 @@
    "date": "2026-12-21",
    "subreddit": "longislandcity",
    "title": "free stand-up comedy at the local ny tonight (sun 12/20), 8:30pm",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/longislandcity/comments/1ypswln/free_standup_comedy_at_the_local_ny_tonight_sun/",
    "venues_mentioned": [
@@ -401,7 +732,7 @@
    "date": "2026-12-20",
    "subreddit": "Bushwick",
    "title": "Don't Miss the Last Show of 2026 at Bibblebash in Bushwick with Liz Miele. Tuesday 12/22. 7pm. Free and BYOB so actually free.",
-   "score": 2,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1yp5k7a/dont_miss_the_last_show_of_2026_at_bibblebash_in/",
    "venues_mentioned": [
@@ -424,7 +755,7 @@
    "date": "2026-12-20",
    "subreddit": "parkslope",
    "title": "Things to do in Park Slope this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 16,
+   "score": 17,
    "comments": 2,
    "url": "https://www.reddit.com/r/parkslope/comments/1yppz9x/things_to_do_in_park_slope_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -447,7 +778,7 @@
    "date": "2026-12-20",
    "subreddit": "crownheights",
    "title": "Things to do in Crown Heights this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 19,
+   "score": 18,
    "comments": 7,
    "url": "https://www.reddit.com/r/crownheights/comments/1yppfvf/things_to_do_in_crown_heights_this_week_mon_dec/",
    "venues_mentioned": [
@@ -471,7 +802,7 @@
    "date": "2026-12-20",
    "subreddit": "BedStuy",
    "title": "Things to do in Bed-Stuy this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 16,
+   "score": 17,
    "comments": 0,
    "url": "https://www.reddit.com/r/BedStuy/comments/1ypo5zf/things_to_do_in_bedstuy_this_week_mon_dec_21_sun/",
    "venues_mentioned": [
@@ -494,7 +825,7 @@
    "date": "2026-12-20",
    "subreddit": "ridgewood",
    "title": "Things to do in Ridgewood this week: Mon Dec 21 – Sun Dec 27, 2026",
-   "score": 33,
+   "score": 34,
    "comments": 3,
    "url": "https://www.reddit.com/r/ridgewood/comments/1ypofav/things_to_do_in_ridgewood_this_week_mon_dec_21/",
    "venues_mentioned": [
@@ -597,7 +928,7 @@
    "date": "2026-12-19",
    "subreddit": "astoria",
    "title": "Champions Pizza",
-   "score": 139,
+   "score": 140,
    "comments": 16,
    "url": "https://www.reddit.com/r/astoria/comments/1yoxgvd/champions_pizza/",
    "venues_mentioned": [],
@@ -631,7 +962,7 @@
    "date": "2026-12-19",
    "subreddit": "Brooklyn",
    "title": "Anyone left the Jacqueline Novak show at the Bell House feeling disappointed?",
-   "score": 33,
+   "score": 29,
    "comments": 32,
    "url": "https://www.reddit.com/r/Brooklyn/comments/1yocusr/anyone_left_the_jacqueline_novak_show_at_the_bell/",
    "venues_mentioned": [
@@ -649,7 +980,7 @@
    "date": "2026-12-19",
    "subreddit": "parkslope",
    "title": "surf music extravaganza at young ethel's tonight (sat 12/19), 9pm to midnight, cover TBA",
-   "score": 3,
+   "score": 4,
    "comments": 2,
    "url": "https://www.reddit.com/r/parkslope/comments/1yorehk/surf_music_extravaganza_at_young_ethels_tonight/",
    "venues_mentioned": [
@@ -688,7 +1019,7 @@
    "date": "2026-12-18",
    "subreddit": "ridgewood",
    "title": "Drag poetry show Sunday in Ridgewood",
-   "score": 2,
+   "score": 1,
    "comments": 0,
    "url": "https://www.reddit.com/r/ridgewood/comments/1ynwcof/drag_poetry_show_sunday_in_ridgewood/",
    "venues_mentioned": [],
@@ -771,7 +1102,7 @@
    "date": "2026-12-17",
    "subreddit": "Greenpoint",
    "title": "FREE Comedy Show @ Word Bookstore TONIGHT 8PM! Herman Melville Presents",
-   "score": 5,
+   "score": 4,
    "comments": 0,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ynd8nh/free_comedy_show_word_bookstore_tonight_8pm/",
    "venues_mentioned": [],
@@ -897,7 +1228,7 @@
    "date": "2026-12-16",
    "subreddit": "Bushwick",
    "title": "Free Philosophy Discussion tonight 630pm in bushwick on Plato's Republic",
-   "score": 9,
+   "score": 7,
    "comments": 0,
    "url": "https://www.reddit.com/r/Bushwick/comments/1ymau6r/free_philosophy_discussion_tonight_630pm_in/",
    "venues_mentioned": [
@@ -1061,29 +1392,11 @@
    "excerpt": "Don’t know if Santa is real? Not sure what to get your parents? The Ask Comedians Anything Holidays Show is Wednesday 12/16! ❄️ Get ready to ask YOUR favorite comedians (Jessie Lee from Netflix, Ahamed Weinberg from HBO, Darius Dinkins, Charlie Bardey &amp; Wilson Pelton) LIVE at"
   },
   {
-   "id": "1yl58to",
-   "date": "2026-12-15",
-   "subreddit": "Bushwick",
-   "title": "I watched a comedian from the Comedy Cellar get really nervous to do naked comedy in Bushwick last month. But once he got onstage, he was relaxed and crushing like any other set. It was really cool to witness. Anyways, we're doing it again this Thursday! Myrtle-Broadway JMZ.",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1yl58to/i_watched_a_comedian_from_the_comedy_cellar_get/",
-   "venues_mentioned": [
-    "Comedy Cellar"
-   ],
-   "when_mentioned": "Thursday",
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "It's a really easy thing to find on Eventbrite. I can't put the link here. (I think you can.)"
-  },
-  {
    "id": "1ylivfg",
    "date": "2026-12-15",
    "subreddit": "Greenpoint",
    "title": "live music at greenpoint comedy club tonight",
-   "score": 5,
+   "score": 3,
    "comments": 1,
    "url": "https://www.reddit.com/r/Greenpoint/comments/1ylivfg/live_music_at_greenpoint_comedy_club_tonight/",
    "venues_mentioned": [
@@ -1095,378 +1408,6 @@
    "free": false,
    "new_since_last_run": false,
    "excerpt": "tonite at 7:30, $10. local bands Bad Parking, Feral Teen, Pinko, and Dracula and his band the Draculas playing! "
-  },
-  {
-   "id": "1ykv8cv",
-   "date": "2026-12-14",
-   "subreddit": "nycevents",
-   "title": "Husband performing at West Side Comedy Club this Saturday!",
-   "score": 4,
-   "comments": 1,
-   "url": "https://www.reddit.com/r/nycevents/comments/1ykv8cv/husband_performing_at_west_side_comedy_club_this/",
-   "venues_mentioned": [
-    "West Side Comedy Club"
-   ],
-   "when_mentioned": "Saturday",
-   "time_mentioned": "6pm",
-   "links": [
-    "https://westsidecomedyclub.com/shows/funy-new-talent-showcase-16341"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "New York! My husband Danny Mason is performing at West Side Comedy Club on Saturday. He is traveling from St. Louis to be part of the FUNY New Talent Showcase alongside rising comics and club regulars. He is required to bring 4 people, you just have to buy a ticket and mention hi"
-  },
-  {
-   "id": "1ykboec",
-   "date": "2026-12-14",
-   "subreddit": "nycevents",
-   "title": "R Line Comedy show Bay Ridge Bklyn",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1ykboec/r_line_comedy_show_bay_ridge_bklyn/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [
-    "https://www.eventbrite.com/o/68001097793"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "[https://www.eventbrite.com/o/68001097793](https://www.eventbrite.com/o/68001097793)"
-  },
-  {
-   "id": "1ykb8qq",
-   "date": "2026-12-14",
-   "subreddit": "williamsburg",
-   "title": "Things to do in Williamsburg this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 6,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/williamsburg/comments/1ykb8qq/things_to_do_in_williamsburg_this_week_mon_dec_14/",
-   "venues_mentioned": [
-    "Brooklyn Improv",
-    "Pete's Candy Store"
-   ],
-   "when_mentioned": "MONDAY, DEC 14 * [**Miniatures Club: Winter Wo",
-   "time_mentioned": "6:30PM",
-   "links": [
-    "https://www.nycfunevents.com/neighborhoods/williamsburg/",
-    "https://luma.com/80o4mfet",
-    "https://luma.com/ik5k84yy"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hi Williamsburg! This week brings Creatine Price's theatrical drag spin on Handel's *Messiah* at National Sawdust, a very gay Nativity play at 3 Dollar Bill, a free screening of Wong Kar-wai's *Fallen Angels* at Leonard Library, and a Night of 1000 Dollys benefit for animal rescu"
-  },
-  {
-   "id": "1ykzjed",
-   "date": "2026-12-14",
-   "subreddit": "Bushwick",
-   "title": "Bret Raybould Headlines Bibblebash this week on the Bed Stuy / Bushwick border 12/15 at 7pm (Halsey J area). Free Show. Really it's free! Why won't anyone believe me?! Not even drinks sold. Buy whatever at the deli across the street. Bring whatever as long as it doesn't smoke inside. Yes! No meth.",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1ykzjed/bret_raybould_headlines_bibblebash_this_week_on/",
-   "venues_mentioned": [
-    "Comedy Cellar",
-    "Bibblebash"
-   ],
-   "when_mentioned": "Tuesday lineup at 7pm (doors 6:45): Headliner: ",
-   "time_mentioned": "7pm",
-   "links": [
-    "https://www.instagram.com/reel/DJWy9S6AQ0x/",
-    "https://www.instagram.com/reel/DFX9jSNAXKX/?utm\\_source=ig\\_web\\_copy\\_link&amp;avpt=MzRlODBiNWFlZA==",
-    "https://www.tiktok.com/@rebeccatkaplan/video/7447572337731357982?lang=en"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Well some people do believe me because you see it's packed sometimes but not every time which requires me to keep posting for now. This is basically a party where people tell jokes. The WEEKLY shows in my basement aren't free because they're bad. They free because making a minima"
-  },
-  {
-   "id": "1ykpchj",
-   "date": "2026-12-14",
-   "subreddit": "Bushwick",
-   "title": "Free Poetry , Literary and Performance Open Mic 630pm tonight!",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1ykpchj/free_poetry_literary_and_performance_open_mic/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1ykb4wj",
-   "date": "2026-12-14",
-   "subreddit": "Bushwick",
-   "title": "Things to do in Bushwick this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 55,
-   "comments": 23,
-   "url": "https://www.reddit.com/r/Bushwick/comments/1ykb4wj/things_to_do_in_bushwick_this_week_mon_dec_14_sun/",
-   "venues_mentioned": [
-    "Starr Bar",
-    "Le Poisson Rouge",
-    "Alphaville"
-   ],
-   "when_mentioned": "MONDAY, DEC 14 * [**parol party — a holiday ar",
-   "time_mentioned": "6PM",
-   "links": [
-    "https://www.nycfunevents.com/neighborhoods/bushwick/",
-    "https://luma.com/to1e246m",
-    "https://luma.com/cpx84tl7"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hi Bushwick! Highlights this week include Son Lux &amp; Friends at Elsewhere, Bossa Nova Civic Club's 14-year anniversary with Joey Beltram, Combo Chimbita's 10-year anniversary show, and a free *Star Wars Holiday Special* watch party at Wonderville. Add anything I missed in the "
-  },
-  {
-   "id": "1yl0pkh",
-   "date": "2026-12-14",
-   "subreddit": "astoria",
-   "title": "Laugh and Sing Holiday Cheer. This Saturday at QED, A Holiday Sing a Long Spectacular. The last Ugly Flamingo's show of the year.",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/astoria/comments/1yl0pkh/laugh_and_sing_holiday_cheer_this_saturday_at_qed/",
-   "venues_mentioned": [],
-   "when_mentioned": "Saturday at QED, A Holiday Sing a Long Spectacul",
-   "time_mentioned": null,
-   "links": [],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Get your ugly holiday sweater out for the hottest holiday show in New York City. Ugly Flamingos close out the year with a holiday extravaganza on December 19, with a fantastic night of stand-up, clown, and music. Whoever has the best Ugly Sweater gets a free pitcher of Beer!"
-  },
-  {
-   "id": "1ykzgfi",
-   "date": "2026-12-14",
-   "subreddit": "BedStuy",
-   "title": "Bret Raybould Headlines Bibblebash this week on the Bed Stuy / Bushwick border 12/15 at 7pm (Halsey J area). Free Show. Really it's free! Why won't anyone believe me?! Not even drinks sold. Buy whatever at the deli across the street. Bring whatever as long as it doesn't smoke inside. Yes! No meth.",
-   "score": 2,
-   "comments": 1,
-   "url": "https://www.reddit.com/r/BedStuy/comments/1ykzgfi/bret_raybould_headlines_bibblebash_this_week_on/",
-   "venues_mentioned": [
-    "Comedy Cellar",
-    "Bibblebash"
-   ],
-   "when_mentioned": "Tuesday 7pm shows in my basement aren't free be",
-   "time_mentioned": "7pm",
-   "links": [
-    "https://www.instagram.com/reel/DJWy9S6AQ0x/",
-    "https://www.tiktok.com/@rebeccatkaplan/video/7447572337731357982?lang=en",
-    "https://www.instagram.com/p/DXRqiJJjbFp/"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "The WEEKLY Tuesday 7pm shows in my basement aren't free because they're bad. They free because making a minimal amount of money makes this a business which creates all sorts of headaches with the City and taxes. Stone walls. Hardwood beam ceilings. Chandeliers. Original art. Lit "
-  },
-  {
-   "id": "1ykpcbo",
-   "date": "2026-12-14",
-   "subreddit": "BedStuy",
-   "title": "Free Poetry , Literary and Performance Open Mic 630pm tonight!",
-   "score": 5,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/BedStuy/comments/1ykpcbo/free_poetry_literary_and_performance_open_mic/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": "8pm",
-   "links": [
-    "https://tinycupboardgames.com/poetry-open-mic"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Calling all poets, writers, performers, devoted journalers, undefinable creatives, yappers, and everyone in between! Do you have a poem hiding in a notebook or notes app? Something you want to get off your chest? A story that is asking for an audience? A letter you never sent? A "
-  },
-  {
-   "id": "1yk6i9c",
-   "date": "2026-12-13",
-   "subreddit": "nycevents",
-   "title": "See Kippy, Mark Normand &amp; More Live @ Broadway Comedy Club!",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yk6i9c/see_kippy_mark_normand_more_live_broadway_comedy/",
-   "venues_mentioned": [
-    "Broadway Comedy Club"
-   ],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yk4el1",
-   "date": "2026-12-13",
-   "subreddit": "nycevents",
-   "title": "Comedy Show: Saturday, December 19th @ 9 PM",
-   "score": 1,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycevents/comments/1yk4el1/comedy_show_saturday_december_19th_9_pm/",
-   "venues_mentioned": [],
-   "when_mentioned": "Saturday, December 19th @ 9 PM Happy holiday sea",
-   "time_mentioned": "9 PM",
-   "links": [
-    "https://www.instagram.com/rlinecomedy/",
-    "https://maps.app.goo.gl/QbEyUWdMjkB6rB4u9",
-    "https://www.eventbrite.com/e/cheers-beers-tickets-2005238883480?utm_campaign=social&amp;utm_content=attendeeshare&amp;utm_medium=discovery&amp;utm_term=es1-listing-t&amp;aff=ebdsshcopyurl"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "Happy holiday season, Bay Ridge! We're wrapping up another year, and [R Line Comedy](https://www.instagram.com/rlinecomedy/) is excited to bring our Cheers &amp; Beers comedy event back to [PC's Bar](https://maps.app.goo.gl/QbEyUWdMjkB6rB4u9) on 5th Ave. **Our events are donation"
-  },
-  {
-   "id": "1yk7scf",
-   "date": "2026-12-13",
-   "subreddit": "nycComedy",
-   "title": "Mark headlining midtown!",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1yk7scf/mark_headlining_midtown/",
-   "venues_mentioned": [
-    "Broadway Comedy Club"
-   ],
-   "when_mentioned": "Wednesday, December 16th at 9pm",
-   "time_mentioned": "9pm",
-   "links": [
-    "https://www.broadwaycomedyclub.com/shows/2026-12-16-broadway-after-dark-900-pm/"
-   ],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "https://www.broadwaycomedyclub.com/shows/2026-12-16-broadway-after-dark-900-pm/ Hey guys, I’m an independent comedy producer in NYC and I’ve got Mark Normand and Kevin Ryan from Are You Garbage on a show I’m producing at Broadway Comedy Club this Wednesday, December 16th at 9pm. "
-  },
-  {
-   "id": "1yjvr5k",
-   "date": "2026-12-13",
-   "subreddit": "nycComedy",
-   "title": "New Comedy Show and Open Mic in Bayside, Queens",
-   "score": 5,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/nycComedy/comments/1yjvr5k/new_comedy_show_and_open_mic_in_bayside_queens/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": ""
-  },
-  {
-   "id": "1yk1oz2",
-   "date": "2026-12-13",
-   "subreddit": "astoria",
-   "title": "Things to do in Astoria this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 15,
-   "comments": 4,
-   "url": "https://www.reddit.com/r/astoria/comments/1yk1oz2/things_to_do_in_astoria_this_week_mon_dec_14_sun/",
-   "venues_mentioned": [
-    "Grove 34"
-   ],
-   "when_mentioned": "MONDAY, DEC 14 * [**Not Right in the Head**](h",
-   "time_mentioned": "7:30PM",
-   "links": [
-    "https://www.nycfunevents.com/neighborhoods/astoria/",
-    "https://www.nycfunevents.com/newsletter/",
-    "https://qedastoria.com/products/not-right-in-the-head"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hi Astoria! Talking Heads' Tina Weymouth and Chris Frantz are heading to the Museum of the Moving Image for a *Ramones* album listening session, Gary Gulman is playing a $12 set at Q.E.D., and MoMI has a full holiday weekend of *The Nightmare Before Christmas* in 3D and Muppet Ch"
-  },
-  {
-   "id": "1yjvu1e",
-   "date": "2026-12-13",
-   "subreddit": "Brooklyn",
-   "title": "White Elephant Comedy Show In Park Slope!",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/Brooklyn/comments/1yjvu1e/white_elephant_comedy_show_in_park_slope/",
-   "venues_mentioned": [],
-   "when_mentioned": "Wednesday, December 16 | 9 PM | Halyards** Featur",
-   "time_mentioned": "9 PM",
-   "links": [
-    "https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "A white-elephant gift-exchange comedy show! [FREE TICKETS HERE](https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554) A come"
-  },
-  {
-   "id": "1yk0yam",
-   "date": "2026-12-13",
-   "subreddit": "AskNYC",
-   "title": "Poetry open mics tonight?",
-   "score": 0,
-   "comments": 2,
-   "url": "https://www.reddit.com/r/AskNYC/comments/1yk0yam/poetry_open_mics_tonight/",
-   "venues_mentioned": [],
-   "when_mentioned": null,
-   "time_mentioned": null,
-   "links": [],
-   "free": false,
-   "new_since_last_run": false,
-   "excerpt": "I'm in Manhattan (but am willing to go anywhere in NYC), and it's my last night here for a while. I've shared very little of my poetry in such a public setting, but NYC is a hub for it, so I want to try out reading my poetry at an NYC open mic. Is there any going on tonight that "
-  },
-  {
-   "id": "1yjvtch",
-   "date": "2026-12-13",
-   "subreddit": "parkslope",
-   "title": "White Elephant Comedy Show In Park Slope!",
-   "score": 0,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/parkslope/comments/1yjvtch/white_elephant_comedy_show_in_park_slope/",
-   "venues_mentioned": [],
-   "when_mentioned": "Wednesday, December 16 | 9 PM | Halyards** Featur",
-   "time_mentioned": "9 PM",
-   "links": [
-    "https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "A white-elephant gift-exchange comedy show! [FREE TICKETS HERE](https://www.eventbrite.com/e/whats-the-worst-that-could-happen-a-standup-comedy-show-tickets-2006315461554?aff=ebdssbdestsearch&amp;dsrp_sid=1c9865ff-985f-4512-bdb5-0c3246759818&amp;dsrp_item_id=2006315461554) A come"
-  },
-  {
-   "id": "1yk8qvj",
-   "date": "2026-12-13",
-   "subreddit": "crownheights",
-   "title": "Things to do in Crown Heights this week: Mon Dec 14 – Sun Dec 20, 2026",
-   "score": 30,
-   "comments": 5,
-   "url": "https://www.reddit.com/r/crownheights/comments/1yk8qvj/things_to_do_in_crown_heights_this_week_mon_dec/",
-   "venues_mentioned": [
-    "Bar Bayeux",
-    "Friends and Lovers"
-   ],
-   "when_mentioned": "MONDAY, DEC 14 * [**Strauss Hauss 24**](https:",
-   "time_mentioned": "7PM",
-   "links": [
-    "https://www.nycfunevents.com/neighborhoods/crown-heights/",
-    "https://www.fnlbk.com/upcoming/2026/12/14/strauss-hauss-24",
-    "https://luma.com/ak7b32vm"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hi Crown Heights! I put together some of the best events happening in the area - leave a comment if I'm missing any. You can also find the full list of things happening on [NYC Fun Events' Crown Heights page](https://www.nycfunevents.com/neighborhoods/crown-heights/) # 📅 MONDAY,"
-  },
-  {
-   "id": "1yk218x",
-   "date": "2026-12-13",
-   "subreddit": "crownheights",
-   "title": "TONIGHT! Free Comedy at Bar Bayeux",
-   "score": 6,
-   "comments": 0,
-   "url": "https://www.reddit.com/r/crownheights/comments/1yk218x/tonight_free_comedy_at_bar_bayeux/",
-   "venues_mentioned": [
-    "Bar Bayeux"
-   ],
-   "when_mentioned": "Sunday",
-   "time_mentioned": "8:30PM",
-   "links": [
-    "https://www.eventbrite.com/e/free-brooklyn-nyc-standup-comedy-show-post-moves-comedy-every-sunday-tickets-662659320867"
-   ],
-   "free": true,
-   "new_since_last_run": false,
-   "excerpt": "Hey! I run a stand-up comedy show called Post Moves Comedy. Every Sunday. Doors at 8 / show at 8:30PM at Bar Bayeux. We feature club comics and folks who’ve been on TV, Don’t Tell, Netflix, and more. This next show will feature some HITTERS! RSVP now for a chance at a free drink "
   }
  ]
 }
