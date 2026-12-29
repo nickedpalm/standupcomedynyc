@@ -20,7 +20,7 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Tue Dec 29 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
 - Tue Dec 29 8pm — **Not Ripe Bananas** at West Side Comedy Club
 - Tue Dec 29 8pm · doors 7pm — **PERU FLORES: HANDLE WITH CARE** at Littlefield · NO ARTWORK
-- Tue Dec 29 8pm — **Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, & Mike Yard** at Comic Strip Live · NO ARTWORK
+- Tue Dec 29 8pm — **Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, Mick Thomas, & Mike Yard** at Comic Strip Live · NO ARTWORK
 - Tue Dec 29 9:30pm · doors 9pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club
 - Wed Dec 30 7pm — **Stand-up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 30 7:30pm · doors 7pm — **Down Bad Comedy Show** at St. Marks Comedy Club

@@ -132,13 +132,13 @@
   "time_label": "8pm · doors 7pm",
   "venue": "Littlefield",
   "neighborhood": "Gowanus",
-  "price_amount": 18.71,
-  "price_label": "$18.71 early bird ($18.71-$24.36 range)",
+  "price_amount": 24.36,
+  "price_label": "$24.36 incl. fees (the $18.71 early bird tier is no longer available)",
   "ticket_url": "https://littlefieldnyc.com/event/?wfea_eb_id=2005476430991",
   "source_url": "https://littlefieldnyc.com/event/?wfea_eb_id=2005476430991",
-  "description": "The New York Times-featured comic tries out a full show about whether being yourself was ever going to work, with some singing in it, and Nick Rosenthal opening.",
-  "verification_note": "The Littlefield shows page gives Tuesday December 29, doors 7pm, show 8pm to 10pm, 21+. The Eventbrite listing confirms the $18.71 early bird through $24.36 price, no refunds, and the Nick Rosenthal opening set. Re-checked 2026-12-27: the room's own event page still reads December 29, 2026, 8:00 pm - 10:00 pm, doors 7:00 pm, 21+, with Nick Rosenthal opening.",
-  "verified_at": "2026-12-27",
+  "description": "The New York Times-featured comic performs a full show about whether being yourself was ever going to work, with some singing in it, and Nick Rosenthal opening.",
+  "verification_note": "The Littlefield shows page gives Tuesday December 29, doors 7pm, show 8pm to 10pm, 21+, and calls it a full show - not a tryout. The Eventbrite listing confirms the Nick Rosenthal opening set and no refunds. Re-checked 2026-12-29: the listing's ticket information now shows no early-bird tier available (hasEarlyBirdTickets false) and $24.36 as the cheapest available ticket, so the price label records what is actually on sale tonight; the $18.71-$24.36 range is the listing's full range.",
+  "verified_at": "2026-12-29",
   "tier": "special",
   "featured": false,
   "demand": null,
@@ -147,7 +147,7 @@
  },
  {
   "id": "tom-van-horn-meghan-hanley-comic-strip-2026-12-29",
-  "title": "Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, & Mike Yard",
+  "title": "Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, Mick Thomas, & Mike Yard",
   "date": "2026-12-29",
   "starts_at": "2026-12-29T20:00:00-05:00",
   "ends_at": "2026-12-29T22:00:00-05:00",
@@ -158,15 +158,15 @@
   "price_amount": 25.71,
   "price_label": "$25.71 incl. fees",
   "ticket_url": "https://www.eventbrite.com/e/tom-van-horn-meghan-hanley-dan-naturman-jordan-rock-mike-yard-tickets-2005163393688",
-  "source_url": "https://www.eventbrite.com/e/tom-van-horn-meghan-hanley-dan-naturman-jordan-rock-mike-yard-tickets-2005163393688",
-  "verified_at": "2026-12-17",
-  "description": "Five comics on the Tuesday before the new year, with Meghan Hanley and Dan Naturman both on it.",
+  "source_url": "https://comicstriplive.com/tom-van-horn-last-comic-standing-meghan-hanley-dry-bar-comedy-dan-naturman-americas-got-talent-jordan-rock-bupkis-mike-yard-the-nightly-show/",
+  "verified_at": "2026-12-29",
+  "description": "Six comics on the Tuesday before the new year, with Meghan Hanley and Dan Naturman both on it.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
   "demand_checked": "2026-12-29",
-  "verification_note": "Read from the room’s own schedule index on 2026-12-17: the Tuesday 29 December 12/29/26 8:00 pm row names Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock and Mike Yard. Eventbrite event 2005163393688 confirms 8pm–10pm on 2026-12-29 and $25.71."
+  "verification_note": "Re-read 2026-12-29: the room's own schedule index and the show's own page both list six comics for Tuesday 29 December, 8:00 pm - Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, Mick Thomas and Mike Yard. Eventbrite event 2005163393688 still titles the listing with five names (no Mick Thomas) and carries 'Lineup is subject to change!', so the board follows the room's own page. The listing's ticket price is $25.71 all in, unchanged."
  },
  {
   "id": "the-gong-show-st-marks-2026-12-29",
@@ -182,8 +182,8 @@
   "price_label": "$10 all-in (fees included; two-drink minimum)",
   "ticket_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2026-12-29-b5946fac",
   "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2026-12-29-b5946fac",
-  "verified_at": "2026-12-17",
-  "description": "Ten dollars for the 9:30 gong show in the St. Marks back room, where the audience decides how long each comic gets and the gong ends it.",
+  "verified_at": "2026-12-29",
+  "description": "Ten dollars for the 9:30 gong show in the East Village, the late Tuesday slot where the room's gong ends each comic's set.",
   "tier": "special",
   "featured": false,
   "poster": {
@@ -196,7 +196,8 @@
    "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2026-12-29-b5946fac"
   },
   "demand": null,
-  "demand_checked": "2026-12-29"
+  "demand_checked": "2026-12-29",
+  "verification_note": "Re-checked 2026-12-29: the room's own show page and shows index both give December 29, doors 9pm, show 9:30pm to 11pm, and the checkout prints $8 plus a $2 fee, $10 all in. The room's copy calls it 'The legendary Gong Show - hosted by Robert Punchur' and does not name a back room, so the blurb no longer says one."
  },
  {
   "id": "stand-up-comedy-deluxe-punching-bag-2026-12-30",
