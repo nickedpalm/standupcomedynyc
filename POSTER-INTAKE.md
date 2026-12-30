@@ -391,3 +391,39 @@ line with what is actually published.
 Reuse status is display-with-credit for all of it. None is marked `reuse: granted`,
 so none goes on an Instagram card. `npm test` passes with the same 7 warnings as
 before the change.
+
+## 2026-12-30 - sixteen Caveat flyers for the picks the 11:00 job left stranded
+
+Sixteen official Caveat show graphics, one per pick, saved to `web/assets/posters/`
+and recorded in POSTER-SOURCES.json with source URL, credit, SHA-256, byte count
+and retrieval date. Each file was opened and read before it was attached.
+
+- `nyc-magic-ensemble-caveat-2027-01-13` - 2000x1000, 2,025,031 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `nyc-magic-ensemble-caveat-2027-02-10` - 2000x1000, 2,025,031 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `am-i-the-ahole-courtroom-comedy-caveat-2027-01-17` - 1920x1080, 1,832,246 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `tech-comedy-night-viral-creators-caveat-2027-01-16` - 1920x1080, 1,070,476 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `tech-comedy-night-caveat-2027-02-20` - 1920x1080, 1,070,476 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `pitch-roast-live-caveat-2027-01-20` - 2208x1249, 467,110 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `facts-machine-caveat-2027-01-21` - 2878x1438, 1,624,102 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `facts-machine-caveat-2027-02-18` - 2878x1438, 1,624,102 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `peer-revue-caveat-2027-02-10` - 2000x1000, 3,805,638 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `sorry-were-here-caveat-2027-02-11` - 1120x630, 1,046,282 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `nerd-nite-caveat-2027-02-13` - 3840x2160, 3,472,710 bytes. Dated event flyer. Credit: Artwork: Caveat.
+- `catbaret-galentines-paw-ty-caveat-2027-02-13` - 2000x1000, 837,794 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `and-scene-caveat-2027-02-15` - 2160x1080, 3,139,104 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `the-schmooze-caveat-2027-02-21` - 5760x3240, 3,829,217 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `layla-in-furland-caveat-2027-02-08` - 1152x648, 1,278,451 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+- `real-life-tonight-caveat-2027-02-09` - 6000x3375, 1,054,900 bytes. Undated official show artwork. Credit: Artwork: Caveat.
+
+Caveat's own show pages carry the graphics as `s3Full` in the room's listings API; each
+file is byte-identical to that original (SHA-256 re-checked against the registry).
+
+Three pairs share one file under two event ids - NYC Magic Ensemble (Jan 13
+and Feb 10), Tech Comedy Night (Jan 16 and Feb 20) and Facts Machine (Jan 21
+and Feb 18) - because the room runs both dates off one flyer, so 16 picks are
+covered by 13 distinct files. The Nerd Nite file is the exception: its own
+artwork prints "FEB 13 - SATURDAY, 2027 - 7PM", so it is recorded as a dated
+event flyer, not undated art.
+
+Reuse status is display-with-credit for all sixteen. None is marked `reuse: granted`,
+so none goes on an Instagram card.

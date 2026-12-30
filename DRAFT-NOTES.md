@@ -7883,3 +7883,61 @@ per person in the checkout) were re-verified and are unchanged.
 
 `npm test`: ok (151 picks, 8 pages, 24 scripts), 11 warnings, all of them the
 old "artwork can be retired" notices for shows already rotated out.
+
+## 2026-12-30 (19:00 UTC, IG carousel run) - the 11:00 job's stranded Caveat work, landed
+
+The 11:00 edition job died at its tool cap and left 16 verified Caveat picks
+and 16 artwork files in the working tree, and the 14:00 comment-check job had
+already re-verified them but not committed them. Both are landed here, after a
+third read of every show's own page.
+
+**Sixteen Caveat picks, Jan 8 - Feb 21.** Date, doors, start, end and price were
+read off Caveat's own show pages (the room's JSON-LD carries `startDate`,
+`doorTime`, `endDate` and the price tiers) and cross-checked against the room's
+listings feed. All 16 source pages return 200. The ticket URL on 15 of them now
+points at the show's own Eventbrite listing instead of the room's page, so a
+reader lands on the ticket; each URL was opened and returned 200. Pitch Roast
+Live has no Eventbrite listing, so its ticket URL stays on the room's page.
+
+**Nine blurbs rewritten.** Each one had a detail the room's own copy does not
+carry, and a blurb may only state what the page says:
+
+- **NYC Magic Ensemble** (Jan 13, Feb 10) said "a Clinton Street basement".
+  The room's own copy calls it the Caveat Theater; the address is on Clinton
+  Street but no page describes the room as a basement. Now says the room the
+  club calls the Caveat Theater. "Twenty-one and up" and "first come, first
+  served" are both printed on the page and were kept.
+- **Pitch Roast Live** said "the audience votes on whether it deserves the
+  money". The page says four founders, three comedians, two VC investors, one
+  winner. Now says one winner is picked at the end.
+- **Nerd Nite** said "the whole room argues about it afterwards". Nothing on the
+  page says that. The three talks are as printed - ninth-century stable boy
+  rulers, why we misunderstood Sylvia Plath, and a Manhattanite's quest to stay
+  in every fire tower in the USA - so the blurb is now just that.
+- **And Scene** said "a Mamet scene". The page says scenes from Mamet to
+  Moliere and everything in between, so the blurb now says a scene neither
+  side has seen before.
+- **Sorry We're Here** said "the room is small enough that the laughs come from
+  the crowd as much as the stage". Not on the page. The page says the group
+  invites its favourite performers to join for an original variety show and that
+  the featured guests are still to be announced, which is now what the blurb
+  says.
+- **The Schmooze** said "the cast of the Living Room improv form on the bill".
+  The page says the show is inspired by the classic Living Room form and lists
+  seven performers, so the blurb now says that.
+- **Facts Machine** (Feb 18) and **Tech Comedy Night** (Feb 20) compared
+  themselves to the January runs. The pages do carry "different lineup every
+  month" for Tech Comedy Night and name Em, Noah and Rob for Facts Machine, so
+  both now say that and drop the comparison they could not support.
+
+**The Earth is Flat** (Caveat, Jan 8) ended at 20:30 on the board. Caveat's own
+API and its Eventbrite listing both give 20:25. `ends_at` corrected.
+
+**West Side Comedy Club, Dec 30.** The checkout sells General Admission $17.60
+including $2.60 fees and Party of Four $14.45; the Party of Eight bundle shows
+**Sold Out**, so the board no longer advertises its $12.35 price. The price
+label now reads "$17.60 incl. $2.60 fees; party of four $14.45 (two-item
+minimum per person)".
+
+`npm test`: ok (160 picks, 8 pages, 24 scripts), 10 warnings, all of them the
+old "artwork can be retired" notices for shows already rotated out.
