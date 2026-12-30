@@ -7941,3 +7941,44 @@ minimum per person)".
 
 `npm test`: ok (160 picks, 8 pages, 24 scripts), 10 warnings, all of them the
 old "artwork can be retired" notices for shows already rotated out.
+
+## IG story — December 30, 2026
+
+Story frame rendered and published to the site; the Instagram publish failed on
+the dead token (day 46 since it expired on 2026-11-14).
+
+`npm run ig-card -- --story` wrote `web/assets/ig/story-2026-12-30.jpg`
+(1080x1920, 278,139 bytes) with **8 picks with tickets** — Stand-Up Comedy
+Deluxe (Punching Bag, 7pm), Down Bad Comedy Show (St. Marks, 7:30), Gone
+Fishing with Wally Baram and Vikrant Sunderlal (Union Hall, 7:30), 8PM Comedy
+Show (Grisly Pear, 8pm), Fumi Abe / Michele Balan / Adam Muller / Linette
+Palladino / Eagle Witt / Max Ryan and Tom Kelly (West Side, 8pm), Sheba Mason,
+Jason Salmon, Vanessa Hollingshead, Jordan Rock and more (Comic Strip, 8pm),
+A True York Comedy Experience (St. Marks, 9:30) and Merlesque: How an Adult
+Woman Became a Mermaid (Caveat, 9:30). The frame prints five rows plus
+"+ 3 MORE TONIGHT".
+
+`npm test` passed at 160 picks with 10 warnings (all the usual "artwork can be
+retired" notices). The frame was committed as `24b6142e` "IG story for tonight"
+and pushed; after the 90-second wait the URL returned 200 `image/jpeg`,
+byte-identical to the local render (md5 `955ec960b6`).
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: caption over 2200 chars at blurb cap 180
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Wednesday, 30-Dec-26 12:32:57 PST.
+```
+
+The caption-length line is the known false alarm — the caption is 2,189
+characters, under the 2,200 limit, with all 8 blurbs present. Confirmed at the
+API level (`GET /v23.0/me` returns HTTP 400, `OAuthException` code 190); the
+`--refresh-token` path fails with the same expiry, so only a fresh
+`IG_ACCESS_TOKEN` in `/opt/data/profiles/comedy/.env` fixes it.
+`POSTED-IG.json` stayed byte-identical to HEAD at 112 entries, so there was no
+"IG post log" commit and no empty commit was forced. The feed is 46 days dark.
+
+Frame and caption agree at 8 — the caption's first line is "Wednesday night.
+8 good bets." and it lists the same eight in the same order. The live site's
+`data/picks.json` also lists exactly 8 picks for tonight, none sold out, and
+the 19:00 carousel carried the same 8.
