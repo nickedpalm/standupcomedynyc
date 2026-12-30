@@ -2950,7 +2950,7 @@
  },
  {
   "event_id": "not-ripe-bananas-wscc-2026-12-15",
-  "src": "/assets/posters/not-ripe-bananas-wscc-2026-12-15.webp",
+  "src": "/assets/posters/archive/not-ripe-bananas-wscc-2026-12-15.webp",
   "width": 792,
   "height": 660,
   "source_url": "https://www.westsidecomedyclub.com/shows/not-ripe-bananas-9277",
@@ -2961,7 +2961,8 @@
   "retrieved_at": "2026-11-05",
   "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
   "bytes": 22456,
-  "sha256": "ca4cc4c90bec1deadbf2a103eda1258f4520eb9a3062fd696862be1c0ef9175c"
+  "sha256": "ca4cc4c90bec1deadbf2a103eda1258f4520eb9a3062fd696862be1c0ef9175c",
+  "archived": true
  },
  {
   "event_id": "nyc-stand-up-comedy-village-2026-10-30",
@@ -3411,7 +3412,7 @@
  },
  {
   "event_id": "pretty-major-union-hall-2026-12-29",
-  "src": "/assets/posters/pretty-major-union-hall-2026-12-29.jpg",
+  "src": "/assets/posters/archive/pretty-major-union-hall-2026-12-29.jpg",
   "width": 1880,
   "height": 940,
   "source_url": "https://www.eventbrite.com/e/pretty-major-hosted-by-jay-jurden-tickets-2004714067742",
@@ -3422,7 +3423,8 @@
   "retrieved_at": "2026-11-19",
   "reuse_status": "Official promotional artwork from the show's public listing; no separate reuse license identified. Site display with credit only.",
   "bytes": 106195,
-  "sha256": "3094753910af6cecade60e38a6e366c039452998f89d7e46fcd0d425b4b60c20"
+  "sha256": "3094753910af6cecade60e38a6e366c039452998f89d7e46fcd0d425b4b60c20",
+  "archived": true
  },
  {
   "event_id": "punderdrome-littlefield-2026-12-08",
@@ -4440,7 +4442,7 @@
  },
  {
   "event_id": "not-ripe-bananas-wscc-2026-12-22",
-  "src": "/assets/posters/not-ripe-bananas-wscc-2026-12-15.webp",
+  "src": "/assets/posters/archive/not-ripe-bananas-wscc-2026-12-15.webp",
   "width": 792,
   "height": 660,
   "source_url": "https://www.westsidecomedyclub.com/shows/not-ripe-bananas-9278",
@@ -4451,11 +4453,12 @@
   "retrieved_at": "2026-11-21",
   "bytes": 22456,
   "sha256": "ca4cc4c90bec1deadbf2a103eda1258f4520eb9a3062fd696862be1c0ef9175c",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified.",
+  "archived": true
  },
  {
   "event_id": "not-ripe-bananas-wscc-2026-12-22",
-  "src": "/assets/posters/not-ripe-bananas-wscc-2026-12-15.webp",
+  "src": "/assets/posters/archive/not-ripe-bananas-wscc-2026-12-15.webp",
   "width": 792,
   "height": 660,
   "source_url": "https://www.westsidecomedyclub.com/shows/not-ripe-bananas-9278",
@@ -4466,7 +4469,8 @@
   "retrieved_at": "2026-11-05",
   "bytes": 22456,
   "sha256": "ca4cc4c90bec1deadbf2a103eda1258f4520eb9a3062fd696862be1c0ef9175c",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "devon-walker-union-hall-2026-11-28",
@@ -6954,7 +6958,7 @@
  },
  {
   "event_id": "like-a-good-neighbor-caveat-2026-12-29",
-  "src": "/assets/posters/like-a-good-neighbor-caveat-2026-12-29.jpg",
+  "src": "/assets/posters/archive/like-a-good-neighbor-caveat-2026-12-29.jpg",
   "width": 1920,
   "height": 1080,
   "source_url": "https://caveat.nyc/events/like-a-good-neighbor-jake-alexander-2026-12-29",
@@ -6965,7 +6969,8 @@
   "retrieved_at": "2026-12-28",
   "bytes": 234037,
   "sha256": "69a747cbe9215a83de3a80a27e9fc35f77f5d3d58b6303c50e51f4871d9ee325",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "story-oke-sing-and-tell-caveat-2027-01-01",
@@ -7249,7 +7254,7 @@
  },
  {
   "event_id": "not-ripe-bananas-wscc-2026-12-29",
-  "src": "/assets/posters/not-ripe-bananas-wscc-2026-12-15.webp",
+  "src": "/assets/posters/archive/not-ripe-bananas-wscc-2026-12-15.webp",
   "width": 792,
   "height": 660,
   "source_url": "https://www.westsidecomedyclub.com/shows/not-ripe-bananas-9279",
@@ -7260,6 +7265,7 @@
   "retrieved_at": "2026-12-29",
   "bytes": 22456,
   "sha256": "ca4cc4c90bec1deadbf2a103eda1258f4520eb9a3062fd696862be1c0ef9175c",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only. The same weekly card serves every date of this show, so the file is the club's own undated flyer art."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only. The same weekly card serves every date of this show, so the file is the club's own undated flyer art.",
+  "archived": true
  }
 ]

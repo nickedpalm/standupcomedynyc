@@ -1,23 +1,7 @@
 {
- "generated_at": "2026-12-29T09:21:48.295Z",
+ "generated_at": "2026-12-30T09:22:03.179Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
-  {
-   "id": "pretty-major-union-hall-2026-12-29",
-   "title": "PRETTY MAJOR Hosted by Jay Jurden",
-   "venue": "Union Hall",
-   "date": "2026-12-29",
-   "heat": 100,
-   "demand": "sold_out",
-   "availability": "SoldOut",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "sold out on the ticket page"
-   ]
-  },
   {
    "id": "best-year-ever-union-hall-2026-12-31",
    "title": "Best Year Ever",
@@ -94,14 +78,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 10932,
-    "views_prior_30d": 13209,
-    "change": -17
+    "views_30d": 10979,
+    "views_prior_30d": 12699,
+    "change": -14
    },
    "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 364 views a day"
+    "Wikipedia: 366 views a day"
    ]
   },
   {
@@ -196,88 +180,14 @@
    "performer": "Malik Elassal",
    "wikipedia": {
     "title": "Malik Elassal",
-    "views_30d": 18712,
-    "views_prior_30d": 24646,
+    "views_30d": 18676,
+    "views_prior_30d": 24603,
     "change": -24
    },
    "reddit": null,
    "reasons": [
-    "Wikipedia: 624 views a day"
+    "Wikipedia: 623 views a day"
    ]
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-29",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-29",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "not-ripe-bananas-wscc-2026-12-29",
-   "title": "Not Ripe Bananas",
-   "venue": "West Side Comedy Club",
-   "date": "2026-12-29",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Not Ripe Bananas",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "peru-flores-handle-with-care-littlefield-2026-12-29",
-   "title": "PERU FLORES: HANDLE WITH CARE",
-   "venue": "Littlefield",
-   "date": "2026-12-29",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "tom-van-horn-meghan-hanley-comic-strip-2026-12-29",
-   "title": "Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, & Mike Yard",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-29",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "the-gong-show-st-marks-2026-12-29",
-   "title": "The Gong Show - Hosted by Robert Punchur",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-29",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "stand-up-comedy-deluxe-punching-bag-2026-12-30",
@@ -308,6 +218,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "gone-fishing-union-hall-2026-12-30",
+   "title": "Gone Fishing with Wally Baram and Vikrant Sunderlal",
+   "venue": "Union Hall",
+   "date": "2026-12-30",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "8pm-comedy-show-grisly-pear-2026-12-30",
@@ -458,6 +384,70 @@
    "reasons": []
   },
   {
+   "id": "whiplash-union-hall-2027-01-01",
+   "title": "Whiplash",
+   "venue": "Union Hall",
+   "date": "2027-01-01",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "story-oke-sing-and-tell-caveat-2027-01-01",
+   "title": "Story-Oke: Sing and Tell",
+   "venue": "Caveat",
+   "date": "2027-01-01",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "hot-gossip-with-jonathan-van-halem-union-hall-2027-01-01",
+   "title": "Hot Gossip with Jonathan van Halem",
+   "venue": "Union Hall",
+   "date": "2027-01-01",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "seatbelts-kids-magic-school-bus-caveat-2027-01-02",
+   "title": "Seatbelts, Kids! The Unauthorized Magic School Bus Parody Musical",
+   "venue": "Caveat",
+   "date": "2027-01-02",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "tom-ds-big-new-york-show-caveat-2027-01-02",
    "title": "Tom D's Big New York Show",
    "venue": "Caveat",
@@ -488,6 +478,20 @@
    "reasons": [
     "tickets available"
    ]
+  },
+  {
+   "id": "sin-verguenza-grove-34-2027-01-02",
+   "title": "Sin Vergüenza: Latin Stand-Up Comedy in Astoria, Queens",
+   "venue": "Grove 34",
+   "date": "2027-01-02",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
   },
   {
    "id": "tj-turns-38-littlefield-2027-01-02",
@@ -550,6 +554,38 @@
    "reasons": []
   },
   {
+   "id": "df-sweedler-matt-pavich-caroline-hanes-al-lubel-comic-strip-2027-01-03",
+   "title": "DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel, & more",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-03",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "frankensteins-baby-union-hall-2027-01-04",
+   "title": "Frankenstein's Baby",
+   "venue": "Union Hall",
+   "date": "2027-01-04",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "8pm-comedy-show-grisly-pear-2027-01-04",
    "title": "8PM Comedy Show at The Grisly Pear Greenwich Village",
    "venue": "The Grisly Pear",
@@ -562,6 +598,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "the-peter-stewart-show-comic-strip-2027-01-04",
+   "title": "The Peter Stewart Show!",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-04",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "grisly-pear-new-joke-night-midtown-2027-01-05",
@@ -578,6 +630,22 @@
    "reasons": []
   },
   {
+   "id": "the-new-york-groove-live-caveat-2027-01-05",
+   "title": "The New York Groove Live!",
+   "venue": "Caveat",
+   "date": "2027-01-05",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "grisly-pear-8pm-2027-01-05",
    "title": "8PM Comedy Show at The Grisly Pear Greenwich Village",
    "venue": "The Grisly Pear",
@@ -590,6 +658,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "charlotte-and-cj-fight-to-the-death-caveat-2027-01-06",
+   "title": "Charlotte & CJ Fight to the Death",
+   "venue": "Caveat",
+   "date": "2027-01-06",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "cold-plunge-kurt-braunohler-union-hall-2027-01-06",
@@ -611,6 +695,22 @@
    "id": "the-comedy-king-gabriel-gara-lonning-littlefield-2027-01-06",
    "title": "The Comedy, King! by Gabriel Gara Lonning",
    "venue": "Littlefield",
+   "date": "2027-01-06",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "mike-burton-caroline-hanes-comic-strip-2027-01-06",
+   "title": "Mike Burton, Caroline Hanes, Al Lubel, Vanessa Hollingshead, & more!",
+   "venue": "Comic Strip Live",
    "date": "2027-01-06",
    "heat": 0,
    "demand": null,
@@ -666,6 +766,22 @@
    "reasons": []
   },
   {
+   "id": "mike-burton-andre-thompson-comic-strip-2027-01-07",
+   "title": "Mike Burton, Andre Thompson, Rolonda Watts, Sean Donnelly, & more!",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-07",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "do-it-live-with-chika-caveat-2027-01-07",
    "title": "Do It Live with Chika",
    "venue": "Caveat",
@@ -697,7 +813,7 @@
   },
   {
    "id": "the-earth-is-flat-caveat-2027-01-08",
-   "title": "The Earth is Flat",
+   "title": "The Earth is Flat, and Other Facts",
    "venue": "Caveat",
    "date": "2027-01-08",
    "heat": 0,
@@ -740,6 +856,20 @@
    "reasons": [
     "tickets available"
    ]
+  },
+  {
+   "id": "friday-late-comedy-show-eastville-2027-01-08",
+   "title": "Friday Late Comedy Show",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-01-08",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
   },
   {
    "id": "ocean-hates-you-forrest-shaw-caveat-2027-01-09",
@@ -832,6 +962,22 @@
    "reasons": []
   },
   {
+   "id": "write-club-nyc-chapter-1-caveat-2027-01-11",
+   "title": "Write Club NYC, Chapter 1: Tussle & Flow",
+   "venue": "Caveat",
+   "date": "2027-01-11",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "chelsea-peretti-back-to-work-bell-house-2027-01-11",
    "title": "BACK TO WORK (IN PROGRESS) Chelsea Peretti Live",
    "venue": "The Bell House",
@@ -844,6 +990,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "the-peter-stewart-show-comic-strip-2027-01-11",
+   "title": "The Peter Stewart Show!",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-11",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "the-jewish-dating-game-caveat-2027-01-12",
@@ -892,6 +1054,20 @@
    ]
   },
   {
+   "id": "please-stay-seated-wscc-2027-01-14",
+   "title": "Please Stay Seated",
+   "venue": "West Side Comedy Club",
+   "date": "2027-01-14",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Please Stay Seated",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "abby-govindan-pushing-30-bell-house-2027-01-14",
    "title": "Abby Govindan: Pushing 30",
    "venue": "The Bell House",
@@ -904,6 +1080,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "sorry-were-here-caveat-2027-01-14",
+   "title": "Sorry We're Here",
+   "venue": "Caveat",
+   "date": "2027-01-14",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "after-work-comedy-show-st-marks-2027-01-15",
@@ -937,6 +1129,20 @@
    "id": "plain-slice-comedy-fort-hamilton-2027-01-15",
    "title": "Plain Slice Comedy",
    "venue": "Fort Hamilton Distillery & Tasting Room",
+   "date": "2027-01-15",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-late-comedy-show-eastville-2027-01-15",
+   "title": "Friday Late Comedy Show",
+   "venue": "Eastville Comedy Club",
    "date": "2027-01-15",
    "heat": 0,
    "demand": null,
@@ -1004,6 +1210,20 @@
    "reasons": []
   },
   {
+   "id": "oil-change-wscc-2027-01-17",
+   "title": "Oil Change",
+   "venue": "West Side Comedy Club",
+   "date": "2027-01-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Oil Change",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "3-monday-night-standup-st-marks-2027-01-18",
    "title": "$3 Monday Night StandUp Show",
    "venue": "St. Marks Comedy Club",
@@ -1016,6 +1236,54 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "the-peter-stewart-show-comic-strip-2027-01-18",
+   "title": "The Peter Stewart Show!",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-18",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "amena-brown-never-tell-a-black-girl-caveat-2027-01-18",
+   "title": "Amena Brown's Never Tell A Black Girl How To Black Girl: The One Woman Show",
+   "venue": "Caveat",
+   "date": "2027-01-18",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "the-story-collider-caveat-2027-01-19",
+   "title": "The Story Collider",
+   "venue": "Caveat",
+   "date": "2027-01-19",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "bagwork-with-ontonio-kareem-union-hall-2027-01-19",
@@ -1062,23 +1330,25 @@
    "reasons": []
   },
   {
-   "id": "two-dykes-and-a-mic-bell-house-2027-04-14",
-   "title": "Two Dykes and a Mic: Soaking Wet Tour",
-   "venue": "The Bell House",
-   "date": "2027-04-14",
+   "id": "the-liva-experiment-union-hall-2027-01-21",
+   "title": "The Liva Experiment",
+   "venue": "Union Hall",
+   "date": "2027-01-21",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
-   "id": "the-liva-experiment-union-hall-2027-01-21",
-   "title": "The Liva Experiment",
-   "venue": "Union Hall",
+   "id": "gladys-presents-michelle-balan-comic-strip-2027-01-21",
+   "title": "Gladys Presents: Michelle Balan & Mike Yard",
+   "venue": "Comic Strip Live",
    "date": "2027-01-21",
    "heat": 0,
    "demand": null,
@@ -1104,6 +1374,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "tom-van-horn-tobin-miller-rolonda-watts-gregg-rogell-comic-strip-2027-01-22",
+   "title": "Tom Van Horn, Tobin Miller, Rolonda Watts, Gregg Rogell, & more!",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-22",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "hr-will-see-you-now-caveat-2027-01-22",
@@ -1274,9 +1560,41 @@
    "reasons": []
   },
   {
+   "id": "the-peter-stewart-show-comic-strip-2027-01-25",
+   "title": "The Peter Stewart Show!",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-25",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
    "id": "critical-thinking-club-caveat-2027-01-26",
    "title": "The Critical Thinking Club",
    "venue": "Caveat",
+   "date": "2027-01-26",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "tom-van-horn-jason-choi-kendra-cunningham-comic-strip-2027-01-26",
+   "title": "Tom Van Horn, Jason Choi, Kendra Cunningham, Paul Mecurio, & more!",
+   "venue": "Comic Strip Live",
    "date": "2027-01-26",
    "heat": 0,
    "demand": null,
@@ -1350,6 +1668,20 @@
    "reasons": []
   },
   {
+   "id": "memento-mori-wscc-2027-01-28",
+   "title": "Memento Mori Presents: A Stand-Up Comedy Show",
+   "venue": "West Side Comedy Club",
+   "date": "2027-01-28",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "after-work-comedy-show-st-marks-2027-01-29",
    "title": "After Work Comedy Show",
    "venue": "St. Marks Comedy Club",
@@ -1362,6 +1694,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "tobin-miller-pedro-gonzalez-kendra-cunningham-comic-strip-2027-01-29",
+   "title": "Tobin Miller, Pedro Gonzalez, Kendra Cunningham, Connor O’Brien, & more!",
+   "venue": "Comic Strip Live",
+   "date": "2027-01-29",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "friday-night-laughs-st-marks-2027-01-29",
@@ -1406,6 +1754,22 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
+  },
+  {
+   "id": "musical-theatre-fight-club-caveat-2027-01-30",
+   "title": "Musical Theatre Fight Club",
+   "venue": "Caveat",
+   "date": "2027-01-30",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "disarming-humor-caveat-2027-01-30",
@@ -1516,6 +1880,50 @@
    ]
   },
   {
+   "id": "fun-by-design-caveat-2027-02-01",
+   "title": "Fun by Design",
+   "venue": "Caveat",
+   "date": "2027-02-01",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "3-monday-night-standup-st-marks-2027-02-01",
+   "title": "$3 Monday Night StandUp Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-01",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "unmuted-trial-of-elon-musk-caveat-2027-02-02",
+   "title": "UNMUTED: The Trial of Elon Musk",
+   "venue": "Caveat",
+   "date": "2027-02-02",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "runnin-it-eastville-2027-02-02",
    "title": "Runnin' It",
    "venue": "Eastville Comedy Club",
@@ -1525,6 +1933,20 @@
    "availability": null,
    "second_show": false,
    "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "not-ripe-bananas-wscc-2027-02-02",
+   "title": "Not Ripe Bananas",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-02",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Not Ripe Bananas",
    "wikipedia": null,
    "reddit": null,
    "reasons": []
@@ -1560,10 +1982,168 @@
    "reasons": []
   },
   {
+   "id": "a-true-york-st-marks-2027-02-04",
+   "title": "A TRUE YORK COMEDY EXPERIENCE",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-04",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "uptown-showdown-love-vs-money-wscc-2027-02-04",
+   "title": "Uptown Showdown: Love Vs. Money",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-04",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Uptown Showdown",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "immigrant-jam-caveat-2027-02-05",
+   "title": "Immigrant Jam",
+   "venue": "Caveat",
+   "date": "2027-02-05",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Immigrant Jam",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "church-littlefield-2027-02-05",
+   "title": "CHURCH",
+   "venue": "Littlefield",
+   "date": "2027-02-05",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "friday-shows-wscc-2027-02-05",
+   "title": "Friday Shows",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-05",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Friday Shows",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-late-comedy-show-eastville-2027-02-05",
+   "title": "Friday Late Comedy Show",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-05",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
    "id": "peter-and-friends-st-marks-2027-02-06",
    "title": "Peter & Friends Comedy Show",
    "venue": "St. Marks Comedy Club",
    "date": "2027-02-06",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "saturday-favs-wscc-2027-02-06",
+   "title": "Saturday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-06",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Saturday Favs",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "fatwa-pending-caveat-2027-02-06",
+   "title": "Fatwa Pending",
+   "venue": "Caveat",
+   "date": "2027-02-06",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Fatwa Pending",
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "high-school-musical-caveat-2027-02-07",
+   "title": "*High* School Musical",
+   "venue": "Caveat",
+   "date": "2027-02-07",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "live-laugh-lube-caveat-2027-02-07",
+   "title": "Live, Laugh, Lube!",
+   "venue": "Caveat",
+   "date": "2027-02-07",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "freshly-squeezed-eastville-2027-02-07",
+   "title": "Freshly Squeezed Hosted By Zahid Dewji & Mycal Dede",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-07",
    "heat": 0,
    "demand": null,
    "availability": null,
@@ -1588,40 +2168,10 @@
    "reasons": []
   },
   {
-   "id": "church-littlefield-2027-02-05",
-   "title": "CHURCH",
-   "venue": "Littlefield",
-   "date": "2027-02-05",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "immigrant-jam-caveat-2027-02-05",
-   "title": "Immigrant Jam",
-   "venue": "Caveat",
-   "date": "2027-02-05",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Immigrant Jam",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "3-monday-night-standup-st-marks-2027-02-01",
-   "title": "$3 Monday Night StandUp Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2027-02-01",
+   "id": "two-dykes-and-a-mic-bell-house-2027-04-14",
+   "title": "Two Dykes and a Mic: Soaking Wet Tour",
+   "venue": "The Bell House",
+   "date": "2027-04-14",
    "heat": 0,
    "demand": null,
    "availability": null,
@@ -1630,36 +2180,6 @@
    "wikipedia": null,
    "reddit": null,
    "reasons": []
-  },
-  {
-   "id": "a-true-york-st-marks-2027-02-04",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2027-02-04",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "df-sweedler-matt-pavich-caroline-hanes-al-lubel-comic-strip-2027-01-03",
-   "title": "DF Sweedler, Matt Pavich, Caroline Hanes, Al Lubel, & more",
-   "venue": "Comic Strip Live",
-   "date": "2027-01-03",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
   }
  ]
 }

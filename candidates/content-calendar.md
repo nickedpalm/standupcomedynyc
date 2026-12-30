@@ -1,4 +1,4 @@
-# Content calendar — generated 2026-12-29
+# Content calendar — generated 2026-12-30
 
 Six weeks ahead from the board. Regenerated on every build; edit the data, not this file.
 
@@ -13,15 +13,8 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 
-## Week 1: Dec 29 to Jan 4 — 38 picks — 13 without artwork · 27 Eventbrite leads not yet reviewed
+## Week 1: Dec 30 to Jan 5 — 34 picks — 13 without artwork · 23 Eventbrite leads not yet reviewed
 
-- Tue Dec 29 7pm · doors 6:30pm — **Like A Good Neighbor: Jake Alexander** at Caveat
-- Tue Dec 29 7:30pm · doors 7pm — **PRETTY MAJOR Hosted by Jay Jurden** at Union Hall · SOLD OUT · heat 100
-- Tue Dec 29 7:30pm · doors 7pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
-- Tue Dec 29 8pm — **Not Ripe Bananas** at West Side Comedy Club
-- Tue Dec 29 8pm · doors 7pm — **PERU FLORES: HANDLE WITH CARE** at Littlefield · NO ARTWORK
-- Tue Dec 29 8pm — **Tom Van Horn, Meghan Hanley, Dan Naturman, Jordan Rock, Mick Thomas, & Mike Yard** at Comic Strip Live · NO ARTWORK
-- Tue Dec 29 9:30pm · doors 9pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club
 - Wed Dec 30 7pm — **Stand-up Comedy Deluxe** at Punching Bag Comedy
 - Wed Dec 30 7:30pm · doors 7pm — **Down Bad Comedy Show** at St. Marks Comedy Club
 - Wed Dec 30 7:30pm · doors 7pm — **Gone Fishing with Wally Baram and Vikrant Sunderlal** at Union Hall · NO ARTWORK
@@ -53,22 +46,22 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Mon Jan 4 7:30pm · doors 7pm — **Frankenstein's Baby** at Union Hall · NO ARTWORK
 - Mon Jan 4 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Mon Jan 4 8pm — **The Peter Stewart Show!** at Comic Strip Live · NO ARTWORK
+- Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
+- Tue Jan 5 7pm · doors 6:30pm — **The New York Groove Live!** at Caveat
+- Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 
   Leads to review:
-  - Tue Dec 29 7pm — Phish Night Zero at Flop House Comedy · from $17.85 · has artwork
-  - Tue Dec 29 7:30pm — Phish Night Zero at Flop House Comedy · from $17.85
-  - Tue Dec 29 8pm — Attention Deficit at Flop House Comedy · from $12.51 · has artwork
-  - Tue Dec 29 8pm — Unclean Comedy at Flop House Comedy · from $12.51 · has artwork
   - Wed Dec 30 8pm — THE SLOPPY BOYS at Littlefield · from $26.42 · has artwork
   - Wed Dec 30 8pm — OnlyFriends at Flop House Comedy · from $12.51 · has artwork
   - Wed Dec 30 9:31pm — Grapevine Comedy - NYC Stand Up at Flop House Comedy · from $12.51 · has artwork
   - Wed Dec 30 10pm — Aparna Nancherla Is Trying…ONE MORE TIME THIS YEAR!!! at Union Hall · from $15.92 · has artwork
+  - Thu Dec 31 7pm — New Year's Eve @ High Line Comedy Club at Puttery! (7 PM Show) at High Line Comedy Club · from $44.52 · has artwork
+  - Thu Dec 31 8pm — Ruperto Vanderpool, Carla Oakerson, Connor O'Brien, Sean Donnelly, & more! at Comic Strip Live · from $72.18 · has artwork
+  - Thu Dec 31 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
+  - Thu Dec 31 9pm — New Year's Eve 2027 Countdown Party With Music By Donwill @PARKLIFE at Littlefield · from $11.79 · has artwork
 
-## Week 2: Jan 5 to Jan 11 — 31 picks — 11 without artwork · 11 Eventbrite leads not yet reviewed
+## Week 2: Jan 6 to Jan 12 — 31 picks — 10 without artwork · 12 Eventbrite leads not yet reviewed
 
-- Tue Jan 5 7pm — **New Joke Night at the Grisly Pear Midtown** at The Grisly Pear - Midtown · NO ARTWORK
-- Tue Jan 5 7pm · doors 6:30pm — **The New York Groove Live!** at Caveat
-- Tue Jan 5 8pm — **8PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Wed Jan 6 7pm — **Yurie Collins: People Different** at New York Comedy Club (Upper West Side) · SOLD OUT · heat 100
 - Wed Jan 6 7pm · doors 6:30pm — **Charlotte & CJ Fight to the Death** at Caveat
 - Wed Jan 6 7:30pm · doors 7pm — **Cold Plunge with Kurt Braunohler** at Union Hall
@@ -97,6 +90,9 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Mon Jan 11 7pm · doors 6:30pm — **Write Club NYC, Chapter 1: Tussle & Flow** at Caveat
 - Mon Jan 11 7:30pm — **BACK TO WORK (IN PROGRESS) Chelsea Peretti Live** at The Bell House
 - Mon Jan 11 8pm — **The Peter Stewart Show!** at Comic Strip Live · NO ARTWORK
+- Tue Jan 12 7pm — **Jessica Kirson Live in New York** at New York Comedy Club (Midtown) · NO ARTWORK · SOLD OUT · heat 100
+- Tue Jan 12 7pm · doors 6:30pm — **The Jewish Dating Game!** at Caveat
+- Tue Jan 12 10:30pm — **Stand-Up On The Spot** at New York Comedy Club (East Village)
 
   Leads to review:
   - Thu Jan 7 8pm — Breakdancers VS Comedians at Littlefield · from $24.36 · has artwork
@@ -108,13 +104,10 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
   - Fri Jan 8 10pm — Funny People Live Presents: Late Night Stand-Up NYC | Friday Comedy on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
   - Fri Jan 8 11:59pm — Funny People Live Presents: MIDNIGHT MADNESS | Secret Lineup Late-Night Stand-Up at UESC at Upper East Side Comedy Club · from $13 · has artwork
 
-## Week 3: Jan 12 to Jan 18 — 20 picks — 6 without artwork · 1 Eventbrite lead not yet reviewed
+## Week 3: Jan 13 to Jan 19 — 20 picks — 5 without artwork
 
-- Tue Jan 12 7pm — **Jessica Kirson Live in New York** at New York Comedy Club (Midtown) · NO ARTWORK · SOLD OUT · heat 100
-- Tue Jan 12 7pm · doors 6:30pm — **The Jewish Dating Game!** at Caveat
-- Tue Jan 12 10:30pm — **Stand-Up On The Spot** at New York Comedy Club (East Village)
 - Wed Jan 13 7pm · doors 6:30pm — **Peer Revue** at Caveat
-- Thu Jan 14 7pm · doors 6:15pm — **Please Stay Seated** at West Side Comedy Club · SOLD OUT
+- Thu Jan 14 7pm · doors 6:15pm — **Please Stay Seated** at West Side Comedy Club
 - Thu Jan 14 7:30pm · doors 6:30pm — **Abby Govindan: Pushing 30** at The Bell House · NO ARTWORK
 - Thu Jan 14 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · NO ARTWORK · SOLD OUT · heat 100
 - Thu Jan 14 9:30pm · doors 9pm — **Sorry We're Here** at Caveat
@@ -130,15 +123,12 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Mon Jan 18 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
 - Mon Jan 18 8pm — **The Peter Stewart Show!** at Comic Strip Live · NO ARTWORK
 - Mon Jan 18 9:30pm · doors 9pm — **Amena Brown's Never Tell A Black Girl How To Black Girl: The One Woman Show** at Caveat
-
-  Leads to review:
-  - Tue Jan 12 7:30pm — LPR Presents: Messer Chups w/ Nicky Diamonds at Littlefield · from $0 · has artwork
-
-## Week 4: Jan 19 to Jan 25 — 21 picks — 5 without artwork
-
 - Tue Jan 19 7pm · doors 6:30pm — **The Story Collider** at Caveat
 - Tue Jan 19 7:30pm · doors 7pm — **BAGWORK with Ontonio Kareem** at Union Hall
 - Tue Jan 19 8pm — **Not Ripe Bananas** at West Side Comedy Club
+
+## Week 4: Jan 20 to Jan 26 — 21 picks — 6 without artwork
+
 - Wed Jan 20 7pm · doors 6:15pm — **Just A Mother Show** at West Side Comedy Club
 - Thu Jan 21 7pm — **Malik Elassal** at The Bell House
 - Thu Jan 21 7:30pm · doors 7pm — **The Liva Experiment** at Union Hall
@@ -157,12 +147,12 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Mon Jan 25 7pm · doors 6:30pm — **Cliff Hanger** at Caveat
 - Mon Jan 25 7:30pm · doors 6:30pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
 - Mon Jan 25 8pm — **The Peter Stewart Show!** at Comic Strip Live · NO ARTWORK
-
-## Week 5: Jan 26 to Feb 1 — 22 picks — 6 without artwork
-
 - Tue Jan 26 7pm · doors 6:30pm — **The Critical Thinking Club** at Caveat
 - Tue Jan 26 8pm — **Tom Van Horn, Jason Choi, Kendra Cunningham, Paul Mecurio, & more!** at Comic Strip Live · NO ARTWORK
 - Tue Jan 26 9:30pm · doors 8:30pm — **The Gong Show - Hosted by Robert Punchur** at St. Marks Comedy Club
+
+## Week 5: Jan 27 to Feb 2 — 22 picks — 5 without artwork
+
 - Wed Jan 27 7pm — **Gorge Night with Jake Cornell** at Club Cumming · NO ARTWORK
 - Wed Jan 27 7pm · doors 6:30pm — **Science Tonight! - Microscope Vs Telescope** at Caveat
 - Thu Jan 28 8:30pm · doors 8pm — **IRL Comedy Show** at St. Marks Comedy Club
@@ -182,12 +172,12 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Sun Jan 31 8pm — **DF Sweedler, Tobin Miller, Carla Oakerson, & more** at Comic Strip Live · NO ARTWORK
 - Mon Feb 1 7pm · doors 6:30pm — **Fun by Design** at Caveat
 - Mon Feb 1 7:30pm · doors 7pm — **$3 Monday Night StandUp Show** at St. Marks Comedy Club
-
-## Week 6: Feb 2 to Feb 8 — 17 picks — 6 without artwork
-
 - Tue Feb 2 7pm · doors 6:30pm — **UNMUTED: The Trial of Elon Musk** at Caveat
 - Tue Feb 2 8pm · doors 7:30pm — **Runnin' It** at Eastville Comedy Club
 - Tue Feb 2 8pm — **Not Ripe Bananas** at West Side Comedy Club
+
+## Week 6: Feb 3 to Feb 9 — 14 picks — 6 without artwork
+
 - Wed Feb 3 7pm · doors 6:30pm — **Next Slide Please** at Caveat
 - Wed Feb 3 7pm · doors 6:15pm — **East Side Comedy Night!** at Gotham Comedy Club · NO ARTWORK
 - Thu Feb 4 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
