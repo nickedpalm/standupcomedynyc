@@ -8039,3 +8039,42 @@ and all five pick cards are clean — no literal escape sequences, no truncated 
 overlapping text, and no artwork printing a date that would conflict with
 December 31. The Littlefield flyer prints no date at all, so there is nothing
 to contradict the 7pm overlay.
+
+## IG story — December 31, 2026
+
+Story frame rendered and published to the site; the Instagram publish failed on
+the dead token (day 47 since it expired on 2026-11-14).
+
+`npm run ig-card -- --story` wrote `web/assets/ig/story-2026-12-31.jpg`
+(1080x1920, 281,758 bytes) with **6 picks with tickets** — NYE Pregame Comedy
+Show (St. Marks, 6:30pm, going fast), Pregame: A NYE Comedy Show Before Your
+Other Plans (Littlefield, Gowanus, 7pm), NYE Comedy Show (The Grisly Pear, 8pm),
+Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show (Upper East Side Comedy
+Club, 8pm), New Year's Eve Comedy with Alexis Carabaño, Pedro Gonzalez & Macy
+Kwok (St. Marks, 8:30pm, going fast) and NYE Countdown & Champagne Toast Comedy
+& Afterparty (St. Marks, 10:30pm). The frame prints five rows plus
+"+ 1 MORE TONIGHT". Union Hall's *Best Year Ever* is `sold_out` and is not on
+the frame.
+
+`npm test` passed at 152 picks with 12 warnings (all the usual "artwork can be
+retired" notices for shows already rotated out). The render came out
+byte-identical to the frame already committed in `c09c07d6` (md5 `c1b20e91ea`),
+so there was nothing new to commit for the asset itself; the live URL
+`https://standupcomedynyc.com/assets/ig/story-2026-12-31.jpg` returned 200
+`image/jpeg` at 281,758 bytes, matching the local file exactly.
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Thursday, 31-Dec-26 12:32:02 PST.
+```
+
+`POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (md5
+`3815a9b114`), so there was **no "IG post log" commit and no empty commit
+forced**. The feed is **47 days dark**. Only a fresh `IG_ACCESS_TOKEN` in
+`/opt/data/profiles/comedy/.env` fixes it; `--refresh-token` returns the same
+expiry.
+
+Frame and caption agree at 6 — the caption's first line is "Thursday night.
+6 good bets." and it lists the same six in the same order, caption length 1,800
+characters at the full 240-character blurb cap with nothing dropped.
