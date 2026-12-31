@@ -7982,3 +7982,60 @@ Frame and caption agree at 8 — the caption's first line is "Wednesday night.
 8 good bets." and it lists the same eight in the same order. The live site's
 `data/picks.json` also lists exactly 8 picks for tonight, none sold out, and
 the 19:00 carousel carried the same 8.
+
+## 2026-12-31 (19:00 UTC, IG carousel run) — cards live, post blocked on the expired token (day 47)
+
+`git pull --ff-only origin main` was already up to date. `npm run ig-card --
+--tonight --photo` re-rendered the six cards **byte-identical to what the 14:30
+board-correction commit (`c09c07d6`) already shipped**, so there was no card
+diff to commit — the render is deterministic and the picks it draws from had not
+moved. `npm test` passed at 152 picks with 12 warnings (all the usual
+"artwork can be retired" notices). All six card URLs return 200 `image/jpeg`
+after the wait and match the local renders by md5:
+
+- `tonight-2026-12-31.jpg` — 240499 bytes, md5 `8e4133cfbd`
+- `nye-pregame-comedy-show-st-marks-2026-12-31.jpg` — 227895 bytes, md5 `1c1a539e72`
+- `pregame-littlefield-2026-12-31.jpg` — 195761 bytes, md5 `deb4819f75`
+- `nye-comedy-show-grisly-pear-2026-12-31.jpg` — 190038 bytes, md5 `726ebe9a14`
+- `stand-up-comedy-nyc-nycs-best-weekly-thursday-show-2026-12-31.jpg` — 240885 bytes, md5 `e1e70d1fe5`
+- `nye-pregame-comedy-show-st-marks-2026-12-31-late.jpg` — 241764 bytes, md5 `93f89caa0b`
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Thursday, 31-Dec-26 11:04:08 PST.
+```
+
+Confirmed at the API level first (`GET /v23.0/me` returns HTTP 400,
+`OAuthException` code 190, the same expiry stamp), and `--refresh-token` was
+tried once and returns the same expiry — there is no refresh route left. The
+token in `/opt/data/profiles/comedy/.env` is still the same 184-char
+`IGAAZCXhEz5j...ZDZD` value and the file is still 14 lines (mtime 2026-09-20),
+so no new token has landed. A wider token sweep over the profile directory
+(including dot-directories, which the earlier `glob`-based sweep skipped) found
+only the same three strings — the expired token and two prefixes of it — all
+dead. `POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (last post
+2026-11-12), so there was **no "IG post log" commit and no empty commit
+forced**. The feed is **47 days dark**.
+
+**Cover, caption and board all agree at 5.** The board carries 7 picks for
+December 31; Union Hall's *Best Year Ever* is `sold_out` and stays off the
+carousel, and the two-per-house cap dropped St. Marks' third show (*NYE
+Countdown & Champagne Toast Comedy & AfterParty*, 10:30pm) from the carousel
+but not from the board. The carousel therefore carries 5 — 6:30 NYE Pregame
+Comedy Show (St. Marks), 7pm Pregame (Littlefield), 8pm NYE Comedy Show (Grisly
+Pear), 8pm Stand-Up Comedy NYC weekly Thursday show (Upper East Side Comedy
+Club), 8:30 NYE Comedy with Alexis Carabaño, Pedro Gonzalez & Macy Kwok (St.
+Marks). The cover reads "5 SHOWS WORTH YOUR THURSDAY" and lists the same five;
+the caption's first line is "Thursday night. 5 good bets." with the same five
+in the same order, caption length 1,548 characters at the full 240-character
+blurb cap with nothing dropped.
+
+**Artwork.** Four of the five pick cards are photo-first (St. Marks' room photo
+twice, the Littlefield flyer, the Grisly Pear room photo) with the credit in
+the caption's "Art:" line; the Upper East Side show has no artwork and falls
+back to the paper card automatically. Read back with `vision_analyze`: the cover
+and all five pick cards are clean — no literal escape sequences, no truncated or
+overlapping text, and no artwork printing a date that would conflict with
+December 31. The Littlefield flyer prints no date at all, so there is nothing
+to contradict the 7pm overlay.
