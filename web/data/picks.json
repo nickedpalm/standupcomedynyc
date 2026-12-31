@@ -1,229 +1,5 @@
 [
  {
-  "id": "stand-up-comedy-deluxe-punching-bag-2026-12-30",
-  "title": "Stand-up Comedy Deluxe",
-  "date": "2026-12-30",
-  "starts_at": "2026-12-30T19:00:00-05:00",
-  "ends_at": "2026-12-30T20:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "7pm",
-  "venue": "Punching Bag Comedy",
-  "neighborhood": "Downtown Brooklyn",
-  "price_amount": 7.16,
-  "price_label": "$7.16 early ticket · $12.49 regular",
-  "ticket_url": "https://www.eventbrite.com/e/stand-up-comedy-deluxe-tickets-2005159454907",
-  "source_url": "https://www.eventbrite.com/o/18649365089",
-  "verified_at": "2026-12-27",
-  "description": "New Year’s Eve Wednesday in the back of O’Keefe’s bar, an hour of Brooklyn comics for under thirteen dollars.",
-  "tier": "special",
-  "featured": false,
-  "poster": {
-   "src": "/assets/posters/stand-up-comedy-deluxe-punching-bag-2026-12-30.jpg",
-   "width": 940,
-   "height": 940,
-   "source_url": "https://www.eventbrite.com/e/stand-up-comedy-deluxe-tickets-2005159454907",
-   "credit": "Artwork: Damon Millard / show organizer",
-   "alt": "A comic on stage holding a microphone under red light - the photo on the Stand-Up Comedy Deluxe listing.",
-   "kind": "performer photo from the event page"
-  },
-  "demand": null,
-  "demand_checked": "2026-12-30",
-  "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
- },
- {
-  "id": "down-bad-comedy-st-marks-2026-12-30",
-  "title": "Down Bad Comedy Show",
-  "date": "2026-12-30",
-  "starts_at": "2026-12-30T19:30:00-05:00",
-  "ends_at": "2026-12-30T21:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "7:30pm · doors 7pm",
-  "venue": "St. Marks Comedy Club",
-  "neighborhood": "East Village",
-  "price_amount": 12,
-  "price_label": "$12.00 after fees (ticket $10 + service $2)",
-  "ticket_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2026-12-30-cc28e34d",
-  "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2026-12-30-cc28e34d",
-  "verified_at": "2026-12-27",
-  "description": "The Wednesday seven-thirty in the East Village brick room, with a single drink minimum and the show over by nine.",
-  "tier": "special",
-  "featured": false,
-  "poster": {
-   "src": "/assets/posters/st-marks-room.jpg",
-   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
-   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
-   "kind": "venue photo",
-   "width": 2054,
-   "height": 1540,
-   "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2026-12-30-cc28e34d"
-  },
-  "demand": null,
-  "demand_checked": "2026-12-30",
-  "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
- },
- {
-  "id": "gone-fishing-union-hall-2026-12-30",
-  "title": "Gone Fishing with Wally Baram and Vikrant Sunderlal",
-  "date": "2026-12-30",
-  "starts_at": "2026-12-30T19:30:00-05:00",
-  "ends_at": "2026-12-30T21:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "7:30pm · doors 7pm",
-  "venue": "Union Hall",
-  "neighborhood": "Park Slope",
-  "price_amount": 15.92,
-  "price_label": "$15.92 incl. fees",
-  "ticket_url": "https://www.eventbrite.com/e/gone-fishing-with-wally-baram-and-vikrant-sunderlal-tickets-2006511205028",
-  "source_url": "https://unionhallny.com/calendar",
-  "verified_at": "2026-12-28",
-  "description": "Wally Baram and Vikrant Sunderlal host the Wednesday and call it fishing, with Asha Ward, Gavin Matts, Conor Janda, Amber Singletary, Allison O'Conor and Sarah Adelman on the bill.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2026-12-30",
-  "verification_note": "Read from Union Hall's own calendar page today and the Eventbrite listing for event 2006511205028: Wednesday December 30, doors 7pm, show 7:30pm to 9pm, $15.92 with fees, 21+. The room's calendar names the bill as Wally Baram, Vikrant Sunderlal, Asha Ward, Gavin Matts, Conor Janda, Amber Singletary, Allison O'Conor and Sarah Adelman."
- },
- {
-  "id": "8pm-comedy-show-grisly-pear-2026-12-30",
-  "title": "8PM Comedy Show at The Grisly Pear Greenwich Village",
-  "date": "2026-12-30",
-  "starts_at": "2026-12-30T20:00:00-05:00",
-  "ends_at": "2026-12-30T21:30:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "8pm",
-  "venue": "The Grisly Pear",
-  "neighborhood": "Greenwich Village",
-  "price_amount": 23.24,
-  "price_label": "$23.24 after fees ($20 + $3.24 fee)",
-  "ticket_url": "https://www.grislypearstandup.com/events/8pm-comedy-show-at-the-grisly-pear-greenwich-village-12-30-26-08-00-pm",
-  "source_url": "https://www.grislypearstandup.com/events/8pm-comedy-show-at-the-grisly-pear-greenwich-village-12-30-26-08-00-pm",
-  "verified_at": "2026-12-27",
-  "description": "The MacDougal Street room on the last night before New Year's, with the 8pm show finishing in ninety minutes so the countdown can start early.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2026-12-30",
-  "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
- },
- {
-  "id": "fumi-abe-michele-balan-adam-muller-linette-palladino-eagle-witt-max-ryan-and-tom-kelly-wscc-2026-12-30",
-  "title": "Fumi Abe, Michele Balan, Adam Muller, Linette Palladino, Eagle Witt, Max Ryan and Tom Kelly",
-  "date": "2026-12-30",
-  "starts_at": "2026-12-30T20:00:00-05:00",
-  "ends_at": "2026-12-30T21:30:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "8pm",
-  "venue": "West Side Comedy Club",
-  "neighborhood": "Upper West Side",
-  "price_amount": 17.6,
-  "price_label": "$17.60 incl. $2.60 fees; party of four $14.45 (two-item minimum per person)",
-  "ticket_url": "https://events.tixologi.com/event/16821/tickets",
-  "source_url": "https://westsidecomedyclub.com/shows/fumi-abe-michele-balan-adam-muller-linette-palladino-eagle-witt-max-ryan-and-tom-16821",
-  "verified_at": "2026-12-29",
-  "description": "Seven names share one 90-minute set at the West Side room, and the ticket is seventeen sixty with fees, with the club's two-item minimum on top.",
-  "tier": "special",
-  "featured": false,
-  "poster": {
-   "src": "/assets/posters/fumi-abe-michele-balan-adam-muller-linette-palladino-eagle-witt-max-ryan-and-tom-kelly-wscc-2026-12-30.jpg",
-   "width": 748,
-   "height": 874,
-   "source_url": "https://westsidecomedyclub.com/shows/fumi-abe-michele-balan-adam-muller-linette-palladino-eagle-witt-max-ryan-and-tom-16821",
-   "credit": "Photo: West Side Comedy Club",
-   "alt": "Fumi Abe on stage under the club lights, holding a microphone, with no printed date.",
-   "kind": "performer photo from the event page"
-  },
-  "demand": null,
-  "demand_checked": "2026-12-30",
-  "verification_note": "The club's own show page for event id 16821 gives Wednesday, December 30, 2026 at 8:00pm, end time 9:30pm from the page's ComedyEvent JSON-LD, and availability InStock. The page's own copy lists the lineup Fumi Abe (The Tonight Show, The Late Show with Stephen Colbert, Comedy Central), Michele Balan (Last Comic Standing, The View, Comedy Central), Adam Muller (SiriusXM), Linette Palladino (HBO Latino Stand-up Competition), Eagle Witt (MTV's Wild 'N Out, Comedy Central, HBO), Max Ryan and Tom Kelly (ABC's The View, What Would You Do?, HLN), and states Two Item Minimum Per Person Required. The Tixologi checkout for the same event prints General Admission $17.60 including $2.60 fees, Party of Four $14.45 including $2.45 fees and Party of Eight $12.35 including $2.35 fees (sold out). The earlier record called this Wednesday Favs and pointed at show id 16821 under a wednesday-favs slug, which returns 404; the club's calendar lists the December 30 slot as this bill, and the Wednesday Favs series itself does not begin until January 27, 2027."
- },
- {
-  "id": "sheba-mason-jason-salmon-vanessa-hollingshead-comic-strip-2026-12-30",
-  "title": "Sheba Mason, Jason Salmon, Vanessa Hollingshead, Jordan Rock, & more",
-  "date": "2026-12-30",
-  "starts_at": "2026-12-30T20:00:00-05:00",
-  "ends_at": "2026-12-30T22:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "8pm",
-  "venue": "Comic Strip Live",
-  "neighborhood": "Upper East Side",
-  "price_amount": 25.71,
-  "price_label": "$25.71 incl. fees",
-  "ticket_url": "https://www.eventbrite.com/e/sheba-mason-jason-salmon-vanessa-hollingshead-jordan-rock-tickets-2005163411742",
-  "source_url": "https://www.eventbrite.com/e/sheba-mason-jason-salmon-vanessa-hollingshead-jordan-rock-tickets-2005163411742",
-  "verified_at": "2026-12-17",
-  "description": "The Wednesday before New Year’s Eve gets Sheba Mason and Jason Salmon with Vanessa Hollingshead and Jordan Rock.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2026-12-30",
-  "verification_note": "Read from the room’s own schedule index on 2026-12-17: the Wednesday 30 December 12/30/26 8:00 pm row names Sheba Mason, Jason Salmon, Vanessa Hollingshead, Jordan Rock and Meghan Hanley. Eventbrite event 2005163411742 confirms 8pm–10pm on 2026-12-30 and $25.71."
- },
- {
-  "id": "a-true-york-st-marks-2026-12-30",
-  "title": "A TRUE YORK COMEDY EXPERIENCE",
-  "date": "2026-12-30",
-  "starts_at": "2026-12-30T21:30:00-05:00",
-  "ends_at": "2026-12-30T23:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "9:30pm · doors 9pm",
-  "venue": "St. Marks Comedy Club",
-  "neighborhood": "East Village",
-  "price_amount": 17,
-  "price_label": "$17 incl. fees (ticket $15 + service $2)",
-  "ticket_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-30-0457de99",
-  "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-30-0457de99",
-  "verified_at": "2026-12-27",
-  "description": "The last New Year’s Eve weeknight show in the brick room, over by eleven so there is still a night in front of you.",
-  "tier": "special",
-  "featured": false,
-  "poster": {
-   "src": "/assets/posters/st-marks-room.jpg",
-   "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
-   "credit": "Photo: St. Marks Comedy Club (the club’s own room photo)",
-   "kind": "venue photo",
-   "width": 2054,
-   "height": 1540,
-   "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2026-12-30-0457de99"
-  },
-  "demand": null,
-  "demand_checked": "2026-12-30",
-  "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
- },
- {
-  "id": "merlesque-how-an-adult-woman-became-a-mermaid-caveat-2026-12-30",
-  "title": "Merlesque: How an Adult Woman Became a Mermaid",
-  "date": "2026-12-30",
-  "starts_at": "2026-12-30T21:30:00-05:00",
-  "ends_at": "2026-12-30T23:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "9:30pm · doors 9pm",
-  "venue": "Caveat",
-  "neighborhood": "Lower East Side",
-  "price_amount": 18.76,
-  "price_label": "$18.76 incl. fees; $20 at the door",
-  "ticket_url": "https://www.eventbrite.com/e/merlesque-how-an-adult-woman-became-a-mermaid-tickets-2005168035572",
-  "source_url": "https://caveat.nyc/events/merlesque-how-an-adult-woman-became-a-mermaid-2026-12-30",
-  "verified_at": "2026-12-20",
-  "description": "Dr. Elle Rochford lost her job, her boyfriend and her democracy, and got a custom silicone mermaid tail instead, which is the whole of this Edinburgh Fringe hit now on its New York premiere run.",
-  "poster": {
-   "src": "/assets/posters/merlesque-caveat-2026-12-30.png",
-   "width": 1920,
-   "height": 1080,
-   "source_url": "https://caveat.nyc/events/merlesque-how-an-adult-woman-became-a-mermaid-2026-12-30",
-   "credit": "Artwork: Caveat (the room's own show poster)",
-   "alt": "Caveat show poster for Merlesque: How an Adult Woman Became a Mermaid, December 30.",
-   "kind": "undated official show artwork"
-  },
-  "featured": false,
-  "tier": "special",
-  "demand": null,
-  "demand_checked": "2026-12-30",
-  "verification_note": "Caveat's own show page gives Wednesday December 30, show 9:30pm, doors 9pm, in-person and livestream, 21+, $18.76 standard with fees included and $20.00 at the door, no drink minimum. The Eventbrite ticket-information endpoint confirms one tier at $18.76, on sale with tickets available. The room's own show poster is the artwork. The show debuted at the 2026 Edinburgh Fringe Festival; the page lists Elle Roch, Ethan & Gigi and Eric Feurer as performers."
- },
- {
   "id": "nye-pregame-comedy-show-st-marks-2026-12-31",
   "title": "NYE PREGAME COMEDY SHOW",
   "date": "2026-12-31",
@@ -251,7 +27,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/nye-pregame-comedy-show-2026-12-31-57f30b15"
   },
   "demand": "going_fast",
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -283,7 +59,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "best-year-ever-union-hall-2026-12-31",
@@ -314,7 +90,7 @@
   "tier": "special",
   "featured": false,
   "demand": "sold_out",
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "nye-comedy-show-grisly-pear-2026-12-31",
@@ -344,7 +120,7 @@
    "kind": "venue photo"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-verified 2026-12-27. The undated URL now redirects to the dated slug /events/nye-comedy-show-at-the-grisly-pear-greenwich-village-12-31-26-08-00-pm, which reads \"Thursday 12/31 08:00PM\", General Admission $28.68 ($25.00 + $3.68 fee), 21+, at the Greenwich Village location, 107 Macdougal St. The page's lineup now reads Farzin Moradi, Tomas Liebel, Jill Weiner, a special guest and Stephen Bolles; the board's old Candyce Cook credit is no longer on the page. The poster is the club's own room photo, unchanged."
  },
  {
@@ -367,7 +143,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own shows page gives Thursday December 31, doors 7:30pm, show 8pm, 21+, and names Harrison Greenbaum, Michael Good, Yvette Segan and Sam Rubinoff. The Eventbrite listing confirms the 8pm to 10pm run and all sales final. The listing's ticket classes are all-in prices: $12, $17.52 and $22.83. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -398,7 +174,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/nye-pregame-comedy-show-2026-12-31-7f176812"
   },
   "demand": "going_fast",
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -429,7 +205,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -452,7 +228,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -475,7 +251,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Union Hall's own calendar page today and the Eventbrite listing for event 2007248561481: Friday January 1, doors 7pm, show 7:30pm to 9pm, $15.92 with fees, 21+. The listing names Shalewa Sharpe as host and says special guests TBA, so no lineup is claimed."
  },
  {
@@ -506,7 +282,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Friday January 1, doors 9pm, show 9:30pm to 11pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The room's own poster for the January 2027 run is the artwork."
  },
  {
@@ -529,7 +305,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Union Hall's own calendar page today and the Eventbrite listing for event 2007685002889: Friday January 1, doors 9:30pm, show 10:00pm to 11:30pm, $15.92 with fees. The listing names Moss Perricone, Kyle Gordon, Saidah Belo-Osagie and Brittany Carney."
  },
  {
@@ -560,7 +336,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Saturday January 2, doors 3:30pm, show 4:00pm to 5:30pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door, with a $10 livestream ticket. The show's own copy sets the story: field trips cancelled and public broadcasting abolished."
  },
  {
@@ -592,7 +368,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "zach-schiffman-flight-risk-union-hall-2027-01-02",
@@ -622,7 +398,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Union Hall's Eventbrite listing gives Saturday January 2, 2027, doors 7pm, show 7:30pm, running 1 hour 30 minutes, ages 21+, and the ticket-information endpoint gives one tier at $15.92 all-in, on sale with tickets available. The listing's own description reads \"Zach Schiffman (New York Magazine) does an hour of stand-up comedy that flies too close to the sun.\" The flyer artwork is the listing's own image and prints no date or time."
  },
  {
@@ -645,7 +421,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The room's own show page gives Saturday January 2 2027 at 7:30 PM and describes the show as a Latino-run stand-up comedy show in Astoria built on \"high-level laughs, no compromise\", with about 90 minutes of sets and comics who have performed at Don't Tell, the Comedy Cellar, New York Comedy Club, The Stand, Gotham and Rodney's. The end time is the room's own \"about 90 minutes\" figure, so end_time_confirmed is false. Price is not printed on the show page and the ticket widget loads a third-party iframe that did not render, so the price stays null. The show was named in a Reddit post (r/astoria, Dec 26) and the room's own page is the source. No comics are named on the page, so no performer names are in the copy."
  },
  {
@@ -676,7 +452,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -708,7 +484,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "mira-im-just-sayin-eastville-2027-01-03",
@@ -739,7 +515,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "freshly-squeezed-eastville-2027-01-03",
@@ -770,7 +546,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "df-sweedler-matt-pavich-caroline-hanes-al-lubel-comic-strip-2027-01-03",
@@ -799,7 +575,7 @@
    "source_url": "https://www.eventbrite.com/e/df-sweedler-matt-pavich-caroline-hanes-al-lubel-more-tickets-2007526007329"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "description": "The Sunday 8pm bills Caroline Hanes from Peacock and Al Lubel from the Late Show, with Matt Pavich and DF Sweedler in the same room."
  },
  {
@@ -822,7 +598,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Union Hall's own calendar page today and the Eventbrite listing for event 2006340986901: Monday January 4, doors 7pm, show 7:30pm to 9pm, $15.92 with fees. The listing says the show comes from the people who brought Butterboy, with rotating hosts including Josh Gondelman."
  },
  {
@@ -845,7 +621,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The venue’s own event page gives Monday January 4 at 8pm, the Greenwich Village location at 107 MacDougal St, $10 plus a $2.37 fee, 21+ with ID and a two-item minimum. It prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -867,7 +643,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page today: the Monday 04 January 1/4/27 8:00 pm row reads The Peter Stewart Show! Eventbrite event 2007526011341 confirms 8pm start, doors 7:30pm, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -892,7 +668,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "the-new-york-groove-live-caveat-2027-01-05",
@@ -922,7 +698,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Tuesday January 5, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door."
  },
  {
@@ -946,7 +722,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "yurie-collins-nycc-2027-01-06",
@@ -976,7 +752,7 @@
    "kind": "dated event flyer"
   },
   "demand": "sold_out",
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The New York Comedy Club Upper West Side event page gives Wednesday January 6 at 7pm, $30.85 GA with fees and $47.15 premium seating, 16+, a $20 per-person minimum in the showroom, and all sales final. The room's own page says the Monsters of Tokyo US tour sold out multiple cities and that this is her first-ever US solo headlining tour. It prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1007,7 +783,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Wednesday January 6, doors 6:30pm, show 7:00pm to 8:00pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. Charlotte Swett and CJ Abernathy are the two names on the bill."
  },
  {
@@ -1039,7 +815,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "the-comedy-king-gabriel-gara-lonning-littlefield-2027-01-06",
@@ -1069,7 +845,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Littlefield's own Eventbrite listing gives Wednesday January 6, 2027, 8pm start, doors at 7pm, ages 21+, and the ticket-information endpoint gives one tier at $18.71 all-in, on sale with tickets available. The listing says the show is a special version of Gabriel Gara Lonning's award-winning solo show King! for his 30th birthday, with Saskia Naidoo and Curbee the Clown, and names Phoebe Waller Bridge's Keep it Fringe award (inaugural recipient). The listing prints no end time, so the end is an estimate."
  },
  {
@@ -1091,7 +867,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page today: the Wednesday 06 January 1/6/27 8:00 pm row reads Mike Burton (Dry Bar Comedy), Caroline Hanes (Peacock / Love Island USA), Al Lubel (Late Show w/ David Letterman), Vanessa Hollingshead (Comics Unleashed), Mike Yard (The Nightly Show), & Eagle Witt (Wild N Out). Eventbrite event 2007526019365 confirms 8pm start, doors 7:30pm, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -1124,7 +900,7 @@
    "kind": "performer photo from the event page"
   },
   "demand": "sold_out",
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "joey-avery-sesh-2027-01-07",
@@ -1146,7 +922,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/joey-avery-sesh-2027-01-07.jpg",
    "width": 1000,
@@ -1177,7 +953,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists UpDating on Thursday January 7 at 7:30 PM with the Ticketmaster event page linked. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "hobocop-grisly-pear-2027-01-07",
@@ -1199,7 +975,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The venue’s own event page gives Thursday January 7 at 8pm, the Greenwich Village location, $20 plus a $3.24 fee, 21+ with ID and a two-item minimum, and names Candyce Cook. It prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1221,7 +997,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page today: the Thursday 07 January 1/7/27 8:00 pm row reads Mike Burton (Dry Bar Comedy), Andre Thompson (The Tonight Show), Rolonda Watts (Sherri), Sean Donnelly (The Tonight Show), Richie Redding (Gotham Comedy Live!), Brian Scott McFadden (Robots), & JJ Ramirez (Latin Legends of Comedy). Eventbrite event 2007527726471 confirms 8pm start, doors 7:30pm, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -1253,7 +1029,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1276,7 +1052,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The venue’s own event page gives Friday January 8 at 6pm, the Greenwich Village location at 107 MacDougal St, $10 plus a $2.37 fee, 21+ with ID and a two-item minimum. It prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1307,7 +1083,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own show page gives Friday, January 8, 2027 · 7:00 PM, doors 6:30 PM, in person and livestream, from $22.35 incl. fees, and lists four performers: Brandon Zelman, Maeve Dunigan, Jack Norris and Nikolai Vanyo. The room's listings feed gives the same date and times, 7:00 PM to 8:25 PM, so end_time_confirmed is true. The page's own title is \"The Earth is Flat, and Other Facts\" and the URL slug carries that name, so the source_url points at the live slug. The earlier blurb named three comics the room does not list; rewritten from the page's own copy."
  },
  {
@@ -1330,7 +1106,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/50-first-jokes-bell-house-2027-01-08.jpg",
    "width": 1152,
@@ -1369,7 +1145,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1391,7 +1167,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Eastville Comedy Club's own show page for show id 18219 on 2026-12-28: Friday January 8 at 10pm, doors 9:30pm, lineup Will Purpura, Marito Lopez, Sima Sepehri, Cesh Reyes and Greg Melly. The room's own checkout for that show prints General Admission $31.65 including $1.65 of fees and Front Row $40.00 including no fees.",
   "end_time_confirmed": true
  },
@@ -1424,7 +1200,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "john-f-odonnell-special-taping-bell-house-2027-01-09",
@@ -1446,7 +1222,7 @@
   "tier": "special",
   "featured": false,
   "demand": "going_fast",
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/john-f-odonnell-special-taping-bell-house-2027-01-09.jpg",
    "width": 1152,
@@ -1486,7 +1262,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "when-you-know-you-know-eliana-kwartler-caveat-2027-01-09",
@@ -1517,7 +1293,7 @@
    "kind": "undated official show artwork"
   },
   "demand": "sold_out",
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "the-dirty-30-bell-house-2027-01-09",
@@ -1539,7 +1315,7 @@
   "tier": "special",
   "featured": false,
   "demand": "going_fast",
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/the-dirty-30-bell-house-2027-01-09.jpg",
    "width": 1152,
@@ -1578,7 +1354,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": " Re-checked 2026-12-27: the room's own page still reads SUN, JAN 10 · 5:00 PM, doors 4:30 PM, in person, $13.61 early bird until Jan 03, $18.76 standard, $20.00 at the door, 21+, with Carlos Maza as dungeon master."
  },
  {
@@ -1602,7 +1378,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "50-first-jokes-bell-house-2027-01-10",
@@ -1624,7 +1400,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/50-first-jokes-bell-house-2027-01-10.jpg",
    "width": 1152,
@@ -1655,7 +1431,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1686,7 +1462,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Monday January 11, doors 6:30pm, show 7:00pm to 8:15pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The room's own January graphic is the artwork. The show's own copy describes three bouts of two opposing writers."
  },
  {
@@ -1709,7 +1485,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/chelsea-peretti-back-to-work-bell-house-2027-01-11.jpg",
    "width": 2048,
@@ -1740,7 +1516,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: Monday January 11, 8pm, The Peter Stewart Show!. The room's own show page and Eventbrite listing 2007531773576 confirm the date, the 8pm start and $25.71 with fees; the listing gives durationInMinutes 120, so the show runs to 10pm."
  },
  {
@@ -1764,7 +1540,7 @@
   "tier": "special",
   "featured": false,
   "demand": "sold_out",
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "the-jewish-dating-game-caveat-2027-01-12",
@@ -1794,7 +1570,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1825,7 +1601,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own event page gives Tuesday January 12, 2027, 10:30 PM, at the East Village location, and prints $34.13 general admission ($25 + $9.13 fee) and $45 premium seating, with a $20-item minimum per person in the showroom, ages 16+, NY tax and 18% gratuity extra, and all sales final. The page names Jeremiah Watkins as the featured comic and says the show was recently named by GQ Magazine as one of the five funniest nights in America. The poster for the show says no prepared material and that the comics create stand-up on the spot off audience suggestions. The page prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1856,7 +1632,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1887,7 +1663,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own show page gives \"Thursday, January 14, 2027 · 7:00 PM - 8:00 PM\" and prints the end time, so end_time_confirmed is true. The page says the show is hosted by Jimmy Schatz and lists Alex Libutti and Jimmy Schatz on the lineup, and describes it as a night of comic line-ups, gossip and occasional match-making (or breaking) relationship advice, with lineups subject to change. The page's JSON-LD offers block reads availability SoldOut and the only call to action on the page is \"Join waitlist\", so the night is sold out: the price stays null and the pick carries the sold out tag, which keeps it off the Tonight carousel. The flyer names a $15 ticket price and the January 14 date. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show."
  },
  {
@@ -1910,7 +1686,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists Abby Govindan: Pushing 30 on Thursday January 14 at 7:30 PM with the Ticketmaster event page linked. The door time of 6:30pm and the 21-and-over rule come from the show's ticket listing. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "alyce-chan-nycc-upper-west-side-2027-01-14",
@@ -1932,7 +1708,7 @@
   "featured": false,
   "verification_note": "The club's own January calendar lists Alyce Chan at the Upper West Side on Thursday January 14 at 7:30 PM. The December 8 Upper West Side date for the same comic is on the board and sold out. The price sits behind the club's ticket page, so it stays unknown. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date.",
   "demand": "sold_out",
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "sorry-were-here-caveat-2027-01-14",
@@ -1962,7 +1738,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Thursday January 14, doors 9pm, show 9:30pm to 11pm, $15 advance with fees at $18.76, $22.35 premium with fees and $23 at the door. The show's own copy names the group as founded by Caleb Alexander, Edward Barbini, Leah Windahl and Kevin Turner, and names Reggie Conquest among the guests."
  },
  {
@@ -1984,7 +1760,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/st-marks-room.jpg",
    "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
@@ -2016,7 +1792,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade! on Friday January 15 at 7:30 PM with the Ticketmaster event page linked. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "plain-slice-comedy-fort-hamilton-2027-01-15",
@@ -2047,7 +1823,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-verified 2026-12-11 on the distillery's own event page: \"Plain Slice Comedy / Friday, January 15, 2027 / 7:30 PM / 9:30 PM\", with \"Cocktail Hr @ 6:00 / Doors open @ 7:00 / Show Starts @ 7:30\" and an RSVP link. The room's upcoming-events list carries the same date and the 7:30 PM start. The recurring record for the series already carries the third-Friday cadence and the same cocktail-hour/doors/show times, and its Nov 20 instance carried the same times. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -2069,7 +1845,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Eastville Comedy Club's own show page for show id 18220 on 2026-12-28: Friday January 15 at 10pm, doors 9:30pm, lineup Tom Zappia, Walter Vincent, Sharief Johnson and Shaunak Godkhindi. The room's own checkout for that show prints General Admission $31.65 including $1.65 of fees and Front Row $40.00 including no fees.",
   "end_time_confirmed": true
  },
@@ -2102,7 +1878,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-verified 2026-12-11. The club's own show page gives \"Saturday, January 16, 2027 · 4:00 PM - 5:30 PM\", the two-item minimum, the 16+ with a guardian / 18+ without age policy, doors 45 minutes before the first show, and the host credit \"Hosted By Iris Bahr Featuring Comics, Singers Storytellers and Special Guest Speakers\". The ticket page (Tixologi, the room's ticketing partner) lists one General Admission tier at $28.10 including $3.10 in fees, plus a two-item minimum, 16+, no refunds or exchanges and not wheelchair accessible. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -2124,7 +1900,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/st-marks-room.jpg",
    "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
@@ -2155,7 +1931,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/st-marks-room.jpg",
    "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
@@ -2195,7 +1971,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The room's own show page (Eastville show id 16974) gives Sunday January 17 2027, 6:00 PM, Eastville Comedy Club, 487 Atlantic Ave, and the room's embedded show data gives this date a start of 2027-01-17T18:00 and an end of 19:30 local. The ticket page on Tixologi (event 16974) reads \"Sunday JANUARY 17, 2027 6:00 PM (Doors at 5:30 PM)\", General Admission $12.12 including $2.12 fees. The room's page and its data both name the hosts as Zahid Dewji and Mycal Dede and the lineup as Myke Dede and Zahid Dewji. The room states a two-drink minimum at all shows. The artwork is the same undated Freshly Squeezed graphic the room uses for every date in the run, so it carries no calendar date. The show moves to the 7:00 PM slot from January 24 on."
  },
  {
@@ -2226,7 +2002,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own show page gives \"Sunday, January 17, 2027 · 7:00 PM - 8:30 PM\" and prints the end time, so end_time_confirmed is true. The page names the lineup (Anthony Moore, Asad Benbow, Kerryn Feehan) and says it is \"a new popup show with comics and actors from Netflix hit series Tires!\", produced by Nick Bailey and James Tanford, with $10 tickets preshow and $15 at the door day of show, two-item minimum in the showroom and lineups subject to change. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show."
  },
  {
@@ -2248,7 +2024,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-read the club's own show page on December 29: January 18, 2027, doors 7:00 PM, show 7:30 PM to 9:00 PM, and the Stripe widget prints 1 x Ticket $1.00 plus Service Fee $2.00 for a $3.00 total with free popcorn included. Two-drink minimum per person, ages 18 and up, all sales final, seating assigned by on-time check-in. The old blurb called it the cheapest ticket we list, which the board contradicts - several upcoming picks are free - so it now sells what the page prints.",
   "poster": {
    "src": "/assets/posters/st-marks-room.jpg",
@@ -2279,7 +2055,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: the Monday 18 January 1/18/27 8:00 pm row is The Peter Stewart Show! Eventbrite event 2007531774579 confirms 8pm start, $25.71 and 17+. The listing says the lineup is subject to change and names no comics, so no lineup is claimed.",
   "end_time_confirmed": true
  },
@@ -2311,7 +2087,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Monday January 18, doors 9pm, show 9:30pm to 11pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show's own copy says it is based on her book of the same name and mixes pop culture commentary with relationship advice."
  },
  {
@@ -2342,7 +2118,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Tuesday January 19, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door."
  },
  {
@@ -2374,7 +2150,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "not-ripe-bananas-wscc-2027-01-19",
@@ -2405,7 +2181,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "mom-nights-out-wscc-2027-01-20",
@@ -2436,7 +2212,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-verified 2026-12-27. The club renamed the show and moved it: the old slug /shows/mom-nights-out-16840 now 404s, and the live page is /shows/just-a-mother-show-16840, titled \"Just A Mother Show\", Wednesday, January 20, 2027, 7:00 PM - 8:30 PM. The page's own JSON-LD lists six performers: Ellen Feeney (first in the lineup list and the only one with initials rather than a photo, which is how this room marks the host) plus Casey Balsham, Dena Blizzard, Liz Glazer, Felicia Madison and Frenchie Ferenczi. The Tixologi checkout for the same event prints \"7:00 PM (Doors at 6:30 PM)\", General Admission $28.10 including $3.10 fees, a party-of-four bundle at $17.60 and a party-of-eight at $14.97 (sold out), 2 item minimum, 16+, no refunds or exchanges, not wheelchair accessible. The board's old $28.10 price was right; only the title, the lineup and the source URL were wrong."
  },
  {
@@ -2468,7 +2244,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Added 2026-12-27. The Bell House's own January calendar lists Malik Elassal on Thursday January 21 at 7:00 PM and again at 9:30 PM. Live Nation's page for the early set confirms Jan 21, 2027, 7:00 PM at The Bell House, Brooklyn, with the event scheduled and tickets on sale. The price sits behind the Ticketmaster link, so it stays unknown. The 9:30 PM second set is not listed separately."
  },
  {
@@ -2500,7 +2276,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "gladys-presents-michelle-balan-comic-strip-2027-01-21",
@@ -2521,7 +2297,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: the Thursday 21 January 1/21/27 8:00 pm row is Gladys Presents! With Michelle Balan & Mike Yard! Eventbrite event 2007533705354 confirms 8pm start, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -2546,7 +2322,7 @@
   "poster": null,
   "verification_note": "The club's show page for Friday Shows (event id 17288) prints 'Friday, January 22, 2027 · 8:00 PM – 9:30 PM', the lineup 'Dara Jemmott, Leighann Lord', the two-item minimum and the 16+/18+ age policy. The Tixologi checkout for the same event prints General Admission $28.10 including $3.10 fees, a Party of Four bundle at $20.22 and a Party of Eight at $14.45, plus 'We are NOT Wheelchair Accessible' and 'ALL SALES ARE FINAL'.",
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "tom-van-horn-tobin-miller-rolonda-watts-gregg-rogell-comic-strip-2027-01-22",
@@ -2568,7 +2344,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: Friday January 22, 8pm, Tom Van Horn, Tobin Miller, Rolonda Watts, Gregg Rogell, Nick Tilleli and more. The room's own show page and Eventbrite listing 2007533707360 confirm the date, the 8pm start and $25.71 with fees; the listing gives durationInMinutes 120, so the show runs to 10pm."
  },
  {
@@ -2599,7 +2375,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-read Caveat's own listings feed on December 29: Friday January 22, doors 9:00 PM, show 9:30 PM to 11:00 PM, $20 advance or $20 premium with fees at $24.41 and $30 at the door, in person and livestream. The room's own copy names Ula Mikus (18 years in HR, HR Gone Wild), Aram Martinez, Peter Stewart and Luke Strathmann, and the audience plays along while the panel gives terrible advice."
  },
  {
@@ -2631,7 +2407,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "a-self-watering-plant-caveat-2027-01-23",
@@ -2662,7 +2438,7 @@
   },
   "verification_note": "Caveat's own listings API (caveat.nyc/api/events/listings) gives google_start_time 2027-01-23T13:30:00-05:00 and google_end_time 14:45, doors 1:00 PM, Tickets advance with fees 18.76, Tickets Premium with fees 24.41, Tickets door 20, Early Bird true with Early Bird Days 7, and performer Ginny Hogan. The show page in the browser prints 'SAT, JAN 23 · 1:30 PM', 'Doors 1:00 PM · In-person' and 'From $18.76 incl. fees'.",
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "st-marks-saturdays-comedy-show-st-marks-2027-01-23",
@@ -2692,7 +2468,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-01-23-defd284a"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "congrats-on-not-killing-yourself-caveat-2027-01-23",
@@ -2723,7 +2499,7 @@
   },
   "verification_note": "Caveat's own listings API gives google_start_time 2027-01-23T19:00:00-05:00 and google_end_time 20:15, doors 6:30 PM, Tickets Premium with fees 18.76, Tickets door 20, Early Bird Days null, performer Krystyna Hutchinson, and copy saying it is 'Fresh off its month-long run at the Edinburgh Fringe Festival'. The show page in the browser prints 'SAT, JAN 23 · 7:00 PM', 'Doors 6:30 PM · In-person' and 'From $18.76 incl. fees'.",
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "drunk-planet-earth-caveat-2027-01-23",
@@ -2753,7 +2529,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "impossible-new-york-stories-caveat-2027-01-24",
@@ -2783,7 +2559,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "dyke-pocalypse-sweet-princes-caveat-2027-01-24",
@@ -2813,7 +2589,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "jonathan-van-halem-special-taping-union-hall-2027-01-24",
@@ -2836,7 +2612,7 @@
   "poster": null,
   "verification_note": "Eventbrite's own JSON-LD on the event page gives startDate 2027-01-24T19:30:00-05:00, endDate 21:00, Union Hall at 702 Union St, Brooklyn, and offers.availability InStock at $19.26. The Eventbrite ticket-information endpoint (organizationId=17899496497) reads salesStatus on_sale, isSoldOut false, endSalesDate 2027-01-25T00:00:00Z, so the show is on sale and not sold out. The description says '7:00pm Doors / 7:30pm Show'.",
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "cliff-hanger-caveat-2027-01-25",
@@ -2866,7 +2642,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "3-monday-night-standup-st-marks-2027-01-25",
@@ -2896,7 +2672,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-01-25-df853f46"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "the-peter-stewart-show-comic-strip-2027-01-25",
@@ -2917,7 +2693,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: the Monday 25 January 1/25/27 8:00 pm row is The Peter Stewart Show! Eventbrite event 2007531776585 confirms 8pm start, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -2949,7 +2725,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "tom-van-horn-jason-choi-kendra-cunningham-comic-strip-2027-01-26",
@@ -2970,7 +2746,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: the Tuesday 26 January 1/26/27 8:00 pm row is Tom Van Horn (Last Comic Standing), Jason Choi (Don't Tell Comedy), Kendra Cunningham (Jimmy Fallon Show), Paul Mecurio (The Daily Show with Jon Stewart), Mike Yard (The Nightly Show), & JJ Ramirez (Latin Legends of Comedy). Eventbrite event 2007533771552 confirms 8pm start, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -3002,7 +2778,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2027-01-26-0029d4c9"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "gorge-night-jake-cornell-club-cumming-2027-01-27",
@@ -3024,7 +2800,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Eventbrite event 2006887323007 confirms the title, the Wednesday 27 January 7pm start, 21+ and $17.85. The end time is not printed on the listing, so ends_at is an estimate. Week 6 (Jan 21-26) was below the 8-pick floor before this."
  },
  {
@@ -3055,7 +2831,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "irl-comedy-show-st-marks-2027-01-28",
@@ -3085,7 +2861,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "memento-mori-wscc-2027-01-28",
@@ -3115,7 +2891,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own show page gives \"Thursday, January 28, 2027 · 9:00 PM - 10:30 PM\" and prints the end time, so end_time_confirmed is true. The page describes the show as 10 promising stand-up comics from Columbia University's Memento Mori, each giving five of their best minutes, at only $10, and says the lineup has performed alongside stars like Chloe Troast and Josh Ocean Thomas. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show."
  },
  {
@@ -3146,7 +2922,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/after-work-comedy-show-2027-01-29-16e1cb46"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "tobin-miller-pedro-gonzalez-kendra-cunningham-comic-strip-2027-01-29",
@@ -3168,7 +2944,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: Friday January 29, 8pm, Tobin Miller, Pedro Gonzalez, Kendra Cunningham, Connor O’Brien, Harrison Greenbaum and more. The room's own show page and Eventbrite listing 2007533774561 confirm the date, the 8pm start and $25.71 with fees; the listing gives durationInMinutes 120, so the show runs to 10pm."
  },
  {
@@ -3199,7 +2975,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/friday-night-laughs-comedy-show-2027-01-29-b7ef9473"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "deep-cuts-caveat-2027-01-29",
@@ -3229,7 +3005,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "late-night-speakeasy-st-marks-2027-01-29",
@@ -3259,7 +3035,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/late-night-speakeasy-comedy-show-2027-01-29-b361fedf"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "musical-theatre-fight-club-caveat-2027-01-30",
@@ -3289,7 +3065,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Saturday January 30, doors 1pm, show 1:30pm to 3pm, $15 advance with fees at $18.76, $20 premium with fees at $24.41 and $20 at the door. The show's own copy calls it the 4th edition, hosted by Punch Up's Justino Tesoro and Nick Navar."
  },
  {
@@ -3320,7 +3096,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "chinese-american-dream-rachel-yu-caveat-2027-01-30",
@@ -3350,7 +3126,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "tom-van-horn-carla-oakerson-monroe-martin-mick-thomas-comic-strip-2027-01-30",
@@ -3371,7 +3147,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "comedy-after-dark-eastville-2027-01-30",
@@ -3394,7 +3170,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "group-therapy-caveat-2027-01-31",
@@ -3424,7 +3200,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "freshly-squeezed-eastville-2027-01-31",
@@ -3455,7 +3231,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "df-sweedler-tobin-miller-carla-oakerson-comic-strip-2027-01-31",
@@ -3476,7 +3252,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "fun-by-design-caveat-2027-02-01",
@@ -3506,7 +3282,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Monday February 1, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door. The show page names Laura Fabius and Catherine Woodard as hosts and performers."
  },
  {
@@ -3536,7 +3312,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-02-01-8aa28758"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "description": "Three dollars gets a Monday night set in the brick room at 12 St Marks Place, popcorn included, with the two-drink minimum on top."
  },
  {
@@ -3567,7 +3343,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Tuesday February 2, doors 6:30pm, show 7:00pm to 8:30pm, $25 and $30 at the door. The show page names Lindsey Cormack as the performer. Tickets for this one run through Luma rather than Eventbrite, so the ticket link is the room's own show page. The room's own copy and the show's own flyer name Ed Manzi as host and Lindsey Cormack (Stevens Institute of Technology) and Zephyr Teachout (Fordham) as the two speakers debating whether Elon has done more good than harm."
  },
  {
@@ -3599,7 +3375,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "not-ripe-bananas-wscc-2027-02-02",
@@ -3629,7 +3405,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own show page gives Tuesday February 2 2027, 8:00 PM, with an end time of 9:30 PM, so end_time_confirmed is true. The show's own copy says \"no cover and no drink or food minimum\", but the room's own checkout for this date prints \"Requirements: 2 item minimum per person\" - the copy and the checkout disagree, so the price label records the checkout's minimum and the show copy is left as the show's own words in the blurb. The page lists the run of dates (Feb 2, 9, 16 and 23) so this is the weekly Tuesday."
  },
  {
@@ -3660,7 +3436,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "east-side-comedy-night-gotham-2027-02-03",
@@ -3681,7 +3457,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2026-12-30"
+  "demand_checked": "2026-12-31"
  },
  {
   "id": "a-true-york-st-marks-2027-02-04",
@@ -3710,7 +3486,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2027-02-04-804f565f"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "description": "The early Thursday slot, done by eight, so the night is still yours when you get out of the brick room."
  },
  {
@@ -3733,7 +3509,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own show page gives \"Thursday, February 4, 2027 · 7:00 PM\" and the room's own calendar lists the show between Wednesday Favs and Friday Shows. The page prints the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show and 30 before the second. The page does not state a price, so the price stays null, and it does not print an end time, so end_time_confirmed is false. The page's JSON-LD offers block reads InStock, so tickets are on sale."
  },
  {
@@ -3763,7 +3539,7 @@
    "source_url": "https://caveat.nyc/events/immigrant-jam-2027-02-05"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "description": "Lucie Pohl hosts the immigrant and first-generation comics she built the show around, and the room is the size where that kind of line actually lands."
  },
  {
@@ -3793,7 +3569,7 @@
    "source_url": "https://littlefieldnyc.com/event/?wfea_eb_id=2007692784163"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "description": "The weird one: a one-woman show from a former megachurch pastor, about queerness and faith, with live musical guests along for the ride."
  },
  {
@@ -3816,7 +3592,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own show page gives \"Friday, February 5, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true, and it lists the dates Feb 5, 12, 19 and 26, so this is the weekly Friday 8pm show. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show and 30 before the second. The page does not state a price, so the price stays null."
  },
  {
@@ -3839,7 +3615,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The room's own calendar page for February 2027 lists Friday February 5 with one show, the 10:00 pm FRIDAY LATE COMEDY SHOW, and the room's own show page gives \"Friday, February 5, 2027\" and \"10:00 PM\" at Eastville Comedy Club, 487 Atlantic Ave. The show page does not print an end time, so end_time_confirmed is false. No lineup and no price are printed on the show page, so the price stays null."
  },
  {
@@ -3870,7 +3646,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -3893,7 +3669,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The club's own show page gives \"Saturday, February 6, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true, and it lists the dates Feb 6, 13, 20 and 27, so this is the weekly Saturday 8pm show. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show and 30 before the second. The page does not state a price, so the price stays null."
  },
  {
@@ -3924,7 +3700,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Saturday February 6, doors 9pm, show 9:30pm to 11pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show's own copy names Tahaa Kahn and his specials Halalarious and 72 Virgins."
  },
  {
@@ -3955,7 +3731,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Sunday February 7, doors 2pm, show 2:30pm to 4pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The show's own copy says it follows a sold out August premiere and describes full dance numbers, improv, audience participation and gay panic."
  },
  {
@@ -3986,7 +3762,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Sunday February 7, doors 4:30pm, show 5:00pm to 6:15pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The show's own copy names Rita Desnoyers-Garcia as Rita, Katie Keith as Dr. Feelgood and Jen Rondeau as the uterus."
  },
  {
@@ -4009,7 +3785,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "The room's own calendar page for February 2027 lists Sunday February 7 with one show, the 7:00 pm Freshly Squeezed hosted by Zahid Dewji & Mycal Dede, and the room's own show page carries the same title and date. The show page does not print an end time, so end_time_confirmed is false. No lineup and no price are printed on the show page, so the price stays null."
  },
  {
@@ -4040,7 +3816,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/tony-dabas-tony-d-comedy-tour-2027-02-21-02384f6b"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -4063,7 +3839,7 @@
   "featured": false,
   "verification_note": "Re-verified 2026-12-27. The show moved: the room's own January calendar no longer lists it, and its April 2027 calendar lists Two Dykes and a Mic: Soaking Wet Tour on Wednesday April 14 at 7:30 PM with the Ticketmaster event linked. Live Nation's page for the same event confirms Wed, Apr 14, 2027, 7:30 PM at The Bell House, Brooklyn. The podcast's own site lists the Soaking Wet Tour with a Brooklyn date on the same Ticketmaster event id. The room's Jan 21 slot is now Malik Elassal. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "poster": {
    "src": "/assets/posters/two-dykes-and-a-mic-bell-house-2027-04-14.jpg",
    "width": 640,
@@ -4103,7 +3879,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Wednesday January 13, doors 9:00pm, show 9:30pm to 10:30pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The show page's own copy says the ensemble presents world-class magicians and mentalists, seating is first come first serve, and the event is 21+."
  },
  {
@@ -4134,7 +3910,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Sunday January 17, doors 2:00pm, show 2:30pm to 4:00pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy calls it the crowd-favorite comedy show where ridiculous real-life conflicts are put on trial and the audience decides the verdict."
  },
  {
@@ -4165,7 +3941,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Saturday January 16, doors 9:00pm, show 9:30pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy says live demos and chaos, viral creative technologists and scientists on stage with a different lineup every month. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -4196,7 +3972,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Wednesday January 20, doors 6:30pm, show 7:00pm to 8:35pm, $15 advance or $15 premium with fees at $15, $20 premium with fees at $20 and $25 at the door, with early bird on. The room's own copy says Pitch Roast Live is where entrepreneurs pitch their idea and a panel of comedians roasts them."
  },
  {
@@ -4227,7 +4003,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Thursday January 21, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy names Em, Noah and Rob, scientists by day and pub trivia hosts by night, and says the show runs science experiments as drinking games and ends on a pub-style trivia quiz."
  },
  {
@@ -4258,7 +4034,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Wednesday February 10, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance or $15 premium with fees at $15, $20 premium with fees at $18.76 and $20 at the door. The show page's own copy gives the format: experts give short talks, then comedians improvise them sight unseen, hosted by Ben Lillie."
  },
  {
@@ -4289,7 +4065,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Wednesday February 10, doors 9:00pm, show 9:30pm to 10:30pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The show page's own copy says the ensemble presents world-class magicians and mentalists, seating is first come first serve, and the event is 21+."
  },
  {
@@ -4320,7 +4096,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Thursday February 11, doors 9:00pm, show 9:30pm to 11:00pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $22.35 and $23 at the door, with early bird on. The show page's own copy names the group as founded by Caleb Alexander, Edward Barbini, Leah Windahl and Kevin Turner, and says featured guests are to be announced."
  },
  {
@@ -4351,7 +4127,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Saturday February 13, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance or $15 premium with fees at $20.29, $20 premium with fees at $25.54 and $26 at the door, with early bird on. The show page's own copy names the three presentations: ninth century gay stable boy rulers, why we misunderstood Sylvia Plath, and a Manhattanite's quest to stay in every fire tower in the USA."
  },
  {
@@ -4382,7 +4158,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Saturday February 13, doors 9:00pm, show 9:30pm, $25 advance or $25 premium with fees at $30.08, $30 premium with fees at $35.74 and $35 at the door, with early bird on. The show page's own copy says it is hosted by Gemma Smith, with comedy, music, magic and burlesque, an audience contest with prizes, and free cat ears and cat treats for every attendee. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -4413,7 +4189,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Monday February 15, doors 6:30pm, show 7:00pm to 8:05pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy gives the format: actors are given a scene and learn their lines, improvisers are given nothing and must make it work, in scenes from Mamet to Moliere."
  },
  {
@@ -4444,7 +4220,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Thursday February 18, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy names Em, Noah and Rob, scientists by day and pub trivia hosts by night, and says the show runs science experiments as drinking games and ends on a pub-style trivia quiz."
  },
  {
@@ -4475,7 +4251,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Saturday February 20, doors 9:00pm, show 9:30pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy says live demos and chaos, viral creative technologists and scientists go on stage to share ridiculous inventions, with a different lineup every month. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -4506,7 +4282,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Sunday February 21, doors 2:00pm, show 2:30pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show page's own copy says The Schmooze brings folks together for unfiltered kibitzing, kvetching and improv comedy, inspired by the Living Room form, featuring Lily Friedman, Richard Gould, Janet Klein, Barbara Newman, Merle Rubine, Don Slovin and Robert Wolfson, directed by Elana Fishbein. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -4537,7 +4313,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Monday February 8, doors 9:00pm, show 9:30pm to 10:45pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show page's own copy describes the true story of a group of Syrian refugees who found themselves sharing a hotel with a furry convention, and names James Harvey as writer, Neal Gupta as director and a concert reading ahead of the 2027 Edinburgh Fringe."
  },
  {
@@ -4568,7 +4344,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2026-12-30",
+  "demand_checked": "2026-12-31",
   "verification_note": "Caveat's own listings feed gives Tuesday February 9, doors 9:00pm, show 9:30pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show page's own copy says cultural critics and offline organizers Ian and Amelia co-host this fresh take on a late-night show, with a live studio audience on Valentine's Day for clown, comedy and live music. The end time is not printed on the page, so end_time_confirmed is false."
  }
 ]

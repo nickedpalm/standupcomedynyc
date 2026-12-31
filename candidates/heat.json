@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:59:38.683Z",
+ "generated_at": "2026-12-31T09:21:45.757Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -13,14 +13,7 @@
    "second_show": false,
    "performer": "Best Year Ever",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Best Year Ever",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -36,14 +29,7 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Yurie Collins",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -59,24 +45,9 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Gavin Matts",
-    "posts_30d": 1,
-    "upvotes": 23,
-    "comments": 8,
-    "subreddits": [
-     "StandUpComedy"
-    ],
-    "top": {
-     "title": "Gavin Matts - present",
-     "subreddit": "StandUpComedy",
-     "score": 23,
-     "url": "https://www.reddit.com/r/StandUpComedy/comments/1yp5yvv/gavin_matts_present/"
-    }
-   },
+   "reddit": null,
    "reasons": [
-    "sold out on the ticket page",
-    "Reddit: 1 post in 30 days, 23 upvotes (top: r/StandUpComedy)"
+    "sold out on the ticket page"
    ]
   },
   {
@@ -107,21 +78,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 10979,
-    "views_prior_30d": 12699,
-    "change": -14
+    "views_30d": 11019,
+    "views_prior_30d": 12574,
+    "change": -12
    },
-   "reddit": {
-    "phrase": "Jessica Kirson",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 366 views a day"
+    "Wikipedia: 367 views a day"
    ]
   },
   {
@@ -135,14 +99,7 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Alyce Chan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -223,170 +180,13 @@
    "performer": "Malik Elassal",
    "wikipedia": {
     "title": "Malik Elassal",
-    "views_30d": 18676,
-    "views_prior_30d": 24603,
-    "change": -24
+    "views_30d": 18703,
+    "views_prior_30d": 24442,
+    "change": -23
    },
-   "reddit": {
-    "phrase": "Malik Elassal",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "Wikipedia: 623 views a day"
-   ]
-  },
-  {
-   "id": "oil-change-wscc-2027-01-17",
-   "title": "Oil Change",
-   "venue": "West Side Comedy Club",
-   "date": "2027-01-17",
-   "heat": 5,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Oil Change",
-   "wikipedia": null,
-   "reddit": {
-    "phrase": "Oil Change",
-    "posts_30d": 1,
-    "upvotes": 0,
-    "comments": 18,
-    "subreddits": [
-     "MINI"
-    ],
-    "top": {
-     "title": "Q: To all my fellow Mini drivers, especially the ladies)Where do you go to get your oil changed? (Please no comments from Do it Your-selfers)😉❤️",
-     "subreddit": "MINI",
-     "score": 0,
-     "url": "https://www.reddit.com/r/MINI/comments/1yx8zgn/q_to_all_my_fellow_mini_drivers_especially_the/"
-    }
-   },
-   "reasons": [
-    "Reddit: 1 post in 30 days, 0 upvotes (top: r/MINI)"
-   ]
-  },
-  {
-   "id": "stand-up-comedy-deluxe-punching-bag-2026-12-30",
-   "title": "Stand-up Comedy Deluxe",
-   "venue": "Punching Bag Comedy",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "down-bad-comedy-st-marks-2026-12-30",
-   "title": "Down Bad Comedy Show",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "gone-fishing-union-hall-2026-12-30",
-   "title": "Gone Fishing with Wally Baram and Vikrant Sunderlal",
-   "venue": "Union Hall",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "8pm-comedy-show-grisly-pear-2026-12-30",
-   "title": "8PM Comedy Show at The Grisly Pear Greenwich Village",
-   "venue": "The Grisly Pear",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "fumi-abe-michele-balan-adam-muller-linette-palladino-eagle-witt-max-ryan-and-tom-kelly-wscc-2026-12-30",
-   "title": "Fumi Abe, Michele Balan, Adam Muller, Linette Palladino, Eagle Witt, Max Ryan and Tom Kelly",
-   "venue": "West Side Comedy Club",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "sheba-mason-jason-salmon-vanessa-hollingshead-comic-strip-2026-12-30",
-   "title": "Sheba Mason, Jason Salmon, Vanessa Hollingshead, Jordan Rock, & more",
-   "venue": "Comic Strip Live",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "a-true-york-st-marks-2026-12-30",
-   "title": "A TRUE YORK COMEDY EXPERIENCE",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "merlesque-how-an-adult-woman-became-a-mermaid-caveat-2026-12-30",
-   "title": "Merlesque: How an Adult Woman Became a Mermaid",
-   "venue": "Caveat",
-   "date": "2026-12-30",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
    ]
   },
   {
@@ -554,14 +354,7 @@
    "second_show": false,
    "performer": "Zach Schiffman",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Zach Schiffman",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -821,14 +614,7 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Joey Avery",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1158,14 +944,7 @@
    "second_show": false,
    "performer": "Please Stay Seated",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Please Stay Seated",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1179,14 +958,7 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Abby Govindan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1272,14 +1044,7 @@
    "second_show": false,
    "performer": "Afternoon Delight",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Afternoon Delight",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1320,6 +1085,20 @@
    "availability": null,
    "second_show": false,
    "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "oil-change-wscc-2027-01-17",
+   "title": "Oil Change",
+   "venue": "West Side Comedy Club",
+   "date": "2027-01-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Oil Change",
    "wikipedia": null,
    "reddit": null,
    "reasons": []
@@ -1413,14 +1192,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1584,14 +1356,7 @@
    "second_show": false,
    "performer": "Drunk Planet Earth",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Drunk Planet Earth",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1655,14 +1420,7 @@
    "second_show": false,
    "performer": "Cliff Hanger",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Cliff Hanger",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1858,14 +1616,7 @@
    "second_show": false,
    "performer": "Deep Cuts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Deep Cuts",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1911,14 +1662,7 @@
    "second_show": false,
    "performer": "Disarming Humor",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Disarming Humor",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1980,14 +1724,7 @@
    "second_show": false,
    "performer": "Group Therapy",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Group Therapy",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -2091,14 +1828,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2112,14 +1842,7 @@
    "second_show": false,
    "performer": "Next Slide Please",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Next Slide Please",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -2163,14 +1886,7 @@
    "second_show": false,
    "performer": "Uptown Showdown",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Uptown Showdown",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2184,14 +1900,7 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Immigrant Jam",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2221,14 +1930,7 @@
    "second_show": false,
    "performer": "Friday Shows",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Friday Shows",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2270,14 +1972,7 @@
    "second_show": false,
    "performer": "Saturday Favs",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Saturday Favs",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2291,14 +1986,7 @@
    "second_show": false,
    "performer": "Fatwa Pending",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Fatwa Pending",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2380,12 +2068,14 @@
    "date": "2027-01-13",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "am-i-the-ahole-courtroom-comedy-caveat-2027-01-17",
@@ -2394,12 +2084,14 @@
    "date": "2027-01-17",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "tech-comedy-night-viral-creators-caveat-2027-01-16",
@@ -2408,12 +2100,14 @@
    "date": "2027-01-16",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "pitch-roast-live-caveat-2027-01-20",
@@ -2436,12 +2130,14 @@
    "date": "2027-01-21",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "peer-revue-caveat-2027-02-10",
@@ -2450,12 +2146,14 @@
    "date": "2027-02-10",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "nyc-magic-ensemble-caveat-2027-02-10",
@@ -2464,12 +2162,14 @@
    "date": "2027-02-10",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "sorry-were-here-caveat-2027-02-11",
@@ -2478,12 +2178,14 @@
    "date": "2027-02-11",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "nerd-nite-caveat-2027-02-13",
@@ -2492,19 +2194,14 @@
    "date": "2027-02-13",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": "Nerd Nite",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Nerd Nite",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": []
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "catbaret-galentines-paw-ty-caveat-2027-02-13",
@@ -2513,12 +2210,14 @@
    "date": "2027-02-13",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "and-scene-caveat-2027-02-15",
@@ -2527,12 +2226,14 @@
    "date": "2027-02-15",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "facts-machine-caveat-2027-02-18",
@@ -2541,12 +2242,14 @@
    "date": "2027-02-18",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "tech-comedy-night-caveat-2027-02-20",
@@ -2555,12 +2258,14 @@
    "date": "2027-02-20",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "the-schmooze-caveat-2027-02-21",
@@ -2569,12 +2274,14 @@
    "date": "2027-02-21",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "layla-in-furland-caveat-2027-02-08",
@@ -2583,12 +2290,14 @@
    "date": "2027-02-08",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": null,
    "wikipedia": null,
    "reddit": null,
-   "reasons": []
+   "reasons": [
+    "tickets available"
+   ]
   },
   {
    "id": "real-life-tonight-caveat-2027-02-09",
@@ -2597,19 +2306,14 @@
    "date": "2027-02-09",
    "heat": 0,
    "demand": null,
-   "availability": null,
+   "availability": "InStock",
    "second_show": false,
    "performer": "Real Life Tonight",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Real Life Tonight",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": []
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
   }
  ]
 }
