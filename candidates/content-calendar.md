@@ -11,7 +11,7 @@ Six weeks ahead from the board. Regenerated on every build; edit the data, not t
 
 ## Research plan today
 
-Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
+Ranked 23; run 3, reuse 2, skip 18; ~180,000 tokens saved. No recent data: Sing, Tell, Zach Schiffman.
 
 ## Week 1: Dec 31 to Jan 6 — 32 picks — 11 without artwork · 30 Eventbrite leads not yet reviewed
 
@@ -20,7 +20,7 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Thu Dec 31 7:30pm · doors 7pm — **Best Year Ever** at Union Hall · SOLD OUT · heat 100
 - Thu Dec 31 8pm — **NYE Comedy Show** at The Grisly Pear
 - Thu Dec 31 8pm · doors 7:30pm — **Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show** at Upper East Side Comedy Club · NO ARTWORK
-- Thu Dec 31 8:30pm · doors 8pm — **NYE PREGAME COMEDY SHOW** at St. Marks Comedy Club · going fast · heat 25
+- Thu Dec 31 8:30pm · doors 8pm — **New Year's Eve Comedy with Alexis Carabaño, Pedro Gonzalez & Macy Kwok** at St. Marks Comedy Club · going fast · heat 25
 - Thu Dec 31 10:30pm · doors 10pm — **NYE Countdown & Champagne Toast Comedy & AfterParty** at St. Marks Comedy Club
 - Fri Jan 1 6pm — **6PM Comedy Show at The Grisly Pear Greenwich Village** at The Grisly Pear · NO ARTWORK
 - Fri Jan 1 7:30pm · doors 7pm — **Whiplash** at Union Hall · NO ARTWORK
@@ -50,15 +50,15 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 
   Leads to review:
   - Thu Dec 31 7pm — New Queens…New Year: RuPaul Drag Race Trivia & Party @PARKLIFE at Littlefield · from $0 · has artwork
-  - Thu Dec 31 7pm — New Year's Eve @ High Line Comedy Club at Puttery! (7 PM Show) at High Line Comedy Club · from $44.52 · has artwork
+  - Thu Dec 31 7pm — New Year's Eve @ High Line Comedy Club at Puttery! (7 PM Show) at High Line Comedy Club · from $39.19 · has artwork
   - Thu Dec 31 8pm — Ruperto Vanderpool, Carla Oakerson, Connor O'Brien, Sean Donnelly, & more! at Comic Strip Live · from $72.18 · has artwork
   - Thu Dec 31 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursda at Upper East Side Comedy Club · from $12 · has artwork
   - Thu Dec 31 8pm — Club Cumming NYE Spectacular! at Club Cumming · from $23.18 · has artwork
   - Thu Dec 31 9pm — In Bed by 1:00 at Caveat · from $79.47 · has artwork
   - Thu Dec 31 9pm — New Year's Eve 2027 Countdown Party With Music By Donwill @PARKLIFE at Littlefield · from $11.79 · has artwork
-  - Thu Dec 31 9pm — New Year's Eve @ High Line Comedy Club at Puttery! (9 PM Show) at High Line Comedy Club · from $65.87 · has artwork
+  - Thu Dec 31 9pm — New Year's Eve @ High Line Comedy Club at Puttery! (9 PM Show) at High Line Comedy Club · from $39.19 · has artwork
 
-## Week 2: Jan 7 to Jan 13 — 27 picks — 9 without artwork · 19 Eventbrite leads not yet reviewed
+## Week 2: Jan 7 to Jan 13 — 27 picks — 9 without artwork · 22 Eventbrite leads not yet reviewed
 
 - Thu Jan 7 7:30pm — **Joey Avery** at Sesh Comedy
 - Thu Jan 7 7:30pm — **UpDating** at The Bell House · NO ARTWORK
@@ -91,16 +91,16 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
   Leads to review:
   - Thu Jan 7 7pm — Hollywood Love Story: The Original Nepo Baby Saves the World at Caveat · from $24.41 · has artwork
   - Thu Jan 7 8pm — Breakdancers VS Comedians at Littlefield · from $24.36 · has artwork
+  - Thu Jan 7 8pm — For The Record at Flop House Comedy · from $17.85 · has artwork
+  - Thu Jan 7 8pm — If Found Please Call: A Stand-Up Comedy Show at Flop House Comedy · from $17.85 · has artwork
   - Thu Jan 7 8pm — Funny People Live Presents: Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show at Upper East Side Comedy Club · from $12 · has artwork
   - Fri Jan 8 7pm — Boyz In The Woods Comedy at Friends and Lovers · from $14.64 · has artwork
   - Fri Jan 8 7:30pm — Littlefield: The Occasionalists Present: BOWIE-OKE Live Band Karaoke at Littlefield · from $18.71 · has artwork
   - Fri Jan 8 8pm — Mike Burton, Rolonda Watts, Christian Finnegan, Connor O'Brien, & more! at Comic Strip Live · from $25.71 · has artwork
-  - Fri Jan 8 8pm — Funny People Live Presents: Stand-Up Comedy NYC | Friday Stand-Up on the Upper East Side at Upper East Side Comedy Club · from $12 · has artwork
-  - Fri Jan 8 10pm — Wham! Bam! Thank You Ma'am! A Bowie Dance Party! at Littlefield · from $9.73 · has artwork
 
 ## Week 3: Jan 14 to Jan 20 — 23 picks — 5 without artwork · 2 Eventbrite leads not yet reviewed
 
-- Thu Jan 14 7pm · doors 6:15pm — **Please Stay Seated** at West Side Comedy Club
+- Thu Jan 14 7pm · doors 6:15pm — **Please Stay Seated** at West Side Comedy Club · SOLD OUT
 - Thu Jan 14 7:30pm · doors 6:30pm — **Abby Govindan: Pushing 30** at The Bell House · NO ARTWORK
 - Thu Jan 14 7:30pm — **Alyce Chan** at New York Comedy Club (Upper West Side) · NO ARTWORK · SOLD OUT · heat 100
 - Thu Jan 14 9:30pm · doors 9pm — **Sorry We're Here** at Caveat
@@ -134,12 +134,12 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Thu Jan 21 7pm · doors 6:30pm — **Facts Machine: Science Comedy & Trivia!** at Caveat
 - Thu Jan 21 7:30pm · doors 7pm — **The Liva Experiment** at Union Hall
 - Thu Jan 21 8pm — **Gladys Presents: Michelle Balan & Mike Yard** at Comic Strip Live · NO ARTWORK
-- Fri Jan 22 8pm · doors 7:30pm — **Friday Shows — Dara Jemmott & Leighann Lord** at West Side Comedy Club · NO ARTWORK
+- Fri Jan 22 8pm · doors 7:30pm — **Friday Shows — Leighann Lord, Dara Jemmott & more** at West Side Comedy Club · NO ARTWORK
 - Fri Jan 22 8pm — **Tom Van Horn, Tobin Miller, Rolonda Watts, Gregg Rogell, & more!** at Comic Strip Live · NO ARTWORK
 - Fri Jan 22 9:30pm · doors 9pm — **HR Will See You Now** at Caveat
 - Fri Jan 22 10pm · doors 9:30pm — **Late Night Stand-Up NYC | Comedy on the Upper East Side** at Upper East Side Comedy Club
 - Sat Jan 23 1:30pm · doors 1pm — **A Self-Watering Plant** at Caveat
-- Sat Jan 23 6:30pm · doors 5:30pm — **St Marks Saturdays Comedy Show** at St. Marks Comedy Club
+- Sat Jan 23 6:30pm · doors 6pm — **St Marks Saturdays Comedy Show** at St. Marks Comedy Club
 - Sat Jan 23 7pm · doors 6:30pm — **Congrats On Not Killing Yourself!** at Caveat
 - Sat Jan 23 9:30pm · doors 9pm — **Drunk Planet Earth** at Caveat
 - Sun Jan 24 2:30pm · doors 2pm — **Impossible New York Stories** at Caveat
@@ -182,7 +182,7 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Wed Feb 3 7pm · doors 6:30pm — **Next Slide Please** at Caveat
 - Wed Feb 3 7pm · doors 6:15pm — **East Side Comedy Night!** at Gotham Comedy Club · NO ARTWORK
 
-## Week 6: Feb 4 to Feb 10 — 16 picks — 5 without artwork
+## Week 6: Feb 4 to Feb 10 — 16 picks — 5 without artwork · 1 Eventbrite lead not yet reviewed
 
 - Thu Feb 4 6:30pm · doors 6pm — **A TRUE YORK COMEDY EXPERIENCE** at St. Marks Comedy Club
 - Thu Feb 4 7pm · doors 6:15pm — **Uptown Showdown: Love Vs. Money** at West Side Comedy Club · NO ARTWORK
@@ -200,4 +200,7 @@ Ranked 18; run 1, reuse 5, skip 12; ~153,000 tokens saved. No recent data: Tell.
 - Tue Feb 9 9:30pm · doors 9pm — **Real Life Tonight** at Caveat
 - Wed Feb 10 7pm · doors 6:30pm — **Peer Revue** at Caveat
 - Wed Feb 10 9:30pm · doors 9pm — **NYC Magic Ensemble** at Caveat
+
+  Leads to review:
+  - Thu Feb 4 11pm — CHRIS BROWN COMEDY IN LOS ANGELES "ONE NIGHT ONLY" at Alke Cafe · from $17.85 · has artwork
 

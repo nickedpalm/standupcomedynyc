@@ -102,11 +102,11 @@
   "time_label": "8pm",
   "venue": "The Grisly Pear",
   "neighborhood": "Greenwich Village",
-  "price_amount": 28.68,
-  "price_label": "$28.68 after fees ($25 + $3.68 fee)",
+  "price_amount": 23.24,
+  "price_label": "$23.24 after fees (ticket $20.00 + $3.24 fee)",
   "ticket_url": "https://www.grislypearstandup.com/events/nye-comedy-show-at-the-grisly-pear-greenwich-village-12-31-26-08-00-pm",
   "source_url": "https://www.grislypearstandup.com/events/nye-comedy-show-at-the-grisly-pear-greenwich-village-12-31-26-08-00-pm",
-  "verified_at": "2026-12-27",
+  "verified_at": "2026-12-31",
   "description": "New Year's Eve in the MacDougal Street room, with Farzin Moradi, Tomas Liebel and Jill Weiner on the bill, and the 8pm show so the night is still yours afterwards.",
   "tier": "special",
   "featured": false,
@@ -121,7 +121,7 @@
   },
   "demand": null,
   "demand_checked": "2026-12-31",
-  "verification_note": "Re-verified 2026-12-27. The undated URL now redirects to the dated slug /events/nye-comedy-show-at-the-grisly-pear-greenwich-village-12-31-26-08-00-pm, which reads \"Thursday 12/31 08:00PM\", General Admission $28.68 ($25.00 + $3.68 fee), 21+, at the Greenwich Village location, 107 Macdougal St. The page's lineup now reads Farzin Moradi, Tomas Liebel, Jill Weiner, a special guest and Stephen Bolles; the board's old Candyce Cook credit is no longer on the page. The poster is the club's own room photo, unchanged."
+  "verification_note": "Re-verified 2026-12-31. The club's own show page still reads Thursday 12/31 08:00PM, Greenwich Village, 107 Macdougal St, and still lists the same lineup - Farzin Moradi, Tomas Liebel, Jill Weiner, Special Guest, Stephen Bolles. The price has changed: the checkout now prints General Admission $23.24 ($20.00 base + $3.24 fee) where the board carried $28.68. The poster is the club's own room photo, unchanged."
  },
  {
   "id": "stand-up-comedy-nyc-nycs-best-weekly-thursday-show-2026-12-31",
@@ -133,22 +133,22 @@
   "time_label": "8pm · doors 7:30pm",
   "venue": "Upper East Side Comedy Club",
   "neighborhood": "Upper East Side",
-  "price_amount": 12,
-  "price_label": "$12 early bird · $17.52 · $22.83 incl. fees",
+  "price_amount": 22.83,
+  "price_label": "$22.83 incl. fees (the $12 early-bird tier is no longer on sale)",
   "ticket_url": "https://www.eventbrite.com/e/stand-up-comedy-nyc-nycs-best-weekly-thursday-show-tickets-2004491909260",
   "source_url": "https://www.uppereastsidecomedyclub.com/comedy-shows-bedfordfalls-nyc",
-  "verified_at": "2026-12-27",
-  "description": "Harrison Greenbaum, Michael Good, Yvette Segan and Sam Rubinoff close out the year in the forty-seat room behind Bedford Falls, and the $12 super early bird is the cheapest ticket on a New Year's Eve board.",
+  "verified_at": "2026-12-31",
+  "description": "JJ Liberman, DJ Collins and Sam Rubinoff close out the year in the forty-seat room behind Bedford Falls, where a 21-plus night runs $22.83 all in with one food or drink item minimum.",
   "tier": "special",
   "featured": false,
   "poster": null,
   "demand": null,
   "demand_checked": "2026-12-31",
-  "verification_note": "The club's own shows page gives Thursday December 31, doors 7:30pm, show 8pm, 21+, and names Harrison Greenbaum, Michael Good, Yvette Segan and Sam Rubinoff. The Eventbrite listing confirms the 8pm to 10pm run and all sales final. The listing's ticket classes are all-in prices: $12, $17.52 and $22.83. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
+  "verification_note": "Re-verified 2026-12-31. The club's own shows page for Thu, Dec 31 lists Doors 7:30, Show 8:00 PM, 21+, and the lineup \"Featuring JJ Liberman (Kill Tony), DJ Collins (New York Comedy Fest), Sam Rubinoff (Are You Garbage?)\" - the old blurb's Harrison Greenbaum, Michael Good and Yvette Segan are not on the page. Eventbrite's own listing carries the same three names plus \"& Many More!\" and shows 8 PM - 10 PM at 206 E 67th St. Eventbrite's ticket-information endpoint now reads one purchasable tier at $22.83 all in with hasEarlyBirdTickets false, so the $12 early bird is no longer on sale and this is no longer the cheapest New Year's Eve ticket on the board. The room's own copy gives the 40 seats, the one-item minimum and 21+."
  },
  {
   "id": "nye-pregame-comedy-show-st-marks-2026-12-31-late",
-  "title": "NYE PREGAME COMEDY SHOW",
+  "title": "New Year's Eve Comedy with Alexis Carabaño, Pedro Gonzalez & Macy Kwok",
   "date": "2026-12-31",
   "starts_at": "2026-12-31T20:30:00-05:00",
   "ends_at": "2026-12-31T22:00:00-05:00",
@@ -158,10 +158,10 @@
   "neighborhood": "East Village",
   "price_amount": 17,
   "price_label": "$17.00 after fees (ticket $15 + service $2)",
-  "ticket_url": "https://www.stmarkscomedy.com/shows/nye-pregame-comedy-show-2026-12-31-7f176812",
-  "source_url": "https://www.stmarkscomedy.com/shows/nye-pregame-comedy-show-2026-12-31-7f176812",
-  "verified_at": "2026-12-27",
-  "description": "The second New Year’s Eve pregame show in the same room, with time in it for the countdown after it.",
+  "ticket_url": "https://www.stmarkscomedy.com/shows/new-years-eve-comedy-with-alexis-carabano-hbo-pedro-gonzalez-2026-12-31-7f176812",
+  "source_url": "https://www.stmarkscomedy.com/shows/new-years-eve-comedy-with-alexis-carabano-hbo-pedro-gonzalez-2026-12-31-7f176812",
+  "verified_at": "2026-12-31",
+  "description": "Alexis Carabaño, Pedro Gonzalez and Macy Kwok are on the room's second New Year's Eve set, doors 8pm and a 10pm finish, so the countdown is still ahead of you.",
   "tier": "special",
   "featured": false,
   "poster": {
@@ -171,11 +171,11 @@
    "kind": "venue photo",
    "width": 2054,
    "height": 1540,
-   "source_url": "https://www.stmarkscomedy.com/shows/nye-pregame-comedy-show-2026-12-31-7f176812"
+   "source_url": "https://www.stmarkscomedy.com/shows/new-years-eve-comedy-with-alexis-carabano-hbo-pedro-gonzalez-2026-12-31-7f176812"
   },
   "demand": "going_fast",
   "demand_checked": "2026-12-31",
-  "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
+  "verification_note": "Re-verified 2026-12-31. The old nye-pregame-comedy-show slug now redirects to the club's own live page, which is titled \"New Year's Eve COMEDY with Alexis Carabano (HBO), Pedro Gonzalez (COLBERT), Macy Kwok (ASIAN COMEDY FEST)\" - so the board's NYE PREGAME COMEDY SHOW title and slug were stale. Doors 8:00 PM, Show 8:30 PM - 10:00 PM, and the Stripe widget confirms 1 x Ticket $15.00 plus a $2.00 service fee for a $17.00 total. The page's own lineup and its Featuring line disagree on the exact bill, so the blurb names only the three the room's title and ticket block both carry."
  },
  {
   "id": "nye-countdown-st-marks-2026-12-31",
@@ -1077,7 +1077,7 @@
    "src": "/assets/posters/the-earth-is-flat-caveat-2027-01-08.jpg",
    "width": 1280,
    "height": 720,
-   "source_url": "https://caveat.nyc/events/the-earth-is-flat-and-other-facts-2027-01-08",
+   "source_url": "https://www.caveat.nyc/events/the-earth-is-flat-and-other-facts-2027-01-08",
    "credit": "Artwork: Caveat",
    "alt": "The Earth is Flat, and Other Facts at Caveat - the show's own graphic, with no calendar date.",
    "kind": "undated official show artwork"
@@ -1533,10 +1533,10 @@
   "price_label": "$45.53 general admission incl. fees ($35 + $10.53); premium seating $56.40",
   "ticket_url": "https://newyorkcomedyclub.com/events/jessica-kirson-live-in-new-york-2027-01-12190000",
   "source_url": "https://newyorkcomedyclub.com/events/jessica-kirson-live-in-new-york-2027-01-12190000",
-  "description": "The Disgusting Hawk and The Call Girls comic plays two nights at the Midtown room, and the ticket includes a $20 item minimum — the cheapest way to see the characters live in a room this size.",
+  "description": "The Disgusting Hawk and The Call Girls comic plays both the 7pm and the 9:30pm at the Midtown room on January 12, and both are sold out with a waitlist, on a ticket with a $20 item minimum.",
   "poster": null,
-  "verification_note": "The club’s own event page gives Tuesday January 12 at 7pm, general admission $35 plus a $10.53 fee with premium seating at $45 plus $11.40, 18+ (16+ with an adult), a $20 item minimum in the showroom and all sales final. The listing shows only four premium tickets left at the time of reading. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date.",
-  "verified_at": "2026-12-27",
+  "verification_note": "Re-verified 2026-12-31. The club's own calendar lists Jessica Kirson Live in New York at Midtown on Jan 12th at 7:00PM and again at 9:30PM - two shows on one night, not two nights - and both event pages say \"This event is SOLD OUT but you can add your name to the waitlist\", with the $20-item minimum purchase per person in the room's own requirements block. The old blurb's \"the cheapest way to see the characters live in a room this size\" was not supported by the page and has been dropped. Sold out, so the pick stays on the board and stays out of the Tonight carousel.",
+  "verified_at": "2026-12-31",
   "tier": "special",
   "featured": false,
   "demand": "sold_out",
@@ -1649,7 +1649,7 @@
   "price_label": "Sold out - waitlist only on the club's page (two-item minimum)",
   "ticket_url": "https://www.westsidecomedyclub.com/shows/please-stay-seated-16342",
   "source_url": "https://www.westsidecomedyclub.com/shows/please-stay-seated-16342",
-  "verified_at": "2026-12-29",
+  "verified_at": "2026-12-31",
   "description": "Jimmy Schatz hosts a night of lineups and gossip and hands out relationship advice to whoever wants it, and it is the one the room has already sold out.",
   "tier": "special",
   "featured": false,
@@ -1662,9 +1662,9 @@
    "alt": "The Please Stay Seated flyer for West Side Comedy Club - a photo of the host with the show title, the $15 ticket price and the January 14 date.",
    "kind": "dated event flyer"
   },
-  "demand": null,
+  "demand": "sold_out",
   "demand_checked": "2026-12-31",
-  "verification_note": "The club's own show page gives \"Thursday, January 14, 2027 · 7:00 PM - 8:00 PM\" and prints the end time, so end_time_confirmed is true. The page says the show is hosted by Jimmy Schatz and lists Alex Libutti and Jimmy Schatz on the lineup, and describes it as a night of comic line-ups, gossip and occasional match-making (or breaking) relationship advice, with lineups subject to change. The page's JSON-LD offers block reads availability SoldOut and the only call to action on the page is \"Join waitlist\", so the night is sold out: the price stays null and the pick carries the sold out tag, which keeps it off the Tonight carousel. The flyer names a $15 ticket price and the January 14 date. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show."
+  "verification_note": "Re-verified 2026-12-31. The club's show page for event 16342 prints Thursday, January 14, 2027, 7:00 PM to 8:00 PM with a Join waitlist button where the Buy Tickets button sits on other dates, and the page's own ComedyEvent JSON-LD carries offers.availability https://schema.org/SoldOut. The room's copy confirms Jimmy Schatz hosts, so the blurb stands. Tagged sold_out so the night stays off the Tonight carousel; price stays null because the checkout is not reachable."
  },
  {
   "id": "abby-govindan-pushing-30-bell-house-2027-01-14",
@@ -2303,7 +2303,7 @@
  },
  {
   "id": "friday-shows-dara-jemmott-leighann-lord-wscc-2027-01-22",
-  "title": "Friday Shows — Dara Jemmott & Leighann Lord",
+  "title": "Friday Shows — Leighann Lord, Dara Jemmott & more",
   "date": "2027-01-22",
   "starts_at": "2027-01-22T20:00:00-05:00",
   "ends_at": "2027-01-22T21:30:00-05:00",
@@ -2315,12 +2315,12 @@
   "price_label": "$28.10 incl. $3.10 fees; 4-pack $20.22; 8-pack $14.45",
   "ticket_url": "https://events.tixologi.com/event/17288/tickets",
   "source_url": "https://westsidecomedyclub.com/shows/friday-shows-17288",
-  "verified_at": "2026-12-16",
-  "description": "Leighann Lord headlines the West Side room's own 8pm Friday slot with Dara Jemmott, and the room gives her a full 90-minute set, not a 20-minute showcase.",
+  "verified_at": "2026-12-31",
+  "description": "Leighann Lord heads a six-comic bill in the West Side room's own 8pm Friday slot, with Dara Jemmott, Anthony Devito, Gregg Rogell, Linette Palladino and Menuhin Hart, on a two-item food or drink minimum.",
   "tier": "special",
   "featured": false,
   "poster": null,
-  "verification_note": "The club's show page for Friday Shows (event id 17288) prints 'Friday, January 22, 2027 · 8:00 PM – 9:30 PM', the lineup 'Dara Jemmott, Leighann Lord', the two-item minimum and the 16+/18+ age policy. The Tixologi checkout for the same event prints General Admission $28.10 including $3.10 fees, a Party of Four bundle at $20.22 and a Party of Eight at $14.45, plus 'We are NOT Wheelchair Accessible' and 'ALL SALES ARE FINAL'.",
+  "verification_note": "Re-verified 2026-12-31. The club's show page for event 17288 prints Friday, January 22, 2027, 8:00 PM to 9:30 PM and bills six comics - Leighann Lord first, then Dara Jemmott, Anthony Devito, Gregg Rogell, Linette Palladino and Menuhin Hart - so the old blurb's \"full 90-minute set, not a 20-minute showcase\" was not supportable on a six-comic bill. Time, the $28.10 all-in price with the 4-pack and 8-pack, the two-item minimum and the 16+/18+ age policy are unchanged.",
   "demand": null,
   "demand_checked": "2026-12-31"
  },
@@ -2423,7 +2423,7 @@
   "price_label": "$18.76 early bird incl. fees; $24.41 standard; $20 at the door",
   "ticket_url": "https://caveat.nyc/events/a-self-watering-plant-2027-01-23",
   "source_url": "https://caveat.nyc/events/a-self-watering-plant-2027-01-23",
-  "verified_at": "2026-12-16",
+  "verified_at": "2026-12-31",
   "description": "Ginny Hogan reads the studies and the TikToks and lands on the chatbot as the newest cure for loneliness, in a 75-minute Saturday matinee - the 1:30pm slot means you get the show and still have your evening.",
   "tier": "special",
   "featured": false,
@@ -2436,7 +2436,7 @@
    "alt": "A Self-Watering Plant — Caveat, NYC, 1:30 PM, January 23, 2027. Flyer art of a woman in a purple top holding a potted plant against a blue background.",
    "kind": "dated event flyer"
   },
-  "verification_note": "Caveat's own listings API (caveat.nyc/api/events/listings) gives google_start_time 2027-01-23T13:30:00-05:00 and google_end_time 14:45, doors 1:00 PM, Tickets advance with fees 18.76, Tickets Premium with fees 24.41, Tickets door 20, Early Bird true with Early Bird Days 7, and performer Ginny Hogan. The show page in the browser prints 'SAT, JAN 23 · 1:30 PM', 'Doors 1:00 PM · In-person' and 'From $18.76 incl. fees'.",
+  "verification_note": "Re-verified 2026-12-31 against Caveat's own listings feed. The room's record for a-self-watering-plant-2027-01-23 gives doors 1:00 PM, show 1:30 PM to 2:45 PM (google_start_time 13:30, google_end_time 14:45), $18.76 advance with fees, $24.41 premium and $20 at the door. The room's own copy confirms Ginny Hogan and the AI-and-loneliness premise the blurb describes. Date, times, price and end_time_confirmed were already right.",
   "demand": null,
   "demand_checked": "2026-12-31"
  },
@@ -2447,15 +2447,15 @@
   "starts_at": "2027-01-23T18:30:00-05:00",
   "ends_at": "2027-01-23T20:00:00-05:00",
   "end_time_confirmed": true,
-  "time_label": "6:30pm · doors 5:30pm",
+  "time_label": "6:30pm · doors 6pm",
   "venue": "St. Marks Comedy Club",
   "neighborhood": "East Village",
   "price_amount": 12,
   "price_label": "$12.00 all-in ($10 + $2 fee)",
   "ticket_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-01-23-defd284a",
   "source_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-01-23-defd284a",
-  "verified_at": "2026-12-19",
-  "description": "The East Village room's own Saturday early show, twelve dollars all-in at 6:30 so the night still has Friday-weekend hours left in it.",
+  "verified_at": "2026-12-31",
+  "description": "The East Village room's own Saturday show, doors 6pm and a 6:30 start, twelve dollars all in, and it ends at eight so the rest of the weekend is still open.",
   "tier": "special",
   "featured": false,
   "poster": {
@@ -2468,7 +2468,8 @@
    "source_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-01-23-defd284a"
   },
   "demand": null,
-  "demand_checked": "2026-12-31"
+  "demand_checked": "2026-12-31",
+  "verification_note": "Re-verified 2026-12-31. The club's show page prints January 23, 2027, Doors: 6:00 PM | Show: 6:30 PM - 8:00 PM, and the Stripe widget confirms 1 x Ticket $10.00 plus a $2.00 service fee for a $12.00 total, with free popcorn included. The old time_label said doors 5:30pm and the old blurb's \"Friday-weekend hours\" wording was garbled for a Saturday date; both are corrected. The room's own copy adds a 2-drink minimum and 18+."
  },
  {
   "id": "congrats-on-not-killing-yourself-caveat-2027-01-23",
@@ -2484,7 +2485,7 @@
   "price_label": "$18.76 incl. fees; $20 at the door",
   "ticket_url": "https://caveat.nyc/events/congrats-on-not-killing-yourself-2027-01-23",
   "source_url": "https://caveat.nyc/events/congrats-on-not-killing-yourself-2027-01-23",
-  "verified_at": "2026-12-16",
+  "verified_at": "2026-12-31",
   "description": "A solo show that came home from a month at the Edinburgh Fringe, so this is the sharpened version rather than the preview.",
   "tier": "special",
   "featured": false,
@@ -2497,7 +2498,7 @@
    "alt": "Congrats On Not Killing Yourself! — Caveat, NYC, 7:00 PM, January 23, 2027. Flyer art with yellow balloon lettering and a woman holding balloon strings against a pink background.",
    "kind": "dated event flyer"
   },
-  "verification_note": "Caveat's own listings API gives google_start_time 2027-01-23T19:00:00-05:00 and google_end_time 20:15, doors 6:30 PM, Tickets Premium with fees 18.76, Tickets door 20, Early Bird Days null, performer Krystyna Hutchinson, and copy saying it is 'Fresh off its month-long run at the Edinburgh Fringe Festival'. The show page in the browser prints 'SAT, JAN 23 · 7:00 PM', 'Doors 6:30 PM · In-person' and 'From $18.76 incl. fees'.",
+  "verification_note": "Re-verified 2026-12-31 against Caveat's own listings feed. The room's record for congrats-on-not-killing-yourself-2027-01-23 gives doors 6:30 PM, show 7:00 PM to 8:15 PM (google_start_time 19:00, google_end_time 20:15), $18.76 premium and $20 at the door. The room's own copy names Krystyna Hutchinson and says the show comes home off its month-long Edinburgh Fringe run, which is what the blurb says. Date, times, price and end_time_confirmed were already right.",
   "demand": null,
   "demand_checked": "2026-12-31"
  },
@@ -2605,12 +2606,12 @@
   "price_label": "$19.26 advance incl. fees",
   "ticket_url": "https://www.eventbrite.com/e/jonathan-van-halem-special-taping-late-show-tickets-2005099279922",
   "source_url": "https://www.eventbrite.com/e/jonathan-van-halem-special-taping-late-show-tickets-2005099279922",
-  "verified_at": "2026-12-16",
+  "verified_at": "2026-12-31",
   "description": "Recording the first ever stand-up special for the comic behind Clickhole, live over a 90-minute set with no refunds - the one night where a bad set gets filmed forever.",
   "tier": "special",
   "featured": false,
   "poster": null,
-  "verification_note": "Eventbrite's own JSON-LD on the event page gives startDate 2027-01-24T19:30:00-05:00, endDate 21:00, Union Hall at 702 Union St, Brooklyn, and offers.availability InStock at $19.26. The Eventbrite ticket-information endpoint (organizationId=17899496497) reads salesStatus on_sale, isSoldOut false, endSalesDate 2027-01-25T00:00:00Z, so the show is on sale and not sold out. The description says '7:00pm Doors / 7:30pm Show'.",
+  "verification_note": "Re-verified 2026-12-31. Eventbrite's own JSON-LD on the listing still gives startDate 2027-01-24T19:30:00-05:00 and endDate 21:00, Union Hall at 702 Union St, Brooklyn, the description \"Jonathan van Halem (Clickhole) takes the stage at Union Hall to record the first ever stand-up comedy special\", 1 hour 30 minutes, Doors at 7 PM, No refunds, and offers.availability InStock at $19.26. The blurb's \"first ever stand-up special\", the 90-minute set and the no-refunds detail are all the listing's own words.",
   "demand": null,
   "demand_checked": "2026-12-31"
  },
@@ -3163,9 +3164,9 @@
   "price_label": "$32.15 incl. fees general admission; $43.84 incl. fees front row; 2-drink minimum",
   "ticket_url": "https://event.tixologi.com/event/16911/tickets",
   "source_url": "https://www.eastvillecomedy.com/shows/16911",
-  "verified_at": "2026-12-25",
-  "description": "The Brooklyn late slot at Atlantic Avenue runs to half eleven, and it is the one Saturday in January where you can see the room without giving up your Sunday morning.",
-  "verification_note": "The room's own show page for Eastville show id 16911 gives Saturday January 30 2027, 22:00, Eastville Comedy Club, 487 Atlantic Ave. The room's PunchUp ticket page for the same show reads \"Saturday JANUARY 30, 2027 10:00 PM (Doors at 9:30 PM)\" with General Admission $32.15 including $2.15 fees and FRONT ROW $43.84 including $3.84 fees, and \"2-Drink Minimum: Required for all shows.\" The room's own embedded show data gives this date a start of 2027-01-30T22:00 and an end of 23:30 local and isSoldOut false. The room's page states \"Lineups Subject to Change\", so no lineup is claimed.",
+  "verified_at": "2026-12-31",
+  "description": "The Brooklyn late slot at Atlantic Avenue runs from 10pm to half eleven, and Eastville puts this same after-dark show on every Saturday in January, five nights in a row, with a two-drink minimum and a finish early enough to keep Sunday yours.",
+  "verification_note": "Re-verified 2026-12-31. The room's own embedded show data lists COMEDY AFTER DARK AT EASTVILLE COMEDY CLUB on 2027-01-02, 01-09, 01-16, 01-23 and 01-30, each 22:00 to 23:30 local, so the old blurb's \"the one Saturday in January\" was wrong - it is a weekly Saturday slot. This date's own show page (id 16911) gives Saturday January 30 2027, 10:00 PM, 487 Atlantic Ave. Time, price and the two-drink minimum are unchanged.",
   "poster": null,
   "tier": "special",
   "featured": false,
@@ -3268,8 +3269,8 @@
   "price_label": "$18.76 incl. fees; $25 at the door",
   "ticket_url": "https://www.eventbrite.com/e/fun-by-design-tickets-2005738125727",
   "source_url": "https://caveat.nyc/events/fun-by-design-2027-02-01",
-  "verified_at": "2026-12-28",
-  "description": "The only interior design game show, which means two designers racing each other on speed CAD and on identifying furniture from TV shows, judged in a Clinton Street basement.",
+  "verified_at": "2026-12-31",
+  "description": "The only interior design game show, which means two designers racing each other on speed CAD and on identifying furniture from TV shows, in Caveat's 115-seat room on Clinton Street.",
   "tier": "special",
   "featured": false,
   "poster": {
@@ -3283,7 +3284,7 @@
   },
   "demand": null,
   "demand_checked": "2026-12-31",
-  "verification_note": "Caveat's own listings feed gives Monday February 1, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door. The show page names Laura Fabius and Catherine Woodard as hosts and performers."
+  "verification_note": "Re-verified 2026-12-31. The room's own copy reads \"the only interior design game show\" and \"two designers head to head in challenges testing everything from speed CAD to identifying the furniture in your favorite TV shows\", hosted by Laura Fabius and Catherine Woodard. Caveat's own about page calls the room \"a 115-seat theater and bar on Clinton Street\", which is the wording the blurb now uses; the old \"Clinton Street basement\" was a description the room does not use. Doors 6:30 PM, show 7:00 PM to 8:30 PM, $18.76 incl. fees and $25 at the door are unchanged."
  },
  {
   "id": "3-monday-night-standup-st-marks-2027-02-01",
@@ -3329,8 +3330,8 @@
   "price_label": "$25 incl. fees; $30 at the door",
   "ticket_url": "https://caveat.nyc/events/unmuted-the-trial-of-elon-musk-2027-02-02",
   "source_url": "https://caveat.nyc/events/unmuted-the-trial-of-elon-musk-2027-02-02",
-  "verified_at": "2026-12-28",
-  "description": "A mock trial with a real argument on both sides, hosted by Ed Manzi, with Lindsey Cormack and Zephyr Teachout as the attorneys in a room this small.",
+  "verified_at": "2026-12-31",
+  "description": "Ed Manzi hosts a debate staged as a trial: Lindsey Cormack of Stevens Institute and Fordham's Zephyr Teachout argue whether Elon has done more good than harm for America and the world, and the audience drives the questions after the intermission.",
   "tier": "special",
   "featured": false,
   "poster": {
@@ -3344,7 +3345,7 @@
   },
   "demand": null,
   "demand_checked": "2026-12-31",
-  "verification_note": "Caveat's own listings feed gives Tuesday February 2, doors 6:30pm, show 7:00pm to 8:30pm, $25 and $30 at the door. The show page names Lindsey Cormack as the performer. Tickets for this one run through Luma rather than Eventbrite, so the ticket link is the room's own show page. The room's own copy and the show's own flyer name Ed Manzi as host and Lindsey Cormack (Stevens Institute of Technology) and Zephyr Teachout (Fordham) as the two speakers debating whether Elon has done more good than harm."
+  "verification_note": "Re-verified 2026-12-31. The room's own copy reads \"A debate between speaker Lindsey Cormack of Stevens Institute of Technology and Fordham professor and political activist Zephyr Teachout\", with the format spelled out as a 5-minute host opener, a 25-minute back and forth, a 10-minute intermission and then audience questions. The show's own flyer names Ed Manzi as \"Your Host\" and does not call Cormack or Teachout attorneys, so the old blurb's \"the attorneys\" was dropped. Doors 6:30 PM, show 7:00 PM to 8:30 PM, $25 advance and $30 at the door, all unchanged."
  },
  {
   "id": "runnin-it-eastville-2027-02-02",
