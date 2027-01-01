@@ -8122,7 +8122,7 @@ forced**. The feed is **48 days dark**. Only a fresh `IG_ACCESS_TOKEN` fixes it.
 ## IG story — January 1, 2027
 
 **The story frame rendered and published to the site; the Instagram story did
-not go up (day 49 since the token expired on 2026-11-14).**
+not go up (day 48 since the token expired on 2026-11-14).**
 
 `npm run ig-card -- --story` wrote `web/assets/ig/story-2027-01-01.jpg`
 (1080x1920, 234,706 bytes, md5 `f037f0d0f9`) with **4 picks with tickets** on
