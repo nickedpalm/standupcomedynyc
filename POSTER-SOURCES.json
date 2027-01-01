@@ -3014,7 +3014,7 @@
  },
  {
   "event_id": "nye-comedy-show-grisly-pear-2026-12-31",
-  "src": "/assets/posters/nye-comedy-grisly-pear-2026-12-31.jpg",
+  "src": "/assets/posters/archive/nye-comedy-grisly-pear-2026-12-31.jpg",
   "width": 1141,
   "height": 660,
   "source_url": "https://www.grislypearstandup.com/events/nye-comedy-show-at-the-grisly-pear-greenwich-village-12-31-26-08-00-pm",
@@ -3025,7 +3025,8 @@
   "retrieved_at": "2026-11-19",
   "reuse_status": "Official promotional artwork from the show's public listing; no separate reuse license identified. Site display with credit only.",
   "bytes": 78500,
-  "sha256": "2e59b5316ec40c790555218ad8b0a23d443f93813bee0cfe5f6dbaf3d45cace4"
+  "sha256": "2e59b5316ec40c790555218ad8b0a23d443f93813bee0cfe5f6dbaf3d45cace4",
+  "archived": true
  },
  {
   "event_id": "obey-in-advance-2026-09-20",
@@ -4891,7 +4892,7 @@
  },
  {
   "event_id": "best-year-ever-union-hall-2026-12-31",
-  "src": "/assets/posters/best-year-ever-union-hall-2026-12-31.webp",
+  "src": "/assets/posters/archive/best-year-ever-union-hall-2026-12-31.webp",
   "width": 940,
   "height": 470,
   "source_url": "https://www.eventbrite.com/e/best-year-ever-tickets-2004793137241",
@@ -4902,11 +4903,12 @@
   "retrieved_at": "2026-11-26",
   "bytes": 41820,
   "sha256": "976a45e5473adafc62bd8552982445ade264c5ea3685ae9524f10105c7cd4414",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "pregame-littlefield-2026-12-31",
-  "src": "/assets/posters/pregame-littlefield-2026-12-31.webp",
+  "src": "/assets/posters/archive/pregame-littlefield-2026-12-31.webp",
   "width": 940,
   "height": 489,
   "source_url": "https://www.eventbrite.com/e/pregame-a-nye-comedy-show-before-your-other-plans-tickets-2004623271167",
@@ -4917,7 +4919,8 @@
   "retrieved_at": "2026-11-26",
   "bytes": 34466,
   "sha256": "9914b8a41b2ba213c37c32d52a5d009a99780a20a40193655d091955ba88a23e",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "secret-comedy-show-cozy-art-land-2027-01-09",
@@ -5802,7 +5805,7 @@
  },
  {
   "event_id": "nye-countdown-st-marks-2026-12-31",
-  "src": "/assets/posters/nye-countdown-st-marks-2026-12-31.jpeg",
+  "src": "/assets/posters/archive/nye-countdown-st-marks-2026-12-31.jpeg",
   "width": 2054,
   "height": 1540,
   "source_url": "https://www.stmarkscomedy.com/shows/nye-countdown-champagne-toast-comedy-afterparty-2026-12-31-27f51852",
@@ -5813,7 +5816,8 @@
   "retrieved_at": "2026-12-05",
   "bytes": 394151,
   "sha256": "4318d81fa5e67712d7fbdad24e4830a8d8066a3bc056835a128a3f90014d631d",
-  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
+  "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only.",
+  "archived": true
  },
  {
   "event_id": "captain-pats-easy-breezy-comedy-hour-caveat-2026-12-10",

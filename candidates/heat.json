@@ -1,30 +1,7 @@
 {
- "generated_at": "2026-12-31T11:06:10.626Z",
+ "generated_at": "2027-01-01T09:21:51.486Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
-  {
-   "id": "best-year-ever-union-hall-2026-12-31",
-   "title": "Best Year Ever",
-   "venue": "Union Hall",
-   "date": "2026-12-31",
-   "heat": 100,
-   "demand": "sold_out",
-   "availability": "SoldOut",
-   "second_show": false,
-   "performer": "Best Year Ever",
-   "wikipedia": null,
-   "reddit": {
-    "phrase": "Best Year Ever",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": [
-    "sold out on the ticket page"
-   ]
-  },
   {
    "id": "yurie-collins-nycc-2027-01-06",
    "title": "Yurie Collins: People Different",
@@ -36,14 +13,7 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Yurie Collins",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -59,24 +29,9 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Gavin Matts",
-    "posts_30d": 1,
-    "upvotes": 20,
-    "comments": 8,
-    "subreddits": [
-     "StandUpComedy"
-    ],
-    "top": {
-     "title": "Gavin Matts - present",
-     "subreddit": "StandUpComedy",
-     "score": 20,
-     "url": "https://www.reddit.com/r/StandUpComedy/comments/1yp5yvv/gavin_matts_present/"
-    }
-   },
+   "reddit": null,
    "reasons": [
-    "sold out on the ticket page",
-    "Reddit: 1 post in 30 days, 20 upvotes (top: r/StandUpComedy)"
+    "sold out on the ticket page"
    ]
   },
   {
@@ -107,21 +62,14 @@
    "performer": "Jessica Kirson",
    "wikipedia": {
     "title": "Jessica Kirson",
-    "views_30d": 11019,
-    "views_prior_30d": 12574,
+    "views_30d": 10975,
+    "views_prior_30d": 12516,
     "change": -12
    },
-   "reddit": {
-    "phrase": "Jessica Kirson",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page",
-    "Wikipedia: 367 views a day"
+    "Wikipedia: 366 views a day"
    ]
   },
   {
@@ -135,48 +83,9 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Alyce Chan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "sold out on the ticket page"
-   ]
-  },
-  {
-   "id": "nye-pregame-comedy-show-st-marks-2026-12-31",
-   "title": "NYE PREGAME COMEDY SHOW",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-31",
-   "heat": 25,
-   "demand": "going_fast",
-   "availability": null,
-   "second_show": true,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "a second show the same night at the same room"
-   ]
-  },
-  {
-   "id": "nye-pregame-comedy-show-st-marks-2026-12-31-late",
-   "title": "NYE PREGAME COMEDY SHOW",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-31",
-   "heat": 25,
-   "demand": "going_fast",
-   "availability": null,
-   "second_show": true,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "a second show the same night at the same room"
    ]
   },
   {
@@ -223,81 +132,14 @@
    "performer": "Malik Elassal",
    "wikipedia": {
     "title": "Malik Elassal",
-    "views_30d": 18703,
-    "views_prior_30d": 24442,
-    "change": -23
+    "views_30d": 18644,
+    "views_prior_30d": 24376,
+    "change": -24
    },
-   "reddit": {
-    "phrase": "Malik Elassal",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
-   "reasons": [
-    "Wikipedia: 623 views a day"
-   ]
-  },
-  {
-   "id": "pregame-littlefield-2026-12-31",
-   "title": "Pregame: A NYE Comedy Show Before Your Other Plans",
-   "venue": "Littlefield",
-   "date": "2026-12-31",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
    "reddit": null,
    "reasons": [
-    "tickets available"
+    "Wikipedia: 621 views a day"
    ]
-  },
-  {
-   "id": "nye-comedy-show-grisly-pear-2026-12-31",
-   "title": "NYE Comedy Show",
-   "venue": "The Grisly Pear",
-   "date": "2026-12-31",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
-   "id": "stand-up-comedy-nyc-nycs-best-weekly-thursday-show-2026-12-31",
-   "title": "Stand-Up Comedy NYC | NYC's Best Weekly Thursday Show",
-   "venue": "Upper East Side Comedy Club",
-   "date": "2026-12-31",
-   "heat": 0,
-   "demand": null,
-   "availability": "InStock",
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": [
-    "tickets available"
-   ]
-  },
-  {
-   "id": "nye-countdown-st-marks-2026-12-31",
-   "title": "NYE Countdown & Champagne Toast Comedy & AfterParty",
-   "venue": "St. Marks Comedy Club",
-   "date": "2026-12-31",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": null,
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "6pm-comedy-show-grisly-pear-2027-01-01",
@@ -404,14 +246,7 @@
    "second_show": false,
    "performer": "Zach Schiffman",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Zach Schiffman",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -671,14 +506,7 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Joey Avery",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1008,14 +836,7 @@
    "second_show": false,
    "performer": "Please Stay Seated",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Please Stay Seated",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1029,14 +850,7 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Abby Govindan",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1122,14 +936,7 @@
    "second_show": false,
    "performer": "Afternoon Delight",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Afternoon Delight",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1185,14 +992,7 @@
    "second_show": false,
    "performer": "Oil Change",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Oil Change",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1284,14 +1084,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1342,7 +1135,7 @@
   },
   {
    "id": "friday-shows-dara-jemmott-leighann-lord-wscc-2027-01-22",
-   "title": "Friday Shows — Dara Jemmott & Leighann Lord",
+   "title": "Friday Shows — Leighann Lord, Dara Jemmott & more",
    "venue": "West Side Comedy Club",
    "date": "2027-01-22",
    "heat": 0,
@@ -1455,14 +1248,7 @@
    "second_show": false,
    "performer": "Drunk Planet Earth",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Drunk Planet Earth",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1526,14 +1312,7 @@
    "second_show": false,
    "performer": "Cliff Hanger",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Cliff Hanger",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1729,14 +1508,7 @@
    "second_show": false,
    "performer": "Deep Cuts",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Deep Cuts",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1782,14 +1554,7 @@
    "second_show": false,
    "performer": "Disarming Humor",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Disarming Humor",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1851,14 +1616,7 @@
    "second_show": false,
    "performer": "Group Therapy",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Group Therapy",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -1962,14 +1720,7 @@
    "second_show": false,
    "performer": "Not Ripe Bananas",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Not Ripe Bananas",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -1983,14 +1734,7 @@
    "second_show": false,
    "performer": "Next Slide Please",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Next Slide Please",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -2034,14 +1778,7 @@
    "second_show": false,
    "performer": "Uptown Showdown",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Uptown Showdown",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2055,14 +1792,7 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Immigrant Jam",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2092,14 +1822,7 @@
    "second_show": false,
    "performer": "Friday Shows",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Friday Shows",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2141,14 +1864,7 @@
    "second_show": false,
    "performer": "Saturday Favs",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Saturday Favs",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2162,14 +1878,7 @@
    "second_show": false,
    "performer": "Fatwa Pending",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Fatwa Pending",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": []
   },
   {
@@ -2381,14 +2090,7 @@
    "second_show": false,
    "performer": "Nerd Nite",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Nerd Nite",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
@@ -2500,14 +2202,7 @@
    "second_show": false,
    "performer": "Real Life Tonight",
    "wikipedia": null,
-   "reddit": {
-    "phrase": "Real Life Tonight",
-    "posts_30d": 0,
-    "upvotes": 0,
-    "comments": 0,
-    "subreddits": [],
-    "top": null
-   },
+   "reddit": null,
    "reasons": [
     "tickets available"
    ]
