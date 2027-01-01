@@ -8078,3 +8078,43 @@ expiry.
 Frame and caption agree at 6 — the caption's first line is "Thursday night.
 6 good bets." and it lists the same six in the same order, caption length 1,800
 characters at the full 240-character blurb cap with nothing dropped.
+
+## 2027-01-01 — 19:00 Instagram carousel run
+
+Fixed a wrong price that was live on the board and on tonight's card: the
+6pm Grisly Pear Greenwich Village show (`6pm-comedy-show-grisly-pear-2027-01-01`)
+carried $23.24 after fees ($20 + $3.24 fee). The show's own page sells general
+admission at $10.00 plus $2.37 fee, so the ticket is $12.37. The $23.24 figure is
+the Hobocop price (Jan 7) — the two Grisly Pear shows were mixed up when the
+pick was written. Corrected `price_amount`, `price_label`, the blurb's closing
+sentence and `verified_at`; re-rendered the card and confirmed the printed price
+now reads $12.37.
+
+Checked the other three of tonight's picks against their own pages and found
+no other drift:
+
+- **Whiplash** (Union Hall, 7:30pm) — the Eventbrite listing for event
+  2007248561481 confirms doors 7pm, show 7:30–9pm, $15.92 with fees, and names
+  Shalewa Sharpe as host with special guests Josh Gondelman, Katrina Davis,
+  Carmen Lagala, Brittany Carney and Tommy Bayer. The board names only four of
+  the five guests, which is accurate but thin — the two Union Hall picks are the
+  only New Year's Day shows with a named bill.
+- **Hot Gossip with Jonathan van Halem** (Union Hall, 10pm) — Eventbrite event
+  2007685002889 confirms doors 9:30pm, show 10:00–11:30pm, $15.92 with fees, and
+  the lineup Moss Perricone, Kyle Gordon, Saidah Belo-Osagie and Brittany Carney.
+- **Story-Oke: Sing and Tell** (Caveat, 9:30pm) — Caveat's own page confirms
+  doors 9pm, show 9:30pm, $18.76 standard with fees and $20.00 at the door, and
+  the January 2027 flyer is still the artwork.
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Friday, 01-Jan-27 11:03:04 PST.
+```
+
+`--refresh-token` returns the same expiry and `GET /v23.0/me` against
+`graph.instagram.com` answers with the identical `OAuthException` code 190, so
+the token in `/opt/data/profiles/comedy/.env` is still the expired one.
+`POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (last post
+2026-11-12), so there was **no "IG post log" commit and no empty commit
+forced**. The feed is **48 days dark**. Only a fresh `IG_ACCESS_TOKEN` fixes it.
