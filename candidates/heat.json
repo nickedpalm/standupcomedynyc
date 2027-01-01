@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:21:51.486Z",
+ "generated_at": "2027-01-01T14:43:59.264Z",
  "note": "Demand signals for the editor. Only availability and second shows set the public demand tag.",
  "picks": [
   {
@@ -13,7 +13,14 @@
    "second_show": false,
    "performer": "Yurie Collins",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Yurie Collins",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -29,9 +36,24 @@
    "second_show": false,
    "performer": "Gavin Matts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Gavin Matts",
+    "posts_30d": 1,
+    "upvotes": 21,
+    "comments": 8,
+    "subreddits": [
+     "StandUpComedy"
+    ],
+    "top": {
+     "title": "Gavin Matts - present",
+     "subreddit": "StandUpComedy",
+     "score": 21,
+     "url": "https://www.reddit.com/r/StandUpComedy/comments/1yp5yvv/gavin_matts_present/"
+    }
+   },
    "reasons": [
-    "sold out on the ticket page"
+    "sold out on the ticket page",
+    "Reddit: 1 post in 30 days, 21 upvotes (top: r/StandUpComedy)"
    ]
   },
   {
@@ -66,7 +88,14 @@
     "views_prior_30d": 12516,
     "change": -12
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Jessica Kirson",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page",
     "Wikipedia: 366 views a day"
@@ -83,7 +112,14 @@
    "second_show": false,
    "performer": "Alyce Chan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Alyce Chan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "sold out on the ticket page"
    ]
@@ -121,6 +157,29 @@
    ]
   },
   {
+   "id": "not-ripe-bananas-wscc-2027-01-19",
+   "title": "Not Ripe Bananas",
+   "venue": "West Side Comedy Club",
+   "date": "2027-01-19",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Not Ripe Bananas",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "5 listings this month"
+   ]
+  },
+  {
    "id": "malik-elassal-bell-house-2027-01-21",
    "title": "Malik Elassal",
    "venue": "The Bell House",
@@ -136,9 +195,384 @@
     "views_prior_30d": 24376,
     "change": -24
    },
-   "reddit": null,
+   "reddit": {
+    "phrase": "Malik Elassal",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "Wikipedia: 621 views a day"
+   ]
+  },
+  {
+   "id": "not-ripe-bananas-wscc-2027-02-02",
+   "title": "Not Ripe Bananas",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-02",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Not Ripe Bananas",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "5 listings this month"
+   ]
+  },
+  {
+   "id": "friday-shows-wscc-2027-02-05",
+   "title": "Friday Shows",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-05",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Friday Shows",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Friday Shows",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "4 listings this month"
+   ]
+  },
+  {
+   "id": "saturday-favs-wscc-2027-02-06",
+   "title": "Saturday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-06",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Saturday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Saturday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
+   ]
+  },
+  {
+   "id": "sunday-funday-st-marks-2027-02-14",
+   "title": "Sunday Funday",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-14",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Sunday Funday",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Sunday Funday",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
+   ]
+  },
+  {
+   "id": "sunday-funday-st-marks-2027-02-21",
+   "title": "Sunday Funday",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-21",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Sunday Funday",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Sunday Funday",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
+   ]
+  },
+  {
+   "id": "sunday-funday-st-marks-2027-02-28",
+   "title": "Sunday Funday",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-28",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Sunday Funday",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Sunday Funday",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
+   ]
+  },
+  {
+   "id": "not-ripe-bananas-wscc-2027-02-09",
+   "title": "Not Ripe Bananas",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-09",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Not Ripe Bananas",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "5 listings this month"
+   ]
+  },
+  {
+   "id": "thursday-favs-wscc-2027-02-11",
+   "title": "Thursday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-11",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Thursday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Thursday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
+   ]
+  },
+  {
+   "id": "not-ripe-bananas-wscc-2027-02-16",
+   "title": "Not Ripe Bananas",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-16",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Not Ripe Bananas",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "5 listings this month"
+   ]
+  },
+  {
+   "id": "thursday-favs-wscc-2027-02-18",
+   "title": "Thursday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-18",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Thursday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Thursday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
+   ]
+  },
+  {
+   "id": "friday-shows-wscc-2027-02-19",
+   "title": "Friday Shows",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-19",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Friday Shows",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Friday Shows",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "4 listings this month"
+   ]
+  },
+  {
+   "id": "saturday-favs-wscc-2027-02-20",
+   "title": "Saturday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-20",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Saturday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Saturday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
+   ]
+  },
+  {
+   "id": "not-ripe-bananas-wscc-2027-02-23",
+   "title": "Not Ripe Bananas",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-23",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Not Ripe Bananas",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Not Ripe Bananas",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "5 listings this month"
+   ]
+  },
+  {
+   "id": "thursday-favs-wscc-2027-02-25",
+   "title": "Thursday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-25",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Thursday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Thursday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
+   ]
+  },
+  {
+   "id": "friday-shows-wscc-2027-02-26",
+   "title": "Friday Shows",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-26",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Friday Shows",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Friday Shows",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "4 listings this month"
+   ]
+  },
+  {
+   "id": "saturday-favs-wscc-2027-02-27",
+   "title": "Saturday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-27",
+   "heat": 10,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Saturday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Saturday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "3 listings this month"
    ]
   },
   {
@@ -246,7 +680,14 @@
    "second_show": false,
    "performer": "Zach Schiffman",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Zach Schiffman",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -506,7 +947,14 @@
    "second_show": false,
    "performer": "Joey Avery",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Joey Avery",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -836,7 +1284,14 @@
    "second_show": false,
    "performer": "Please Stay Seated",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Please Stay Seated",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -850,7 +1305,14 @@
    "second_show": false,
    "performer": "Abby Govindan",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Abby Govindan",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -936,7 +1398,14 @@
    "second_show": false,
    "performer": "Afternoon Delight",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Afternoon Delight",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -992,7 +1461,14 @@
    "second_show": false,
    "performer": "Oil Change",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Oil Change",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1072,20 +1548,6 @@
    "reasons": [
     "tickets available"
    ]
-  },
-  {
-   "id": "not-ripe-bananas-wscc-2027-01-19",
-   "title": "Not Ripe Bananas",
-   "venue": "West Side Comedy Club",
-   "date": "2027-01-19",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Not Ripe Bananas",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "mom-nights-out-wscc-2027-01-20",
@@ -1248,7 +1710,14 @@
    "second_show": false,
    "performer": "Drunk Planet Earth",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Drunk Planet Earth",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1312,7 +1781,14 @@
    "second_show": false,
    "performer": "Cliff Hanger",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Cliff Hanger",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1508,7 +1984,14 @@
    "second_show": false,
    "performer": "Deep Cuts",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Deep Cuts",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1554,7 +2037,14 @@
    "second_show": false,
    "performer": "Disarming Humor",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Disarming Humor",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1616,7 +2106,14 @@
    "second_show": false,
    "performer": "Group Therapy",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Group Therapy",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1710,20 +2207,6 @@
    "reasons": []
   },
   {
-   "id": "not-ripe-bananas-wscc-2027-02-02",
-   "title": "Not Ripe Bananas",
-   "venue": "West Side Comedy Club",
-   "date": "2027-02-02",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Not Ripe Bananas",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
    "id": "next-slide-please-caveat-2027-02-03",
    "title": "Next Slide Please",
    "venue": "Caveat",
@@ -1734,7 +2217,14 @@
    "second_show": false,
    "performer": "Next Slide Please",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Next Slide Please",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -1778,7 +2268,14 @@
    "second_show": false,
    "performer": "Uptown Showdown",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Uptown Showdown",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1792,7 +2289,14 @@
    "second_show": false,
    "performer": "Immigrant Jam",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Immigrant Jam",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -1810,20 +2314,6 @@
    "reasons": [
     "tickets available"
    ]
-  },
-  {
-   "id": "friday-shows-wscc-2027-02-05",
-   "title": "Friday Shows",
-   "venue": "West Side Comedy Club",
-   "date": "2027-02-05",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Friday Shows",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
   },
   {
    "id": "friday-late-comedy-show-eastville-2027-02-05",
@@ -1854,20 +2344,6 @@
    "reasons": []
   },
   {
-   "id": "saturday-favs-wscc-2027-02-06",
-   "title": "Saturday Favs",
-   "venue": "West Side Comedy Club",
-   "date": "2027-02-06",
-   "heat": 0,
-   "demand": null,
-   "availability": null,
-   "second_show": false,
-   "performer": "Saturday Favs",
-   "wikipedia": null,
-   "reddit": null,
-   "reasons": []
-  },
-  {
    "id": "fatwa-pending-caveat-2027-02-06",
    "title": "Fatwa Pending",
    "venue": "Caveat",
@@ -1878,7 +2354,14 @@
    "second_show": false,
    "performer": "Fatwa Pending",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Fatwa Pending",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": []
   },
   {
@@ -2090,7 +2573,14 @@
    "second_show": false,
    "performer": "Nerd Nite",
    "wikipedia": null,
-   "reddit": null,
+   "reddit": {
+    "phrase": "Nerd Nite",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
    "reasons": [
     "tickets available"
    ]
@@ -2202,10 +2692,872 @@
    "second_show": false,
    "performer": "Real Life Tonight",
    "wikipedia": null,
+   "reddit": {
+    "phrase": "Real Life Tonight",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "story-oke-caveat-2027-02-04",
+   "title": "Story-Oke",
+   "venue": "Caveat",
+   "date": "2027-02-04",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
    "reddit": null,
    "reasons": [
     "tickets available"
    ]
+  },
+  {
+   "id": "impossible-ny-stories-caveat-2027-02-27",
+   "title": "Impossible New York Stories",
+   "venue": "Caveat",
+   "date": "2027-02-27",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "power-joker-caveat-2027-02-27",
+   "title": "The Power Joker: A Robert Moses Comedy Show",
+   "venue": "Caveat",
+   "date": "2027-02-27",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "drunk-planet-earth-caveat-2027-02-27",
+   "title": "Drunk Planet Earth",
+   "venue": "Caveat",
+   "date": "2027-02-27",
+   "heat": 0,
+   "demand": null,
+   "availability": "InStock",
+   "second_show": false,
+   "performer": "Drunk Planet Earth",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Drunk Planet Earth",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": [
+    "tickets available"
+   ]
+  },
+  {
+   "id": "friday-late-comedy-show-eastville-2027-02-12",
+   "title": "Friday Late Comedy Show",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-12",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "freshly-squeezed-eastville-2027-02-14",
+   "title": "Freshly Squeezed Hosted By Zahid Dewji & Mycal Dede",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-14",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "runnin-it-eastville-2027-02-16",
+   "title": "Runnin' It",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-16",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "taylor-tee-black-corporate-eastville-2027-02-17",
+   "title": "Taylor Tee Presents: Black + Corporate",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-late-comedy-show-eastville-2027-02-19",
+   "title": "Friday Late Comedy Show",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-19",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "freshly-squeezed-eastville-2027-02-21",
+   "title": "Freshly Squeezed Hosted By Zahid Dewji & Mycal Dede",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-21",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "runnin-it-eastville-2027-02-23",
+   "title": "Runnin' It",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-23",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-late-comedy-show-eastville-2027-02-26",
+   "title": "Friday Late Comedy Show",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-26",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "freshly-squeezed-eastville-2027-02-28",
+   "title": "Freshly Squeezed Hosted By Zahid Dewji & Mycal Dede",
+   "venue": "Eastville Comedy Club",
+   "date": "2027-02-28",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "3-monday-night-standup-st-marks-2027-02-08",
+   "title": "$3 Monday Night StandUp Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-08",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "gong-show-robert-punchur-st-marks-2027-02-09",
+   "title": "The Gong Show - Hosted by Robert Punchur",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-09",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "down-bad-comedy-show-st-marks-2027-02-10",
+   "title": "Down Bad Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-10",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "a-true-york-st-marks-2027-02-10",
+   "title": "A TRUE YORK COMEDY EXPERIENCE",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-10",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "date-night-comedy-show-x2-st-marks-2027-02-11",
+   "title": "Date Night Comedy Show x2",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-11",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "after-work-comedy-show-st-marks-2027-02-12",
+   "title": "After Work Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-12",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-night-laughs-st-marks-2027-02-12",
+   "title": "Friday Night Laughs Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-12",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "late-night-speakeasy-st-marks-2027-02-12",
+   "title": "Late Night Speakeasy Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-12",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "prime-time-comedy-show-st-marks-2027-02-13",
+   "title": "Prime Time Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-13",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "st-marks-saturdays-comedy-show-st-marks-2027-02-13",
+   "title": "St Marks Saturdays Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-13",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "speakeasy-saturday-night-st-marks-2027-02-13",
+   "title": "Speakeasy Saturday Night",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-13",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "saturday-late-night-comedy-st-marks-2027-02-13",
+   "title": "Saturday Late Night Comedy",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-13",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "down-bad-comedy-show-st-marks-2027-02-14",
+   "title": "Down Bad Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-14",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "3-monday-night-standup-st-marks-2027-02-15",
+   "title": "$3 Monday Night StandUp Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-15",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "down-bad-comedy-show-st-marks-2027-02-17",
+   "title": "Down Bad Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "a-true-york-st-marks-2027-02-17",
+   "title": "A TRUE YORK COMEDY EXPERIENCE",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "tight-pants-comedy-show-st-marks-2027-02-18",
+   "title": "Tight Pants Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-18",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "after-work-comedy-show-st-marks-2027-02-19",
+   "title": "After Work Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-19",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-night-laughs-st-marks-2027-02-19",
+   "title": "Friday Night Laughs Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-19",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "late-night-speakeasy-st-marks-2027-02-19",
+   "title": "Late Night Speakeasy Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-19",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "prime-time-comedy-show-st-marks-2027-02-20",
+   "title": "Prime Time Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-20",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "st-marks-saturdays-comedy-show-st-marks-2027-02-20",
+   "title": "St Marks Saturdays Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-20",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "speakeasy-saturday-night-st-marks-2027-02-20",
+   "title": "Speakeasy Saturday Night",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-20",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "saturday-late-night-comedy-st-marks-2027-02-20",
+   "title": "Saturday Late Night Comedy",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-20",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "down-bad-comedy-show-st-marks-2027-02-21",
+   "title": "Down Bad Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-21",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "3-monday-night-standup-st-marks-2027-02-22",
+   "title": "$3 Monday Night StandUp Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-22",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "gong-show-robert-punchur-st-marks-2027-02-23",
+   "title": "The Gong Show - Hosted by Robert Punchur",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-23",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "down-bad-comedy-show-st-marks-2027-02-24",
+   "title": "Down Bad Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-24",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "a-true-york-st-marks-2027-02-24",
+   "title": "A TRUE YORK COMEDY EXPERIENCE",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-24",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "date-night-comedy-show-x2-st-marks-2027-02-25",
+   "title": "Date Night Comedy Show x2",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-25",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "after-work-comedy-show-st-marks-2027-02-26",
+   "title": "After Work Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-26",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-night-laughs-st-marks-2027-02-26",
+   "title": "Friday Night Laughs Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-26",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "late-night-speakeasy-st-marks-2027-02-26",
+   "title": "Late Night Speakeasy Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-26",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "prime-time-comedy-show-st-marks-2027-02-27",
+   "title": "Prime Time Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-27",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "st-marks-saturdays-comedy-show-st-marks-2027-02-27",
+   "title": "St Marks Saturdays Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-27",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "speakeasy-saturday-night-st-marks-2027-02-27",
+   "title": "Speakeasy Saturday Night",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-27",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "saturday-late-night-comedy-st-marks-2027-02-27",
+   "title": "Saturday Late Night Comedy",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-27",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "down-bad-comedy-show-st-marks-2027-02-28",
+   "title": "Down Bad Comedy Show",
+   "venue": "St. Marks Comedy Club",
+   "date": "2027-02-28",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "wednesday-favs-wscc-2027-02-10",
+   "title": "Wednesday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-10",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Wednesday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Wednesday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": []
+  },
+  {
+   "id": "the-next-elton-wscc-2027-02-17",
+   "title": "The Next Elton and Friends",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-17",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "friday-favs-wscc-2027-02-19",
+   "title": "Friday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-19",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Friday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Friday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": []
+  },
+  {
+   "id": "saturday-late-night-wscc-2027-02-20",
+   "title": "Saturday Late Night",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-20",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
+  },
+  {
+   "id": "wednesday-favs-wscc-2027-02-24",
+   "title": "Wednesday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-24",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Wednesday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Wednesday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": []
+  },
+  {
+   "id": "friday-favs-wscc-2027-02-26",
+   "title": "Friday Favs",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-26",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": "Friday Favs",
+   "wikipedia": null,
+   "reddit": {
+    "phrase": "Friday Favs",
+    "posts_30d": 0,
+    "upvotes": 0,
+    "comments": 0,
+    "subreddits": [],
+    "top": null
+   },
+   "reasons": []
+  },
+  {
+   "id": "saturday-late-night-wscc-2027-02-27",
+   "title": "Saturday Late Night",
+   "venue": "West Side Comedy Club",
+   "date": "2027-02-27",
+   "heat": 0,
+   "demand": null,
+   "availability": null,
+   "second_show": false,
+   "performer": null,
+   "wikipedia": null,
+   "reddit": null,
+   "reasons": []
   }
  ]
 }
