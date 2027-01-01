@@ -8118,3 +8118,41 @@ the token in `/opt/data/profiles/comedy/.env` is still the expired one.
 `POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (last post
 2026-11-12), so there was **no "IG post log" commit and no empty commit
 forced**. The feed is **48 days dark**. Only a fresh `IG_ACCESS_TOKEN` fixes it.
+
+## IG story — January 1, 2027
+
+**The story frame rendered and published to the site; the Instagram story did
+not go up (day 49 since the token expired on 2026-11-14).**
+
+`npm run ig-card -- --story` wrote `web/assets/ig/story-2027-01-01.jpg`
+(1080x1920, 234,706 bytes, md5 `f037f0d0f9`) with **4 picks with tickets** on
+the board: 6PM Comedy Show at The Grisly Pear Greenwich Village (6pm) ·
+Whiplash (Union Hall, 7:30pm) · Story-Oke: Sing and Tell (Caveat, 9:30pm) ·
+Hot Gossip with Jonathan van Halem (Union Hall, 10pm). The frame prints all
+four rows — no "+ N MORE TONIGHT" line — and the Caveat flyer is the artwork
+("Artwork: Caveat" in the footer).
+
+`npm test` passed at 216 picks (check: ok, 216 picks, sitemap 8 pages, 24
+scripts). The frame was committed as `983e524e` "IG story for tonight" and
+pushed. After the 90-second wait the live URL
+`https://standupcomedynyc.com/assets/ig/story-2027-01-01.jpg` returned 200
+`image/jpeg` at 234,706 bytes, **byte-identical to the local render** (md5
+`f037f0d0f9` on both).
+
+The publish was attempted exactly once and failed:
+
+```
+ig-post: /28335663372757999/media: Error validating access token: Session has expired on Saturday, 14-Nov-26 07:51:47 PST. The current time is Friday, 01-Jan-27 12:33:51 PST.
+```
+
+Not retried. `/opt/data/profiles/comedy/.env` is unchanged — 1,108 bytes, mtime
+still 2026-09-20 14:49:09, mode 600 — so no new token has landed.
+`POSTED-IG.json` stayed byte-identical to HEAD at 112 entries (md5
+`3815a9b114`, last post 2026-11-12), so there was **no "IG post log" commit and
+no empty commit forced**. The feed is **50 days dark**. Only a fresh
+`IG_ACCESS_TOKEN` fixes it.
+
+Frame and caption agree at 4 — the caption's first line is "Friday night.
+4 good bets." and it lists the same four in the same order, each blurb whole,
+no double-escaped unicode. The `--dry-run` caption carries no shows that the
+frame lacks, and no show on the frame is missing from the caption.
