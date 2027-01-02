@@ -1,105 +1,5 @@
 [
  {
-  "id": "6pm-comedy-show-grisly-pear-2027-01-01",
-  "title": "6PM Comedy Show at The Grisly Pear Greenwich Village",
-  "date": "2027-01-01",
-  "starts_at": "2027-01-01T18:00:00-05:00",
-  "ends_at": "2027-01-01T19:30:00-05:00",
-  "end_time_confirmed": false,
-  "time_label": "6pm",
-  "venue": "The Grisly Pear",
-  "neighborhood": "Greenwich Village",
-  "price_amount": 12.37,
-  "price_label": "$12.37 after fees ($10 + $2.37 fee)",
-  "ticket_url": "https://www.grislypearstandup.com/events/6pm-comedy-show-at-the-grisly-pear-greenwich-village-01-01-27-06-00-pm",
-  "source_url": "https://www.grislypearstandup.com/events/6pm-comedy-show-at-the-grisly-pear-greenwich-village-01-01-27-06-00-pm",
-  "verified_at": "2027-01-01",
-  "description": "New Year's Day gets a 6pm show in the MacDougal Street room, so the holiday night is still ahead of you when the room lets out, and the ticket is $12.37 with fees.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2027-01-01",
-  "verification_note": "Re-checked 2027-01-01 on the show's own page: Friday January 1, 6:00PM, at the Greenwich Village room (107 Macdougal St), general admission $10.00 plus $2.37 fee. The board had carried $23.24, which is the Hobocop price, not this show's."
- },
- {
-  "id": "whiplash-union-hall-2027-01-01",
-  "title": "Whiplash",
-  "date": "2027-01-01",
-  "starts_at": "2027-01-01T19:30:00-05:00",
-  "ends_at": "2027-01-01T21:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "7:30pm · doors 7pm",
-  "venue": "Union Hall",
-  "neighborhood": "Park Slope",
-  "price_amount": 15.92,
-  "price_label": "$15.92 incl. fees",
-  "ticket_url": "https://www.eventbrite.com/e/whiplash-tickets-2007248561481",
-  "source_url": "https://unionhallny.com/calendar",
-  "verified_at": "2026-12-28",
-  "description": "Shalewa Sharpe hosts her New Year's Day showcase with Josh Gondelman, Katrina Davis and Carmen Lagala, and the room's calendar publishes the whole bill.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2027-01-01",
-  "verification_note": "Read from Union Hall's own calendar page today and the Eventbrite listing for event 2007248561481: Friday January 1, doors 7pm, show 7:30pm to 9pm, $15.92 with fees, 21+. The listing names Shalewa Sharpe as host and says special guests TBA, so no lineup is claimed."
- },
- {
-  "id": "story-oke-sing-and-tell-caveat-2027-01-01",
-  "title": "Story-Oke: Sing and Tell",
-  "date": "2027-01-01",
-  "starts_at": "2027-01-01T21:30:00-05:00",
-  "ends_at": "2027-01-01T23:00:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "9:30pm · doors 9pm",
-  "venue": "Caveat",
-  "neighborhood": "Lower East Side",
-  "price_amount": 18.76,
-  "price_label": "$18.76 incl. fees; $20 at the door",
-  "ticket_url": "https://www.eventbrite.com/e/story-oke-sing-and-tell-tickets-2004965409512",
-  "source_url": "https://caveat.nyc/events/story-oke-sing-and-tell-2027-01-01",
-  "verified_at": "2026-12-28",
-  "description": "Part karaoke, part confessional: someone tells the story behind a song, then sings the hell out of it, and the room works out what the song actually meant.",
-  "tier": "special",
-  "featured": false,
-  "poster": {
-   "src": "/assets/posters/story-oke-sing-and-tell-caveat-2027-01-01.png",
-   "width": 1920,
-   "height": 1080,
-   "source_url": "https://caveat.nyc/events/story-oke-sing-and-tell-2027-01-01",
-   "credit": "Artwork: Caveat",
-   "alt": "Story-Oke: Sing and Tell at Caveat - the show's own poster for the January 2027 run.",
-   "kind": "dated event flyer"
-  },
-  "demand": null,
-  "demand_checked": "2027-01-01",
-  "verification_note": "Caveat's own listings feed gives Friday January 1, doors 9pm, show 9:30pm to 11pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The room's own poster for the January 2027 run is the artwork."
- },
- {
-  "id": "hot-gossip-with-jonathan-van-halem-union-hall-2027-01-01",
-  "title": "Hot Gossip with Jonathan van Halem",
-  "date": "2027-01-01",
-  "starts_at": "2027-01-01T22:00:00-05:00",
-  "ends_at": "2027-01-01T23:30:00-05:00",
-  "end_time_confirmed": true,
-  "time_label": "10pm · doors 9:30pm",
-  "venue": "Union Hall",
-  "neighborhood": "Park Slope",
-  "price_amount": 15.92,
-  "price_label": "$15.92 incl. fees",
-  "ticket_url": "https://www.eventbrite.com/e/hot-gossip-with-jonathan-van-halem-tickets-2007685002889",
-  "source_url": "https://unionhallny.com/calendar",
-  "verified_at": "2026-12-28",
-  "description": "Jonathan van Halem hosts the 10pm slot with Moss Perricone, Kyle Gordon, Brittany Carney and Saidah Belo-Osagie, and the room keeps it to a tight 90 minutes.",
-  "tier": "special",
-  "featured": false,
-  "poster": null,
-  "demand": null,
-  "demand_checked": "2027-01-01",
-  "verification_note": "Read from Union Hall's own calendar page today and the Eventbrite listing for event 2007685002889: Friday January 1, doors 9:30pm, show 10:00pm to 11:30pm, $15.92 with fees. The listing names Moss Perricone, Kyle Gordon, Saidah Belo-Osagie and Brittany Carney."
- },
- {
   "id": "seatbelts-kids-magic-school-bus-caveat-2027-01-02",
   "title": "Seatbelts, Kids! The Unauthorized Magic School Bus Parody Musical",
   "date": "2027-01-02",
@@ -127,7 +27,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Saturday January 2, doors 3:30pm, show 4:00pm to 5:30pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door, with a $10 livestream ticket. The show's own copy sets the story: field trips cancelled and public broadcasting abolished."
  },
  {
@@ -159,7 +59,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "zach-schiffman-flight-risk-union-hall-2027-01-02",
@@ -189,7 +89,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Union Hall's Eventbrite listing gives Saturday January 2, 2027, doors 7pm, show 7:30pm, running 1 hour 30 minutes, ages 21+, and the ticket-information endpoint gives one tier at $15.92 all-in, on sale with tickets available. The listing's own description reads \"Zach Schiffman (New York Magazine) does an hour of stand-up comedy that flies too close to the sun.\" The flyer artwork is the listing's own image and prints no date or time."
  },
  {
@@ -212,7 +112,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show page gives Saturday January 2 2027 at 7:30 PM and describes the show as a Latino-run stand-up comedy show in Astoria built on \"high-level laughs, no compromise\", with about 90 minutes of sets and comics who have performed at Don't Tell, the Comedy Cellar, New York Comedy Club, The Stand, Gotham and Rodney's. The end time is the room's own \"about 90 minutes\" figure, so end_time_confirmed is false. Price is not printed on the show page and the ticket widget loads a third-party iframe that did not render, so the price stays null. The show was named in a Reddit post (r/astoria, Dec 26) and the room's own page is the source. No comics are named on the page, so no performer names are in the copy."
  },
  {
@@ -243,7 +143,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -275,7 +175,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "mira-im-just-sayin-eastville-2027-01-03",
@@ -306,7 +206,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "freshly-squeezed-eastville-2027-01-03",
@@ -337,7 +237,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "df-sweedler-matt-pavich-caroline-hanes-al-lubel-comic-strip-2027-01-03",
@@ -366,7 +266,7 @@
    "source_url": "https://www.eventbrite.com/e/df-sweedler-matt-pavich-caroline-hanes-al-lubel-more-tickets-2007526007329"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "description": "The Sunday 8pm bills Caroline Hanes from Peacock and Al Lubel from the Late Show, with Matt Pavich and DF Sweedler in the same room."
  },
  {
@@ -389,7 +289,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Union Hall's own calendar page today and the Eventbrite listing for event 2006340986901: Monday January 4, doors 7pm, show 7:30pm to 9pm, $15.92 with fees. The listing says the show comes from the people who brought Butterboy, with rotating hosts including Josh Gondelman."
  },
  {
@@ -412,7 +312,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The venue’s own event page gives Monday January 4 at 8pm, the Greenwich Village location at 107 MacDougal St, $10 plus a $2.37 fee, 21+ with ID and a two-item minimum. It prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -434,7 +334,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page today: the Monday 04 January 1/4/27 8:00 pm row reads The Peter Stewart Show! Eventbrite event 2007526011341 confirms 8pm start, doors 7:30pm, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -459,7 +359,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "the-new-york-groove-live-caveat-2027-01-05",
@@ -489,7 +389,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Tuesday January 5, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door."
  },
  {
@@ -513,7 +413,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "yurie-collins-nycc-2027-01-06",
@@ -543,7 +443,7 @@
    "kind": "dated event flyer"
   },
   "demand": "sold_out",
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The New York Comedy Club Upper West Side event page gives Wednesday January 6 at 7pm, $30.85 GA with fees and $47.15 premium seating, 16+, a $20 per-person minimum in the showroom, and all sales final. The room's own page says the Monsters of Tokyo US tour sold out multiple cities and that this is her first-ever US solo headlining tour. It prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -574,7 +474,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Wednesday January 6, doors 6:30pm, show 7:00pm to 8:00pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. Charlotte Swett and CJ Abernathy are the two names on the bill."
  },
  {
@@ -606,7 +506,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "the-comedy-king-gabriel-gara-lonning-littlefield-2027-01-06",
@@ -636,7 +536,7 @@
   "featured": false,
   "tier": "special",
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Littlefield's own Eventbrite listing gives Wednesday January 6, 2027, 8pm start, doors at 7pm, ages 21+, and the ticket-information endpoint gives one tier at $18.71 all-in, on sale with tickets available. The listing says the show is a special version of Gabriel Gara Lonning's award-winning solo show King! for his 30th birthday, with Saskia Naidoo and Curbee the Clown, and names Phoebe Waller Bridge's Keep it Fringe award (inaugural recipient). The listing prints no end time, so the end is an estimate."
  },
  {
@@ -658,7 +558,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page today: the Wednesday 06 January 1/6/27 8:00 pm row reads Mike Burton (Dry Bar Comedy), Caroline Hanes (Peacock / Love Island USA), Al Lubel (Late Show w/ David Letterman), Vanessa Hollingshead (Comics Unleashed), Mike Yard (The Nightly Show), & Eagle Witt (Wild N Out). Eventbrite event 2007526019365 confirms 8pm start, doors 7:30pm, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -691,7 +591,7 @@
    "kind": "performer photo from the event page"
   },
   "demand": "sold_out",
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "joey-avery-sesh-2027-01-07",
@@ -713,7 +613,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/joey-avery-sesh-2027-01-07.jpg",
    "width": 1000,
@@ -744,7 +644,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists UpDating on Thursday January 7 at 7:30 PM with the Ticketmaster event page linked. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "hobocop-grisly-pear-2027-01-07",
@@ -766,7 +666,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The venue’s own event page gives Thursday January 7 at 8pm, the Greenwich Village location, $20 plus a $3.24 fee, 21+ with ID and a two-item minimum, and names Candyce Cook. It prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -788,7 +688,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page today: the Thursday 07 January 1/7/27 8:00 pm row reads Mike Burton (Dry Bar Comedy), Andre Thompson (The Tonight Show), Rolonda Watts (Sherri), Sean Donnelly (The Tonight Show), Richie Redding (Gotham Comedy Live!), Brian Scott McFadden (Robots), & JJ Ramirez (Latin Legends of Comedy). Eventbrite event 2007527726471 confirms 8pm start, doors 7:30pm, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -820,7 +720,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -843,7 +743,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The venue’s own event page gives Friday January 8 at 6pm, the Greenwich Village location at 107 MacDougal St, $10 plus a $2.37 fee, 21+ with ID and a two-item minimum. It prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -874,7 +774,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own show page gives Friday, January 8, 2027 · 7:00 PM, doors 6:30 PM, in person and livestream, from $22.35 incl. fees, and lists four performers: Brandon Zelman, Maeve Dunigan, Jack Norris and Nikolai Vanyo. The room's listings feed gives the same date and times, 7:00 PM to 8:25 PM, so end_time_confirmed is true. The page's own title is \"The Earth is Flat, and Other Facts\" and the URL slug carries that name, so the source_url points at the live slug. The earlier blurb named three comics the room does not list; rewritten from the page's own copy."
  },
  {
@@ -897,7 +797,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/50-first-jokes-bell-house-2027-01-08.jpg",
    "width": 1152,
@@ -936,7 +836,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -958,7 +858,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Eastville Comedy Club's own show page for show id 18219 on 2026-12-28: Friday January 8 at 10pm, doors 9:30pm, lineup Will Purpura, Marito Lopez, Sima Sepehri, Cesh Reyes and Greg Melly. The room's own checkout for that show prints General Admission $31.65 including $1.65 of fees and Front Row $40.00 including no fees.",
   "end_time_confirmed": true
  },
@@ -991,7 +891,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "john-f-odonnell-special-taping-bell-house-2027-01-09",
@@ -1013,7 +913,7 @@
   "tier": "special",
   "featured": false,
   "demand": "going_fast",
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/john-f-odonnell-special-taping-bell-house-2027-01-09.jpg",
    "width": 1152,
@@ -1053,7 +953,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "when-you-know-you-know-eliana-kwartler-caveat-2027-01-09",
@@ -1084,7 +984,7 @@
    "kind": "undated official show artwork"
   },
   "demand": "sold_out",
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "the-dirty-30-bell-house-2027-01-09",
@@ -1106,7 +1006,7 @@
   "tier": "special",
   "featured": false,
   "demand": "going_fast",
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/the-dirty-30-bell-house-2027-01-09.jpg",
    "width": 1152,
@@ -1145,7 +1045,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": " Re-checked 2026-12-27: the room's own page still reads SUN, JAN 10 · 5:00 PM, doors 4:30 PM, in person, $13.61 early bird until Jan 03, $18.76 standard, $20.00 at the door, 21+, with Carlos Maza as dungeon master."
  },
  {
@@ -1169,7 +1069,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "50-first-jokes-bell-house-2027-01-10",
@@ -1191,7 +1091,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/50-first-jokes-bell-house-2027-01-10.jpg",
    "width": 1152,
@@ -1222,7 +1122,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1253,7 +1153,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Monday January 11, doors 6:30pm, show 7:00pm to 8:15pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The room's own January graphic is the artwork. The show's own copy describes three bouts of two opposing writers."
  },
  {
@@ -1276,7 +1176,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/chelsea-peretti-back-to-work-bell-house-2027-01-11.jpg",
    "width": 2048,
@@ -1307,7 +1207,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: Monday January 11, 8pm, The Peter Stewart Show!. The room's own show page and Eventbrite listing 2007531773576 confirm the date, the 8pm start and $25.71 with fees; the listing gives durationInMinutes 120, so the show runs to 10pm."
  },
  {
@@ -1331,7 +1231,7 @@
   "tier": "special",
   "featured": false,
   "demand": "sold_out",
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "the-jewish-dating-game-caveat-2027-01-12",
@@ -1361,7 +1261,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1392,7 +1292,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own event page gives Tuesday January 12, 2027, 10:30 PM, at the East Village location, and prints $34.13 general admission ($25 + $9.13 fee) and $45 premium seating, with a $20-item minimum per person in the showroom, ages 16+, NY tax and 18% gratuity extra, and all sales final. The page names Jeremiah Watkins as the featured comic and says the show was recently named by GQ Magazine as one of the five funniest nights in America. The poster for the show says no prepared material and that the comics create stand-up on the spot off audience suggestions. The page prints no end time, so ends_at is an estimate. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1423,7 +1323,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1454,7 +1354,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-verified 2026-12-31. The club's show page for event 16342 prints Thursday, January 14, 2027, 7:00 PM to 8:00 PM with a Join waitlist button where the Buy Tickets button sits on other dates, and the page's own ComedyEvent JSON-LD carries offers.availability https://schema.org/SoldOut. The room's copy confirms Jimmy Schatz hosts, so the blurb stands. Tagged sold_out so the night stays off the Tonight carousel; price stays null because the checkout is not reachable."
  },
  {
@@ -1477,7 +1377,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists Abby Govindan: Pushing 30 on Thursday January 14 at 7:30 PM with the Ticketmaster event page linked. The door time of 6:30pm and the 21-and-over rule come from the show's ticket listing. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "alyce-chan-nycc-upper-west-side-2027-01-14",
@@ -1499,7 +1399,7 @@
   "featured": false,
   "verification_note": "The club's own January calendar lists Alyce Chan at the Upper West Side on Thursday January 14 at 7:30 PM. The December 8 Upper West Side date for the same comic is on the board and sold out. The price sits behind the club's ticket page, so it stays unknown. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date.",
   "demand": "sold_out",
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "sorry-were-here-caveat-2027-01-14",
@@ -1529,7 +1429,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Thursday January 14, doors 9pm, show 9:30pm to 11pm, $15 advance with fees at $18.76, $22.35 premium with fees and $23 at the door. The show's own copy names the group as founded by Caleb Alexander, Edward Barbini, Leah Windahl and Kevin Turner, and names Reggie Conquest among the guests."
  },
  {
@@ -1551,7 +1451,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/st-marks-room.jpg",
    "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
@@ -1583,7 +1483,7 @@
   "featured": false,
   "verification_note": "The Bell House January calendar lists Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade! on Friday January 15 at 7:30 PM with the Ticketmaster event page linked. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "plain-slice-comedy-fort-hamilton-2027-01-15",
@@ -1614,7 +1514,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-verified 2026-12-11 on the distillery's own event page: \"Plain Slice Comedy / Friday, January 15, 2027 / 7:30 PM / 9:30 PM\", with \"Cocktail Hr @ 6:00 / Doors open @ 7:00 / Show Starts @ 7:30\" and an RSVP link. The room's upcoming-events list carries the same date and the 7:30 PM start. The recurring record for the series already carries the third-Friday cadence and the same cocktail-hour/doors/show times, and its Nov 20 instance carried the same times. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1636,7 +1536,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Eastville Comedy Club's own show page for show id 18220 on 2026-12-28: Friday January 15 at 10pm, doors 9:30pm, lineup Tom Zappia, Walter Vincent, Sharief Johnson and Shaunak Godkhindi. The room's own checkout for that show prints General Admission $31.65 including $1.65 of fees and Front Row $40.00 including no fees.",
   "end_time_confirmed": true
  },
@@ -1669,7 +1569,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-verified 2026-12-11. The club's own show page gives \"Saturday, January 16, 2027 · 4:00 PM - 5:30 PM\", the two-item minimum, the 16+ with a guardian / 18+ without age policy, doors 45 minutes before the first show, and the host credit \"Hosted By Iris Bahr Featuring Comics, Singers Storytellers and Special Guest Speakers\". The ticket page (Tixologi, the room's ticketing partner) lists one General Admission tier at $28.10 including $3.10 in fees, plus a two-item minimum, 16+, no refunds or exchanges and not wheelchair accessible. Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -1691,7 +1591,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/st-marks-room.jpg",
    "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
@@ -1722,7 +1622,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/st-marks-room.jpg",
    "alt": "The St. Marks Comedy Club room, packed for a show with the stage lit and the crowd at the tables.",
@@ -1762,7 +1662,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show page (Eastville show id 16974) gives Sunday January 17 2027, 6:00 PM, Eastville Comedy Club, 487 Atlantic Ave, and the room's embedded show data gives this date a start of 2027-01-17T18:00 and an end of 19:30 local. The ticket page on Tixologi (event 16974) reads \"Sunday JANUARY 17, 2027 6:00 PM (Doors at 5:30 PM)\", General Admission $12.12 including $2.12 fees. The room's page and its data both name the hosts as Zahid Dewji and Mycal Dede and the lineup as Myke Dede and Zahid Dewji. The room states a two-drink minimum at all shows. The artwork is the same undated Freshly Squeezed graphic the room uses for every date in the run, so it carries no calendar date. The show moves to the 7:00 PM slot from January 24 on."
  },
  {
@@ -1793,7 +1693,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Sunday, January 17, 2027 · 7:00 PM - 8:30 PM\" and prints the end time, so end_time_confirmed is true. The page names the lineup (Anthony Moore, Asad Benbow, Kerryn Feehan) and says it is \"a new popup show with comics and actors from Netflix hit series Tires!\", produced by Nick Bailey and James Tanford, with $10 tickets preshow and $15 at the door day of show, two-item minimum in the showroom and lineups subject to change. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show."
  },
  {
@@ -1815,7 +1715,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-read the club's own show page on December 29: January 18, 2027, doors 7:00 PM, show 7:30 PM to 9:00 PM, and the Stripe widget prints 1 x Ticket $1.00 plus Service Fee $2.00 for a $3.00 total with free popcorn included. Two-drink minimum per person, ages 18 and up, all sales final, seating assigned by on-time check-in. The old blurb called it the cheapest ticket we list, which the board contradicts - several upcoming picks are free - so it now sells what the page prints.",
   "poster": {
    "src": "/assets/posters/st-marks-room.jpg",
@@ -1846,7 +1746,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: the Monday 18 January 1/18/27 8:00 pm row is The Peter Stewart Show! Eventbrite event 2007531774579 confirms 8pm start, $25.71 and 17+. The listing says the lineup is subject to change and names no comics, so no lineup is claimed.",
   "end_time_confirmed": true
  },
@@ -1878,7 +1778,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Monday January 18, doors 9pm, show 9:30pm to 11pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show's own copy says it is based on her book of the same name and mixes pop culture commentary with relationship advice."
  },
  {
@@ -1909,7 +1809,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Tuesday January 19, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door."
  },
  {
@@ -1941,7 +1841,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "not-ripe-bananas-wscc-2027-01-19",
@@ -1972,7 +1872,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "mom-nights-out-wscc-2027-01-20",
@@ -2003,7 +1903,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-verified 2026-12-27. The club renamed the show and moved it: the old slug /shows/mom-nights-out-16840 now 404s, and the live page is /shows/just-a-mother-show-16840, titled \"Just A Mother Show\", Wednesday, January 20, 2027, 7:00 PM - 8:30 PM. The page's own JSON-LD lists six performers: Ellen Feeney (first in the lineup list and the only one with initials rather than a photo, which is how this room marks the host) plus Casey Balsham, Dena Blizzard, Liz Glazer, Felicia Madison and Frenchie Ferenczi. The Tixologi checkout for the same event prints \"7:00 PM (Doors at 6:30 PM)\", General Admission $28.10 including $3.10 fees, a party-of-four bundle at $17.60 and a party-of-eight at $14.97 (sold out), 2 item minimum, 16+, no refunds or exchanges, not wheelchair accessible. The board's old $28.10 price was right; only the title, the lineup and the source URL were wrong."
  },
  {
@@ -2035,7 +1935,7 @@
    "reuse_status": "Official promotional artwork; no separate reuse license identified. Site display with credit only."
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Added 2026-12-27. The Bell House's own January calendar lists Malik Elassal on Thursday January 21 at 7:00 PM and again at 9:30 PM. Live Nation's page for the early set confirms Jan 21, 2027, 7:00 PM at The Bell House, Brooklyn, with the event scheduled and tickets on sale. The price sits behind the Ticketmaster link, so it stays unknown. The 9:30 PM second set is not listed separately."
  },
  {
@@ -2067,7 +1967,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "gladys-presents-michelle-balan-comic-strip-2027-01-21",
@@ -2088,7 +1988,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: the Thursday 21 January 1/21/27 8:00 pm row is Gladys Presents! With Michelle Balan & Mike Yard! Eventbrite event 2007533705354 confirms 8pm start, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -2113,7 +2013,7 @@
   "poster": null,
   "verification_note": "Re-verified 2026-12-31. The club's show page for event 17288 prints Friday, January 22, 2027, 8:00 PM to 9:30 PM and bills six comics - Leighann Lord first, then Dara Jemmott, Anthony Devito, Gregg Rogell, Linette Palladino and Menuhin Hart - so the old blurb's \"full 90-minute set, not a 20-minute showcase\" was not supportable on a six-comic bill. Time, the $28.10 all-in price with the 4-pack and 8-pack, the two-item minimum and the 16+/18+ age policy are unchanged.",
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "tom-van-horn-tobin-miller-rolonda-watts-gregg-rogell-comic-strip-2027-01-22",
@@ -2135,7 +2035,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: Friday January 22, 8pm, Tom Van Horn, Tobin Miller, Rolonda Watts, Gregg Rogell, Nick Tilleli and more. The room's own show page and Eventbrite listing 2007533707360 confirm the date, the 8pm start and $25.71 with fees; the listing gives durationInMinutes 120, so the show runs to 10pm."
  },
  {
@@ -2166,7 +2066,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-read Caveat's own listings feed on December 29: Friday January 22, doors 9:00 PM, show 9:30 PM to 11:00 PM, $20 advance or $20 premium with fees at $24.41 and $30 at the door, in person and livestream. The room's own copy names Ula Mikus (18 years in HR, HR Gone Wild), Aram Martinez, Peter Stewart and Luke Strathmann, and the audience plays along while the panel gives terrible advice."
  },
  {
@@ -2198,7 +2098,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "a-self-watering-plant-caveat-2027-01-23",
@@ -2229,7 +2129,7 @@
   },
   "verification_note": "Re-verified 2026-12-31 against Caveat's own listings feed. The room's record for a-self-watering-plant-2027-01-23 gives doors 1:00 PM, show 1:30 PM to 2:45 PM (google_start_time 13:30, google_end_time 14:45), $18.76 advance with fees, $24.41 premium and $20 at the door. The room's own copy confirms Ginny Hogan and the AI-and-loneliness premise the blurb describes. Date, times, price and end_time_confirmed were already right.",
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "st-marks-saturdays-comedy-show-st-marks-2027-01-23",
@@ -2259,7 +2159,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-01-23-defd284a"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-verified 2026-12-31. The club's show page prints January 23, 2027, Doors: 6:00 PM | Show: 6:30 PM - 8:00 PM, and the Stripe widget confirms 1 x Ticket $10.00 plus a $2.00 service fee for a $12.00 total, with free popcorn included. The old time_label said doors 5:30pm and the old blurb's \"Friday-weekend hours\" wording was garbled for a Saturday date; both are corrected. The room's own copy adds a 2-drink minimum and 18+."
  },
  {
@@ -2291,7 +2191,7 @@
   },
   "verification_note": "Re-verified 2026-12-31 against Caveat's own listings feed. The room's record for congrats-on-not-killing-yourself-2027-01-23 gives doors 6:30 PM, show 7:00 PM to 8:15 PM (google_start_time 19:00, google_end_time 20:15), $18.76 premium and $20 at the door. The room's own copy names Krystyna Hutchinson and says the show comes home off its month-long Edinburgh Fringe run, which is what the blurb says. Date, times, price and end_time_confirmed were already right.",
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "drunk-planet-earth-caveat-2027-01-23",
@@ -2321,7 +2221,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "impossible-new-york-stories-caveat-2027-01-24",
@@ -2351,7 +2251,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "dyke-pocalypse-sweet-princes-caveat-2027-01-24",
@@ -2381,7 +2281,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "jonathan-van-halem-special-taping-union-hall-2027-01-24",
@@ -2404,7 +2304,7 @@
   "poster": null,
   "verification_note": "Re-verified 2026-12-31. Eventbrite's own JSON-LD on the listing still gives startDate 2027-01-24T19:30:00-05:00 and endDate 21:00, Union Hall at 702 Union St, Brooklyn, the description \"Jonathan van Halem (Clickhole) takes the stage at Union Hall to record the first ever stand-up comedy special\", 1 hour 30 minutes, Doors at 7 PM, No refunds, and offers.availability InStock at $19.26. The blurb's \"first ever stand-up special\", the 90-minute set and the no-refunds detail are all the listing's own words.",
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "cliff-hanger-caveat-2027-01-25",
@@ -2434,7 +2334,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "3-monday-night-standup-st-marks-2027-01-25",
@@ -2464,7 +2364,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-01-25-df853f46"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "the-peter-stewart-show-comic-strip-2027-01-25",
@@ -2485,7 +2385,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: the Monday 25 January 1/25/27 8:00 pm row is The Peter Stewart Show! Eventbrite event 2007531776585 confirms 8pm start, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -2517,7 +2417,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "tom-van-horn-jason-choi-kendra-cunningham-comic-strip-2027-01-26",
@@ -2538,7 +2438,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: the Tuesday 26 January 1/26/27 8:00 pm row is Tom Van Horn (Last Comic Standing), Jason Choi (Don't Tell Comedy), Kendra Cunningham (Jimmy Fallon Show), Paul Mecurio (The Daily Show with Jon Stewart), Mike Yard (The Nightly Show), & JJ Ramirez (Latin Legends of Comedy). Eventbrite event 2007533771552 confirms 8pm start, $25.71 and 17+.",
   "end_time_confirmed": true
  },
@@ -2570,7 +2470,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2027-01-26-0029d4c9"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "gorge-night-jake-cornell-club-cumming-2027-01-27",
@@ -2592,7 +2492,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Eventbrite event 2006887323007 confirms the title, the Wednesday 27 January 7pm start, 21+ and $17.85. The listing's own schema.org block now carries startDate 2027-01-27T19:00 and endDate 2027-01-27T20:30 with availability InStock, so the end time is confirmed rather than an estimate. Re-checked 2027-01-01."
  },
  {
@@ -2623,7 +2523,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "irl-comedy-show-st-marks-2027-01-28",
@@ -2653,7 +2553,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "memento-mori-wscc-2027-01-28",
@@ -2683,7 +2583,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Thursday, January 28, 2027 · 9:00 PM - 10:30 PM\" and prints the end time, so end_time_confirmed is true. The page describes the show as 10 promising stand-up comics from Columbia University's Memento Mori, each giving five of their best minutes, at only $10, and says the lineup has performed alongside stars like Chloe Troast and Josh Ocean Thomas. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show."
  },
  {
@@ -2714,7 +2614,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/after-work-comedy-show-2027-01-29-16e1cb46"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "tobin-miller-pedro-gonzalez-kendra-cunningham-comic-strip-2027-01-29",
@@ -2736,7 +2636,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Read from Comic Strip Live's own schedule page on 2026-12-28: Friday January 29, 8pm, Tobin Miller, Pedro Gonzalez, Kendra Cunningham, Connor O’Brien, Harrison Greenbaum and more. The room's own show page and Eventbrite listing 2007533774561 confirm the date, the 8pm start and $25.71 with fees; the listing gives durationInMinutes 120, so the show runs to 10pm."
  },
  {
@@ -2767,7 +2667,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/friday-night-laughs-comedy-show-2027-01-29-b7ef9473"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "deep-cuts-caveat-2027-01-29",
@@ -2797,7 +2697,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "late-night-speakeasy-st-marks-2027-01-29",
@@ -2827,7 +2727,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/late-night-speakeasy-comedy-show-2027-01-29-b361fedf"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "musical-theatre-fight-club-caveat-2027-01-30",
@@ -2857,7 +2757,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Saturday January 30, doors 1pm, show 1:30pm to 3pm, $15 advance with fees at $18.76, $20 premium with fees at $24.41 and $20 at the door. The show's own copy calls it the 4th edition, hosted by Punch Up's Justino Tesoro and Nick Navar."
  },
  {
@@ -2888,7 +2788,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "chinese-american-dream-rachel-yu-caveat-2027-01-30",
@@ -2918,7 +2818,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "tom-van-horn-carla-oakerson-monroe-martin-mick-thomas-comic-strip-2027-01-30",
@@ -2939,7 +2839,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "comedy-after-dark-eastville-2027-01-30",
@@ -2962,7 +2862,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "group-therapy-caveat-2027-01-31",
@@ -2992,7 +2892,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "freshly-squeezed-eastville-2027-01-31",
@@ -3023,7 +2923,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "df-sweedler-tobin-miller-carla-oakerson-comic-strip-2027-01-31",
@@ -3044,7 +2944,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "fun-by-design-caveat-2027-02-01",
@@ -3074,7 +2974,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-verified 2026-12-31. The room's own copy reads \"the only interior design game show\" and \"two designers head to head in challenges testing everything from speed CAD to identifying the furniture in your favorite TV shows\", hosted by Laura Fabius and Catherine Woodard. Caveat's own about page calls the room \"a 115-seat theater and bar on Clinton Street\", which is the wording the blurb now uses; the old \"Clinton Street basement\" was a description the room does not use. Doors 6:30 PM, show 7:00 PM to 8:30 PM, $18.76 incl. fees and $25 at the door are unchanged."
  },
  {
@@ -3104,7 +3004,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-02-01-8aa28758"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "description": "Three dollars gets a Monday night set in the brick room at 12 St Marks Place, popcorn included, with the two-drink minimum on top."
  },
  {
@@ -3135,7 +3035,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-verified 2026-12-31. The room's own copy reads \"A debate between speaker Lindsey Cormack of Stevens Institute of Technology and Fordham professor and political activist Zephyr Teachout\", with the format spelled out as a 5-minute host opener, a 25-minute back and forth, a 10-minute intermission and then audience questions. The show's own flyer names Ed Manzi as \"Your Host\" and does not call Cormack or Teachout attorneys, so the old blurb's \"the attorneys\" was dropped. Doors 6:30 PM, show 7:00 PM to 8:30 PM, $25 advance and $30 at the door, all unchanged."
  },
  {
@@ -3167,7 +3067,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "not-ripe-bananas-wscc-2027-02-02",
@@ -3197,7 +3097,7 @@
    "kind": "official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives Tuesday February 2 2027, 8:00 PM, with an end time of 9:30 PM, so end_time_confirmed is true. The show's own copy says \"no cover and no drink or food minimum\", but the room's own checkout for this date prints \"Requirements: 2 item minimum per person\" - the copy and the checkout disagree, so the price label records the checkout's minimum and the show copy is left as the show's own words in the blurb. The page lists the run of dates (Feb 2, 9, 16 and 23) so this is the weekly Tuesday."
  },
  {
@@ -3228,7 +3128,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "east-side-comedy-night-gotham-2027-02-03",
@@ -3249,7 +3149,7 @@
   "tier": "special",
   "featured": false,
   "demand": null,
-  "demand_checked": "2027-01-01"
+  "demand_checked": "2027-01-02"
  },
  {
   "id": "a-true-york-st-marks-2027-02-04",
@@ -3278,7 +3178,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2027-02-04-804f565f"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "description": "The early Thursday slot, done by eight, so the night is still yours when you get out of the brick room."
  },
  {
@@ -3301,7 +3201,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Thursday, February 4, 2027 · 7:00 PM\" and the room's own calendar lists the show between Wednesday Favs and Friday Shows. The page prints the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show and 30 before the second. The page does not state a price, so the price stays null, and it does not print an end time, so end_time_confirmed is false. The page's JSON-LD offers block reads InStock, so tickets are on sale."
  },
  {
@@ -3331,7 +3231,7 @@
    "source_url": "https://caveat.nyc/events/immigrant-jam-2027-02-05"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "description": "Lucie Pohl hosts the immigrant and first-generation comics she built the show around, and the room is the size where that kind of line actually lands."
  },
  {
@@ -3361,7 +3261,7 @@
    "source_url": "https://littlefieldnyc.com/event/?wfea_eb_id=2007692784163"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "description": "The weird one: a one-woman show from a former megachurch pastor, about queerness and faith, with live musical guests along for the ride."
  },
  {
@@ -3384,7 +3284,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Friday, February 5, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true, and it lists the dates Feb 5, 12, 19 and 26, so this is the weekly Friday 8pm show. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show and 30 before the second. The page does not state a price, so the price stays null."
  },
  {
@@ -3407,7 +3307,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own calendar page for February 2027 lists Friday February 5 with one show, the 10:00 pm FRIDAY LATE COMEDY SHOW, and the room's own show page gives \"Friday, February 5, 2027\" and \"10:00 PM\" at Eastville Comedy Club, 487 Atlantic Ave. The show page does not print an end time, so end_time_confirmed is false. No lineup and no price are printed on the show page, so the price stays null."
  },
  {
@@ -3438,7 +3338,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -3461,7 +3361,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Saturday, February 6, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true, and it lists the dates Feb 6, 13, 20 and 27, so this is the weekly Saturday 8pm show. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without, with doors 45 minutes before the first show and 30 before the second. The page does not state a price, so the price stays null."
  },
  {
@@ -3492,7 +3392,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Saturday February 6, doors 9pm, show 9:30pm to 11pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show's own copy names Tahaa Kahn and his specials Halalarious and 72 Virgins."
  },
  {
@@ -3523,7 +3423,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Sunday February 7, doors 2pm, show 2:30pm to 4pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The show's own copy says it follows a sold out August premiere and describes full dance numbers, improv, audience participation and gay panic."
  },
  {
@@ -3554,7 +3454,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Sunday February 7, doors 4:30pm, show 5:00pm to 6:15pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The show's own copy names Rita Desnoyers-Garcia as Rita, Katie Keith as Dr. Feelgood and Jen Rondeau as the uterus."
  },
  {
@@ -3577,7 +3477,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own calendar page for February 2027 lists Sunday February 7 with one show, the 7:00 pm Freshly Squeezed hosted by Zahid Dewji & Mycal Dede, and the room's own show page carries the same title and date. The show page does not print an end time, so end_time_confirmed is false. No lineup and no price are printed on the show page, so the price stays null."
  },
  {
@@ -3608,7 +3508,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/tony-dabas-tony-d-comedy-tour-2027-02-21-02384f6b"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Re-checked 2026-12-27: the show's own page still returns 200 and carries both the show title and the show date."
  },
  {
@@ -3631,7 +3531,7 @@
   "featured": false,
   "verification_note": "Re-verified 2026-12-27. The show moved: the room's own January calendar no longer lists it, and its April 2027 calendar lists Two Dykes and a Mic: Soaking Wet Tour on Wednesday April 14 at 7:30 PM with the Ticketmaster event linked. Live Nation's page for the same event confirms Wed, Apr 14, 2027, 7:30 PM at The Bell House, Brooklyn. The podcast's own site lists the Soaking Wet Tour with a Brooklyn date on the same Ticketmaster event id. The room's Jan 21 slot is now Malik Elassal. The price sits behind the Ticketmaster link, so it stays unknown.",
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "poster": {
    "src": "/assets/posters/two-dykes-and-a-mic-bell-house-2027-04-14.jpg",
    "width": 640,
@@ -3671,7 +3571,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Wednesday January 13, doors 9:00pm, show 9:30pm to 10:30pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The show page's own copy says the ensemble presents world-class magicians and mentalists, seating is first come first serve, and the event is 21+."
  },
  {
@@ -3702,7 +3602,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Sunday January 17, doors 2:00pm, show 2:30pm to 4:00pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy calls it the crowd-favorite comedy show where ridiculous real-life conflicts are put on trial and the audience decides the verdict."
  },
  {
@@ -3733,7 +3633,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Saturday January 16, doors 9:00pm, show 9:30pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy says live demos and chaos, viral creative technologists and scientists on stage with a different lineup every month. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -3764,7 +3664,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Wednesday January 20, doors 6:30pm, show 7:00pm to 8:35pm, $15 advance or $15 premium with fees at $15, $20 premium with fees at $20 and $25 at the door, with early bird on. The room's own copy says Pitch Roast Live is where entrepreneurs pitch their idea and a panel of comedians roasts them."
  },
  {
@@ -3795,7 +3695,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Thursday January 21, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy names Em, Noah and Rob, scientists by day and pub trivia hosts by night, and says the show runs science experiments as drinking games and ends on a pub-style trivia quiz."
  },
  {
@@ -3826,7 +3726,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Wednesday February 10, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance or $15 premium with fees at $15, $20 premium with fees at $18.76 and $20 at the door. The show page's own copy gives the format: experts give short talks, then comedians improvise them sight unseen, hosted by Ben Lillie."
  },
  {
@@ -3857,7 +3757,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Wednesday February 10, doors 9:00pm, show 9:30pm to 10:30pm, $20 advance or $20 premium with fees at $24.41 and $25 at the door. The show page's own copy says the ensemble presents world-class magicians and mentalists, seating is first come first serve, and the event is 21+."
  },
  {
@@ -3888,7 +3788,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Thursday February 11, doors 9:00pm, show 9:30pm to 11:00pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $22.35 and $23 at the door, with early bird on. The show page's own copy names the group as founded by Caleb Alexander, Edward Barbini, Leah Windahl and Kevin Turner, and says featured guests are to be announced."
  },
  {
@@ -3919,7 +3819,7 @@
    "kind": "dated event flyer"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Saturday February 13, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance or $15 premium with fees at $20.29, $20 premium with fees at $25.54 and $26 at the door, with early bird on. The show page's own copy names the three presentations: ninth century gay stable boy rulers, why we misunderstood Sylvia Plath, and a Manhattanite's quest to stay in every fire tower in the USA."
  },
  {
@@ -3950,7 +3850,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Saturday February 13, doors 9:00pm, show 9:30pm, $25 advance or $25 premium with fees at $30.08, $30 premium with fees at $35.74 and $35 at the door, with early bird on. The show page's own copy says it is hosted by Gemma Smith, with comedy, music, magic and burlesque, an audience contest with prizes, and free cat ears and cat treats for every attendee. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -3981,7 +3881,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Monday February 15, doors 6:30pm, show 7:00pm to 8:05pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy gives the format: actors are given a scene and learn their lines, improvisers are given nothing and must make it work, in scenes from Mamet to Moliere."
  },
  {
@@ -4012,7 +3912,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Thursday February 18, doors 6:30pm, show 7:00pm to 8:30pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy names Em, Noah and Rob, scientists by day and pub trivia hosts by night, and says the show runs science experiments as drinking games and ends on a pub-style trivia quiz."
  },
  {
@@ -4043,7 +3943,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Saturday February 20, doors 9:00pm, show 9:30pm, $15 advance or $15 premium with fees at $18.76, $20 premium with fees at $24.41 and $25 at the door, with early bird on. The show page's own copy says live demos and chaos, viral creative technologists and scientists go on stage to share ridiculous inventions, with a different lineup every month. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -4074,7 +3974,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Sunday February 21, doors 2:00pm, show 2:30pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show page's own copy says The Schmooze brings folks together for unfiltered kibitzing, kvetching and improv comedy, inspired by the Living Room form, featuring Lily Friedman, Richard Gould, Janet Klein, Barbara Newman, Merle Rubine, Don Slovin and Robert Wolfson, directed by Elana Fishbein. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -4105,7 +4005,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Monday February 8, doors 9:00pm, show 9:30pm to 10:45pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show page's own copy describes the true story of a group of Syrian refugees who found themselves sharing a hotel with a furry convention, and names James Harvey as writer, Neal Gupta as director and a concert reading ahead of the 2027 Edinburgh Fringe."
  },
  {
@@ -4136,7 +4036,7 @@
    "kind": "undated official show artwork"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "Caveat's own listings feed gives Tuesday February 9, doors 9:00pm, show 9:30pm, $15 advance or $15 premium with fees at $18.76 and $20 at the door. The show page's own copy says cultural critics and offline organizers Ian and Amelia co-host this fresh take on a late-night show, with a live studio audience on Valentine's Day for clown, comedy and live music. The end time is not printed on the page, so end_time_confirmed is false."
  },
  {
@@ -4159,7 +4059,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own listings API gives the show slug story-oke-2027-02-04 with google_start_time 2027-02-04T21:30 and google_end_time 23:00 local, and its own short description reads \"Part karaoke, part confessional. Share a story about a song… then sing the hell out of it.\" The API gives Tickets Premium with fees 18.76 and fromPrice 18.76, and Tickets door 20, so price_amount is the all-in advance price. The show's own page prints Doors 9:00 PM. Re-checked 2027-01-01."
  },
  {
@@ -4182,7 +4082,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own listings API gives the show slug impossible-new-york-stories-2027-02-27 with google_start_time 2027-02-27T16:00 and google_end_time 17:20 local, and its own short description reads \"Comedians and storytellers share their wild, improbable, yet totally true Impossible New York Stories\". The API gives Tickets Premium with fees 24.41 and fromPrice 24.41, and Tickets door 25, so price_amount is the all-in advance price. Re-checked 2027-01-01."
  },
  {
@@ -4205,7 +4105,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own listings API gives the show slug the-power-joker-a-robert-moses-comedy-show-2027-02-27 with google_start_time 2027-02-27T19:00 and google_end_time 20:30 local, and its own description reads \"What happens when the master builder of New York, Robert Moses, loses his power and attempts to host a late night talk show?\" The API gives Tickets advance with fees 21.32 and fromPrice 21.32, and Tickets door 27, so price_amount is the all-in advance price. Re-checked 2027-01-01."
  },
  {
@@ -4228,7 +4128,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own listings API gives the show slug drunk-planet-earth-2027-02-27 with google_start_time 2027-02-27T21:30 and google_end_time 23:00 local, and its own description reads \"Mystery Science Theater meets Animal Documentary at Drunk Planet Earth. Hosted by Brian Morabito (Dropout) and Stephen Buckley (UCB)\". The show's own page prints \"Tickets Free\", \"Doors 9:00 PM\", \"Show 9:30 PM\", \"21+\" and \"No drink minimum and no outside food or drink allowed\", so price_amount is 0. Re-checked 2027-01-01."
  },
  {
@@ -4251,7 +4151,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-12T22:00 and end 23:30 local with isSoldOut false. The room's PunchUp/Tixologi checkout for the same show reads \"FRIDAY LATE COMEDY SHOW, Friday FEBRUARY 12, 2027, 10:00 PM (Doors at 9:30 PM)\" with General Admission $31.65 including $1.65 fees and FRONT ROW SEATS $40.00 including $0.00 fees. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4274,7 +4174,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-14T19:00 and end 20:30 local with isSoldOut false, so end_time_confirmed is true. The room's PunchUp/Tixologi checkout for the same show prints the two-drink minimum but renders its ticket prices in the browser and no price could be read from the checkout, so the price stays null. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4297,7 +4197,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-16T20:00 and end 21:30 local with isSoldOut false. The room's PunchUp/Tixologi checkout for the same show reads \"RUNNIN' IT, Tuesday FEBRUARY 16, 2027\" and prints the two-drink minimum, but it renders its ticket prices in the browser and no price could be read from the checkout, so the price stays null. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4320,7 +4220,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-17T19:00 and end 20:30 local with isSoldOut false. The room's PunchUp/Tixologi checkout for the same show renders its ticket prices in the browser and no price could be read from the checkout, so the price stays null. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4343,7 +4243,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-19T22:00 and end 23:30 local with isSoldOut false. The room's PunchUp/Tixologi checkout for the same show reads \"FRIDAY LATE COMEDY SHOW, Friday FEBRUARY 19, 2027, 10:00 PM (Doors at 9:30 PM)\" with General Admission $31.65 including $1.65 fees and FRONT ROW SEATS $40.00 including $0.00 fees. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4366,7 +4266,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-21T19:00 and end 20:30 local with isSoldOut false, so end_time_confirmed is true. The room's PunchUp/Tixologi checkout for the same show prints the two-drink minimum but renders its ticket prices in the browser and no price could be read from the checkout, so the price stays null. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4389,7 +4289,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-23T20:00 and end 21:30 local with isSoldOut false. The room's PunchUp/Tixologi checkout for the same show reads \"RUNNIN' IT, Tuesday FEBRUARY 23, 2027\" and prints the two-drink minimum, but it renders its ticket prices in the browser and no price could be read from the checkout, so the price stays null. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4412,7 +4312,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-26T22:00 and end 23:30 local with isSoldOut false. The room's PunchUp/Tixologi checkout for the same show reads \"FRIDAY LATE COMEDY SHOW, Friday FEBRUARY 26, 2027, 10:00 PM (Doors at 9:30 PM)\" with General Admission $31.65 including $1.65 fees and FRONT ROW SEATS $40.00 including $0.00 fees. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4435,7 +4335,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The room's own show API gives the start 2027-02-28T19:00 and end 20:30 local with isSoldOut false, so end_time_confirmed is true. The room's PunchUp/Tixologi checkout for the same show prints the two-drink minimum but renders its ticket prices in the browser and no price could be read from the checkout, so the price stays null. The room states a two-drink minimum at all shows. Re-checked 2027-01-01."
  },
  {
@@ -4466,7 +4366,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-02-08-4545700b"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"$3 Monday Night StandUp Show — Monday, February 8, 2027 7:30 PM\" and its JSON-LD Event block gives startDate 2027-02-08T19:30 and endDate 21:00 with offers price 3.00 and availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $3 with \"(fees included)\". The page states the two-drink minimum, ages 18+, and that popcorn is included."
  },
  {
@@ -4497,7 +4397,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2027-02-09-32e56199"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"The Gong Show - Hosted by Robert Punchur — Tuesday, February 9, 2027 9:30 PM\" and its JSON-LD Event block gives startDate 2027-02-09T21:30 and endDate 23:00 with offers price 10.00 and availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $10 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4528,7 +4428,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2027-02-10-4c34066e"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Down Bad Comedy Show — Wednesday, February 10, 2027 7:30 PM\" and its JSON-LD Event block gives startDate 2027-02-10T19:30 and endDate 21:00 with offers price 14.00 and availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4559,7 +4459,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2027-02-10-981cba86"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"A TRUE YORK COMEDY EXPERIENCE — Wednesday, February 10, 2027 9:30 PM\" and its JSON-LD Event block gives startDate 2027-02-10T21:30 and endDate 23:00 with offers price 14.00 and availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4590,7 +4490,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/date-night-comedy-show-x2-2027-02-11-fc938e37"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Date Night Comedy Show x2 — Thursday, February 11, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-11T20:30 and endDate 22:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $22 with \"(fees included)\" and the show's own copy reads \"The perfect Thursday date night - two tickets for the price of one and all drinks are also 2 for 1!!\" The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4621,7 +4521,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/after-work-comedy-show-2027-02-12-f243e40a"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"After Work Comedy Show — Thursday, February 12, 2027 6:30 PM\" and its JSON-LD Event block gives startDate 2027-02-12T18:30 and endDate 20:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $10 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4652,7 +4552,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/friday-night-laughs-comedy-show-2027-02-12-0adcbf64"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Friday Night Laughs Comedy Show — Friday, February 12, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-12T20:30 and endDate 22:00 with offers price 23.50 and availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $23.50 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4683,7 +4583,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/late-night-speakeasy-comedy-show-2027-02-12-0b05b4be"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Late Night Speakeasy Comedy Show — Friday, February 12, 2027 10:30 PM\" and its JSON-LD Event block gives startDate 2027-02-12T22:30 and endDate 2027-02-13T00:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $20 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4714,7 +4614,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/prime-time-comedy-show-2027-02-13-60a4563b"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Prime Time Comedy Show — Saturday, February 13, 2027 4:30 PM\" and its JSON-LD Event block gives startDate 2027-02-13T16:30 and endDate 18:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4745,7 +4645,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-02-13-4e27c293"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"St Marks Saturdays Comedy Show — Saturday, February 13, 2027 6:30 PM\" and its JSON-LD Event block gives startDate 2027-02-13T18:30 and endDate 20:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $12 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4776,7 +4676,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/speakeasy-saturday-night-2027-02-13-2ecffa6e"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Speakeasy Saturday Night — Saturday, February 13, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-13T20:30 and endDate 22:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $23.50 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4807,7 +4707,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/saturday-late-night-comedy-2027-02-13-745de983"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Saturday Late Night Comedy — Saturday, February 13, 2027 10:30 PM\" and its JSON-LD Event block gives startDate 2027-02-13T22:30 and endDate 2027-02-14T00:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $20 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4838,7 +4738,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2027-02-14-ef274dcd"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Down Bad Comedy Show — Sunday, February 14, 2027 5:30 PM\" and its JSON-LD Event block gives startDate 2027-02-14T17:30 and endDate 19:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4869,7 +4769,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/sunday-funday-2027-02-14-4b79a628"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Sunday Funday — Sunday, February 14, 2027 7:30 PM\" and its JSON-LD Event block gives startDate 2027-02-14T19:30 and endDate 21:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4900,7 +4800,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-02-15-754a7c2c"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"$3 Monday Night StandUp Show — Monday, February 15, 2027 7:30 PM\" and its JSON-LD Event block gives startDate 2027-02-15T19:30 and endDate 21:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $3 with \"(fees included)\". The page states the two-drink minimum, ages 18+, and that popcorn is included."
  },
  {
@@ -4931,7 +4831,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2027-02-17-a1e5770b"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Down Bad Comedy Show — Wednesday, February 17, 2027 7:30 PM\" and its JSON-LD Event block gives startDate 2027-02-17T19:30 and endDate 21:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4962,7 +4862,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2027-02-17-eb0b0156"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"A TRUE YORK COMEDY EXPERIENCE — Wednesday, February 17, 2027 9:30 PM\" and its JSON-LD Event block gives startDate 2027-02-17T21:30 and endDate 23:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -4993,7 +4893,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/tight-pants-comedy-show-2027-02-18-0fcca188"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Tight Pants Comedy Show — Thursday, February 18, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-18T20:30 and endDate 22:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $20 with \"(fees included)\" and the show's own copy reads \"The perfect Thursday date night with the Tight Pants crew right in the heart of the East Village NYC!\" The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5024,7 +4924,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/after-work-comedy-show-2027-02-19-b304048a"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"After Work Comedy Show — Thursday, February 19, 2027 6:30 PM\" and its JSON-LD Event block gives startDate 2027-02-19T18:30 and endDate 20:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $10 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5055,7 +4955,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/friday-night-laughs-comedy-show-2027-02-19-ac7787d4"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Friday Night Laughs Comedy Show — Friday, February 19, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-19T20:30 and endDate 22:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $23.50 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5086,7 +4986,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/late-night-speakeasy-comedy-show-2027-02-19-87de2e96"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Late Night Speakeasy Comedy Show — Friday, February 19, 2027 10:30 PM\" and its JSON-LD Event block gives startDate 2027-02-19T22:30 and endDate 2027-02-20T00:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $20 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5117,7 +5017,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/prime-time-comedy-show-2027-02-20-7b06d9cc"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Prime Time Comedy Show — Saturday, February 20, 2027 4:30 PM\" and its JSON-LD Event block gives startDate 2027-02-20T16:30 and endDate 18:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5148,7 +5048,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-02-20-9146d842"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"St Marks Saturdays Comedy Show — Saturday, February 20, 2027 6:30 PM\" and its JSON-LD Event block gives startDate 2027-02-20T18:30 and endDate 20:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $12 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5179,7 +5079,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/speakeasy-saturday-night-2027-02-20-94f21c11"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Speakeasy Saturday Night — Saturday, February 20, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-20T20:30 and endDate 22:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $23.50 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5210,7 +5110,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/saturday-late-night-comedy-2027-02-20-67a9ad26"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Saturday Late Night Comedy — Saturday, February 20, 2027 10:30 PM\" and its JSON-LD Event block gives startDate 2027-02-20T22:30 and endDate 2027-02-21T00:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $20 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5241,7 +5141,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2027-02-21-ec772fa0"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Down Bad Comedy Show — Sunday, February 21, 2027 5:30 PM\" and its JSON-LD Event block gives startDate 2027-02-21T17:30 and endDate 19:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5272,7 +5172,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/sunday-funday-2027-02-21-f16e43d4"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Sunday Funday — Sunday, February 21, 2027 9:30 PM\" and its JSON-LD Event block gives startDate 2027-02-21T21:30 and endDate 23:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5303,7 +5203,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/3-monday-night-standup-show-2027-02-22-7ea79d9e"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"$3 Monday Night StandUp Show — Monday, February 22, 2027 7:30 PM\" and its JSON-LD Event block gives startDate 2027-02-22T19:30 and endDate 21:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $3 with \"(fees included)\". The page states the two-drink minimum, ages 18+, and that popcorn is included."
  },
  {
@@ -5334,7 +5234,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/the-gong-show-hosted-by-robert-punchur-2027-02-23-00cf90a6"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"The Gong Show - Hosted by Robert Punchur — Tuesday, February 23, 2027 9:30 PM\" and its JSON-LD Event block gives startDate 2027-02-23T21:30 and endDate 23:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $10 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5365,7 +5265,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2027-02-24-bff7e3fa"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Down Bad Comedy Show — Wednesday, February 24, 2027 7:30 PM\" and its JSON-LD Event block gives startDate 2027-02-24T19:30 and endDate 21:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5396,7 +5296,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/a-true-york-comedy-experience-2027-02-24-d5c76836"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"A TRUE YORK COMEDY EXPERIENCE — Wednesday, February 24, 2027 9:30 PM\" and its JSON-LD Event block gives startDate 2027-02-24T21:30 and endDate 23:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5427,7 +5327,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/date-night-comedy-show-x2-2027-02-25-8110831f"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Date Night Comedy Show x2 — Thursday, February 25, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-25T20:30 and endDate 22:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $22 with \"(fees included)\" and the show's own copy reads \"The perfect Thursday date night - two tickets, big laughs.\" The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5458,7 +5358,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/after-work-comedy-show-2027-02-26-b803319c"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"After Work Comedy Show — Thursday, February 26, 2027 6:30 PM\" and its JSON-LD Event block gives startDate 2027-02-26T18:30 and endDate 20:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $10 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5489,7 +5389,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/friday-night-laughs-comedy-show-2027-02-26-b6926fe0"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Friday Night Laughs Comedy Show — Friday, February 26, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-26T20:30 and endDate 22:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $23.50 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5520,7 +5420,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/late-night-speakeasy-comedy-show-2027-02-26-449423ea"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Late Night Speakeasy Comedy Show — Friday, February 26, 2027 10:30 PM\" and its JSON-LD Event block gives startDate 2027-02-26T22:30 and endDate 2027-02-27T00:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $20 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5551,7 +5451,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/prime-time-comedy-show-2027-02-27-e1299469"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Prime Time Comedy Show — Saturday, February 27, 2027 4:30 PM\" and its JSON-LD Event block gives startDate 2027-02-27T16:30 and endDate 18:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5582,7 +5482,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/st-marks-saturdays-comedy-show-2027-02-27-93599f10"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"St Marks Saturdays Comedy Show — Saturday, February 27, 2027 6:30 PM\" and its JSON-LD Event block gives startDate 2027-02-27T18:30 and endDate 20:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $12 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5613,7 +5513,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/speakeasy-saturday-night-2027-02-27-3de4cd92"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Speakeasy Saturday Night — Saturday, February 27, 2027 8:30 PM\" and its JSON-LD Event block gives startDate 2027-02-27T20:30 and endDate 22:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $23.50 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5644,7 +5544,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/saturday-late-night-comedy-2027-02-27-34fb7fb5"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Saturday Late Night Comedy — Saturday, February 27, 2027 10:30 PM\" and its JSON-LD Event block gives startDate 2027-02-27T22:30 and endDate 2027-02-28T00:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $20 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5675,7 +5575,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/down-bad-comedy-show-2027-02-28-0a036e95"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Down Bad Comedy Show — Sunday, February 28, 2027 5:30 PM\" and its JSON-LD Event block gives startDate 2027-02-28T17:30 and endDate 19:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5706,7 +5606,7 @@
    "source_url": "https://www.stmarkscomedy.com/shows/sunday-funday-2027-02-28-0df3a273"
   },
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Sunday Funday — Sunday, February 28, 2027 7:30 PM\" and its JSON-LD Event block gives startDate 2027-02-28T19:30 and endDate 21:00 with availability InStock, so end_time_confirmed is true. The club's own calendar card prints the price as $14 with \"(fees included)\". The page states the two-drink minimum and ages 18+."
  },
  {
@@ -5729,7 +5629,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Tuesday, February 9, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end and offers price 0 with availability InStock, and the club's calendar card prints \"Free\". The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without."
  },
  {
@@ -5752,7 +5652,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Wednesday, February 10, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -5775,7 +5675,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Thursday, February 11, 2027 · 7:00 PM - 8:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -5798,7 +5698,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Tuesday, February 16, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end and offers price 0 with availability InStock, and the club's calendar card prints \"Free\". The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without."
  },
  {
@@ -5821,7 +5721,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Wednesday, February 17, 2027 · 7:00 PM - 8:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -5844,7 +5744,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Thursday, February 18, 2027 · 7:00 PM - 8:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -5867,7 +5767,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Friday, February 19, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -5890,7 +5790,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Friday, February 19, 2027 · 10:00 PM - 11:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -5913,7 +5813,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Saturday, February 20, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -5936,7 +5836,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Saturday, February 20, 2027 · 10:00 PM - 11:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -5959,7 +5859,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Tuesday, February 23, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end and offers price 0 with availability InStock, and the club's calendar card prints \"Free\". The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without."
  },
  {
@@ -5982,7 +5882,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Wednesday, February 24, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -6005,7 +5905,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Thursday, February 25, 2027 · 7:00 PM - 8:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -6028,7 +5928,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Friday, February 26, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -6051,7 +5951,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Friday, February 26, 2027 · 10:00 PM - 11:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -6074,7 +5974,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Saturday, February 27, 2027 · 8:00 PM - 9:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  },
  {
@@ -6097,7 +5997,7 @@
   "featured": false,
   "poster": null,
   "demand": null,
-  "demand_checked": "2027-01-01",
+  "demand_checked": "2027-01-02",
   "verification_note": "The club's own show page gives \"Saturday, February 27, 2027 · 10:00 PM - 11:30 PM\" and prints the end time, so end_time_confirmed is true. The page's own JSON-LD ComedyEvent block carries the same start and end with availability InStock. The page states the two-item minimum of food or drink and the age policy 16+ with a guardian, 18+ without. The page does not state a price, so the price stays null."
  }
 ]
